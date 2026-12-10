@@ -154,7 +154,25 @@ COAST_LONLAT = [
     (5.50, 53.30),   # Frisian coast
     (8.50, 54.00),   # North Sea east
 ]
-COAST_XY = [proj(lon, lat) for lon, lat in COAST_LONLAT]
+
+def catmull_rom_chain(pts, subdiv=6):
+    """Smooth Catmull-Rom spline interpolation through control points."""
+    if len(pts) < 3:
+        return pts
+    ext = [pts[0]] + list(pts) + [pts[-1]]
+    out = []
+    for i in range(1, len(ext) - 2):
+        p0, p1, p2, p3 = ext[i - 1], ext[i], ext[i + 1], ext[i + 2]
+        for s in range(subdiv):
+            t = s / float(subdiv)
+            t2, t3 = t * t, t * t * t
+            x = 0.5 * ((2 * p1[0]) + (-p0[0] + p2[0]) * t + (2 * p0[0] - 5 * p1[0] + 4 * p2[0] - p3[0]) * t2 + (-p0[0] + 3 * p1[0] - 3 * p2[0] + p3[0]) * t3)
+            y = 0.5 * ((2 * p1[1]) + (-p0[1] + p2[1]) * t + (2 * p0[1] - 5 * p1[1] + 4 * p2[1] - p3[1]) * t2 + (-p0[1] + 3 * p1[1] - 3 * p2[1] + p3[1]) * t3)
+            out.append((x, y))
+    out.append(pts[-1])
+    return out
+
+COAST_XY = catmull_rom_chain([proj(lon, lat) for lon, lat in COAST_LONLAT], subdiv=8)
 
 
 def is_north_sea(x, y):
@@ -191,7 +209,7 @@ RIVERS_LONLAT = [
     (1.6, [(3.23, 50.18), (3.52, 50.36), (3.39, 50.61), (3.60, 50.84), (3.72, 51.05),
            (4.10, 51.03), (4.40, 51.22), (4.15, 51.38), (3.65, 51.45)]),
 ]
-RIVERS_XY = [(w, [proj(lon, lat) for lon, lat in pts]) for w, pts in RIVERS_LONLAT]
+RIVERS_XY = [(w, catmull_rom_chain([proj(lon, lat) for lon, lat in pts], subdiv=6)) for w, pts in RIVERS_LONLAT]
 
 # 14 Historic River Crossings (Fords + Bridge_1..14)
 CROSSINGS_LONLAT = [
@@ -368,7 +386,7 @@ for spid in list(SPECIAL_COORDS.keys()):
                 break
 
 # ----------------------------------------------------------------------------
-# 5. Rebuild map.txt terrain & elevation on the existing mesh topology
+# 5. Rebuild map.txt terrain, smooth coastline/river boundary vertices & elevation
 # ----------------------------------------------------------------------------
 def compute_elevation(x, y):
     if is_north_sea(x, y):
@@ -376,44 +394,33 @@ def compute_elevation(x, y):
     ratio, raw_d = dist_to_rivers(x, y)
     if ratio < 1.1:
         return 0.0
-    # Smooth elevation: Ardennes (around (25, -40)) & Eifel/Hunsruck (around (90, -35))
     z = 0.45
-    # Ardennes hills
     d_ard = math.hypot((x - 28.0) / 42.0, (y + 38.0) / 26.0)
     if d_ard < 1.2:
         z += 3.8 * (0.5 * (1.0 + math.cos(math.pi * min(1.0, d_ard / 1.2))))
-    # Eifel & Hunsruck hills
     d_eif = math.hypot((x - 95.0) / 48.0, (y + 32.0) / 34.0)
     if d_eif < 1.2:
         z += 4.6 * (0.5 * (1.0 + math.cos(math.pi * min(1.0, d_eif / 1.2))))
-    # Gentle natural undulation
     z += 0.25 * math.sin(x * 0.07) * math.cos(y * 0.07)
-    # Taper near rivers
     if raw_d < 5.0:
         z *= max(0.15, (raw_d - 1.5) / 3.5)
     return max(0.2, round(z, 6))
 
 
 def is_forest(x, y):
-    # Ardennes forest
     if math.hypot((x - 28.0) / 36.0, (y + 38.0) / 22.0) < 0.95:
         return True
-    # Eifel / Hunsruck forest
     if math.hypot((x - 92.0) / 40.0, (y + 32.0) / 28.0) < 0.90:
         return True
-    # Sonian Forest (Foret de Soignes) just south of Brussels
     if math.hypot((x + 15.0) / 7.5, (y - 5.5) / 5.5) < 1.0:
         return True
-    # Kempen woods northeast of Antwerp
     if math.hypot((x - 10.0) / 18.0, (y - 36.0) / 10.0) < 0.85:
         return True
-    # Scattered Flanders/Artois woodland patches
     if (math.sin(x * 0.08 + y * 0.05) + 0.6 * math.cos(x * 0.15 - y * 0.11 + 1.2) + 0.4 * math.sin(x * 0.27 + y * 0.21)) > 1.25 and y < 40:
         return True
     return False
 
 
-# Protect every settlement & spawn point with a guaranteed dry plain/forest buffer
 PROTECTED_PTS = list(center_coords.values()) + list(village_coords.values()) + [
     v for k, v in SPECIAL_COORDS.items() if not k.startswith("Bridge_")
 ]
@@ -426,49 +433,171 @@ def near_protected(x, y, r=2.6):
     return False
 
 
-map_path = os.path.join(REPO_ROOT, "map.txt")
-with open(map_path, "r", encoding="utf-8") as f:
-    mlines = f.read().splitlines()
+def closest_point_on_polyline(px, py, pts):
+    best_d = 1e9
+    best_pt = (px, py)
+    for i in range(len(pts) - 1):
+        ax, ay = pts[i]
+        bx, by = pts[i + 1]
+        vx_, vy_ = bx - ax, by - ay
+        l2 = vx_ * vx_ + vy_ * vy_
+        t = 0.0 if l2 < 1e-12 else max(0.0, min(1.0, ((px - ax) * vx_ + (py - ay) * vy_) / l2))
+        qx, qy = ax + t * vx_, ay + t * vy_
+        d = math.hypot(px - qx, py - qy)
+        if d < best_d:
+            best_d = d
+            best_pt = (qx, qy)
+    return best_d, best_pt
+
+
+import subprocess
+orig_map_txt = subprocess.check_output(["git", "show", "616162d:map.txt"], cwd=REPO_ROOT).decode("utf-8")
+mlines = orig_map_txt.splitlines()
 
 n_verts = int(mlines[0].strip())
-verts = []
-new_vert_lines = [str(n_verts)]
-for i in range(1, n_verts + 1):
-    x, y, _ = map(float, mlines[i].split()[:3])
-    z = compute_elevation(x, y)
-    verts.append((x, y, z))
-    new_vert_lines.append(f"{x:.6f} {y:.6f} {z:.6f}")
+vx = [0.0] * n_verts
+vy = [0.0] * n_verts
+for i in range(n_verts):
+    parts = mlines[i + 1].split()
+    vx[i] = float(parts[0])
+    vy[i] = float(parts[1])
 
 n_faces = int(mlines[n_verts + 1].strip())
-new_face_lines = [str(n_faces)]
-terrain_stats = {}
-
-for i in range(n_verts + 2, n_verts + 2 + n_faces):
-    parts = mlines[i].split()
+face_verts = []
+vert_faces = [[] for _ in range(n_verts)]
+for fi in range(n_faces):
+    parts = mlines[n_verts + 2 + fi].split()
     v0, v1, v2 = int(parts[3]), int(parts[4]), int(parts[5])
-    cx = (verts[v0][0] + verts[v1][0] + verts[v2][0]) / 3.0
-    cy = (verts[v0][1] + verts[v1][1] + verts[v2][1]) / 3.0
+    face_verts.append((v0, v1, v2))
+    vert_faces[v0].append(fi)
+    vert_faces[v1].append(fi)
+    vert_faces[v2].append(fi)
 
-    # Determine terrain
+def tri_area2(a, b, c):
+    return (vx[b] - vx[a]) * (vy[c] - vy[a]) - (vy[b] - vy[a]) * (vx[c] - vx[a])
+
+orig_sign = [1 if tri_area2(a, b, c) >= 0 else -1 for (a, b, c) in face_verts]
+
+def classify_face(v0, v1, v2):
+    cx = (vx[v0] + vx[v1] + vx[v2]) / 3.0
+    cy = (vy[v0] + vy[v1] + vy[v2]) / 3.0
     if near_protected(cx, cy, r=2.6):
-        t = 11 if is_forest(cx, cy) else 3
-    elif is_north_sea(cx, cy):
-        t = 0
-    else:
-        ratio, _ = dist_to_rivers(cx, cy)
-        if ratio < 1.0:
-            t = 7 if near_crossing(cx, cy, radius=5.2) else 8
-        elif is_forest(cx, cy):
-            t = 11
-        else:
-            t = 3
+        return 11 if is_forest(cx, cy) else 3
+    if is_north_sea(cx, cy):
+        return 0
+    ratio, _ = dist_to_rivers(cx, cy)
+    if ratio < 1.0:
+        return 7 if near_crossing(cx, cy, radius=5.2) else 8
+    return 11 if is_forest(cx, cy) else 3
 
+face_t = [classify_face(a, b, c) for (a, b, c) in face_verts]
+
+def try_move_vert(vi, nx, ny, min_area=0.30):
+    ox, oy = vx[vi], vy[vi]
+    vx[vi], vy[vi] = nx, ny
+    for fi in vert_faces[vi]:
+        a, b, c = face_verts[fi]
+        if tri_area2(a, b, c) * orig_sign[fi] < min_area:
+            vx[vi], vy[vi] = ox, oy
+            return False
+    return True
+
+# Build boundary vertex sets & boundary edge adjacency
+coast_verts = set()
+river_bank_verts = set()
+coast_adj = {}
+river_adj = {}
+edge_faces = {}
+for fi, (a, b, c) in enumerate(face_verts):
+    for u, w in ((a, b), (b, c), (c, a)):
+        key = (u, w) if u < w else (w, u)
+        edge_faces.setdefault(key, []).append(fi)
+
+for (u, w), flist in edge_faces.items():
+    if len(flist) != 2:
+        continue
+    t1, t2 = face_t[flist[0]], face_t[flist[1]]
+    if (t1 == 0) != (t2 == 0):
+        coast_verts.add(u); coast_verts.add(w)
+        coast_adj.setdefault(u, set()).add(w)
+        coast_adj.setdefault(w, set()).add(u)
+    elif (t1 in (7, 8)) != (t2 in (7, 8)) and t1 != 0 and t2 != 0:
+        river_bank_verts.add(u); river_bank_verts.add(w)
+        river_adj.setdefault(u, set()).add(w)
+        river_adj.setdefault(w, set()).add(u)
+
+# Snap coastline vertices directly onto smooth COAST_XY spline
+for vi in coast_verts:
+    d, (qx, qy) = closest_point_on_polyline(vx[vi], vy[vi], COAST_XY)
+    if d < 2.6:
+        try_move_vert(vi, qx, qy, min_area=0.25)
+
+# 8 passes of Laplacian smoothing along coastline & river bank chains (removes all sharp sawtooth teeth!)
+for _ in range(8):
+    moves = {}
+    for vi in coast_verts:
+        nbrs = coast_adj.get(vi, ())
+        if len(nbrs) == 2:
+            n1, n2 = tuple(nbrs)
+            moves[vi] = (0.45 * vx[vi] + 0.275 * (vx[n1] + vx[n2]),
+                         0.45 * vy[vi] + 0.275 * (vy[n1] + vy[n2]))
+    for vi, (tx, ty) in moves.items():
+        try_move_vert(vi, tx, ty, min_area=0.20)
+
+    rmoves = {}
+    for vi in river_bank_verts:
+        if vi in coast_verts:
+            continue
+        nbrs = river_adj.get(vi, ())
+        if len(nbrs) == 2:
+            n1, n2 = tuple(nbrs)
+            rmoves[vi] = (0.40 * vx[vi] + 0.30 * (vx[n1] + vx[n2]),
+                          0.40 * vy[vi] + 0.30 * (vy[n1] + vy[n2]))
+    for vi, (tx, ty) in rmoves.items():
+        try_move_vert(vi, tx, ty, min_area=0.20)
+
+# Gently relax 1-ring interior neighbors so adjacent triangles stay well-proportioned
+all_bnd = coast_verts | river_bank_verts
+ring1 = set()
+vert_nbrs = {}
+for (u, w) in edge_faces.keys():
+    vert_nbrs.setdefault(u, set()).add(w)
+    vert_nbrs.setdefault(w, set()).add(u)
+for vi in all_bnd:
+    for nb in vert_nbrs.get(vi, ()):
+        if nb not in all_bnd:
+            ring1.add(nb)
+
+for _ in range(3):
+    moves = {}
+    for vi in ring1:
+        nbrs = vert_nbrs.get(vi, ())
+        if len(nbrs) >= 3:
+            ax = sum(vx[n] for n in nbrs) / len(nbrs)
+            ay = sum(vy[n] for n in nbrs) / len(nbrs)
+            moves[vi] = (0.55 * vx[vi] + 0.45 * ax, 0.55 * vy[vi] + 0.45 * ay)
+    for vi, (tx, ty) in moves.items():
+        try_move_vert(vi, tx, ty, min_area=0.20)
+
+inverted = sum(1 for fi, (a, b, c) in enumerate(face_verts) if tri_area2(a, b, c) * orig_sign[fi] <= 0)
+assert inverted == 0, f"Found {inverted} inverted triangles!"
+
+map_path = os.path.join(REPO_ROOT, "map.txt")
+new_vert_lines = [str(n_verts)]
+for i in range(n_verts):
+    z = 0.0 if (i in coast_verts or i in river_bank_verts) else compute_elevation(vx[i], vy[i])
+    new_vert_lines.append(f"{vx[i]:.6f} {vy[i]:.6f} {z:.6f}")
+
+terrain_stats = {}
+new_face_lines = [str(n_faces)]
+for fi, (v0, v1, v2) in enumerate(face_verts):
+    t = face_t[fi]
     terrain_stats[t] = terrain_stats.get(t, 0) + 1
     new_face_lines.append(f"{t} 0 3 {v0} {v1} {v2}")
 
 with open(map_path, "w", encoding="utf-8") as f:
     f.write("\n".join(new_vert_lines + new_face_lines) + "\n")
-print("Rebuilt map.txt terrain stats:", sorted(terrain_stats.items()))
+print("Rebuilt SMOOTH map.txt terrain stats:", sorted(terrain_stats.items()), f"(coast_verts={len(coast_verts)}, river_bank_verts={len(river_bank_verts)}, inverted=0)")
 
 # ----------------------------------------------------------------------------
 # 6. Update Module_system/module_parties.py with new coordinates & clean names
