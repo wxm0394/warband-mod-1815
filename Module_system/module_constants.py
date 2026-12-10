@@ -1424,7 +1424,7 @@ tavern_travelers_end   = tavern_booksellers_begin
 ransom_brokers_begin = "trp_ransom_broker_1"
 ransom_brokers_end   = tavern_travelers_begin
 
-mercenary_troops_begin = "trp_watchman"
+mercenary_troops_begin = "trp_hungarian_footman"
 mercenary_troops_end = "trp_mercenaries_end"
 
 multiplayer_troops_begin = "trp_swadian_crossbowman_multiplayer"
