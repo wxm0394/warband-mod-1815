@@ -1897,3 +1897,51 @@ ACHIEVEMENT_QUEEN = 77,
 ACHIEVEMENT_EMPRESS = 78,
 ACHIEVEMENT_TALK_OF_THE_TOWN = 79,
 ACHIEVEMENT_LADY_OF_THE_LAKE = 80,
+
+
+##############################################################################
+# Napoleonic 1815 Battle Mechanics & ACWR/Motomataru Formations + FormAI
+##############################################################################
+from formations_constants import *
+
+# FormAI parameters (tuned for musket/black-powder line infantry)
+AI_long_range              = 13000  # 130m max engagement range
+AI_firing_distance         = 6500   # 65m line infantry firing range
+AI_charge_distance         = 2000   # 20m bayonet charge distance
+AI_for_kingdoms_only       = 0
+Far_Away                   = 1000000
+Percentage_Cav_For_New_Dest = 40
+Hold_Point                 = 100
+Advance_More_Point         = 50
+AI_Delay_For_Spawn         = formation_delay_for_spawn + 0.1
+
+# Battle Phases
+BP_Setup  = 1
+BP_Jockey = 2
+BP_Fight  = 3
+
+# Positions used in FormAI scripts
+Nearest_Enemy_Troop_Pos         = 46
+Nearest_Non_Cav_Enemy_Troop_Pos = 47
+Nearest_Threat_Pos              = 48
+Nearest_Target_Pos              = 49
+Infantry_Pos                    = 50
+Archers_Pos                     = 51
+Cavalry_Pos                     = 52
+Enemy_Team_Pos                  = 53
+Nearest_Enemy_Battlegroup_Pos   = 54
+
+Team0_Cavalry_Destination = 56
+Team1_Cavalry_Destination = 57
+Team2_Cavalry_Destination = 58
+Team3_Cavalry_Destination = 59
+Team0_Starting_Point      = 12
+Team1_Starting_Point      = 13
+Team2_Starting_Point      = 14
+Team3_Starting_Point      = 16
+
+# Napoleonic 1815 Volley Fire & Auto-Bayonet constants
+key_for_volley            = key_v
+nap_bayonet_close_dist    = 1400    # 14m -> switch musket to bayonet melee
+nap_bayonet_far_dist      = 2200    # 22m -> switch bayonet back to musket
+slot_agent_nap_bayonet_mode = 29
