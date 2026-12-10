@@ -460,3 +460,21 @@ qstr_{s6}_Our_{reg4?town:|{s6}我 们 {reg4?镇 :村 }及 周 围 的 土 地 �
 qstr_{s6}_Our_{reg4?town:v|{s6}我 们 {reg4?镇 :村 }及 周 围 的 土 地 属 于 {s8}的 {s7}。 
 qstr_{s3}_and_{s5}|{s3}和 {s5}
 qstr_{reg20?We_mostly_pro|{reg20?我 们 这 里 主 要 是 出 产 {s5}:这 些 天 我 们 这 里 几 乎 什 么 都 没 有 出 产}。 如 果 你 想 了 解 更 多 的 情 况， 你 可 以 去 问 我 们 的 {reg4?镇 长:村 长}。 他 就 在 附 近， 看， 就 在 那 边。 
+qstr_Next_Page|下 一 页
+qstr_Lv._{reg0}|等 级 {reg0}
+qstr_Freeman|自 由 民
+qstr_Added_money_for_your|已 折 算 你 旧 战 马 的 价 值
+qstr_ranks|横 队
+qstr_up|纵 队
+qstr_Infantry_forming_{s1|步 兵 正 在 结 成 {s1}。
+qstr_Not_enough_infantry_|步 兵 人 数 不 足，无 法 结 成 {s1}，已 就 地 坚 守。
+qstr_Cavalry_forming_{s1}|骑 兵 正 在 结 成 {s1}。
+qstr_Not_enough_cavalry_t|骑 兵 人 数 不 足，无 法 结 成 {s1}，已 就 地 坚 守。
+qstr_Archers_forming_{s1}|散 兵 正 在 结 成 {s1}。
+qstr_Not_enough_archers_t|散 兵 人 数 不 足，无 法 结 成 {s1}，已 就 地 坚 守。
+qstr_Infantry_formation_d|步 兵 阵 型 已 解 散。
+qstr_Cavalry_formation_di|骑 兵 阵 型 已 解 散。
+qstr_Archer_formation_dis|散 兵 阵 型 已 解 散。
+qstr_[Volley_Fire_ON]_Lin|[齐 射 开 启] 线 列 步 兵 停 火 装 填 中...
+qstr_[Volley_Fire_OFF]_Fr|[齐 射 关 闭] 恢 复 自 由 射 击。
+qstr_Make_ready..._PRESEN|准 备 ... 举 枪 ... 放 ！

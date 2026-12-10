@@ -58,8 +58,8 @@ factions = [
 
   ("robber_knights",  "{!}robber_knights", 0, 0.1, [], []),
 
-  ("khergits","{!}Khergits", 0, 0.5,[("player_faction",0.0)], []),
-  ("black_khergits","{!}Black Khergits", 0, 0.5,[("player_faction",-0.3),("kingdom_1",-0.02),("kingdom_2",-0.02)], []),
+  ("khergits","{!}British", 0, 0.5,[("player_faction",0.0)], []),
+  ("black_khergits","{!}Black British", 0, 0.5,[("player_faction",-0.3),("kingdom_1",-0.02),("kingdom_2",-0.02)], []),
 
 ##  ("rebel_peasants","Rebel Peasants", 0, 0.5,[("vaegirs",-0.5),("player_faction",0.0)], []),
 
