@@ -563,37 +563,37 @@ scripts = [
       (call_script, "script_give_center_to_faction_aux", "p_castle_48", "fac_kingdom_3"),
       
 
-	  #Now give towns to great lords
-      (call_script, "script_give_center_to_lord", "p_town_1",  "trp_kingdom_4_lord", 0),
-      (call_script, "script_give_center_to_lord", "p_town_2",  "trp_knight_4_1", 0),
-      (call_script, "script_give_center_to_lord", "p_town_3",  "trp_knight_5_1", 0),
-      (call_script, "script_give_center_to_lord", "p_town_4",  "trp_knight_1_1", 0),
-      (call_script, "script_give_center_to_lord", "p_town_5",  "trp_kingdom_5_lord", 0),
-      (call_script, "script_give_center_to_lord", "p_town_6",  "trp_kingdom_1_lord", 0),
-      (call_script, "script_give_center_to_lord", "p_town_7",  "trp_knight_1_2", 0),
+	  #Now give towns to great lords (aligned with 1815 give_center_to_faction_aux ownership)
+      (call_script, "script_give_center_to_lord", "p_town_1",  "trp_kingdom_1_lord", 0), # France
+      (call_script, "script_give_center_to_lord", "p_town_2",  "trp_kingdom_3_lord", 0), # Britain (Brussel)
+      (call_script, "script_give_center_to_lord", "p_town_3",  "trp_knight_3_1", 0),     # Britain
+      (call_script, "script_give_center_to_lord", "p_town_4",  "trp_knight_1_1", 0),     # France
+      (call_script, "script_give_center_to_lord", "p_town_5",  "trp_knight_3_2", 0),     # Britain
+      (call_script, "script_give_center_to_lord", "p_town_6",  "trp_knight_3_3", 0),     # Britain
+      (call_script, "script_give_center_to_lord", "p_town_7",  "trp_knight_3_4", 0),     # Britain
       
-      (call_script, "script_give_center_to_lord", "p_town_8",  "trp_kingdom_2_lord", 0),
-      (call_script, "script_give_center_to_lord", "p_town_9",  "trp_knight_2_1", 0),
-      (call_script, "script_give_center_to_lord", "p_town_10", "trp_kingdom_3_lord", 0),
-      (call_script, "script_give_center_to_lord", "p_town_11", "trp_knight_2_2", 0),
-      (call_script, "script_give_center_to_lord", "p_town_12", "trp_knight_4_2", 0),
-      (call_script, "script_give_center_to_lord", "p_town_13", "trp_knight_2_3", 0),
-      (call_script, "script_give_center_to_lord", "p_town_14", "trp_knight_3_1", 0),
+      (call_script, "script_give_center_to_lord", "p_town_8",  "trp_knight_3_5", 0),     # Britain
+      (call_script, "script_give_center_to_lord", "p_town_9",  "trp_knight_3_6", 0),     # Britain
+      (call_script, "script_give_center_to_lord", "p_town_10", "trp_knight_3_7", 0),     # Britain
+      (call_script, "script_give_center_to_lord", "p_town_11", "trp_kingdom_2_lord", 0), # Prussia
+      (call_script, "script_give_center_to_lord", "p_town_12", "trp_kingdom_4_lord", 0), # Netherlands
+      (call_script, "script_give_center_to_lord", "p_town_13", "trp_knight_2_1", 0),     # Prussia
+      (call_script, "script_give_center_to_lord", "p_town_14", "trp_knight_3_8", 0),     # Britain
 
-      (call_script, "script_give_center_to_lord", "p_town_15", "trp_knight_5_2", 0),
-      (call_script, "script_give_center_to_lord", "p_town_16", "trp_knight_1_4", 0), #changed from 1_3
-      (call_script, "script_give_center_to_lord", "p_town_17", "trp_knight_3_2", 0),
-      (call_script, "script_give_center_to_lord", "p_town_18", "trp_knight_3_3", 0),	  
+      (call_script, "script_give_center_to_lord", "p_town_15", "trp_knight_3_9", 0),     # Britain
+      (call_script, "script_give_center_to_lord", "p_town_16", "trp_knight_1_2", 0),     # France
+      (call_script, "script_give_center_to_lord", "p_town_17", "trp_knight_3_10", 0),    # Britain
+      (call_script, "script_give_center_to_lord", "p_town_18", "trp_knight_3_11", 0),    # Britain
 	  
-      (call_script, "script_give_center_to_lord", "p_town_19", "trp_kingdom_6_lord", 0),
-      (call_script, "script_give_center_to_lord", "p_town_20", "trp_knight_6_1", 0), 
-      (call_script, "script_give_center_to_lord", "p_town_21", "trp_knight_6_2", 0),
-      (call_script, "script_give_center_to_lord", "p_town_22", "trp_knight_6_3", 0),	  
+      (call_script, "script_give_center_to_lord", "p_town_19", "trp_kingdom_6_lord", 0), # Habsburg_Empire
+      (call_script, "script_give_center_to_lord", "p_town_20", "trp_knight_6_1", 0),     # Habsburg_Empire
+      (call_script, "script_give_center_to_lord", "p_town_21", "trp_kingdom_5_lord", 0), # German_Alliance
+      (call_script, "script_give_center_to_lord", "p_town_22", "trp_knight_5_1", 0),     # German_Alliance
 
-      # Give family castles to certain nobles.
-      (call_script, "script_give_center_to_lord", "p_castle_29", "trp_knight_2_10", 0), #Nelag_Castle
-      (call_script, "script_give_center_to_lord", "p_castle_30", "trp_knight_3_4", 0), #Asugan_Castle
-      (call_script, "script_give_center_to_lord", "p_castle_35", "trp_knight_1_3", 0), #Haringoth_Castle
+      # Give family castles to certain nobles (aligned with 1815 ownership)
+      (call_script, "script_give_center_to_lord", "p_castle_29", "trp_knight_1_3", 0),   # France
+      (call_script, "script_give_center_to_lord", "p_castle_30", "trp_knight_4_1", 0),   # Netherlands
+      (call_script, "script_give_center_to_lord", "p_castle_35", "trp_knight_5_2", 0),   # German_Alliance
 	  
       (call_script, "script_assign_lords_to_empty_centers"),
 	  	  
@@ -50831,8 +50831,14 @@ scripts = [
      (troop_set_slot, "trp_player", slot_troop_occupation, slto_kingdom_hero),
      (assign, "$players_kingdom", 0),
      (try_begin),
-       (gt, ":faction_id", 0),
+       (is_between, ":faction_id", kingdoms_begin, kingdoms_end),
+       (faction_get_slot, ":player_culture", ":faction_id", slot_faction_culture),
+       (faction_set_slot, "fac_player_faction", slot_faction_culture, ":player_culture"),
+       (faction_set_slot, "fac_player_supporters_faction", slot_faction_culture, ":player_culture"),
+     (else_try),
+       (is_between, ":faction_id", "fac_culture_1", "fac_player_faction"),
        (faction_set_slot, "fac_player_faction", slot_faction_culture, ":faction_id"),
+       (faction_set_slot, "fac_player_supporters_faction", slot_faction_culture, ":faction_id"),
      (try_end),
 
      # 5. Relocate to starting town (Brussels)
