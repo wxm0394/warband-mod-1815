@@ -19,3 +19,9 @@ __pycache__/
 
 # Usually don't ignore compiled txt files since it's a mod repo, 
 # but we ignore editor temp files if any.
+
+# Source design/3D files & Morghs editor backups
+*.psd
+*.obj
+*.SMD
+*_2014_*.txt

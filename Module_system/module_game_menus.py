@@ -57,78 +57,59 @@ game_menus = [
   ),
 
   ("start_phase_2",mnf_disable_all_keys,
-    "You hear about Calradia, a land torn between rival kingdoms battling each other for supremacy,\
- a haven for knights and mercenaries,  cutthroats and adventurers, all willing to risk their lives in pursuit of fortune, power, or glory...\
- In this land which holds great dangers and even greater opportunities, you believe you may leave your past behind and start a new life.\
- You feel that finally, you hold the key of your destiny in your hands, free to choose as you will,\
- and that whatever course you take, great adventures will await you. Drawn by the stories you hear about Calradia and its kingdoms, you...",
+    "It is March 1815. Napoleon has returned from Elba, and Europe once again stands on the brink of war between great powers battling for supremacy,\
+ a time for officers and soldiers, partisans and adventurers, all willing to risk their lives in pursuit of fortune, honor, or glory...\
+ In these turbulent Hundred Days which hold great dangers and even greater opportunities, you believe you may leave your past behind and forge a new destiny.\
+ Drawn by the events unfolding across Europe and its rival nations, you...",
     "none",
     [],
     [
-      
-      ("dev_jump", [], "Quick start (Dev Jump).",
-       [
-         (party_relocate_near_party, "p_main_party", "p_town_2", 2),
-         (change_screen_return),
-       ]),
-      ("town_1",[(eq, "$current_startup_quest_phase", 0),],"join a caravan to Praven, in the Kingdom of Swadia.",
-       [
-         (assign, "$current_town", "p_town_6"),
-         (assign, "$g_starting_town", "$current_town"),
-         (assign, "$g_journey_string", "str_journey_to_praven"),
-		 (jump_to_menu, "mnu_start_phase_2_5"),
-#         (party_relocate_near_party, "p_main_party", "$g_starting_town", 2),
-#         (change_screen_return),
-       ]),
-       
-      ("town_2",[(eq, "$current_startup_quest_phase", 0),],"join a caravan to Reyvadin, in the Kingdom of the Vaegirs.",
-       [
-         (assign, "$current_town", "p_town_8"),
-         (assign, "$g_starting_town", "$current_town"),
-         (assign, "$g_journey_string", "str_journey_to_reyvadin"),
-		 (jump_to_menu, "mnu_start_phase_2_5"),
-#         (party_relocate_near_party, "p_main_party", "$g_starting_town", 2),
-#         (change_screen_return),
-       ]),
-       
-      ("town_3",[(eq, "$current_startup_quest_phase", 0),],"join a caravan to Tulga, in the Khergit Khanate.",
-       [
-         (assign, "$current_town", "p_town_10"),
-         (assign, "$g_starting_town", "$current_town"),
-         (assign, "$g_journey_string", "str_journey_to_tulga"),
-		 (jump_to_menu, "mnu_start_phase_2_5"),
-#         (party_relocate_near_party, "p_main_party", "$g_starting_town", 2),
-#         (change_screen_return),
-       ]),
-       
-      ("town_4",[(eq, "$current_startup_quest_phase", 0),],"take a ship to Sargoth, in the Kingdom of the Nords.",
+      ("town_1",[(eq, "$current_startup_quest_phase", 0),],"travel to Lille, in France.",
        [
          (assign, "$current_town", "p_town_1"),
          (assign, "$g_starting_town", "$current_town"),
-         (assign, "$g_journey_string", "str_journey_to_sargoth"),
+         (assign, "$g_journey_string", "str_journey_to_praven"),
 		 (jump_to_menu, "mnu_start_phase_2_5"),
-#         (party_relocate_near_party, "p_main_party", "$g_starting_town", 2),
-#         (change_screen_return),
        ]),
        
-      ("town_5",[(eq, "$current_startup_quest_phase", 0),],"take a ship to Jelkala, in the Kingdom of the Rhodoks.",
+      ("town_2",[(eq, "$current_startup_quest_phase", 0),],"travel to Kouten, in Prussia.",
        [
-         (assign, "$current_town", "p_town_5"),
+         (assign, "$current_town", "p_town_11"),
+         (assign, "$g_starting_town", "$current_town"),
+         (assign, "$g_journey_string", "str_journey_to_reyvadin"),
+		 (jump_to_menu, "mnu_start_phase_2_5"),
+       ]),
+       
+      ("town_3",[(eq, "$current_startup_quest_phase", 0),],"travel to Brussel, under British command.",
+       [
+         (assign, "$current_town", "p_town_2"),
+         (assign, "$g_starting_town", "$current_town"),
+         (assign, "$g_journey_string", "str_journey_to_tulga"),
+		 (jump_to_menu, "mnu_start_phase_2_5"),
+       ]),
+       
+      ("town_4",[(eq, "$current_startup_quest_phase", 0),],"travel to Lovie, in the Netherlands.",
+       [
+         (assign, "$current_town", "p_town_12"),
+         (assign, "$g_starting_town", "$current_town"),
+         (assign, "$g_journey_string", "str_journey_to_sargoth"),
+		 (jump_to_menu, "mnu_start_phase_2_5"),
+       ]),
+       
+      ("town_5",[(eq, "$current_startup_quest_phase", 0),],"travel to Koblenz, in the German Alliance.",
+       [
+         (assign, "$current_town", "p_town_21"),
          (assign, "$g_starting_town", "$current_town"),
          (assign, "$g_journey_string", "str_journey_to_jelkala"),
 		 (jump_to_menu, "mnu_start_phase_2_5"),
-#         (party_relocate_near_party, "p_main_party", "$g_starting_town", 2),
-#         (change_screen_return),
        ]),
        
-      ("town_6",[(eq, "$current_startup_quest_phase", 0),],"join a caravan to Shariz, in the Sarranid Sultanate.",
+      ("town_6",[(eq, "$current_startup_quest_phase", 0),],"travel to Luxembourg, in the Habsburg Empire.",
        [
          (assign, "$current_town", "p_town_19"),
          (assign, "$g_starting_town", "$current_town"),
          (assign, "$g_journey_string", "str_journey_to_shariz"),
 		 (jump_to_menu, "mnu_start_phase_2_5"),
-#         (party_relocate_near_party, "p_main_party", "$g_starting_town", 2),
-#         (change_screen_return),
        ]),
 
 	   
@@ -955,10 +936,6 @@ game_menus = [
        ]
        ),
 
-      ("dev_jump", [], "DEV JUMP: Instant Sandbox (Male, random face, skips tutorial)",
-       [
-         (call_script, "script_finalize_new_game", "fac_commoners", "p_town_2"),
-       ]),
 	  ("go_back",[],"Go back",
        [
 	     (jump_to_menu,"mnu_start_game_0"),
