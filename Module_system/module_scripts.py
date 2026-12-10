@@ -548,7 +548,7 @@ scripts = [
       (call_script, "script_give_center_to_faction_aux", "p_castle_32", "fac_kingdom_2"),
       (call_script, "script_give_center_to_faction_aux", "p_castle_33", "fac_kingdom_4"),
       (call_script, "script_give_center_to_faction_aux", "p_castle_34", "fac_kingdom_4"),
-      (call_script, "script_give_center_to_faction_aux", "p_castle_35", "fac_kingdom_5"),
+      (call_script, "script_give_center_to_faction_aux", "p_castle_35", "fac_kingdom_4"), # Dendermonde -> Netherlands (no exclave)
       
       (call_script, "script_give_center_to_faction_aux", "p_castle_36", "fac_kingdom_4"),
       (call_script, "script_give_center_to_faction_aux", "p_castle_37", "fac_kingdom_4"),
@@ -596,7 +596,7 @@ scripts = [
       # Give family castles to certain nobles (aligned with 1815 ownership)
       (call_script, "script_give_center_to_lord", "p_castle_29", "trp_knight_1_3", 0),   # France
       (call_script, "script_give_center_to_lord", "p_castle_30", "trp_knight_4_1", 0),   # Netherlands
-      (call_script, "script_give_center_to_lord", "p_castle_35", "trp_knight_5_2", 0),   # German_Alliance
+      (call_script, "script_give_center_to_lord", "p_castle_14", "trp_knight_5_2", 0),   # German_Alliance (Aachen)
 	  
       (call_script, "script_assign_lords_to_empty_centers"),
 	  	  
@@ -609,17 +609,13 @@ scripts = [
         (party_set_slot, ":center_no", slot_center_ex_faction,  ":original_faction"),
       (try_end),
 	  	  
-	  #set territorial disputes/outstanding border issues 
-	  (party_set_slot, "p_castle_10", slot_center_ex_faction, "fac_kingdom_2"), #vaegirs claim nord-held alburq
-	  (party_set_slot, "p_castle_13", slot_center_ex_faction, "fac_kingdom_4"), #nords claim swadian-held kelredan
-	  (party_set_slot, "p_castle_15", slot_center_ex_faction, "fac_kingdom_1"), #swadians claim rhodok-held ergelon
-	  (party_set_slot, "p_castle_46", slot_center_ex_faction, "fac_kingdom_5"), #rhodoks claim sarranid-held weyyah
-	  (party_set_slot, "p_castle_40", slot_center_ex_faction, "fac_kingdom_6"), #sarranids claim khergit-held uhhun
-	  (party_set_slot, "p_town_11",   slot_center_ex_faction, "fac_kingdom_3"), #Khergits claim vaegir-held curaw
-	  
-	  #Swadians, being in the middle, will have additional claims on two of their neighhbors
-	  (party_set_slot, "p_castle_15", slot_center_ex_faction, "fac_kingdom_1"), #swadians claim vaegir-held tilbault
-	  (party_set_slot, "p_castle_22", slot_center_ex_faction, "fac_kingdom_1"), #swadians claim khergit-held unuzdaq	  	  	  	  
+	  #set 1815 historical territorial disputes / frontier flashpoints
+	  (party_set_slot, "p_castle_39", slot_center_ex_faction, "fac_kingdom_3"), # Britain claims French-held Quatre Bras
+	  (party_set_slot, "p_castle_4",  slot_center_ex_faction, "fac_kingdom_1"), # France claims Prussian-held Namur
+	  (party_set_slot, "p_castle_32", slot_center_ex_faction, "fac_kingdom_4"), # Netherlands claims Prussian-held Leuven
+	  (party_set_slot, "p_castle_14", slot_center_ex_faction, "fac_kingdom_2"), # Prussia claims German-held Aachen
+	  (party_set_slot, "p_castle_3",  slot_center_ex_faction, "fac_kingdom_6"), # Habsburg claims German-held Liege
+	  (party_set_slot, "p_castle_20", slot_center_ex_faction, "fac_kingdom_1"), # France claims British-held Roubaix
 	  
       (call_script, "script_update_village_market_towns"),	  
 
