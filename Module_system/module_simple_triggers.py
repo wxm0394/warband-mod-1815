@@ -645,6 +645,16 @@ simple_triggers = [
 		(neq, ":acting_village", ":target_village"),
 		(neq, ":acting_faction", ":target_faction"),
 		
+		# 1815 Seventh Coalition: suppress intra-Coalition border incidents while France is active
+		(assign, ":skip_coalition_incident", 0),
+		(try_begin),
+			(faction_slot_eq, "fac_kingdom_1", slot_faction_state, sfs_active),
+			(is_between, ":acting_faction", "fac_kingdom_2", kingdoms_end),
+			(is_between, ":target_faction", "fac_kingdom_2", kingdoms_end),
+			(assign, ":skip_coalition_incident", 1),
+		(try_end),
+		(eq, ":skip_coalition_incident", 0),
+
 		(call_script, "script_diplomacy_faction_get_diplomatic_status_with_faction", ":target_faction", ":acting_faction"),
 		(eq, reg0, 0),
 

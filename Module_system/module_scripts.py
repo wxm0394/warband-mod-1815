@@ -609,23 +609,25 @@ scripts = [
         (party_set_slot, ":center_no", slot_center_ex_faction,  ":original_faction"),
       (try_end),
 	  	  
-	  #set 1815 historical territorial disputes / frontier flashpoints
+	  #set 1815 historical territorial disputes / frontier flashpoints (strictly France vs Seventh Coalition)
 	  (party_set_slot, "p_castle_39", slot_center_ex_faction, "fac_kingdom_3"), # Britain claims French-held Quatre Bras
+	  (party_set_slot, "p_castle_5",  slot_center_ex_faction, "fac_kingdom_2"), # Prussia claims French-held Charleroi
+	  (party_set_slot, "p_castle_6",  slot_center_ex_faction, "fac_kingdom_4"), # Netherlands claims French-held Mons
+	  (party_set_slot, "p_castle_24", slot_center_ex_faction, "fac_kingdom_6"), # Habsburg claims French-held Fourmies
 	  (party_set_slot, "p_castle_4",  slot_center_ex_faction, "fac_kingdom_1"), # France claims Prussian-held Namur
-	  (party_set_slot, "p_castle_32", slot_center_ex_faction, "fac_kingdom_4"), # Netherlands claims Prussian-held Leuven
-	  (party_set_slot, "p_castle_14", slot_center_ex_faction, "fac_kingdom_2"), # Prussia claims German-held Aachen
-	  (party_set_slot, "p_castle_3",  slot_center_ex_faction, "fac_kingdom_6"), # Habsburg claims German-held Liege
 	  (party_set_slot, "p_castle_20", slot_center_ex_faction, "fac_kingdom_1"), # France claims British-held Roubaix
 	  
       (call_script, "script_update_village_market_towns"),	  
 
-	  #this should come after assignment of territorial grievances
-      (try_for_range, ":unused", 0, 70),
-        (try_begin),
-          (eq, "$cheat_mode", 1),
-          (display_message, "@{!}DEBUG -- initial war/peace check begins"),
+	  # 1815 Hundred Days: Seventh Coalition (kingdom_2..6) united in alliance against Napoleon's France (kingdom_1)
+      (try_for_range, ":coalition_a", "fac_kingdom_2", kingdoms_end),
+        (try_for_range, ":coalition_b", "fac_kingdom_2", kingdoms_end),
+          (neq, ":coalition_a", ":coalition_b"),
+          (set_relation, ":coalition_a", ":coalition_b", 35),
         (try_end),
-        (call_script, "script_randomly_start_war_peace_new", 0),
+      (try_end),
+      (try_for_range, ":coalition_kingdom", "fac_kingdom_2", kingdoms_end),
+        (call_script, "script_diplomacy_start_war_between_kingdoms", "fac_kingdom_1", ":coalition_kingdom", 0),
       (try_end),
 
 	  
@@ -24869,6 +24871,17 @@ scripts = [
       (store_script_param, ":kingdom_b", 2),
       (store_script_param, ":initializing_war_peace_cond", 3), #1 = after start of game
 
+      # 1815 Seventh Coalition guard: never allow Coalition powers to declare war on each other while France is active
+      (assign, ":block_coalition_infighting", 0),
+      (try_begin),
+        (faction_slot_eq, "fac_kingdom_1", slot_faction_state, sfs_active),
+        (is_between, ":kingdom_a", "fac_kingdom_2", kingdoms_end),
+        (is_between, ":kingdom_b", "fac_kingdom_2", kingdoms_end),
+        (assign, ":block_coalition_infighting", 1),
+      (try_end),
+      (try_begin),
+        (eq, ":block_coalition_infighting", 0),
+
 	  (call_script, "script_npc_decision_checklist_peace_or_war", ":kingdom_a", ":kingdom_b", -1),
 	  (assign, ":explainer_string", reg1),
 	  
@@ -24978,6 +24991,7 @@ scripts = [
 			(eq, "$players_kingdom", ":kingdom_b"),
 		(call_script, "script_abort_quest", "qst_cause_provocation", 0),
 	  (try_end),
+      (try_end),
   ]),
 
   
@@ -25414,7 +25428,32 @@ scripts = [
 			(assign, ":kingdom_1_to_kingdom_2", reg0),
 			
 			(store_relation, ":cur_relation", ":cur_kingdom", ":cur_kingdom_2"),
+			(assign, ":coalition_skip_pair", 0),
 			(try_begin),
+				(faction_slot_eq, "fac_kingdom_1", slot_faction_state, sfs_active),
+				(try_begin),
+					# Seventh Coalition powers never declare war on each other while France is active
+					(is_between, ":cur_kingdom", "fac_kingdom_2", kingdoms_end),
+					(is_between, ":cur_kingdom_2", "fac_kingdom_2", kingdoms_end),
+					(assign, ":coalition_skip_pair", 1),
+				(else_try),
+					# Treaty of Alliance (March 25, 1815): no separate AI peace with Napoleon while France is active
+					(lt, ":cur_relation", 0),
+					(this_or_next|eq, ":cur_kingdom", "fac_kingdom_1"),
+					             (eq, ":cur_kingdom_2", "fac_kingdom_1"),
+					(neq, ":cur_kingdom", "fac_player_supporters_faction"),
+					(neq, ":cur_kingdom_2", "fac_player_supporters_faction"),
+					(assign, ":coalition_skip_pair", 1),
+				(try_end),
+			(try_end),
+			(try_begin),
+				(eq, ":coalition_skip_pair", 1),
+				(try_begin),
+					(lt, ":cur_relation", 0),
+					(eq, ":cur_kingdom", "$players_kingdom"),
+					(assign, ":players_kingdom_at_peace", 0),
+				(try_end),
+			(else_try),
 				(lt, ":cur_relation", 0), #AT WAR
 				
 				(try_begin),
