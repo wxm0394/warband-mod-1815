@@ -653,6 +653,9 @@ common_battle_tab_press = (
       (call_script, "script_count_mission_casualties_from_agents"),
       (finish_mission,0),
     (else_try),
+      (main_hero_fallen),
+      (question_box,"str_do_you_want_to_retreat"),
+    (else_try),
       (call_script, "script_cf_check_enemies_nearby"),
       (question_box,"str_do_you_want_to_retreat"),
     (else_try),
@@ -693,7 +696,7 @@ custom_battle_check_victory_condition = (
     (store_mission_timer_a,reg(1)),
     (ge,reg(1),10),
     (all_enemies_defeated, 2),
-    (neg|main_hero_fallen, 0),
+    #(neg|main_hero_fallen, 0), # deactivated for Deathcam
     (set_mission_result,1),
     (display_message,"str_msg_battle_won"),
     (assign, "$g_battle_won",1),
@@ -707,6 +710,8 @@ custom_battle_check_victory_condition = (
 custom_battle_check_defeat_condition = (
   1, 4, ti_once,
   [
+    (neg|all_enemies_defeated), # added for Deathcam
+    (num_active_teams_le, 1),   # added for Deathcam
     (main_hero_fallen),
     (assign,"$g_battle_result",-1),
     ],
@@ -891,7 +896,7 @@ common_battle_check_victory_condition = (
     (store_mission_timer_a,reg(1)),
     (ge,reg(1),10),
     (all_enemies_defeated, 5),
-    (neg|main_hero_fallen, 0),
+    #(neg|main_hero_fallen, 0), # deactivated for Deathcam
     (set_mission_result,1),
     (display_message,"str_msg_battle_won"),
     (assign,"$g_battle_won",1),
@@ -2371,7 +2376,7 @@ mission_templates = [
       common_battle_check_victory_condition,
       common_battle_victory_display,
 
-      (1, 4, ti_once, [(main_hero_fallen)],
+      (1, 4, ti_once, [(num_active_teams_le, 1), (neg|all_enemies_defeated), (main_hero_fallen)], # Deathcam-compatible defeat check
           [
               (assign, "$pin_player_fallen", 1),
               (str_store_string, s5, "str_retreat"),
@@ -2384,14 +2389,13 @@ mission_templates = [
       common_battle_inventory,
 
 
-      #AI Triggers
-      (0, 0, ti_once, [
-          (store_mission_timer_a,":mission_time"),(ge,":mission_time",2),
-          ],
-       [(call_script, "script_select_battle_tactic"),
-        (call_script, "script_battle_tactic_init"),
-        #(call_script, "script_battle_calculate_initial_powers"), #deciding run away method changed and that line is erased
-        ]),
+      # Native AI tactic triggers disabled for FormAI (see ACWR)
+      #(0, 0, ti_once, [
+      #    (store_mission_timer_a,":mission_time"),(ge,":mission_time",2),
+      #    ],
+      # [(call_script, "script_select_battle_tactic"),
+      #  (call_script, "script_battle_tactic_init"),
+      #  ]),
       
       (3, 0, 0, [
           (call_script, "script_apply_effect_of_other_people_on_courage_scores"),
@@ -2407,13 +2411,11 @@ mission_templates = [
           (try_end),          
               ], []), #controlling courage score and if needed deciding to run away for each agent
 
-      (5, 0, 0, [
-          (store_mission_timer_a,":mission_time"),
-
-          (ge,":mission_time",3),
-          
-          (call_script, "script_battle_tactic_apply"),
-          ], []), #applying battle tactic
+      #(5, 0, 0, [
+      #    (store_mission_timer_a,":mission_time"),
+      #    (ge,":mission_time",3),
+      #    (call_script, "script_battle_tactic_apply"),
+      #    ], []), # disabled for FormAI
 
       common_battle_order_panel,
       common_battle_order_panel_tick,
@@ -16034,3 +16036,6 @@ mission_templates = [
 
 
 ]
+
+from napoleonic_battle import attach_napoleonic_mechanics
+attach_napoleonic_mechanics(mission_templates)
