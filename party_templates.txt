@@ -1,5 +1,5 @@
 partytemplatesfile version 1
-72
+73
 pt_none none 2 0 1 7 -1 -1 -1 -1 -1 -1 
 pt_rescued_prisoners Rescued_Prisoners 2 0 1 7 -1 -1 -1 -1 -1 -1 
 pt_enemy Enemy 2 0 29 7 -1 -1 -1 -1 -1 -1 
@@ -72,3 +72,4 @@ pt_dplmc_spouse Your_spouse 71303178 0 3 7 -1 -1 -1 -1 -1 -1
 pt_dplmc_gift_caravan Your_Caravan 7036874421960741 0 1 11 192 1 1 0 37 5 25 0 -1 -1 -1 -1 
 pt_dplmc_recruiter Recruiter 4194306 0 3 7 1097 1 1 0 37 10 50 0 -1 -1 -1 -1 
 pt_entrench Entrenchment 541893 0 3 312 -1 -1 -1 -1 -1 -1 
+pt_russian_cossack_vanguard Russian_Cossack_Vanguard 4259844 0 16 137 1222 24 34 0 1223 8 14 0 -1 -1 -1 -1 

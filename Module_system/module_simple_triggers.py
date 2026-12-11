@@ -635,6 +635,7 @@ simple_triggers = [
 #diplomatic indices
   (24,
    [
+   (call_script, "script_1815_check_coalition_escalation"),
    (call_script, "script_randomly_start_war_peace_new", 1),
 
    (try_begin),
@@ -645,13 +646,22 @@ simple_triggers = [
 		(neq, ":acting_village", ":target_village"),
 		(neq, ":acting_faction", ":target_faction"),
 		
-		# 1815 Seventh Coalition: suppress intra-Coalition border incidents while France is active
+		# 1815 Seventh Coalition: suppress intra-Coalition border incidents AND neutral East-vs-France incidents
 		(assign, ":skip_coalition_incident", 0),
 		(try_begin),
 			(faction_slot_eq, "fac_kingdom_1", slot_faction_state, sfs_active),
-			(is_between, ":acting_faction", "fac_kingdom_2", kingdoms_end),
-			(is_between, ":target_faction", "fac_kingdom_2", kingdoms_end),
-			(assign, ":skip_coalition_incident", 1),
+			(try_begin),
+				(is_between, ":acting_faction", "fac_kingdom_2", kingdoms_end),
+				(is_between, ":target_faction", "fac_kingdom_2", kingdoms_end),
+				(assign, ":skip_coalition_incident", 1),
+			(else_try),
+				(eq, "$g_1815_east_coalition_entered", 0),
+				(this_or_next|eq, ":acting_faction", "fac_kingdom_1"),
+				             (eq, ":target_faction", "fac_kingdom_1"),
+				(this_or_next|is_between, ":acting_faction", "fac_kingdom_5", kingdoms_end),
+				             (is_between, ":target_faction", "fac_kingdom_5", kingdoms_end),
+				(assign, ":skip_coalition_incident", 1),
+			(try_end),
 		(try_end),
 		(eq, ":skip_coalition_incident", 0),
 

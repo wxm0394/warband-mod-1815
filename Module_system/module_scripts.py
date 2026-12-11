@@ -609,25 +609,31 @@ scripts = [
         (party_set_slot, ":center_no", slot_center_ex_faction,  ":original_faction"),
       (try_end),
 	  	  
-	  #set 1815 historical territorial disputes / frontier flashpoints (strictly France vs Seventh Coalition)
+	  #set 1815 historical territorial disputes / frontier flashpoints (Western front: France vs Britain/Prussia/Netherlands)
 	  (party_set_slot, "p_castle_39", slot_center_ex_faction, "fac_kingdom_3"), # Britain claims French-held Quatre Bras
 	  (party_set_slot, "p_castle_5",  slot_center_ex_faction, "fac_kingdom_2"), # Prussia claims French-held Charleroi
 	  (party_set_slot, "p_castle_6",  slot_center_ex_faction, "fac_kingdom_4"), # Netherlands claims French-held Mons
-	  (party_set_slot, "p_castle_24", slot_center_ex_faction, "fac_kingdom_6"), # Habsburg claims French-held Fourmies
 	  (party_set_slot, "p_castle_4",  slot_center_ex_faction, "fac_kingdom_1"), # France claims Prussian-held Namur
 	  (party_set_slot, "p_castle_20", slot_center_ex_faction, "fac_kingdom_1"), # France claims British-held Roubaix
 	  
       (call_script, "script_update_village_market_towns"),	  
 
-	  # 1815 Hundred Days: Seventh Coalition (kingdom_2..6) united in alliance against Napoleon's France (kingdom_1)
+	  # 1815 Hundred Days Staged Coalition Escalation:
+      # - Prussia (2), Britain (3), Netherlands (4) start at war with France (1).
+      # - German Alliance / Rhine (5) & Habsburg Austria (6) start armed-neutral (0) vs France until escalation triggers.
+      # - Russian Don Cossacks arrive via Tier-2 event if France holds out into mid-July or crushes the Western Coalition.
+      (assign, "$g_1815_east_coalition_entered", 0),
+      (assign, "$g_1815_russian_cossacks_entered", 0),
       (try_for_range, ":coalition_a", "fac_kingdom_2", kingdoms_end),
         (try_for_range, ":coalition_b", "fac_kingdom_2", kingdoms_end),
           (neq, ":coalition_a", ":coalition_b"),
           (set_relation, ":coalition_a", ":coalition_b", 35),
         (try_end),
       (try_end),
-      (try_for_range, ":coalition_kingdom", "fac_kingdom_2", kingdoms_end),
-        (call_script, "script_diplomacy_start_war_between_kingdoms", "fac_kingdom_1", ":coalition_kingdom", 0),
+      (set_relation, "fac_kingdom_1", "fac_kingdom_5", 0),
+      (set_relation, "fac_kingdom_1", "fac_kingdom_6", 0),
+      (try_for_range, ":west_coalition", "fac_kingdom_2", "fac_kingdom_5"),
+        (call_script, "script_diplomacy_start_war_between_kingdoms", "fac_kingdom_1", ":west_coalition", 0),
       (try_end),
 
 	  
@@ -24871,13 +24877,24 @@ scripts = [
       (store_script_param, ":kingdom_b", 2),
       (store_script_param, ":initializing_war_peace_cond", 3), #1 = after start of game
 
-      # 1815 Seventh Coalition guard: never allow Coalition powers to declare war on each other while France is active
+      # 1815 Seventh Coalition guard:
+      # 1) Never allow Coalition powers (2..6) to declare war on each other while France is active.
+      # 2) Keep German Alliance (5) & Habsburg Austria (6) neutral vs France until escalation triggers ($g_1815_east_coalition_entered = 1).
       (assign, ":block_coalition_infighting", 0),
       (try_begin),
         (faction_slot_eq, "fac_kingdom_1", slot_faction_state, sfs_active),
-        (is_between, ":kingdom_a", "fac_kingdom_2", kingdoms_end),
-        (is_between, ":kingdom_b", "fac_kingdom_2", kingdoms_end),
-        (assign, ":block_coalition_infighting", 1),
+        (try_begin),
+          (is_between, ":kingdom_a", "fac_kingdom_2", kingdoms_end),
+          (is_between, ":kingdom_b", "fac_kingdom_2", kingdoms_end),
+          (assign, ":block_coalition_infighting", 1),
+        (else_try),
+          (eq, "$g_1815_east_coalition_entered", 0),
+          (this_or_next|eq, ":kingdom_a", "fac_kingdom_1"),
+                       (eq, ":kingdom_b", "fac_kingdom_1"),
+          (this_or_next|is_between, ":kingdom_a", "fac_kingdom_5", kingdoms_end),
+                       (is_between, ":kingdom_b", "fac_kingdom_5", kingdoms_end),
+          (assign, ":block_coalition_infighting", 1),
+        (try_end),
       (try_end),
       (try_begin),
         (eq, ":block_coalition_infighting", 0),
@@ -25435,6 +25452,14 @@ scripts = [
 					# Seventh Coalition powers never declare war on each other while France is active
 					(is_between, ":cur_kingdom", "fac_kingdom_2", kingdoms_end),
 					(is_between, ":cur_kingdom_2", "fac_kingdom_2", kingdoms_end),
+					(assign, ":coalition_skip_pair", 1),
+				(else_try),
+					# Eastern neutrality lock: Austria (6) & German Alliance (5) stay neutral vs France until escalation triggers
+					(eq, "$g_1815_east_coalition_entered", 0),
+					(this_or_next|eq, ":cur_kingdom", "fac_kingdom_1"),
+					             (eq, ":cur_kingdom_2", "fac_kingdom_1"),
+					(this_or_next|is_between, ":cur_kingdom", "fac_kingdom_5", kingdoms_end),
+					             (is_between, ":cur_kingdom_2", "fac_kingdom_5", kingdoms_end),
 					(assign, ":coalition_skip_pair", 1),
 				(else_try),
 					# Treaty of Alliance (March 25, 1815): no separate AI peace with Napoleon while France is active
@@ -50892,4 +50917,164 @@ scripts = [
      (set_show_messages, 1),
      (change_screen_map),
    ]),
+  # script_1815_check_coalition_escalation
+  # Daily strategic check for 1815 Hundred Days Coalition escalation:
+  # - Tier 1: Habsburg Austria (fac_kingdom_6) & German/Rhine Alliance (fac_kingdom_5) enter war if:
+  #     (a) Date reaches June 25, 1815 (day 97) and France still holds >= 16 walled centers, OR
+  #     (b) France expands to >= 26 walled centers, OR
+  #     (c) Western Coalition (Prussia+Britain+Netherlands) drops to <= 36 centers, OR
+  #         Prussia <= 2, Netherlands <= 6, or Britain <= 18 centers, OR
+  #     (d) France captures Brussels (p_town_2) or Namur (p_castle_4).
+  # - Tier 2: Russian Don Cossack Vanguard arrives on the Rhine if Tier 1 is active and:
+  #     (a) Date reaches July 15, 1815 (day 117) and France still holds >= 18 walled centers, OR
+  #     (b) France reaches >= 30 centers, OR Western Coalition <= 31 centers, OR
+  #         any of Prussia/Britain/Netherlands is eliminated.
+  ("1815_check_coalition_escalation",
+    [
+      (try_begin),
+        (faction_slot_eq, "fac_kingdom_1", slot_faction_state, sfs_active),
+
+        (store_current_hours, ":cur_hours"),
+        (store_div, ":days_elapsed", ":cur_hours", 24),
+
+        (assign, ":france_centers", 0),
+        (assign, ":prussia_centers", 0),
+        (assign, ":britain_centers", 0),
+        (assign, ":netherlands_centers", 0),
+        (try_for_range, ":center_no", walled_centers_begin, walled_centers_end),
+          (store_faction_of_party, ":center_fac", ":center_no"),
+          (try_begin),
+            (eq, ":center_fac", "fac_kingdom_1"),
+            (val_add, ":france_centers", 1),
+          (else_try),
+            (eq, ":center_fac", "fac_kingdom_2"),
+            (val_add, ":prussia_centers", 1),
+          (else_try),
+            (eq, ":center_fac", "fac_kingdom_3"),
+            (val_add, ":britain_centers", 1),
+          (else_try),
+            (eq, ":center_fac", "fac_kingdom_4"),
+            (val_add, ":netherlands_centers", 1),
+          (try_end),
+        (try_end),
+        (store_add, ":west_centers", ":prussia_centers", ":britain_centers"),
+        (val_add, ":west_centers", ":netherlands_centers"),
+
+        # --- TIER 1: Habsburg Austria & German/Rhine Alliance enter the war ---
+        (try_begin),
+          (eq, "$g_1815_east_coalition_entered", 0),
+          (assign, ":trigger_east", 0),
+          (try_begin),
+            (ge, ":days_elapsed", 97), # June 25, 1815 (Waterloo survived)
+            (ge, ":france_centers", 16),
+            (assign, ":trigger_east", 1),
+          (else_try),
+            (ge, ":france_centers", 26),
+            (assign, ":trigger_east", 1),
+          (else_try),
+            (le, ":west_centers", 36),
+            (assign, ":trigger_east", 1),
+          (else_try),
+            (this_or_next|le, ":prussia_centers", 2),
+            (this_or_next|le, ":netherlands_centers", 6),
+                         (le, ":britain_centers", 18),
+            (assign, ":trigger_east", 1),
+          (else_try),
+            (store_faction_of_party, ":brussel_fac", "p_town_2"),
+            (store_faction_of_party, ":namur_fac", "p_castle_4"),
+            (this_or_next|eq, ":brussel_fac", "fac_kingdom_1"),
+                         (eq, ":namur_fac", "fac_kingdom_1"),
+            (assign, ":trigger_east", 1),
+          (try_end),
+
+          (eq, ":trigger_east", 1),
+          (assign, "$g_1815_east_coalition_entered", 1),
+          (try_begin),
+            (faction_slot_eq, "fac_kingdom_6", slot_faction_state, sfs_active),
+            (store_relation, ":rel_aus", "fac_kingdom_6", "fac_kingdom_1"),
+            (ge, ":rel_aus", 0),
+            (call_script, "script_diplomacy_start_war_between_kingdoms", "fac_kingdom_6", "fac_kingdom_1", 1),
+          (try_end),
+          (try_begin),
+            (faction_slot_eq, "fac_kingdom_5", slot_faction_state, sfs_active),
+            (store_relation, ":rel_ger", "fac_kingdom_5", "fac_kingdom_1"),
+            (ge, ":rel_ger", 0),
+            (call_script, "script_diplomacy_start_war_between_kingdoms", "fac_kingdom_5", "fac_kingdom_1", 1),
+          (try_end),
+          (display_message, "@[1815 War Bulletin] Schwarzenberg crosses the Rhine! The Habsburg Empire and the German Alliance have declared war on Napoleon's France!", 0xFFFF5555),
+        (try_end),
+
+        # --- TIER 2: Russian Don Cossack Vanguard arrives on the Rhine ---
+        (try_begin),
+          (eq, "$g_1815_east_coalition_entered", 1),
+          (eq, "$g_1815_russian_cossacks_entered", 0),
+          (assign, ":trigger_cossacks", 0),
+          (try_begin),
+            (ge, ":days_elapsed", 117), # July 15, 1815
+            (ge, ":france_centers", 18),
+            (assign, ":trigger_cossacks", 1),
+          (else_try),
+            (ge, ":france_centers", 30),
+            (assign, ":trigger_cossacks", 1),
+          (else_try),
+            (le, ":west_centers", 31),
+            (assign, ":trigger_cossacks", 1),
+          (else_try),
+            (this_or_next|neg|faction_slot_eq, "fac_kingdom_2", slot_faction_state, sfs_active),
+            (this_or_next|neg|faction_slot_eq, "fac_kingdom_3", slot_faction_state, sfs_active),
+                         (neg|faction_slot_eq, "fac_kingdom_4", slot_faction_state, sfs_active),
+            (assign, ":trigger_cossacks", 1),
+          (try_end),
+
+          (eq, ":trigger_cossacks", 1),
+          (assign, "$g_1815_russian_cossacks_entered", 1),
+          # Pick active host Coalition faction (prefer Prussia, fallback Habsburg, fallback Britain)
+          (assign, ":cossack_fac", "fac_kingdom_2"),
+          (try_begin),
+            (neg|faction_slot_eq, ":cossack_fac", slot_faction_state, sfs_active),
+            (assign, ":cossack_fac", "fac_kingdom_6"),
+          (try_end),
+          (try_begin),
+            (neg|faction_slot_eq, ":cossack_fac", slot_faction_state, sfs_active),
+            (assign, ":cossack_fac", "fac_kingdom_3"),
+          (try_end),
+          (set_spawn_radius, 3),
+          (spawn_around_party, "p_town_21", "pt_russian_cossack_vanguard"),
+          (party_set_faction, reg0, ":cossack_fac"),
+          (party_set_ai_behavior, reg0, ai_bhvr_patrol_location),
+          (party_set_ai_object, reg0, "p_castle_5"), # Patrol toward Charleroi
+          (spawn_around_party, "p_town_22", "pt_russian_cossack_vanguard"),
+          (party_set_faction, reg0, ":cossack_fac"),
+          (party_set_ai_behavior, reg0, ai_bhvr_patrol_location),
+          (party_set_ai_object, reg0, "p_castle_31"), # Patrol toward Nivelles
+          (spawn_around_party, "p_town_20", "pt_russian_cossack_vanguard"),
+          (party_set_faction, reg0, ":cossack_fac"),
+          (party_set_ai_behavior, reg0, ai_bhvr_patrol_location),
+          (party_set_ai_object, reg0, "p_castle_6"), # Patrol toward Mons
+          (display_message, "@[1815 War Bulletin] Russian Don Cossack vanguards have reached the Rhine and are riding west against Napoleon!", 0xFFFF8833),
+        (else_try),
+          # Light replenishment once Cossacks have arrived (keep up to 2 vanguard columns active while France stands)
+          (eq, "$g_1815_russian_cossacks_entered", 1),
+          (store_num_parties_of_template, ":num_cossacks", "pt_russian_cossack_vanguard"),
+          (lt, ":num_cossacks", 2),
+          (store_random_in_range, ":roll", 0, 100),
+          (lt, ":roll", 15),
+          (assign, ":cossack_fac", "fac_kingdom_2"),
+          (try_begin),
+            (neg|faction_slot_eq, ":cossack_fac", slot_faction_state, sfs_active),
+            (assign, ":cossack_fac", "fac_kingdom_6"),
+          (try_end),
+          (try_begin),
+            (neg|faction_slot_eq, ":cossack_fac", slot_faction_state, sfs_active),
+            (assign, ":cossack_fac", "fac_kingdom_3"),
+          (try_end),
+          (set_spawn_radius, 3),
+          (spawn_around_party, "p_town_21", "pt_russian_cossack_vanguard"),
+          (party_set_faction, reg0, ":cossack_fac"),
+          (party_set_ai_behavior, reg0, ai_bhvr_patrol_location),
+          (party_set_ai_object, reg0, "p_castle_5"),
+        (try_end),
+      (try_end),
+    ]),
+
 ] + formation_scripts + formAI_scripts + napoleonic_scripts

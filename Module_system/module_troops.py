@@ -1291,6 +1291,8 @@ troops = [
   ['coop_companion_equipment_ui_0', '{!}multiplayer_end', '{!}multiplayer_end', 0, 0, 0, 19, [], 0, 0, 0, 0, 0],
   ['coop_companion_equipment_ui_1', '{!}multiplayer_end', '{!}multiplayer_end', 0, 0, 0, 19, [], 0, 0, 0, 0, 0],
   ['coop_companion_equipment_sets_end', '{!}multiplayer_end', '{!}multiplayer_end', 0, 0, 0, 19, [], 0, 0, 0, 0, 0],
+  ['russian_cossack', 'Don Cossack', 'Don Cossacks', 91227136, 0, 0, fac_commoners, [itm_russian_hussar_pants, itm_russian_hussar_ranker, itm_rus_hussard_ranker_shako, itm_lance, itm_russian_hussar_sabre, itm_russian_hussar_carbine, itm_cavarly_cartridges, itm_polish_lancer_horse], (10 | (10 << 8) | (5 << 16) | (5 << 24) | level(19)), (0x6e168821906e19064 | (115 << 60)), 0x2200000001151000000000002000000000112, 0x0000000000000000000000000000000000000000001c00000000000000000000, 0x0000000cff00730b6db6db6db7fbffff00000000001efffe0000000000000000],
+  ['russian_cossack_veteran', 'Guard Cossack', 'Guard Cossacks', 91227136, 0, 0, fac_commoners, [itm_russian_hussar_pants, itm_russian_hussar_veteran, itm_russian_hussar_shako_veteran, itm_lance, itm_russian_cavalry_sabre, itm_russian_stutzer_carbine, itm_cavarly_cartridges, itm_cuirassier_horse], (13 | (12 << 8) | (6 << 16) | (6 << 24) | level(23)), (0x6e19064190641906e | (135 << 60)), 0x3300000000205500000000002000000000112, 0x0000000000000000000000000000000000000000001c00000000000000000000, 0x0000000cff00730b6db6db6db7fbffff00000000001efffe0000000000000000],
 ]
 
 upgrade(troops, "farmer", "hungarian_footman")
@@ -1384,3 +1386,4 @@ upgrade2(troops, "battlefield_labor", "english_pioneer", "prussian_pioneer")
 upgrade(troops, "french_dragoon", "grenadier_a_cheval")
 upgrade(troops, "scots_grey", "scots_grey__veteran_")
 upgrade(troops, "grenadier_a_cheval", "grenadier_a_cheval__veteran_")
+upgrade(troops, "russian_cossack", "russian_cossack_veteran")

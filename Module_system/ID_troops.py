@@ -1220,3 +1220,5 @@ trp_npc1_2 = 1218
 trp_coop_companion_equipment_ui_0 = 1219
 trp_coop_companion_equipment_ui_1 = 1220
 trp_coop_companion_equipment_sets_end = 1221
+trp_russian_cossack = 1222
+trp_russian_cossack_veteran = 1223
