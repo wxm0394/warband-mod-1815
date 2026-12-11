@@ -1,12 +1,8 @@
-# Ignore large binary files
+# Ignore large archive files (cannot exceed GitHub 100MB limit)
 *.rar
 *.zip
 *.7z
 *.tar.gz
-*.dds
-*.bmp
-*.jpg
-*.png
 
 # Ignore backups and temp files
 *.backup
@@ -17,11 +13,8 @@
 *.pyc
 __pycache__/
 
-# Usually don't ignore compiled txt files since it's a mod repo, 
+# Usually don't ignore compiled txt files since it's a mod repo,
 # but we ignore editor temp files if any.
 
-# Source design/3D files & Morghs editor backups
-*.psd
-*.obj
-*.SMD
+# Morghs editor backups
 *_2014_*.txt
