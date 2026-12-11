@@ -429,7 +429,7 @@ qstr_{s5}__Persuasion_str|{s5}（ 说 服 力 ： {reg5}）
 qstr_Persuasion_Attempt|尝 试 说 服 
 qstr_A_villager_from_{s7}|一 个 从 {s7}来 的 村 民 恳 求 你， 希 望 你 能 把 他 们 的 村 子 从 那 群 强 盗 手 里 解 救 出 来。 
 qstr_You_chose_well_{sir/|选 我 们 就 对 了， {先 生/夫 人}。 我 的 伙 计 们 知 道 怎 么 工 作 才 对 得 起 你 付 给 他 们 的 工 资。 
-qstr_Well_done_{sir/madam|干 得 好， {先 生/夫 人}。 继 续 给 我 们 带 来 金 钱 和 美 酒， 你 将 不 会 在 卡 拉 迪 亚 害 怕 遇 到 敌 人。 
+qstr_Well_done_{sir/madam|干 得 好， {先 生/夫 人}。 继 续 给 我 们 带 来 金 钱 和 美 酒， 你 将 不 会 在 欧 洲 大 陆 害 怕 遇 到 敌 人。 
 qstr_We_are_at_your_servi|我 们 听 命 于 你， {先 生/夫 人}。 你 所 要 做 的， 仅 仅 是 为 我 们 指 明 攻 击 对 象。 
 qstr_The_Guildmaster_of_{|{s13}的 镇 长 要 你 解 决 村 子 周 围 的 劫 匪， 并 把 夺 回 的 货 物 全 部 带 去 给 他。 
 qstr_{s9}_of_{s3}_asked_y|{s3}的 {s9}请 你 在 7 天 内 带 {reg5}单 位 的 {s6}到 {s4}的 酒 馆。 
