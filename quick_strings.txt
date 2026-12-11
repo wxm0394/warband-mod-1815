@@ -1,4 +1,4 @@
-705
+707
 qstr_Next_Page Next_Page
 qstr_Game_Rules:^ Game_Rules:^
 qstr_0 0
@@ -347,6 +347,8 @@ qstr_{!}spawning_prison_c {!}spawning_prison_cart_at_point_{reg0}
 qstr_{!}prison_cart_spawn {!}prison_cart_spawn_at_point_{reg0}
 qstr_{!}multiplayer_upgra {!}multiplayer_upgrade_player_equipment:_{reg0}
 qstr_Freeman Freeman
+qstr_[1815_War_Bulletin]_ [1815_War_Bulletin]_Schwarzenberg_crosses_the_Rhine!_The_Habsburg_Empire_and_the_German_Alliance_have_declared_war_on_Napoleon's_France!
+qstr_[1815_War_Bulletin]_R [1815_War_Bulletin]_Russian_Don_Cossack_vanguards_have_reached_the_Rhine_and_are_riding_west_against_Napoleon!
 qstr_ranks ranks
 qstr_up up
 qstr_Infantry_forming_{s1 Infantry_forming_{s1}.

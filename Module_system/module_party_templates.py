@@ -78,4 +78,5 @@ party_templates = [
   ('dplmc_gift_caravan', 'Your Caravan', 7036874421960741, 0, fac_commoners, 11, [(trp_caravan_master, 1, 1), (trp_russian_hussar, 5, 25)]),
   ('dplmc_recruiter', 'Recruiter', 4194306, 0, fac_neutral, 7, [(trp_dplmc_recruiter, 1, 1), (trp_russian_hussar, 10, 50)]),
   ('entrench', 'Entrenchment', 541893, 0, fac_neutral, 312, []),
+  ('russian_cossack_vanguard', 'Russian Cossack Vanguard', 4259844, 0, fac_kingdom_2, 137, [(trp_russian_cossack, 24, 34), (trp_russian_cossack_veteran, 8, 14)]),
 ]

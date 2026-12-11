@@ -70,3 +70,4 @@ pt_dplmc_spouse = 68
 pt_dplmc_gift_caravan = 69
 pt_dplmc_recruiter = 70
 pt_entrench = 71
+pt_russian_cossack_vanguard = 72
