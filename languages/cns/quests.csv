@@ -24,7 +24,7 @@ qst_scout_waypoints|侦 察 {s13}， {s14}和 {s15}
 qst_rescue_lord_by_replace|从 {s14}解 救 {s13}
 qst_deliver_message_to_prisoner_lord|送 信 给 {s14}的 {s13}
 qst_duel_for_lady|与 {s13}决 斗 
-qst_duel_courtship_rival|与 {s13}决 斗 （ 可 选 择 ） 
+qst_duel_courtship_rival|与 {s13}决 斗 ( 可 选 择 ) 
 qst_duel_avenge_insult|与 {s13}决 斗 
 qst_move_cattle_herd|赶 牛 到 {s13}
 qst_escort_merchant_caravan|护 送 商 队 去 {s8}

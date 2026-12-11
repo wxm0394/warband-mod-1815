@@ -1,13 +1,13 @@
 74
 cant_find_this.ogg 0 0
-mount_and_blade_title_screen.ogg 4194432 4194432
+mount_and_blade_title_screen.ogg 272629888 272629888
 ambushed_by_neutral.ogg 266240 269312
 ambushed_by_khergit.ogg 266244 269375
 ambushed_by_nord.ogg 266248 269375
 ambushed_by_rhodok.ogg 266256 269375
 ambushed_by_swadian.ogg 266241 269375
 ambushed_by_vaegir.ogg 266242 269375
-middle_eastern_action.ogg 266272 269375
+middle_eastern_action.ogg 268701728 268704831
 arena_1.ogg 131072 131072
 armorer.ogg 65536 65536
 bandit_fight.ogg 7168 7168
@@ -19,14 +19,14 @@ defeated_by_neutral_3.ogg 33024 33024
 empty_village.ogg 256 256
 encounter_hostile_nords.ogg 2097408 2097408
 escape.ogg 256 256
-fight_1.ogg 7168 7168
-fight_2.ogg 7168 7168
+fight_1.ogg 268442624 268442624
+fight_2.ogg 268442624 268442624
 fight_3.ogg 7168 7168
-fight_as_khergit.ogg 7172 7231
+fight_as_khergit.ogg 268442628 268442687
 percussion_battery.ogg 7168 7168
 fight_as_nord.ogg 7176 7231
 fight_as_rhodok.ogg 7184 7231
-fight_as_vaegir.ogg 7170 7231
+fight_as_vaegir.ogg 268442626 268442687
 fight_while_mounted_1.ogg 7168 7168
 fight_while_mounted_2.ogg 7168 7168
 warband_action.ogg 7168 7168
@@ -58,7 +58,7 @@ travel_khergit.ogg 65540 598591
 travel_neutral.ogg 65536 598528
 travel_nord.ogg 65544 598591
 travel_rhodok.ogg 65552 598591
-travel_swadian.ogg 65537 598591
+travel_swadian.ogg 268500993 269034047
 travel_vaegir.ogg 65538 598591
 middle_eastern_travel.ogg 65568 598591
 uncertain_homestead.ogg 65536 598528
@@ -68,8 +68,8 @@ victorious_evil.ogg 256 256
 victorious_neutral_1.ogg 8388864 8388864
 victorious_neutral_2.ogg 8388864 8388864
 victorious_neutral_3.ogg 8388864 8388864
-victorious_swadian.ogg 8388866 8388866
-victorious_vaegir.ogg 8388866 8388866
+victorious_swadian.ogg 276824322 276824322
+victorious_vaegir.ogg 276824322 276824322
 victorious_vaegir_2.ogg 8388866 8388866
 wedding.ogg 256 256
 coronation.ogg 256 256
