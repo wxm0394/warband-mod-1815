@@ -924,11 +924,11 @@ scn_castle_1_exterior castle_1_exterior 256 none none 0.000000 0.000000 100.0000
   0 
   0 
  outer_terrain_steppe 
-scn_castle_1_interior castle_1_interior 1 dungeon_entry_a bo_dungeon_entry_a -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_1_interior castle_1_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  645 
  0 
-scn_castle_1_prison castle_1_prison 1 interior_prison_a bo_interior_prison_a -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_1_prison castle_1_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -936,11 +936,11 @@ scn_castle_2_exterior castle_2_exterior 256 none none 0.000000 0.000000 100.0000
   0 
   0 
  outer_terrain_plain 
-scn_castle_2_interior castle_2_interior 1 interior_castle_u bo_interior_castle_u -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_2_interior castle_2_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  646 
  0 
-scn_castle_2_prison castle_2_prison 1 interior_prison_d bo_interior_prison_d -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_2_prison castle_2_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -948,11 +948,11 @@ scn_castle_3_exterior castle_3_exterior 256 none none 0.000000 0.000000 100.0000
   0 
   0 
  outer_terrain_plain 
-scn_castle_3_interior castle_3_interior 1 interior_castle_m bo_interior_castle_m -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_3_interior castle_3_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  647 
  0 
-scn_castle_3_prison castle_3_prison 1 interior_prison_e bo_interior_prison_e -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_3_prison castle_3_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -960,11 +960,11 @@ scn_castle_4_exterior castle_4_exterior 256 none none 0.000000 0.000000 100.0000
   0 
   0 
  outer_terrain_plain 
-scn_castle_4_interior castle_4_interior 1 interior_castle_k bo_interior_castle_k -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_4_interior castle_4_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  648 
  0 
-scn_castle_4_prison castle_4_prison 1 interior_prison_l bo_interior_prison_l -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_4_prison castle_4_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -972,11 +972,11 @@ scn_castle_5_exterior castle_5_exterior 256 none none 0.000000 0.000000 100.0000
   0 
   0 
  outer_terrain_plain 
-scn_castle_5_interior castle_5_interior 1 interior_castle_j bo_interior_castle_j -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_5_interior castle_5_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  649 
  0 
-scn_castle_5_prison castle_5_prison 1 interior_prison_l bo_interior_prison_l -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_5_prison castle_5_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -984,11 +984,11 @@ scn_castle_6_exterior castle_6_exterior 256 none none 0.000000 0.000000 100.0000
   0 
   0 
  outer_terrain_plain 
-scn_castle_6_interior castle_6_interior 1 interior_castle_p bo_interior_castle_p -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_6_interior castle_6_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  650 
  0 
-scn_castle_6_prison castle_6_prison 1 interior_prison_j bo_interior_prison_j -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_6_prison castle_6_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -996,11 +996,11 @@ scn_castle_7_exterior castle_7_exterior 256 none none 0.000000 0.000000 100.0000
   0 
   0 
  outer_terrain_snow 
-scn_castle_7_interior castle_7_interior 1 interior_castle_o bo_interior_castle_o -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_7_interior castle_7_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  651 
  0 
-scn_castle_7_prison castle_7_prison 1 interior_prison_i bo_interior_prison_i -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_7_prison castle_7_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1008,11 +1008,11 @@ scn_castle_8_exterior castle_8_exterior 256 none none 0.000000 0.000000 100.0000
   0 
   0 
  outer_terrain_plain 
-scn_castle_8_interior castle_8_interior 1 interior_castle_t bo_interior_castle_t -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_8_interior castle_8_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  652 
  0 
-scn_castle_8_prison castle_8_prison 1 interior_prison_e bo_interior_prison_e -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_8_prison castle_8_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1020,11 +1020,11 @@ scn_castle_9_exterior castle_9_exterior 256 none none 0.000000 0.000000 100.0000
   0 
   0 
  outer_terrain_steppe 
-scn_castle_9_interior castle_9_interior 1 interior_castle_l bo_interior_castle_l -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_9_interior castle_9_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  653 
  0 
-scn_castle_9_prison castle_9_prison 1 interior_prison_d bo_interior_prison_d -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_9_prison castle_9_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1032,11 +1032,11 @@ scn_castle_10_exterior castle_10_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_castle_9 
-scn_castle_10_interior castle_10_interior 1 interior_castle_j bo_interior_castle_j -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_10_interior castle_10_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  654 
  0 
-scn_castle_10_prison castle_10_prison 1 interior_prison_l bo_interior_prison_l -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_10_prison castle_10_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1044,11 +1044,11 @@ scn_castle_11_exterior castle_11_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_11_interior castle_11_interior 1 interior_castle_a bo_interior_castle_a -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_11_interior castle_11_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  655 
  0 
-scn_castle_11_prison castle_11_prison 1 interior_prison_k bo_interior_prison_k -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_11_prison castle_11_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1056,11 +1056,11 @@ scn_castle_12_exterior castle_12_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_town_thir_1 
-scn_castle_12_interior castle_12_interior 1 interior_castle_y bo_interior_castle_y -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_12_interior castle_12_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  656 
  0 
-scn_castle_12_prison castle_12_prison 1 interior_prison_i bo_interior_prison_i -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_12_prison castle_12_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1068,11 +1068,11 @@ scn_castle_13_exterior castle_13_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_13_interior castle_13_interior 1 interior_castle_v bo_interior_castle_v -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_13_interior castle_13_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  657 
  0 
-scn_castle_13_prison castle_13_prison 1 interior_prison_j bo_interior_prison_j -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_13_prison castle_13_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1080,11 +1080,11 @@ scn_castle_14_exterior castle_14_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_14_interior castle_14_interior 1 interior_castle_j bo_interior_castle_j -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_14_interior castle_14_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  658 
  0 
-scn_castle_14_prison castle_14_prison 1 interior_prison_m bo_interior_prison_m -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_14_prison castle_14_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1092,11 +1092,11 @@ scn_castle_15_exterior castle_15_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_15_interior castle_15_interior 1 interior_castle_p bo_interior_castle_p -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_15_interior castle_15_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  659 
  0 
-scn_castle_15_prison castle_15_prison 1 interior_prison_a bo_interior_prison_a -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_15_prison castle_15_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1104,11 +1104,11 @@ scn_castle_16_exterior castle_16_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_16_interior castle_16_interior 1 interior_castle_k bo_interior_castle_k -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_16_interior castle_16_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  660 
  0 
-scn_castle_16_prison castle_16_prison 1 interior_prison_l bo_interior_prison_l -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_16_prison castle_16_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1116,11 +1116,11 @@ scn_castle_17_exterior castle_17_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_steppe 
-scn_castle_17_interior castle_17_interior 1 interior_castle_l bo_interior_castle_l -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_17_interior castle_17_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  661 
  0 
-scn_castle_17_prison castle_17_prison 1 interior_prison_a bo_interior_prison_a -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_17_prison castle_17_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1128,11 +1128,11 @@ scn_castle_18_exterior castle_18_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_snow 
-scn_castle_18_interior castle_18_interior 1 interior_castle_n bo_interior_castle_n -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_18_interior castle_18_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  662 
  0 
-scn_castle_18_prison castle_18_prison 1 interior_prison_k bo_interior_prison_k -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_18_prison castle_18_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1140,11 +1140,11 @@ scn_castle_19_exterior castle_19_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_snow 
-scn_castle_19_interior castle_19_interior 1 interior_castle_c bo_interior_castle_c -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_19_interior castle_19_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  663 
  0 
-scn_castle_19_prison castle_19_prison 1 interior_prison_e bo_interior_prison_e -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_19_prison castle_19_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1152,11 +1152,11 @@ scn_castle_20_exterior castle_20_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_20_interior castle_20_interior 1 interior_castle_a bo_interior_castle_a -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_20_interior castle_20_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  664 
  0 
-scn_castle_20_prison castle_20_prison 1 interior_prison_d bo_interior_prison_d -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_20_prison castle_20_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1164,11 +1164,11 @@ scn_castle_21_exterior castle_21_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_21_interior castle_21_interior 1 interior_castle_c bo_interior_castle_c -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_21_interior castle_21_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  665 
  0 
-scn_castle_21_prison castle_21_prison 1 interior_prison_d bo_interior_prison_d -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_21_prison castle_21_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1176,11 +1176,11 @@ scn_castle_22_exterior castle_22_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_22_interior castle_22_interior 1 interior_castle_a bo_interior_castle_a -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_22_interior castle_22_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  666 
  0 
-scn_castle_22_prison castle_22_prison 1 interior_prison_i bo_interior_prison_i -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_22_prison castle_22_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1188,11 +1188,11 @@ scn_castle_23_exterior castle_23_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_23_interior castle_23_interior 1 interior_castle_y bo_interior_castle_y -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_23_interior castle_23_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  667 
  0 
-scn_castle_23_prison castle_23_prison 1 interior_prison_b bo_interior_prison_b -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_23_prison castle_23_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1200,11 +1200,11 @@ scn_castle_24_exterior castle_24_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_24_interior castle_24_interior 1 castle_h_interior_b bo_castle_h_interior_b -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_24_interior castle_24_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  668 
  0 
-scn_castle_24_prison castle_24_prison 1 interior_prison_f bo_interior_prison_f -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_24_prison castle_24_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1212,11 +1212,11 @@ scn_castle_25_exterior castle_25_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_25_interior castle_25_interior 1 castle_h_interior_b bo_castle_h_interior_b -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_25_interior castle_25_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  669 
  0 
-scn_castle_25_prison castle_25_prison 1 interior_prison_a bo_interior_prison_a -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_25_prison castle_25_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1224,11 +1224,11 @@ scn_castle_26_exterior castle_26_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_26_interior castle_26_interior 1 castle_h_interior_a bo_castle_h_interior_a -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_26_interior castle_26_interior 1 mideast_interior_keep_b bo_mideast_interior_keep_b -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  670 
  0 
-scn_castle_26_prison castle_26_prison 1 interior_prison_h bo_interior_prison_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_26_prison castle_26_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1236,11 +1236,11 @@ scn_castle_27_exterior castle_27_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_27_interior castle_27_interior 1 castle_h_interior_a bo_castle_h_interior_a -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_27_interior castle_27_interior 1 mideast_interior_keep_b bo_mideast_interior_keep_b -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  671 
  0 
-scn_castle_27_prison castle_27_prison 1 interior_prison_i bo_interior_prison_i -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_27_prison castle_27_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1248,11 +1248,11 @@ scn_castle_28_exterior castle_28_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_28_interior castle_28_interior 1 castle_h_interior_a bo_castle_h_interior_a -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_28_interior castle_28_interior 1 mideast_interior_keep_b bo_mideast_interior_keep_b -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  672 
  0 
-scn_castle_28_prison castle_28_prison 1 interior_prison_j bo_interior_prison_j -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_28_prison castle_28_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1260,11 +1260,11 @@ scn_castle_29_exterior castle_29_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_snow 
-scn_castle_29_interior castle_29_interior 1 interior_castle_n bo_interior_castle_n -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_29_interior castle_29_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  673 
  0 
-scn_castle_29_prison castle_29_prison 1 interior_prison_a bo_interior_prison_a -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_29_prison castle_29_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1272,11 +1272,11 @@ scn_castle_30_exterior castle_30_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_30_interior castle_30_interior 1 interior_castle_g_square_keep bo_interior_castle_g_square_keep -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_30_interior castle_30_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  674 
  0 
-scn_castle_30_prison castle_30_prison 1 interior_prison_n bo_interior_prison_n -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_30_prison castle_30_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1284,11 +1284,11 @@ scn_castle_31_exterior castle_31_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_31_interior castle_31_interior 1 interior_castle_y bo_interior_castle_y -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_31_interior castle_31_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  675 
  0 
-scn_castle_31_prison castle_31_prison 1 interior_prison_i bo_interior_prison_i -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_31_prison castle_31_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1296,11 +1296,11 @@ scn_castle_32_exterior castle_32_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_32_interior castle_32_interior 1 castle_h_interior_a bo_castle_h_interior_a -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_32_interior castle_32_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  676 
  0 
-scn_castle_32_prison castle_32_prison 1 interior_prison_j bo_interior_prison_j -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_32_prison castle_32_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1308,11 +1308,11 @@ scn_castle_33_exterior castle_33_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_33_interior castle_33_interior 1 interior_castle_v bo_interior_castle_v -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_33_interior castle_33_interior 1 interior_palacio_c bo_interior_palacio_c -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  677 
  0 
-scn_castle_33_prison castle_33_prison 1 interior_prison_d bo_interior_prison_d -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_33_prison castle_33_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1320,11 +1320,11 @@ scn_castle_34_exterior castle_34_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_34_interior castle_34_interior 1 interior_castle_c bo_interior_castle_c -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_34_interior castle_34_interior 1 interior_palacio_c bo_interior_palacio_c -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  678 
  0 
-scn_castle_34_prison castle_34_prison 1 interior_prison_f bo_interior_prison_f -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_34_prison castle_34_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1332,11 +1332,11 @@ scn_castle_35_exterior castle_35_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_35_interior castle_35_interior 1 castle_h_interior_a bo_castle_h_interior_a -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_35_interior castle_35_interior 1 mideast_interior_keep_a bo_mideast_interior_keep_a -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  679 
  0 
-scn_castle_35_prison castle_35_prison 1 interior_prison_f bo_interior_prison_f -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_35_prison castle_35_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1344,11 +1344,11 @@ scn_castle_36_exterior castle_36_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_36_interior castle_36_interior 1 castle_h_interior_b bo_castle_h_interior_b -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_36_interior castle_36_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  680 
  0 
-scn_castle_36_prison castle_36_prison 1 interior_prison_h bo_interior_prison_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_36_prison castle_36_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1356,11 +1356,11 @@ scn_castle_37_exterior castle_37_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_37_interior castle_37_interior 1 interior_castle_k bo_interior_castle_k -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_37_interior castle_37_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  681 
  0 
-scn_castle_37_prison castle_37_prison 1 interior_prison_l bo_interior_prison_l -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_37_prison castle_37_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1368,11 +1368,11 @@ scn_castle_38_exterior castle_38_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_steppe 
-scn_castle_38_interior castle_38_interior 256 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0x00000007300005000002308c00004a840000624700004fda 
+scn_castle_38_interior castle_38_interior 1 mideast_interior_keep_b bo_mideast_interior_keep_b -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  682 
  0 
-scn_castle_38_prison castle_38_prison 1 interior_prison_o bo_interior_prison_o -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_38_prison castle_38_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1380,11 +1380,11 @@ scn_castle_39_exterior castle_39_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_snow 
-scn_castle_39_interior castle_39_interior 1 interior_castle_n bo_interior_castle_n -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_39_interior castle_39_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  683 
  0 
-scn_castle_39_prison castle_39_prison 1 interior_prison_k bo_interior_prison_k -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_39_prison castle_39_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1392,11 +1392,11 @@ scn_castle_40_exterior castle_40_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_steppe 
-scn_castle_40_interior castle_40_interior 1 interior_castle_g_square_keep bo_interior_castle_g_square_keep -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_40_interior castle_40_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  684 
  0 
-scn_castle_40_prison castle_40_prison 1 interior_prison_n bo_interior_prison_n -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_40_prison castle_40_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1404,11 +1404,11 @@ scn_castle_41_exterior castle_41_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_desert 
-scn_castle_41_interior castle_41_interior 1 interior_castle_y bo_interior_castle_y -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_41_interior castle_41_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
-  1  675 
+  1  685 
  0 
-scn_castle_41_prison castle_41_prison 1 interior_prison_i bo_interior_prison_i -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_41_prison castle_41_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1416,11 +1416,11 @@ scn_castle_42_exterior castle_42_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_desert 
-scn_castle_42_interior castle_42_interior 1 arabian_interior_keep_b bo_arabian_interior_keep_b -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_42_interior castle_42_interior 1 interior_palacio_c bo_interior_palacio_c -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
-  1  676 
+  1  686 
  0 
-scn_castle_42_prison castle_42_prison 1 interior_prison_o bo_interior_prison_o -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_42_prison castle_42_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1428,11 +1428,11 @@ scn_castle_43_exterior castle_43_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_desert 
-scn_castle_43_interior castle_43_interior 1 arabian_interior_keep_b bo_arabian_interior_keep_b -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_43_interior castle_43_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
-  1  677 
+  1  687 
  0 
-scn_castle_43_prison castle_43_prison 1 interior_prison_o bo_interior_prison_o -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_43_prison castle_43_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1440,11 +1440,11 @@ scn_castle_44_exterior castle_44_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_desert 
-scn_castle_44_interior castle_44_interior 1 arabian_interior_keep_b bo_arabian_interior_keep_b -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_44_interior castle_44_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
-  1  678 
+  1  688 
  0 
-scn_castle_44_prison castle_44_prison 1 interior_prison_o bo_interior_prison_o -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_44_prison castle_44_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1452,11 +1452,11 @@ scn_castle_45_exterior castle_45_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_desert 
-scn_castle_45_interior castle_45_interior 1 arabian_interior_keep_b bo_arabian_interior_keep_b -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_45_interior castle_45_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
-  1  679 
+  1  689 
  0 
-scn_castle_45_prison castle_45_prison 1 interior_prison_n bo_interior_prison_n -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_45_prison castle_45_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1464,11 +1464,11 @@ scn_castle_46_exterior castle_46_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_desert 
-scn_castle_46_interior castle_46_interior 1 arabian_interior_keep_b bo_arabian_interior_keep_b -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_46_interior castle_46_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
-  1  680 
+  1  690 
  0 
-scn_castle_46_prison castle_46_prison 1 interior_prison_o bo_interior_prison_o -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_46_prison castle_46_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1476,11 +1476,11 @@ scn_castle_47_exterior castle_47_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_desert 
-scn_castle_47_interior castle_47_interior 1 arabian_interior_keep_b bo_arabian_interior_keep_b -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_47_interior castle_47_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
-  1  681 
+  1  691 
  0 
-scn_castle_47_prison castle_47_prison 1 interior_prison_n bo_interior_prison_n -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_47_prison castle_47_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
@@ -1488,11 +1488,11 @@ scn_castle_48_exterior castle_48_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_desert 
-scn_castle_48_interior castle_48_interior 1 arabian_interior_keep_b bo_arabian_interior_keep_b -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_48_interior castle_48_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
-  1  681 
+  1  692 
  0 
-scn_castle_48_prison castle_48_prison 1 interior_prison_o bo_interior_prison_o -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_48_prison castle_48_prison 1 interior_barraca3 bo_interior_barraca3 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
  0 
