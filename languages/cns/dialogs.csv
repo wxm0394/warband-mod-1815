@@ -1,4 +1,4 @@
-﻿dlga_award_fief_to_vassal:award_fief_to_vassal_defer|我 想 把 这 个 任 命 先 放 一 放， 等 我 听 取 了 其 他 人 的 意 见 之 后， 再 作 决 定。
+dlga_award_fief_to_vassal:award_fief_to_vassal_defer|我 想 把 这 个 任 命 先 放 一 放， 等 我 听 取 了 其 他 人 的 意 见 之 后， 再 作 决 定。
 dlga_award_fief_to_vassal_defer:close_window|如 你 所 愿， {陛 下/尊 敬 的 女 士}。 你 可 以 改 日 再 作 决 定。
 dlga_award_fief_to_vassal_2:close_window|如 你 所 愿， {陛 下/尊 敬 的 女 士}。 {reg6?我 :{reg7?你 :{s11}}}将 成 为 {s1}的 新 {reg3?主 人 :主 人 }。 
 dlga_event_triggered:center_captured_rebellion|{s1}目 前 还 无 人 治 理。 我 应 该 把 这 权 力 交 给 谁 呢？ 
@@ -76,7 +76,7 @@ dlga_start:fistfight_response|你 看 上 去 是 个 又 经 揍 又 能 搞 �
 dlga_fistfight_response:fistfight_response_2|那 个 怎 么 样？ 
 dlga_fistfight_response_2:fistfight_response_2a|很 好， 我 非 常 高 兴 你 感 兴 趣。 这 笔 交 易 说 起 来 有 点 复 杂， 所 以 你 得 听 好 了…… 
 dlga_fistfight_response_2a:fistfight_response_3|你 和 这 个 家 伙 在 这 来 一 场 决 斗， 不 能 用 武 器， 不 能 穿 戴 防 具。 我 在 旁 边 坐 庄， 赢 得 的 钱 会 分 一 部 分 给 胜 利 者。 如 果 我 们 亏 了， 就 由 我 来 埋 单。 你 就 算 失 败 了 也 没 什 么 损 失， 当 然， 除 了 流 点 血。 
-dlga_fistfight_response_3:fistfight_response_4|然 而 我 们 不 能 把 这 场 比 赛 搞 得 像 那 些 优 秀 的 竞 技 场 比 赛 那 样 给 大 家 预 先 下 注。 观 众 先 走 进 来， 陶 醉 在 热 闹 的 比 赛 中， 再 给 他 们 心 目 中 胜 利 者 下 1 或 2 第 纳 尔。 我 会 给 他 们 平 等 的 机 会， 而 别 的 事 情 对 于 三 杯 黄 汤 下 肚 的 家 伙 来 说 就 太 微 妙 了。 
+dlga_fistfight_response_3:fistfight_response_4|然 而 我 们 不 能 把 这 场 比 赛 搞 得 像 那 些 优 秀 的 演 武 场 比 赛 那 样 给 大 家 预 先 下 注。 观 众 先 走 进 来， 陶 醉 在 热 闹 的 比 赛 中， 再 给 他 们 心 目 中 胜 利 者 下 1 或 2 法 郎。 我 会 给 他 们 平 等 的 机 会， 而 别 的 事 情 对 于 三 杯 黄 汤 下 肚 的 家 伙 来 说 就 太 微 妙 了。 
 dlga_fistfight_response_4:fistfight_response_4a|如 你 所 见， 这 个 诡 计 就 是 尽 可 能 的 让 大 家 认 为 你 会 输 掉 这 场 决 斗， 他 们 就 会 给 你 的 对 手 下 注。 然 后 你 要 尽 快 恢 复 状 态， 在 下 注 的 局 势 改 变 之 前 赢 下 这 场 决 斗。 让 对 手 猛 打 并 且 倒 地， 然 后 再 跳 起 来 把 他 打 倒， 这 就 是 赢 钱 的 最 好 办 法。 无 论 如 何， 为 了 我， 为 了 你 自 己， 为 了 赚 钱， 你 最 后 都 得 赢。 
 dlga_fistfight_response_4a:fistfight_response_5|另 外， 你 不 能 把 比 赛 拖 得 太 久， 否 则 观 众 会 怀 疑 我 们 使 诈。 因 此， 你 们 其 中 一 个 要 偶 尔 给 对 方 来 一 次 重 击。 谁 会 流 血 我 不 在 乎， 但 必 须 有 人 要 流 点 血。 
 dlga_fistfight_response_5:fistfight_response_5a|还 有 件 事， 我 的 伙 计， 你 的 对 手 不 会 去 处 理 好 复 杂 的 局 面， 他 只 管 跟 你 硬 拼。 现 在 是 到 你 发 挥 技 艺 才 华 的 时 候 了。 
@@ -153,7 +153,7 @@ dlga_member_lady_1:member_lady_2a|我 们 还 有 很 长 的 一 段 路 要 �
 dlga_member_lady_1:member_lady_2b|很 快。 我 们 就 要 到 了。 
 dlga_member_lady_2a:close_window|啊， 我 渐 渐 的 开 始 享 受 这 段 路 程 了， 我 不 会 抱 怨 的。 我 发 现 骑 着 马 在 野 外 旅 行 比 整 天 坐 在 城 堡 里 有 趣 多 了。 你 知 道 吗， 我 真 嫉 妒 你， 因 为 你 可 以 一 直 这 样 生 活。 
 dlga_member_lady_2b:close_window|真 是 一 个 好 消 息。 不 是 我 不 喜 欢 你 的 同 伴， 但 我 的 确 思 念 我 以 前 那 种 有 一 点 点 奢 侈 的 生 活 了。 很 抱 歉 我 马 上 得 离 开 你 了。 你 要 向 我 保 证， 当 你 有 空 的 时 候 一 定 会 来 拜 访 我。 
-dlga_member_chat:supported_pretender_talk|欢 迎 你， {playername}， 我 的 第 一 个 也 是 最 重 要 的 封 臣。 我 在 等 待 你 的 意 见。 
+dlga_member_chat:supported_pretender_talk|欢 迎 你， {playername}， 我 的 第 一 个 也 是 最 重 要 的 麾 下 将 领。 我 在 等 待 你 的 意 见。 
 dlga_supported_pretender_pretalk:supported_pretender_talk|还 有 什 么 事 吗？ 
 dlga_supported_pretender_talk:pretender_progress|到 目 前 为 止， 我 们 的 计 划 进 展 得 如 何 了？ 
 dlga_pretender_progress:pretender_progress_2|{reg11? 我 们 这 边 有 {reg11}名 领 主:我 们 这 边 暂 时 没 有 领 主}， 而 {reg21?{s9}还 有 {reg21}个 领 主 支 持 他:{s9}手 下 没 有 领 主}。 {reg19? 我 们 控 制 了 {reg13?{reg13}座 城 镇:}{reg14?{reg14}座 城 堡:}{reg15? 和 {reg15}座 村 子:}。:我 们 什 么 地 方 也 没 有 占 领。}而 {reg29? 他 们 有 {reg23?{reg23}座 城 镇:}{reg24?{reg24}座 城 堡:}{reg25? 和 {reg25}座 村 子:}。:他 们 没 有 领 地 剩 余 了。}总 体 情 况 就 是 这 样， {s30}。 
@@ -179,7 +179,7 @@ dlga_supported_pretender_talk:close_window|让 我 们 继 续 走 吧 {reg65?�
 dlga_do_member_trade:member_talk|还 有 什 么 事 吗？ 
 dlga_member_pretalk:member_talk|还 有 什 么 事 吗？ 
 dlga_member_chat:member_talk|什 么 事， {s5}？ 
-dlga_member_talk:member_direct_campaign|作 为 元 帅， 我 要 你 给 王 国 的 封 臣 们 送 封 信 
+dlga_member_talk:member_direct_campaign|作 为 元 帅， 我 要 你 给 王 国 的 麾 下 将 领 们 送 封 信 
 dlga_member_talk:member_trade|让 我 看 看 你 的 装 备。 
 dlga_member_trade:do_member_trade|好 的， 全 部 都 在 这 了。 
 dlga_member_talk:view_member_char_requested|告 诉 我 你 都 会 些 什 么？ 
@@ -245,7 +245,7 @@ dlga_merchant_quest_4b2:merchant_quest_4b3|结 果， 似 乎 我 们 的 队 �
 dlga_merchant_quest_4b3:merchant_quest_4b4|现 在—— 这 是 我 的 计 划。 我 可 以 让 {s4}， 这 座 城 的 领 主， 关 注 这 个， 但 是 那 将 意 味 着 一 次 质 询， 我 和 那 个 队 长 的 对 质， 而 证 人 可 以 收 买， 证 物 则 可 能 被 销 毁， 或 者 如 果 敌 人 这 时 再 次 入 境 的 话 也 许 整 个 事 件 就 都 会 被 忘 记， 而 我 因 为 这 件 事 唯 一 能 得 到 就 是 一 次 暗 杀。 在 战 时， 你 知 道， 国 王 的 目 光 远 离 他 的 领 地， 而 他 的 臣 民 遭 殃。 所 以 我 有 另 一 个 主 意。 我 聚 集 了 一 小 群 市 民， 一 些 是 我 的 雇 员 而 另 一 些 因 为 这 些 强 盗 失 去 过 亲 人， 我 们 会 冲 进 队 长 的 家 把 他 绑 到 {s4}面 前， 希 望 到 时 能 抓 获 一 些 强 盗 来 证 明 这 一 切。 
 dlga_merchant_quest_4b4:merchant_quest_4b5|我 现 在 需 要 的 是 一 个 能 率 领 我 的 小 军 队 去 打 仗 的 人—— 而 我 认 为 你 是 最 好 的 人 选。 怎 么 样， 你 干 不 干？ 
 dlga_merchant_quest_4b5:merchant_quest_4b6|我 怎 样 才 能 知 道 你 对 我 说 的 是 实 话？ 
-dlga_merchant_quest_4b6:merchant_quest_4b7|哦， 好 吧， 我 猜 想 我 可 以 找 到 十 来 个 愿 意 献 身 于 给 过 路 的 陌 生 人 一 个 错 误 的 在 老 {s4}生 活 的 印 象 的 强 盗…… 好 吧， 我 猜 想 也 许 我 表 达 的 不 好 你 听 不 太 明 白， 但 是 我 估 计 现 在 你 已 经 知 道 我 这 里 报 酬 很 好， 这 里 还 有 一 百 个 第 纳 尔， 或 者 更 多， 在 等 着 你 如 果 你 能 帮 我 这 最 后 一 个 小 忙 的 话。 怎 么 样， 你 干 不 干？ 
+dlga_merchant_quest_4b6:merchant_quest_4b7|哦， 好 吧， 我 猜 想 我 可 以 找 到 十 来 个 愿 意 献 身 于 给 过 路 的 陌 生 人 一 个 错 误 的 在 老 {s4}生 活 的 印 象 的 强 盗…… 好 吧， 我 猜 想 也 许 我 表 达 的 不 好 你 听 不 太 明 白， 但 是 我 估 计 现 在 你 已 经 知 道 我 这 里 报 酬 很 好， 这 里 还 有 一 百 个 法 郎， 或 者 更 多， 在 等 着 你 如 果 你 能 帮 我 这 最 后 一 个 小 忙 的 话。 怎 么 样， 你 干 不 干？ 
 dlga_merchant_quest_4b7:merchant_quest_4b8|好 的。 我 会 率 领 你 的 部 下。 
 dlga_merchant_quest_4b7:merchant_quest_4_decline|对 不 起。 这 太 快 太 突 然 了。 我 需 要 时 间 想 一 想。 
 dlga_merchant_quest_4b8:merchant_quest_4b9|好 极 了。 这 也 许 是 我 因 为 一 件 事 情 上 要 冒 的 风 险 而 最 犹 豫 不 决 的 一 次 了， 坦 白 地 说 我 觉 得 这 真 令 人 振 奋。 我 的 人 就 等 你 的 命 令 了。 你 准 备 好 了 吗？ 
@@ -334,13 +334,13 @@ dlga_minister_cancel_political_quest:minister_cancel_political_quest_confirm|你
 dlga_minister_cancel_political_quest_confirm:minister_pretalk|是 的， 我 确 定。 让 我 们 放 弃 那 个 主 意。 
 dlga_minister_cancel_political_quest_confirm:minister_pretalk.1|事 实 上， 别 再 操 心 了。 
 dlga_minister_talk:minister_diplomatic_kingdoms|我 想 派 遣 一 位 使 者。 
-dlga_minister_talk:minister_indict|我 想 以 叛 国 的 罪 名 告 发 一 名 对 我 不 忠 的 封 臣。 
+dlga_minister_talk:minister_indict|我 想 以 叛 国 的 罪 名 告 发 一 名 对 我 不 忠 的 麾 下 将 领。 
 dlga_minister_talk:minister_change_marshal|我 想 撤 销 {s4}的 元 帅 职 务。 
 dlga_minister_talk:minister_change_marshal.1|我 想 指 定 一 名 新 元 帅。 
 dlga_minister_change_marshal:minister_pretalk|你 刚 才 已 经 下 达 了 一 道 任 命， {陛 下/尊 敬 的 女 士}。 如 果 你 这 么 快 就 收 回 成 命， 会 造 成 很 大 的 混 乱。 我 们 得 先 等 上 一 段 时 间。
 dlga_minister_talk:minister_replace|我 想 让 你 从 首 相 的 位 置 上 下 来。 
 dlga_minister_talk:minister_replace.1|我 想 让 你 重 新 归 队。 
-dlga_minister_talk:minister_grant_fief|我 要 你 去 授 予 我 的 一 名 封 臣 一 块 封 地。 
+dlga_minister_talk:minister_grant_fief|我 要 你 去 授 予 我 的 一 名 麾 下 将 领 一 块 封 地。 
 dlga_minister_talk:minister_grant_self_fief|我 想 把 {s4}留 给 自 己。
 dlga_minister_grant_self_fief:minister_pretalk|如 你 所 愿。 {s4}是 你 的 了。
 dlga_minister_talk:close_window|现 在 没 事 了。 
@@ -354,7 +354,7 @@ dlga_minister_diplomatic_kingdoms:minister_pretalk|很 不 巧， 现 在 没 �
 dlga_minister_diplomatic_kingdoms_select:minister_diplomatic_initiative_type|{s11}{s14}的 {s10}
 dlga_minister_diplomatic_initiative_type:minister_diplomatic_initiative_type_select|你 想 告 诉 他 什 么？ 
 dlga_minister_diplomatic_initiative_type_select:minister_diplomatic_emissary|我 们 两 国 应 该 停 战。 
-dlga_minister_diplomatic_initiative_type_select:minister_diplomatic_emissary.1|我 想 让 自 己 处 于 他 的 庇 护 之 下， 成 为 他 的 封 臣。 
+dlga_minister_diplomatic_initiative_type_select:minister_diplomatic_emissary.1|我 想 让 自 己 处 于 他 的 庇 护 之 下， 成 为 他 的 麾 下 将 领。 
 dlga_minister_diplomatic_initiative_type_select:minister_diplomatic_emissary.2|作 为 一 名 君 王， 我 想 表 达 我 对 别 国 的 友 好。 
 dlga_minister_diplomatic_initiative_type_select:minister_declare_war|我 宣 布 和 他 开 战。 
 dlga_minister_diplomatic_initiative_type_select:close_window|没 事 
@@ -450,14 +450,14 @@ dlga_companion_embassy_results:companion_rejoin_response.3|{s12}说 他 不 愿 
 dlga_companion_truce_confirm:companion_rejoin_response|很 好， 我 们 就 签 下 和 {s4}的 停 战 协 议 吧。 
 dlga_companion_truce_confirm:companion_rejoin_response.1|仔 细 想 想 的 话， 也 许 目 前 这 还 不 在 我 们 的 考 虑 范 围 之 内…… 
 dlga_companion_embassy_results:companion_rejoin_response.4|{s12}说 你 已 经 向 别 的 统 治 者 宣 誓 过 了。 
-dlga_companion_embassy_results:companion_rejoin_response.5|{s12}说 他 并 不 相 信 你 会 履 行 你 的 承 诺—— 成 为 他 的 封 臣， 并 怀 疑 这 是 你 的 诡 计。 
-dlga_companion_embassy_results:vassalage_offer_confirm|{s12}说 他 接 受 你 成 为 他 封 臣 的 请 求。 他 会 给 你 30 天 的 时 间 去 找 他， 在 这 段 时 间 里 他 会 避 免 和 你 开 战。 
+dlga_companion_embassy_results:companion_rejoin_response.5|{s12}说 他 并 不 相 信 你 会 履 行 你 的 承 诺—— 成 为 他 的 麾 下 将 领， 并 怀 疑 这 是 你 的 诡 计。 
+dlga_companion_embassy_results:vassalage_offer_confirm|{s12}说 他 接 受 你 成 为 他 麾 下 将 领 的 请 求。 他 会 给 你 30 天 的 时 间 去 找 他， 在 这 段 时 间 里 他 会 避 免 和 你 开 战。 
 dlga_vassalage_offer_confirm:companion_rejoin_response|告 诉 他， 我 接 受 他 提 出 的 条 件。 
 dlga_companion_rejoin_response:close_window|欢 迎 回 来， 朋 友！ 
 dlga_companion_rejoin_response:companion_rejoin_refused|很 不 巧， 我 现 在 还 不 能 跟 你 重 归 于 好。 
 dlga_companion_rejoin_refused:close_window|随 便 你， 我 会 去 处 理 一 些 其 他 的 事 情， 过 一 段 时 间 我 再 来 试 试。 
 dlga_event_triggered:companion_rejoin_response.3|你 要 我 归 队 吗？ 
-dlga_event_triggered:close_window.1|那 儿！ 我 可 以 看 到 远 处 {s3}的 城 墙。 我 们 安 全 到 达 了 这 里。 给， 拿 上 我 承 诺 过 的 这 {reg3}第 纳 尔。 我 希 望 哪 天 能 再 和 你 结 伴 而 行。 
+dlga_event_triggered:close_window.1|那 儿！ 我 可 以 看 到 远 处 {s3}的 城 墙。 我 们 安 全 到 达 了 这 里。 给， 拿 上 我 承 诺 过 的 这 {reg3}法 郎。 我 希 望 哪 天 能 再 和 你 结 伴 而 行。 
 dlga_start:lord_start|尊 敬 的 女 士， 我 是 如 此 期 待 我 们 的 婚 礼， 只 要 举 办 婚 宴 的 时 机 成 熟， 我 们 便 可 结 为 连 理。 {s12}
 dlga_start:lord_start.1|尊 敬 的 女 士， 如 果 你 愿 意 和 我 结 婚， 我 们 可 以 在 {s4}举 行 我 们 的 婚 礼， 当 着 全 王 国 领 主 的 面 交 换 誓 约。 
 dlga_start:lord_start.2|尊 敬 的 女 士， 我 没 有 耐 心 再 等 待 全 王 国 的 领 主 们 集 合 了， 和 我 一 起 去 {s4}交 换 我 们 的 誓 约 吧。 
@@ -557,10 +557,10 @@ dlga_lord_event_choose_friend_neutral:lord_pretalk|哼。 如 你 所 愿， {pl
 dlga_start:lord_start.4|什 么 事， 夫 人？ 
 dlga_start:lord_start.5|什 么 事， {陛 下/尊 敬 的 女 士}？ 
 dlga_start:lord_start.6|见 到 你 很 高 兴， 老 朋 友。 
-dlga_start:lord_invite_player_monarch_1|嗯， {playername}， 我 原 谅 你 自 封 为 {国 王/女 王}的 无 礼 行 为， 并 且 欢 迎 你 光 荣 地 加 入 我 的 阵 营， 当 我 的 封 臣。 接 下 来， 你 准 备 好 宣 誓 效 忠 了 吗？ 
+dlga_start:lord_invite_player_monarch_1|嗯， {playername}， 我 原 谅 你 自 封 为 {国 王/女 王}的 无 礼 行 为， 并 且 欢 迎 你 光 荣 地 加 入 我 的 阵 营， 当 我 的 麾 下 将 领。 接 下 来， 你 准 备 好 宣 誓 效 忠 了 吗？ 
 dlga_lord_invite_player_monarch_1:lord_invite_2|是 的…… 我 的 国 王。 
 dlga_lord_invite_player_monarch_1:lord_enter_service_reject|不， 这 誓 言 我 说 不 出 口。 
-dlga_start:lord_invite_1|{playername}， 我 一 直 很 期 待 你。 我 听 到 了 一 些 关 于 你 事 迹 的 传 闻。 嗯， 我 一 直 听 到 的 那 些 关 于 威 猛 和 英 勇 的 传 闻 让 我 很 快 下 了 决 心。 我 知 道 我 已 经 找 到 了 值 得 成 为 我 的 封 臣 的 人。 
+dlga_start:lord_invite_1|{playername}， 我 一 直 很 期 待 你。 我 听 到 了 一 些 关 于 你 事 迹 的 传 闻。 嗯， 我 一 直 听 到 的 那 些 关 于 威 猛 和 英 勇 的 传 闻 让 我 很 快 下 了 决 心。 我 知 道 我 已 经 找 到 了 值 得 成 为 我 的 麾 下 将 领 的 人。 
 dlga_lord_invite_1:lord_invite_2|谢 谢， {s65}， 我 以 加 入 你 为 荣。 
 dlga_lord_invite_1:lord_invite_2.1|我 很 高 兴 我 的 价 值 可 以 被 认 可。 
 dlga_lord_invite_2:lord_invite_3|嗯。 让 我 们 不 要 拘 于 小 节， {playername}。 你 准 备 好 对 我 宣 誓 效 忠 了 吗？ 
@@ -598,14 +598,14 @@ dlga_lord_start:lord_wedding_reschedule|很 高 兴 见 到 你， {playername}�
 dlga_lord_wedding_reschedule:lord_start|没 问 题。 我 可 以 等 着。 
 dlga_lord_wedding_reschedule:lord_return_dower|我 对 这 个 婚 礼 没 有 信 心， 请 返 还 我 的 嫁 妆。 
 dlga_lord_return_dower:close_window|好 吧， 那 是 你 的 权 利， 如 果 你 确 实 对 我 们 家 庭 的 承 诺 没 有 信 心 的 话。 请 拿 走 你 的 钱。 
-dlga_lord_start:lord_generic_mission_completed.1|哈！ 我 们 反 对 {s3}的 小 阴 谋 进 行 的 很 顺 利， {playername}。 那 个 笨 蛋 失 去 了 他 最 重 要 的 一 个 部 下， 我 们 离 让 他 屈 服 更 近 一 步 了。 给， 这 个 钱 包 里 有 {reg5}第 纳 尔， 我 希 望 你 拿 着 它。 这 是 你 应 得 的。 而 且， 我 应 该 提 醒 你， 如 果 你 想 挣 的 话 还 可 以 得 到 更 多…… 
+dlga_lord_start:lord_generic_mission_completed.1|哈！ 我 们 反 对 {s3}的 小 阴 谋 进 行 的 很 顺 利， {playername}。 那 个 笨 蛋 失 去 了 他 最 重 要 的 一 个 部 下， 我 们 离 让 他 屈 服 更 近 一 步 了。 给， 这 个 钱 包 里 有 {reg5}法 郎， 我 希 望 你 拿 着 它。 这 是 你 应 得 的。 而 且， 我 应 该 提 醒 你， 如 果 你 想 挣 的 话 还 可 以 得 到 更 多…… 
 dlga_lord_start:close_window|你 连 一 个 简 单 的 小 任 务 也 完 成 不 了。 我 已 经 安 排 好 了 所 有 事 情。 你 所 要 做 的 只 是 提 供 一 个 信 使， 而 我 们 现 在 本 来 已 经 可 以 庆 祝 了。 但 是 没 有， 你 太 要 那 该 死 的 面 子 了， 不 是 吗？ 
 dlga_lord_start:quest_meet_spy_in_enemy_town_completed|你 有 关 于 我 给 你 的 那 个 任 务 的 什 么 消 息 给 我 吗？ 你 知 道 我 指 的 是…… 
 dlga_quest_meet_spy_in_enemy_town_completed:quest_meet_spy_in_enemy_town_completed_2|我 这 里 正 有 你 需 要 的 消 息。 
 dlga_quest_meet_spy_in_enemy_town_completed_2:lord_pretalk|啊 哈， 做 得 好。 有 得 力 的 {家 伙/人}在 我 这 边 真 是 太 好 了。 这 是 我 答 应 给 你 的 报 酬。 
 dlga_lord_start:lord_pretalk|做 的 太 好 了， {playername}！ 不 管 你 做 了 什 么， {s13}正 在 嚷 嚷 着 要 开 战！ 很 快， 就 要 到 了 从 战 场 上 摘 取 战 利 品 来 为 我 们 的 辛 苦 工 作 收 获 好 处 的 时 候 了。 这 一 仗 将 让 我 们 成 为 有 钱 人， 记 住 我 的 话！ 
-dlga_lord_start:lord_collect_debt_completed|我 听 说 你 已 经 替 我 向 {s7}讨 债 了。 我 承 诺 分 五 分 之 一 的 钱 给 你， 是 吧。 好 的， 那 就 是 {reg3}第 纳 尔， 也 就 意 味 着 你 只 需 要 给 我 {reg4}第 纳 尔。 
-dlga_lord_collect_debt_completed:lord_collect_debt_pay|当 然， {s65}。 当 然。 这 是 你 的 {reg4}第 纳 尔。 
+dlga_lord_start:lord_collect_debt_completed|我 听 说 你 已 经 替 我 向 {s7}讨 债 了。 我 承 诺 分 五 分 之 一 的 钱 给 你， 是 吧。 好 的， 那 就 是 {reg3}法 郎， 也 就 意 味 着 你 只 需 要 给 我 {reg4}法 郎。 
+dlga_lord_collect_debt_completed:lord_collect_debt_pay|当 然， {s65}。 当 然。 这 是 你 的 {reg4}法 郎。 
 dlga_lord_collect_debt_pay:lord_pretalk|我 亲 爱 的 {playername}。 我 该 怎 么 感 谢 你 呢？ 我 已 经 没 有 指 望 能 收 回 这 笔 钱， 但 是 你 替 我 做 到 了。 我 非 常 感 动。 
 dlga_lord_collect_debt_completed:lord_collect_debt_no_pay|我 很 抱 歉 我 没 有 那 么 多 钱。 
 dlga_lord_collect_debt_no_pay:close_window|这 是 开 玩 笑 的 吗？ {s7}已 经 把 钱 给 你 了， 现 在 我 要 求 你 把 那 些 钱 给 我， {先 生/夫 人}。 你 最 好 快 点 给 我。 
@@ -630,7 +630,7 @@ dlga_lord_bring_back_runaway_serfs_failed_1b:close_window|啊 哈， 你 现 在
 dlga_lord_start:lord_runaway_serf_half_completed|你 让 我 失 望 了， {playername}。 我 要 你 去 追 回 的 是 3 伙 农 奴， 是 3 伙， 不 是 {reg17}伙。 我 猜 回 来 的 农 奴 将 要 因 为 跑 掉 的 农 奴 而 做 双 倍 的 工 作。 而 你 的 报 酬 方 面， 我 将 只 付 给 你 追 回 的 那 部 分 农 奴 而 应 该 得 到 的 报 酬， 当 然 不 包 括 放 跑 的 农 奴。 给 你， 拿 去 吧， 我 们 的 这 个 交 易 算 完 结 了。 
 dlga_lord_runaway_serf_half_completed:lord_pretalk|谢 谢 你， {s65}。 你 真 是 宽 宏 大 量。 
 dlga_lord_runaway_serf_half_completed:lord_pretalk.1|呸， 听 你 解 释 是 浪 费 我 的 时 间。 
-dlga_lord_start:lord_deal_with_bandits_completed|{playername}， 我 被 告 知 你 消 灭 了 掠 夺 我 {s5}村 的 强 盗。 你 要 知 道 为 此 我 是 多 么 感 激 你 啊。 来， 让 我 付 给 你 作 相 应 的 补 偿。 给 你， 我 希 望 {reg14}第 纳 尔 勉 强 足 够 了。 
+dlga_lord_start:lord_deal_with_bandits_completed|{playername}， 我 被 告 知 你 消 灭 了 掠 夺 我 {s5}村 的 强 盗。 你 要 知 道 为 此 我 是 多 么 感 激 你 啊。 来， 让 我 付 给 你 作 相 应 的 补 偿。 给 你， 我 希 望 {reg14}法 郎 勉 强 足 够 了。 
 dlga_lord_deal_with_bandits_completed:lord_pretalk|这 不 算 什 么， {s65}。 
 dlga_lord_deal_with_bandits_completed:lord_pretalk.1|为 你 服 务 我 感 到 很 荣 幸。 
 dlga_lord_deal_with_bandits_completed:lord_pretalk.2|真 的 是 小 意 思。 
@@ -661,17 +661,17 @@ dlga_lord_mission_told_scout_waypoints_accepted:close_window|非 常 好， {小
 dlga_lord_mission_told_scout_waypoints_rejected:lord_pretalk|啊， 我 很 失 望， {playername}， 非 常 地 失 望。 我 们 一 会 再 谈， 我 现 在 得 马 上 另 外 派 人 去 侦 察。 
 dlga_lord_generic_mission_thank:lord_generic_mission_completed|你 给 我 了 很 大 的 帮 助， {playername}。 谢 谢 你。 
 dlga_lord_generic_mission_completed:lord_pretalk|为 你 服 务， 我 感 到 很 光 荣， 大 人。 
-dlga_lord_start:lord_pay_debt_2|我 想 你 还 欠 我 {reg1}第 纳 尔 呢， {playername}。 你 有 没 有 打 算 尽 快 还 清 呢？ 
-dlga_lord_pay_debt_2:lord_pay_debt_3_1|我 就 是 为 这 个 来 的， {s65}。 给 你， 我 欠 你 的 每 个 第 纳 尔 都 在 这 里。 
+dlga_lord_start:lord_pay_debt_2|我 想 你 还 欠 我 {reg1}法 郎 呢， {playername}。 你 有 没 有 打 算 尽 快 还 清 呢？ 
+dlga_lord_pay_debt_2:lord_pay_debt_3_1|我 就 是 为 这 个 来 的， {s65}。 给 你， 我 欠 你 的 每 个 法 郎 都 在 这 里。 
 dlga_lord_pay_debt_2:lord_pay_debt_3_2|哎 呀， 我 没 有 足 够 的 现 钱， {s65}。 但 是 我 会 尽 快 还 给 你 的。 
 dlga_lord_pay_debt_3_1:lord_pretalk|啊， 很 好。 你 是 一 个 诚 实 守 信 的 {人/人}， {playername}。 我 感 到 很 满 意， 你 欠 我 的 钱 已 经 完 全 还 清 了。 
 dlga_lord_pay_debt_3_2:lord_pretalk|可 以， 但 你 可 别 让 我 等 的 太 久 了。 
 dlga_lord_start:lord_start.1|顺 便 说 一 下， 我 希 望 你 找 个 机 会 去 见 一 下 我 的 {s11}， {s14}。 
 dlga_lord_start:lord_start.2|顺 便 说 一 下， 我 相 信 如 果 你 去 拜 访 我 的 {s11}， {s14}， 她 会 很 高 兴 的。 她 在 寝 室 等 你。 
-dlga_lord_start:lord_buy_prisoner|我 听 说 你 抓 到 了 我 们 的 敌 人 {s3}了， 而 且 他 此 刻 正 在 你 的 手 上。 如 果 你 不 想 他 继 续 待 在 你 这 里 的 话， 我 可 以 给 你 {reg6}第 纳 尔。 当 然 你 也 可 以 等 他 的 家 人 来 付 赎 金， 但 你 还 不 知 道 那 个 要 等 多 久， 不 是 么？ 
-dlga_lord_buy_prisoner:lord_buy_prisoner_accept|我 接 受 你 的 提 议。 我 将 留 下 {s3}换 取 {reg6}第 纳 尔。 
+dlga_lord_start:lord_buy_prisoner|我 听 说 你 抓 到 了 我 们 的 敌 人 {s3}了， 而 且 他 此 刻 正 在 你 的 手 上。 如 果 你 不 想 他 继 续 待 在 你 这 里 的 话， 我 可 以 给 你 {reg6}法 郎。 当 然 你 也 可 以 等 他 的 家 人 来 付 赎 金， 但 你 还 不 知 道 那 个 要 等 多 久， 不 是 么？ 
+dlga_lord_buy_prisoner:lord_buy_prisoner_accept|我 接 受 你 的 提 议。 我 将 留 下 {s3}换 取 {reg6}法 郎。 
 dlga_lord_buy_prisoner:lord_buy_prisoner_deny|我 恐 怕 不 能 接 受 你 的 提 议。 
-dlga_lord_buy_prisoner_accept:lord_pretalk|太 好 了！ 这 是 你 的 {reg6}第 纳 尔。 我 马 上 派 人 把 他 带 到 我 的 监 狱 关 起 来。 
+dlga_lord_buy_prisoner_accept:lord_pretalk|太 好 了！ 这 是 你 的 {reg6}法 郎。 我 马 上 派 人 把 他 带 到 我 的 监 狱 关 起 来。 
 dlga_lord_buy_prisoner_deny:lord_pretalk|嗯。 随 你 了， {playername}， 但 是 你 将 很 难 再 从 我 这 里 接 到 一 个 这 么 好 的 任 务。 
 dlga_lord_start:lord_talk|我 举 起 {s5}为 你 祝 寿， {playername}！ 你 招 待 的 真 不 错。 那 么， 有 什 么 事 吗？
 dlga_lord_start:lord_talk.1|祝 你 健 康， {陛 下/殿 下}。 愿 吾 王 万 岁。 什 么 吩 咐？ 
@@ -680,13 +680,13 @@ dlga_lord_start:lord_talk.3|我 希 望 能 在 这 个 吉 祥 的 时 刻 欢 
 dlga_lord_start:lord_talk.4|让 我 们 为 了 我 们 主 人， {s4}的 健 康 举 起 {s5}。 那 么， 有 什 么 事 吗？ 
 dlga_lord_talk:offer_gift_quest_complete|我 这 有 给 {s4}做 礼 物 的 原 料。 
 dlga_offer_gift_quest_complete:close_window|啊， 把 那 些 东 西 给 我。 这 有 希 望 改 善 你 们 俩 之 间 的 争 执。 {reg4?她 :他 }也 许 会 理 你， 就 看 我 是 否 能 成 功 了。 
-dlga_lord_talk:intrigue_quest_state_complaint|大 人—— 我 得 悄 悄 告 诉 你 些 事 情， 关 于 你 手 下 某 个 封 臣 的。 
+dlga_lord_talk:intrigue_quest_state_complaint|大 人—— 我 得 悄 悄 告 诉 你 些 事 情， 关 于 你 手 下 某 个 麾 下 将 领 的。 
 dlga_intrigue_quest_state_complaint:lord_pretalk|不 管 你 要 说 什 么， 等 我 们 独 处 的 时 候 我 会 问 你 的。 
-dlga_intrigue_quest_state_complaint:intrigue_quest_state_complaint_plyr|是 什 么？ 我 很 重 视 你 的 意 见， 尽 管 我 希 望 你 不 是 打 算 在 我 的 封 臣 之 中 制 造 不 合。 
-dlga_intrigue_quest_state_complaint_plyr:lord_intrigue_quest_complaint_stated|我 的 陛 下—— {s4}被 你 的 封 臣 广 泛 拥 护 着 变 得 {s5}， 从 而 成 为 你 王 国 的 隐 患 
+dlga_intrigue_quest_state_complaint:intrigue_quest_state_complaint_plyr|是 什 么？ 我 很 重 视 你 的 意 见， 尽 管 我 希 望 你 不 是 打 算 在 我 的 麾 下 将 领 之 中 制 造 不 合。 
+dlga_intrigue_quest_state_complaint_plyr:lord_intrigue_quest_complaint_stated|我 的 陛 下—— {s4}被 你 的 麾 下 将 领 广 泛 拥 护 着 变 得 {s5}， 从 而 成 为 你 王 国 的 隐 患 
 dlga_intrigue_quest_state_complaint_plyr:lord_pretalk|事 实 上， 我 的 陛 下， 没 事。 
-dlga_lord_intrigue_quest_complaint_stated:lord_pretalk|嗯…… 这 让 我 有 点 困 扰。 虽 然 我 并 不 鼓 励 我 的 封 臣 们 互 相 告 发， 但 我 还 是 看 重 你 的 这 些 意 见。 也 许 以 后 我 要 对 任 何 赐 予 {s4}的 封 地 和 职 务 加 以 审 慎 的 考 虑……
-dlga_lord_intrigue_quest_complaint_stated:intrigue_quest_state_complaint_failed|你 这 是 在 挑 拨 我 封 臣 间 的 关 系， 不 是 吗？ 且 不 说 其 他， 难 道 你 认 为 我 会 愿 意 看 到 我 的 贵 族 们 彼 此 怒 目 相 向， 自 相 残 杀？ 现 在 让 我 来 问 问 你—— 是 不 是 有 人 指 使 你 这 么 做 的？
+dlga_lord_intrigue_quest_complaint_stated:lord_pretalk|嗯…… 这 让 我 有 点 困 扰。 虽 然 我 并 不 鼓 励 我 的 麾 下 将 领 们 互 相 告 发， 但 我 还 是 看 重 你 的 这 些 意 见。 也 许 以 后 我 要 对 任 何 赐 予 {s4}的 封 地 和 职 务 加 以 审 慎 的 考 虑……
+dlga_lord_intrigue_quest_complaint_stated:intrigue_quest_state_complaint_failed|你 这 是 在 挑 拨 我 麾 下 将 领 间 的 关 系， 不 是 吗？ 且 不 说 其 他， 难 道 你 认 为 我 会 愿 意 看 到 我 的 贵 族 们 彼 此 怒 目 相 向， 自 相 残 杀？ 现 在 让 我 来 问 问 你—— 是 不 是 有 人 指 使 你 这 么 做 的？
 dlga_intrigue_quest_state_complaint_failed:intrigue_quest_state_accept_blame|我 坚 持 我 所 说 的， 我 的 陛 下。 
 dlga_intrigue_quest_state_complaint_failed:intrigue_quest_state_deflect_blame|是 的， 陛 下—— {s4}指 示 我 来 告 发 {s5}！ 
 dlga_intrigue_quest_state_accept_blame:lord_pretalk|当 然。 你 可 以 坚 持 你 所 说 的， 但 还 是 留 着 那 些 话 给 自 己 听 去 吧。 我 不 会 让 你 中 伤 我 忠 实 的 追 随 者 {s4}的。 
@@ -842,8 +842,8 @@ dlga_lord_recruit_6_reaction:lord_recruit_7_decision|很 好 ……
 dlga_lord_recruit_7_decision:lord_pretalk|{s12}
 dlga_lord_recruit_7_decision:lord_recruit_pledge|很 好—— 我 已 经 准 备 好 宣 誓 效 忠 于 {s4}{reg4?女 王 :国 王 }。 
 dlga_lord_recruit_pledge:lord_recruit_pledge|记 住。 你 答 应 给 我 一 片 封 地。 我 会 监 督 你 信 守 承 诺。 
-dlga_lord_recruit_pledge:lord_recruit_pledge_conclude|就 这 样 吧 — — 我 宣 誓 效 忠 做 你 忠 诚 的 封 臣。 当 你 需 要 我 出 战 的 时 候 我 会 站 在 你 身 边 和 你 的 敌 人 作 战， 并 且 拥 护 你 的 王 位 以 及 你 合 法 的 继 承 者 们。 我 希 望 相 对 应 的 你 会 庇 护 我 并 且 认 可 我 作 为 你 封 臣 应 当 享 有 的 权 利。 
-dlga_lord_recruit_pledge:lord_recruit_pledge_conclude.1|就 这 样 吧—— 你 可 以 告 诉 {s4}我 现 在 是 {reg4?她 :他 }忠 实 的 封 臣， 我 会 在 有 生 之 年 一 直 追 随 {reg4?她 :他 }， 而 当 {reg4?她 :他 }需 要 我 出 战 的 时 候 我 会 站 在 {reg4?她 :他 }身 边 和 {reg4?她 :他 }的 敌 人 作 战， 并 且 拥 护 {reg4?她 :他 }的 王 位 以 及 {reg4?她 :他 }合 法 的 继 承 者 们。 我 希 望 相 对 应 的 {reg4?她 :他 }会 庇 护 我 并 且 认 可 我 作 为 {reg4?她 :他 }封 臣 应 当 享 有 的 权 利。 
+dlga_lord_recruit_pledge:lord_recruit_pledge_conclude|就 这 样 吧 — — 我 宣 誓 效 忠 做 你 忠 诚 的 麾 下 将 领。 当 你 需 要 我 出 战 的 时 候 我 会 站 在 你 身 边 和 你 的 敌 人 作 战， 并 且 拥 护 你 的 王 位 以 及 你 合 法 的 继 承 者 们。 我 希 望 相 对 应 的 你 会 庇 护 我 并 且 认 可 我 作 为 你 麾 下 将 领 应 当 享 有 的 权 利。 
+dlga_lord_recruit_pledge:lord_recruit_pledge_conclude.1|就 这 样 吧—— 你 可 以 告 诉 {s4}我 现 在 是 {reg4?她 :他 }忠 实 的 麾 下 将 领， 我 会 在 有 生 之 年 一 直 追 随 {reg4?她 :他 }， 而 当 {reg4?她 :他 }需 要 我 出 战 的 时 候 我 会 站 在 {reg4?她 :他 }身 边 和 {reg4?她 :他 }的 敌 人 作 战， 并 且 拥 护 {reg4?她 :他 }的 王 位 以 及 {reg4?她 :他 }合 法 的 继 承 者 们。 我 希 望 相 对 应 的 {reg4?她 :他 }会 庇 护 我 并 且 认 可 我 作 为 {reg4?她 :他 }麾 下 将 领 应 当 享 有 的 权 利。 
 dlga_lord_recruit_pledge_conclude:close_window|现 在 ……是 我 要 做 出 重 大 抉 择 的 时 刻。 我 会 修 养 一 段 时 间， 因 为 我 需 要 时 间 来 为 我 自 己 将 要 对 付 的 事 情 做 准 备。 
 dlga_lord_start:close_window.3|我 收 到 了 我 的 {s11}{s10}转 交 给 我 的 礼 物。 这 是 高 尚 的 姿 态， {先 生/尊 敬 的 女 士}， 我 不 该 和 你 争 吵 的。 
 dlga_lord_start:close_window.4|我 收 到 了 我 的 {s11}{s10}转 交 给 我 的 礼 物。 看 在 {reg4?她 的:他 的}份 上， 我 愿 意 不 再 旧 事 重 提。 
@@ -862,7 +862,7 @@ dlga_lord_talk:lord_ask_to_collect_debt|我 来 这 里 是 想 收 回 你 欠 
 dlga_lord_ask_to_collect_debt:lord_ask_to_collect_debt_2|嗯， {s1}的 确 借 给 我 一 些 钱， 但 是 我 过 去 给 他 帮 了 很 多 忙， 我 认 为 那 些 钱 是 作 为 我 做 的 那 些 事 情 的 报 酬。 
 dlga_lord_ask_to_collect_debt_2:convince_begin|但 {s1}认 为 钱 是 借 给 你 的， 先 生。 他 叫 我 催 促 你 还 了 这 些 钱。 
 dlga_lord_ask_to_collect_debt_2:lord_pretalk|那 样 的 话， 我 以 后 就 不 会 催 你 这 件 事 情 了。 
-dlga_convince_accept:close_window|我 欠 {s8}钱 已 经 很 长 时 间 了， 这 令 我 很 不 安。 感 谢 你 愿 意 帮 我 把 这 些 钱 带 给 他。 请 把 这 里 的 {reg10}第 纳 尔 给 他， 并 代 表 我 感 谢 他。 
+dlga_convince_accept:close_window|我 欠 {s8}钱 已 经 很 长 时 间 了， 这 令 我 很 不 安。 感 谢 你 愿 意 帮 我 把 这 些 钱 带 给 他。 请 把 这 里 的 {reg10}法 郎 给 他， 并 代 表 我 感 谢 他。 
 dlga_lord_talk:lord_ask_to_make_peace|我 请 求 你， {s64}， 是 时 候 结 束 {s12}与 {s13}之 间 的 战 争 了。 
 dlga_lord_ask_to_make_peace:lord_ask_to_make_peace_2|嗯？ 我 没 听 错 吗， {playername}？ 战 争 不 会 那 么 容 易 被 冲 突 中 的 任 何 一 方 忘 记， 我 记 得 很 多 事。 我 去 调 停 这 帮 疯 狗 有 什 么 好 处？ 
 dlga_lord_ask_to_make_peace_2:convince_begin|也 许 我 能 说 服 你 去 ……
@@ -916,11 +916,11 @@ dlga_lord_ask_pardon:lord_pretalk.3|我 觉 得 现 在 和 谈 不 符 合 我 
 dlga_lord_ask_pardon:lord_truce_offer|对 ……我 已 经 厌 倦 和 你 打 仗 了。 我 可 以 提 供 一 个 四 十 天 的 停 战 协 议， 只 要 你 遵 守 你 的 诺 言 并 且 不 再 侵 略 我 的 领 地 干 扰 我 的 行 程， 我 们 什 么 都 可 以 谈 ……
 dlga_lord_truce_offer:close_window|我 接 受。 让 我 们 停 止 对 彼 此 的 战 争， 哪 怕 只 是 暂 时 停 止 
 dlga_lord_truce_offer:lord_pretalk|我 再 三 考 虑， 这 样 的 协 议 我 不 感 兴 趣。 
-dlga_lord_ask_pardon:lord_ask_pardon_2|嗯， 我 可 以 利 用 我 的 影 响 力 去 想 办 法 赦 免 你， {playername}， 但 是 这 里 有 很 多 人 把 你 看 作 是 敌 人， 你 不 交 一 些 钱 示 意 的 话， 他 们 是 不 会 满 意 的。 总 之， 我 认 为 你 与 {s4}保 持 和 平 将 要 花 费 至 少 {reg16}第 纳 尔。 
+dlga_lord_ask_pardon:lord_ask_pardon_2|嗯， 我 可 以 利 用 我 的 影 响 力 去 想 办 法 赦 免 你， {playername}， 但 是 这 里 有 很 多 人 把 你 看 作 是 敌 人， 你 不 交 一 些 钱 示 意 的 话， 他 们 是 不 会 满 意 的。 总 之， 我 认 为 你 与 {s4}保 持 和 平 将 要 花 费 至 少 {reg16}法 郎。 
 dlga_lord_ask_pardon:lord_pretalk.4|我 无 权 给 你 答 复。 你 得 跟 {s7}谈。 
-dlga_lord_ask_pardon:lord_ask_pardon_2.1|没 错 ……相 比 你 和 你 的 走 狗 们 来 说 我 有 更 重 要 的 事 要 处 理。 但 是 你 对 我 的 手 下 不 善， 你 得 补 偿。 你 如 果 赔 偿 {reg16}第 纳 尔， 我 就 宽 恕 你。 你 看 如 何？ 
+dlga_lord_ask_pardon:lord_ask_pardon_2.1|没 错 ……相 比 你 和 你 的 走 狗 们 来 说 我 有 更 重 要 的 事 要 处 理。 但 是 你 对 我 的 手 下 不 善， 你 得 补 偿。 你 如 果 赔 偿 {reg16}法 郎， 我 就 宽 恕 你。 你 看 如 何？ 
 dlga_lord_ask_pardon:lord_pretalk.5|对 不 起， 我 无 权 宽 恕 你。 
-dlga_lord_ask_pardon_2:lord_ask_pardon_tribue_accept|我 这 里 有 这 么 多 的 钱， {reg16}第 纳 尔。 
+dlga_lord_ask_pardon_2:lord_ask_pardon_tribue_accept|我 这 里 有 这 么 多 的 钱， {reg16}法 郎。 
 dlga_lord_ask_pardon_2:lord_ask_pardon_tribue_deny|我 恐 怕 付 不 起 那 么 多。 
 dlga_lord_ask_pardon_tribue_accept:close_window|非 常 好， {playername}。 我 会 用 这 些 钱 来 补 偿 那 些 受 到 你 不 公 待 遇 的 人， 并 且 声 明 你 不 再 是 {s4}的 敌 人。 
 dlga_lord_ask_pardon_tribue_accept:close_window.1|非 常 好， {playername}。 我 会 用 这 些 钱 来 摆 平 那 些 反 对 宽 恕 你 的 人。 而 且 很 快， 你 再 也 不 是 {s4}的 敌 人 的 消 息 会 传 遍 所 有 地 方。 
@@ -936,8 +936,8 @@ dlga_combined_political_quests:lord_pretalk.1|嗯 ……也 许 我 们 以 后 
 dlga_combined_political_quests:lord_pretalk.2|嗯 ……我 确 实 有 些 想 法， 不 过 这 需 要 你 摆 脱 争 议。 你 如 果 能 静 待 一 段 时 间， 不 要 跟 本 国 其 他 领 主 发 生 争 执， 我 们 或 许 能 作 进 一 步 打 算。 
 dlga_lord_talk:lord_ask_resign_marshalship|我 想 辞 去 元 帅 职 务 
 dlga_lord_ask_resign_marshalship:lord_pretalk|那 好 吧。 我 得 另 外 找 个 人 选。 
-dlga_lord_talk:lord_ask_enter_service|{s66}， 我 来 是 想 成 为 你 手 下 的 封 臣！ 
-dlga_lord_talk:lord_ask_enter_service.1|{s66}， 我 想 发 誓 向 你 效 忠， 并 为 了 你 的 荣 誉 而 战。 
+dlga_lord_talk:lord_ask_enter_service|{s66}， 我 请 求 加 入 您 的 麾 下， 作 为 将 领 为 您 效 命！
+dlga_lord_talk:lord_ask_enter_service.1|{s66}， 我 愿 以 军 人 之 荣 誉 起 誓， 效 忠 于 您 并 为 胜 利 而 战。
 dlga_lord_talk:lord_ask_leave_service|{s66}， 我 想 解 除 我 对 你 发 的 誓 言。 
 dlga_lord_talk:lord_talk_preoffer|我 有 事 想 关 照 你。 
 dlga_lord_talk:lord_give_troops|我 想 要 留 一 些 兵 给 你。 
@@ -997,7 +997,7 @@ dlga_lord_marriage_permission:lord_pretalk|老 天 啊， 小 崽 子 — — �
 dlga_lord_marriage_permission:lord_pretalk.1|我 不 会 强 迫 我 的 {s11}嫁 给 她 不 喜 欢 的 人， 我 相 信 她 的 判 断 
 dlga_lord_marriage_permission:lord_pretalk.2|对 不 起， 孩 子 — — 我 不 打 算 让 我 的 {s11}嫁 给 你， 我 准 备 让 她 和 {s12}结 婚。 
 dlga_lord_marriage_permission:lord_marriage_permission_endowment|可 真 是 个 天 大 的 好 消 息， 年 轻 人 — — 把 你 纳 入 我 的 家 族 是 我 的 骄 傲。 现 在， 让 我 们 谈 谈 结 婚 的 条 件。 按 照 我 们 的 传 统， 我 们 两 人 必 须 确 保 {s11}有 足 够 的 资 金 能 在 任 何 情 况 下 支 持 她 ……
-dlga_lord_marriage_permission_endowment:lord_marriage_permission_endowment_answer|我 得 说， 考 虑 到 我 们 两 家 的 声 望 地 位， 我 觉 得 你 提 供 {reg3}第 纳 尔 的 彩 礼， 而 我 提 供 {reg4}第 纳 尔 的 嫁 妆。 这 些 储 备 将 在 你 落 难 或 者 因 为 其 他 什 么 意 外 而 无 法 养 活 她 的 情 况 下 用 来 维 持 她 作 为 一 个 体 面 的 夫 人 的 必 要 消 费， 你 觉 得 怎 样？ 
+dlga_lord_marriage_permission_endowment:lord_marriage_permission_endowment_answer|我 得 说， 考 虑 到 我 们 两 家 的 声 望 地 位， 我 觉 得 你 提 供 {reg3}法 郎 的 彩 礼， 而 我 提 供 {reg4}法 郎 的 嫁 妆。 这 些 储 备 将 在 你 落 难 或 者 因 为 其 他 什 么 意 外 而 无 法 养 活 她 的 情 况 下 用 来 维 持 她 作 为 一 个 体 面 的 夫 人 的 必 要 消 费， 你 觉 得 怎 样？ 
 dlga_lord_marriage_permission_endowment_answer:lord_marriage_permission_engagement_date|很 好 — — 就 这 样 了。 
 dlga_lord_marriage_permission_endowment_answer:lord_marriage_permission_endowment_answer_delay|我 现 在 还 付 不 起 那 么 多 钱。 
 dlga_lord_marriage_permission_endowment_answer:lord_marriage_permission_endowment_answer_no|那 太 多 了。 
@@ -1025,7 +1025,7 @@ dlga_lord_talk_ask_about_war_details:lord_talk_ask_about_war_2|{s9}。
 dlga_lord_talk_ask_about_strategy:lord_strategy_follow_evaluation|{s7}{s9}{s14}
 dlga_lord_strategy_follow_evaluation:lord_talk_ask_something_2|还 有 其 他 问 题 吗？ 
 dlga_lord_strategy_follow_evaluation:lord_strategy_follow_up|我 们 的 领 导 者 {s4}太 谨 小 慎 微 了。 要 么 {reg4?他 :她 }应 该 指 挥 军 队 攻 击 敌 人， 要 么 就 干 脆 放 他 们 回 家。 
-dlga_lord_strategy_follow_evaluation:lord_strategy_follow_up.1|我 们 的 部 队 就 这 么 原 地 不 动， 什 么 事 情 也 不 做。 显 然， 真 正 响 应 了 战 斗 号 召 的 封 臣 太 少 了。 看 来 {s4}在 王 国 显 贵 之 中 并 无 威 信。 
+dlga_lord_strategy_follow_evaluation:lord_strategy_follow_up.1|我 们 的 部 队 就 这 么 原 地 不 动， 什 么 事 情 也 不 做。 显 然， 真 正 响 应 了 战 斗 号 召 的 麾 下 将 领 太 少 了。 看 来 {s4}在 王 国 显 贵 之 中 并 无 威 信。 
 dlga_lord_strategy_follow_evaluation:lord_strategy_follow_up.2|我 不 赞 同 这 个 决 策。 我 宁 愿 {s4}。 
 dlga_lord_strategy_follow_evaluation:lord_strategy_follow_up.3|我 个 人 倾 向 于 进 攻 {s8}， 但 我 们 的 元 帅 {s10}认 为 那 {s9}。 
 dlga_lord_strategy_follow_evaluation:lord_strategy_follow_up.4|我 个 人 倾 向 于 防 守 {s8}， 而 不 是 {s9}。 
@@ -1062,7 +1062,7 @@ dlga_lord_marriage_proposal_female_pc_reax:lord_pretalk|{s14}
 dlga_lord_marriage_proposal_female_pc_reax:lord_marriage_proposal_female_pc_next_step|{s14}
 dlga_lord_marriage_proposal_female_pc_next_step:lord_marriage_proposal_female_pc_next_step_4|我 认 为 下 一 步 我 得 通 知 你 的 家 族， 让 他 们 同 意 我 和 你 的 婚 事， 但 是 我 觉 得， 你 应 该 自 己 决 定 自 己 的 终 生 大 事。 
 dlga_lord_marriage_proposal_female_pc_next_step_4:lord_marriage_proposal_female_pc_next_step_5|你 想 的 很 对。 
-dlga_lord_marriage_proposal_female_pc_next_step_5:lord_marriage_proposal_female_pc_confirm_engagement|很 好， 现 在 我 们 之 间 的 婚 姻 已 经 没 有 任 何 阻 碍 了， 我 们 能 现 在 订 婚 吗？ 我 要 组 织 一 场 盛 大 的 婚 宴， 然 后 在 所 有 的 封 臣 面 前 交 换 誓 言。 如 果 你 愿 意 的 话， 就 这 么 定 了 ……
+dlga_lord_marriage_proposal_female_pc_next_step_5:lord_marriage_proposal_female_pc_confirm_engagement|很 好， 现 在 我 们 之 间 的 婚 姻 已 经 没 有 任 何 阻 碍 了， 我 们 能 现 在 订 婚 吗？ 我 要 组 织 一 场 盛 大 的 婚 宴， 然 后 在 所 有 的 麾 下 将 领 面 前 交 换 誓 言。 如 果 你 愿 意 的 话， 就 这 么 定 了 ……
 dlga_lord_marriage_proposal_female_pc_confirm_engagement:lord_marriage_proposal_female_pc_confirm_engagement_yes|我 乐 意。 
 dlga_lord_marriage_proposal_female_pc_confirm_engagement:lord_marriage_proposal_female_pc_confirm_engagement_no|事 实 上， 我 得 再 想 想。 
 dlga_lord_marriage_proposal_female_pc_confirm_engagement_yes:close_window|很 好。 如 果 一 切 顺 利 的 话， 我 们 将 在 一 个 月 以 后 结 婚。 {s12}
@@ -1115,10 +1115,10 @@ dlga_lord_talk_offer:knight_offer_join|我 想 要 向 你 赎 回 一 名 囚 �
 dlga_lord_talk_offer:lord_pretalk|没 事。 
 dlga_knight_offer_join:hero_pretalk|我 现 在 不 能 跟 着 你， {playername}。 我 还 有 一 些 非 常 重 要 的 事 情 要 处 理， 而 且 还 很 紧 急。 
 dlga_knight_offer_join:hero_pretalk.1|别 忘 记 你 的 身 份， {先 生/夫 人}。 我 可 不 接 受 像 你 这 样 的 人 的 指 挥。 
-dlga_knight_offer_join:knight_offer_join_2|我 很 乐 意 同 你 并 肩 作 战， 我 的 朋 友， 但 是 有 个 问 题 ……我 欠 了 人 家 一 些 钱， 一 共 {reg6}第 纳 尔。 我 向 来 以 不 赖 账 为 荣， 你 要 是 能 给 我 {reg6}第 纳 尔 让 我 还 清 了 债 务， 我 会 很 乐 意 加 入 你 的 队 伍。 我 向 来 以 不 赖 账 为 荣， 你 要 是 能 给 我 {reg6}第 纳 尔 让 我 还 清 了 债 务， 我 会 很 乐 意 加 入 你 的 队 伍。 
+dlga_knight_offer_join:knight_offer_join_2|我 很 乐 意 同 你 并 肩 作 战， 我 的 朋 友， 但 是 有 个 问 题 ……我 欠 了 人 家 一 些 钱， 一 共 {reg6}法 郎。 我 向 来 以 不 赖 账 为 荣， 你 要 是 能 给 我 {reg6}法 郎 让 我 还 清 了 债 务， 我 会 很 乐 意 加 入 你 的 队 伍。 我 向 来 以 不 赖 账 为 荣， 你 要 是 能 给 我 {reg6}法 郎 让 我 还 清 了 债 务， 我 会 很 乐 意 加 入 你 的 队 伍。 
 dlga_knight_offer_join:close_window|加 入 你 的 队 伍？ 我 可 不 愿 意。 
 dlga_knight_offer_join:knight_offer_join_2.1|啊， 我 的 朋 友， 能 加 入 你 我 很 高 兴。 
-dlga_knight_offer_join_2:knight_offer_join_accept|给 你， 拿 去 吧， 这 是 你 要 的 {reg6}第 纳 尔。 
+dlga_knight_offer_join_2:knight_offer_join_accept|给 你， 拿 去 吧， 这 是 你 要 的 {reg6}法 郎。 
 dlga_knight_offer_join_2:knight_offer_join_accept.1|那 我 们 以 后 就 是 战 友 了。 
 dlga_knight_offer_join_2:close_window|说 的 好， 我 会 考 虑 一 下 的。 
 dlga_knight_offer_join_2:hero_pretalk|说 的 好， 我 会 考 虑 一 下 的。 
@@ -1138,38 +1138,38 @@ dlga_lord_ask_enter_service:lord_give_oath_under_oath_already|你 不 是 已 �
 dlga_lord_give_oath_under_oath_already:lord_pretalk|是 的 大 人， {s65}， 请 原 谅 我 散 漫。 
 dlga_lord_ask_enter_service:lord_pretalk|我 只 接 受 能 让 我 信 任 的 人 的 宣 誓。 {playername}。 
 dlga_lord_ask_enter_service:lord_ask_enter_service_female_2|尊 敬 的 女 士， 你 看 起 来 像 一 位 好 的 将 军。 在 欧 洲 拥 有 这 样 才 华 的 女 人 真 非 常 罕 见， 但 也 不 是 没 有。 比 如 说 一 些 贵 族 出 身 的 女 士 经 常 在 她 们 丈 夫 或 父 亲 牺 牲 或 则 被 俘 的 情 况 下 指 挥 军 队 打 仗。 
-dlga_lord_ask_enter_service_female_2:lord_ask_enter_service_female_response|然 而， 我 从 来 没 有 听 过 哪 个 国 王 仅 仅 因 为 需 要 一 个 封 臣 而 给 了 一 个 女 人 一 片 封 地， 无 论 她 多 么 的 勇 敢 无 畏。 如 果 我 给 了 一 片 封 地 给 女 人， 那 么 整 个 欧 洲 大 陆 的 人 都 会 用 异 样 的 眼 神 看 着 我。 男 人 们 将 会 说 我 疯 了， 中 邪 了， 或 者 说 我 要 和 传 统 习 惯 对 着 干。 所 以 我 不 能 给 你 一 片 封 地， 我 真 的 很 遗 憾。 
+dlga_lord_ask_enter_service_female_2:lord_ask_enter_service_female_response|然 而， 我 从 来 没 有 听 过 哪 个 国 王 仅 仅 因 为 需 要 一 个 麾 下 将 领 而 给 了 一 个 女 人 一 片 封 地， 无 论 她 多 么 的 勇 敢 无 畏。 如 果 我 给 了 一 片 封 地 给 女 人， 那 么 整 个 欧 洲 大 陆 的 人 都 会 用 异 样 的 眼 神 看 着 我。 男 人 们 将 会 说 我 疯 了， 中 邪 了， 或 者 说 我 要 和 传 统 习 惯 对 着 干。 所 以 我 不 能 给 你 一 片 封 地， 我 真 的 很 遗 憾。 
 dlga_lord_ask_enter_service_female_response:lord_ask_enter_service_female_solution_capture|要 是 我 要 用 武 力 夺 取 你 其 中 一 个 敌 人 的 城 堡 呢？ 
 dlga_lord_ask_enter_service_female_response:lord_ask_enter_service_female_solution_marriage|要 是 我 和 你 的 一 个 领 主 结 婚 呢？ 
 dlga_lord_ask_enter_service_female_response:lord_ask_enter_service_female_solution_competitor|或 许 你 的 某 个 对 手 会 比 你 更 开 明。 
 dlga_lord_ask_enter_service_female_response:lord_ask_enter_service|我 将 为 你 而 战， 即 使 没 有 封 地。 
 dlga_lord_ask_enter_service_female_response:lord_pretalk|没 事。 
-dlga_lord_ask_enter_service_female_solution_marriage:lord_ask_enter_service_female_response|这 么 说 吧， 我 还 是 不 愿 意 给 你 任 何 封 地。 然 而， 毫 无 疑 问 你 可 以 使 用 你 丈 夫 的 任 何 财 产， 作 为 我 实 质 上 的 封 臣， 唯 独 不 能 享 有 封 臣 的 名 义。 你 还 有 什 么 其 他 的 问 题 么？ 
+dlga_lord_ask_enter_service_female_solution_marriage:lord_ask_enter_service_female_response|这 么 说 吧， 我 还 是 不 愿 意 给 你 任 何 封 地。 然 而， 毫 无 疑 问 你 可 以 使 用 你 丈 夫 的 任 何 财 产， 作 为 我 实 质 上 的 麾 下 将 领， 唯 独 不 能 享 有 麾 下 将 领 的 名 义。 你 还 有 什 么 其 他 的 问 题 么？ 
 dlga_lord_ask_enter_service_female_solution_competitor:lord_ask_enter_service_female_response|噢， 也 许 你 能 找 到 某 个 不 顾 一 切 的 疯 子 — — 但 我 觉 得， 他 可 能 不 会 有 太 多 的 封 地 可 以 用 来 赐 予 了， 哈 哈。 你 还 有 什 么 其 他 的 问 题 么？ 
 dlga_lord_ask_enter_service_female_solution_capture:lord_ask_enter_service_female_response|嗯， 如 果 那 样 的 话， 根 据 实 际 情 况， 我 可 能 会 让 你 保 留 它， 你 还 有 什 么 其 他 的 问 题 么？ 
-dlga_lord_ask_enter_service:lord_give_oath_1|你 是 一 个 很 勇 敢 的 {士 兵/战 士}， 而 且 还 是 一 个 很 好 的 领 导 者， {playername}。 如 果 你 发 誓 效 忠 于 我， 我 将 很 高 兴 接 受 你 的 剑 并 且 赐 你 为 封 臣。 
-dlga_lord_ask_enter_service:lord_pretalk.1|你 还 没 有 证 实 你 是 一 个 很 好 的 领 导 者， {playername}。 用 你 的 剑 去 和 我 的 敌 人 战 斗 并 且 证 明 你 有 成 为 我 的 封 臣 的 价 值。 之 后 再 来 找 我， 我 们 再 谈 一 次。 
+dlga_lord_ask_enter_service:lord_give_oath_1|你 是 一 个 很 勇 敢 的 {士 兵/战 士}， 而 且 还 是 一 个 很 好 的 领 导 者， {playername}。 如 果 你 发 誓 效 忠 于 我， 我 将 很 高 兴 接 受 你 的 剑 并 且 赐 你 为 麾 下 将 领。 
+dlga_lord_ask_enter_service:lord_pretalk.1|你 还 没 有 证 实 你 是 一 个 很 好 的 领 导 者， {playername}。 用 你 的 剑 去 和 我 的 敌 人 战 斗 并 且 证 明 你 有 成 为 我 的 麾 下 将 领 的 价 值。 之 后 再 来 找 我， 我 们 再 谈 一 次。 
 dlga_lord_give_oath_1:lord_give_oath_2|我 已 经 准 备 好 了， {s65}。 
 dlga_lord_give_oath_1:lord_give_oath_give_up|原 谅 我， {s65}。 这 件 事 我 还 得 再 考 虑 一 下 ……
 dlga_lord_give_oath_give_up:lord_pretalk|别 急， 安 心 慢 慢 准 备 吧， 尊 敬 的 女 士。 
 dlga_lord_give_oath_give_up:close_window.1|你 在 耍 什 么 把 戏， {playername}？ 做 好 决 定 再 来， 不 要 再 浪 费 我 的 时 间 了。 
-dlga_lord_give_oath_2:lord_give_oath_3|很 好。 跟 着 我 重 复 下 面 的 誓 言： 我 发 誓 忠 诚 于 你， {s41}的 合 法 统 治 者。 
-dlga_lord_give_oath_3:lord_give_oath_4|我 发 誓 忠 诚 于 你， {s41}的 合 法 统 治 者。 
+dlga_lord_give_oath_2:lord_give_oath_3|很 好。 跟 着 我 宣 读 军 官 誓 词： 我 以 军 人 之 荣 誉 起 誓， 效 忠 于 您， {s41}的 最 高 统 帅。
+dlga_lord_give_oath_3:lord_give_oath_4|我 以 军 人 之 荣 誉 起 誓， 效 忠 于 您， {s41}的 最 高 统 帅。
 dlga_lord_give_oath_3:lord_give_oath_give_up|对 不 起， {reg65?尊 敬 的 女 士 :先 生}。 但 是 我 感 觉 我 需 要 考 虑 一 下。 
-dlga_lord_give_oath_4:lord_give_oath_5|只 要 我 还 有 一 口 气 在， 我 就 是 对 你 忠 心 不 二 的 {手 下/追 随 者}。 
-dlga_lord_give_oath_5:lord_give_oath_6|只 要 我 还 有 一 口 气 在， 我 就 是 对 你 忠 心 不 二 的 {手 下/追 随 者}。 
+dlga_lord_give_oath_4:lord_give_oath_5|只 要 硝 烟 未 散、 尚 存 一 息， 我 便 始 终 是 您 麾 下 忠 诚 的 将 领。
+dlga_lord_give_oath_5:lord_give_oath_6|只 要 硝 烟 未 散、 尚 存 一 息， 我 便 始 终 是 您 麾 下 忠 诚 的 将 领。
 dlga_lord_give_oath_5:lord_give_oath_give_up|{reg65?尊 敬 的 女 士:先 生}， 能 容 我 再 考 虑 一 下 吗？ 
-dlga_lord_give_oath_6:lord_give_oath_7|……当 你 需 要 时 我 将 会 同 你 的 敌 人 血 战 到 底。 
-dlga_lord_give_oath_7:lord_give_oath_8|……当 你 需 要 时 我 将 会 同 你 的 敌 人 血 战 到 底。 
+dlga_lord_give_oath_6:lord_give_oath_7|……当 战 鼓 敲 响 之 时， 我 将 率 部 与 您 的 敌 人 血 战 到 底， 绝 不 退 缩。
+dlga_lord_give_oath_7:lord_give_oath_8|……当 战 鼓 敲 响 之 时， 我 将 率 部 与 您 的 敌 人 血 战 到 底， 绝 不 退 缩。
 dlga_lord_give_oath_7:lord_give_oath_give_up|{reg65?尊 敬 的 女 士:我 的 大 人}， 请 多 给 点 时 间 让 我 考 虑 一 下。 
-dlga_lord_give_oath_8:lord_give_oath_9|最 后， 我 会 维 护 你 的 合 法 王 权 及 你 的 合 法 继 承 人。 
-dlga_lord_give_oath_9:lord_give_oath_10|最 后， 我 会 维 护 你 的 合 法 王 权 及 你 的 合 法 继 承 人。 
+dlga_lord_give_oath_8:lord_give_oath_9|最 后， 我 将 誓 死 捍 卫 {s41}的 旗 帜、 疆 土 与 荣 誉。
+dlga_lord_give_oath_9:lord_give_oath_10|最 后， 我 将 誓 死 捍 卫 {s41}的 旗 帜、 疆 土 与 荣 誉。
 dlga_lord_give_oath_9:lord_give_oath_give_up|{reg65?尊 敬 的 女 士:先 生}， 我 需 要 多 些 时 间 再 考 虑 考 虑。 
-dlga_lord_give_oath_10:lord_give_oath_go_on_2|很 好。 你 已 经 完 成 了 庄 严 的 宣 誓， {playername}。 愿 你 恒 久 信 守 此 誓， 展 示 勇 气 与 忠 心。 
-dlga_lord_give_oath_go_on_2:lord_give_oath_go_on_3|那 么， 从 现 在 开 始， 你 就 是 我 誓 约 的 {手 下 /追 随 者 }。 我 将 会 保 护 你， 也 授 予 你 以 我 名 义 征 召 军 队 的 权 利。 我 保 证 除 非 由 与 你 同 等 之 人 合 法 裁 定， 或 规 约 于 这 片 土 地 的 法 则 与 习 俗， 我 不 会 剥 夺 你 的 生 命， 自 由 或 财 产。 {reg1?同 时 我 将 {s1}连 同 其 债 务 与 收 入 一 齐 赐 与 你 做 为 封 地。 :}
+dlga_lord_give_oath_10:lord_give_oath_go_on_2|很 好！ 你 已 完 成 庄 严 的 军 官 宣 誓， {playername}。 愿 你 在 1815 年 的 战 场 上 立 下 不 朽 功 勋。
+dlga_lord_give_oath_go_on_2:lord_give_oath_go_on_3|从 此 刻 起， 你 便 是 受 我 委 任 的 麾 下 将 领。 我 将 授 予 你 征 召 部 队、 统 率 军 团 与 镇 守 要 塞 之 权。
 dlga_lord_give_oath_go_on_3:lord_give_conclude|你 做 了 件 明 智 的 事， {playername}。 好 好 服 侍 我， 我 保 证 你 步 步 高 升。 
 dlga_lord_give_conclude:lord_give_conclude_2|{s41}
-dlga_lord_give_conclude_2:close_window.1|那 就 这 样 吧， 我 的 妻 子。 愿 我 所 有 的 封 臣 都 和 你 一 样 勇 敢 和 忠 诚。 
+dlga_lord_give_conclude_2:close_window.1|那 就 这 样 吧， 我 的 妻 子。 愿 我 所 有 的 麾 下 将 领 都 和 你 一 样 勇 敢 和 忠 诚。 
 dlga_lord_give_conclude_2:close_window.2|我 对 你 抱 有 很 大 的 期 望， {playername}。 我 知 道 你 不 会 辜 负 我 的 信 任 的。 
 dlga_lord_ask_enter_service:lord_enter_service_swear|嘿， {playername}， 你 采 取 了 明 智 的 行 动。 只 要 忠 心， 效 忠 于 我 的 人 将 有 机 会 获 得 财 富 和 权 力， 而 我 们 的 敌 人 ……嗯， 他 们 将 溃 如 决 堤。 但 是， 要 为 我 效 力 就 得 断 绝 其 他 一 切 誓 约 和 契 约， 宣 誓 只 为 {s5}效 力。 
 dlga_lord_enter_service_swear:lord_enter_service_swear_accepted|我 发 誓， {s65}。 
@@ -1184,7 +1184,7 @@ dlga_lord_ask_leave_service_verify:lord_ask_leave_service_giveup|你 是 对 的
 dlga_lord_ask_leave_service_giveup:lord_pretalk|我 非 常 高 兴 听 到 这 个， {playername}。 以 后 别 再 考 虑 这 些 不 着 边 际 的 事。 
 dlga_lord_ask_leave_service_2:lord_ask_leave_service_verify_again|那 你 是 下 定 决 心 了？ 还 有， 别 忘 了 若 是 不 再 为 我 效 力， 你 得 归 还 所 有 在 我 名 下 的 封 地。 
 dlga_lord_ask_leave_service_verify_again:lord_ask_leave_service_3|是 的， {s65}。 
-dlga_lord_ask_leave_service_verify_again:lord_ask_leave_service_giveup|当 然 不 是 了， {s65}。 我 永 远 是 你 忠 实 的 封 臣。 
+dlga_lord_ask_leave_service_verify_again:lord_ask_leave_service_giveup|当 然 不 是 了， {s65}。 我 永 远 是 你 忠 实 的 麾 下 将 领。 
 dlga_lord_ask_leave_service_3:lord_ask_leave_service_end|如 你 所 愿。 我 在 此 宣 布 你 的 誓 言 作 废 了， 你 已 经 不 再 拥 有 我 名 下 的 土 地 和 头 衔 了， 并 且 解 除 你 在 我 王 庭 的 职 务。 你 现 在 自 由 了， {playername}。 
 dlga_lord_ask_leave_service_end:lord_ask_leave_service_end_2|谢 谢 你， 先 生。 曾 为 你 服 务 是 我 的 荣 幸 ……
 dlga_lord_ask_leave_service_end:lord_ask_leave_service_end_2.1|非 常 感 谢。 再 次 {成 为 一 个 自 由 人/获 得 自 由}感 觉 真 好。 
@@ -1201,15 +1201,15 @@ dlga_capture_enemy_hero_thank_2:lord_pretalk.2|下 次 给 我 些 更 有 挑 �
 dlga_lord_active_mission_2:lord_raise_troops_thank|当 然， 我 培 养 好 了 {reg1}名 {s13}。 你 可 以 带 走 他 们。 
 dlga_lord_raise_troops_thank:lord_raise_troops_thank_2|照 我 的 计 划， 他 们 能 为 我 扭 转 局 面， {playername}。 我 相 信 你 把 他 们 训 练 得 非 常 好。 向 你 致 以 感 激 和 赞 赏。 
 dlga_lord_raise_troops_thank_2:lord_pretalk|这 些 小 伙 子 现 在 由 你 指 挥 了， 大 人。 我 确 信 你 会 管 教 好 他 们 的。 
-dlga_lord_active_mission_2:lord_collect_taxes_success|这 里 是 从 {s3}收 来 的 全 部 税 金。 一 共 有 {reg19}第 纳 尔。 
-dlga_lord_active_mission_2:lord_collect_taxes_half_success|这 里 是 从 {s3}收 来 的 税 金。 一 共 有 {reg19}第 纳 尔。 
-dlga_lord_active_mission_2:lord_collect_taxes_fail|很 不 幸， 当 我 在 征 税 的 时 候， 发 生 了 暴 动。 我 只 征 收 到 了 {reg19}第 纳 尔。 
-dlga_lord_collect_taxes_success:lord_pretalk|干 得 好， {playername}！ 你 果 然 是 做 这 件 事 的 最 佳 人 选。 我 承 诺 过 给 你 税 金 的 五 分 之 一， 也 就 是 {reg21}第 纳 尔。 你 给 我 {reg20}第 纳 尔， 剩 下 的 就 自 己 留 着 吧。 皆 大 欢 喜， 哈？ 
-dlga_lord_collect_taxes_half_success:lord_pretalk|什 么？！ 你 在 算 计 我 吗， {playername}？ 还 不 到 应 征 税 金 的 一 半！ 你 让 杀 人 犯 带 着 我 的 钱 逃 跑 了。 简 直 就 是 一 场 闹 剧！ 别 指 望 我 应 允 你 的 钱 了， 我 要 拿 走 {reg20}第 纳 尔， 你 很 走 运 碍 于 我 的 荣 誉 感 你 还 能 剩 下 两 个 子 儿。 
-dlga_lord_collect_taxes_fail:lord_pretalk|天 呐， 你 让 我 们 陷 入 这 么 一 个 血 腥 的 乱 子， {playername}。 如 果 我 不 马 上 采 取 行 动 的 话 事 情 会 变 得 很 难 看。 但 愿 你 不 是 站 在 指 望 失 败 了 还 能 得 到 赏 钱。 麻 烦 你 把 我 的 {reg19}第 纳 尔 给 我， 了 结 我 们 的 交 易。 
+dlga_lord_active_mission_2:lord_collect_taxes_success|这 里 是 从 {s3}收 来 的 全 部 税 金。 一 共 有 {reg19}法 郎。 
+dlga_lord_active_mission_2:lord_collect_taxes_half_success|这 里 是 从 {s3}收 来 的 税 金。 一 共 有 {reg19}法 郎。 
+dlga_lord_active_mission_2:lord_collect_taxes_fail|很 不 幸， 当 我 在 征 税 的 时 候， 发 生 了 暴 动。 我 只 征 收 到 了 {reg19}法 郎。 
+dlga_lord_collect_taxes_success:lord_pretalk|干 得 好， {playername}！ 你 果 然 是 做 这 件 事 的 最 佳 人 选。 我 承 诺 过 给 你 税 金 的 五 分 之 一， 也 就 是 {reg21}法 郎。 你 给 我 {reg20}法 郎， 剩 下 的 就 自 己 留 着 吧。 皆 大 欢 喜， 哈？ 
+dlga_lord_collect_taxes_half_success:lord_pretalk|什 么？！ 你 在 算 计 我 吗， {playername}？ 还 不 到 应 征 税 金 的 一 半！ 你 让 杀 人 犯 带 着 我 的 钱 逃 跑 了。 简 直 就 是 一 场 闹 剧！ 别 指 望 我 应 允 你 的 钱 了， 我 要 拿 走 {reg20}法 郎， 你 很 走 运 碍 于 我 的 荣 誉 感 你 还 能 剩 下 两 个 子 儿。 
+dlga_lord_collect_taxes_fail:lord_pretalk|天 呐， 你 让 我 们 陷 入 这 么 一 个 血 腥 的 乱 子， {playername}。 如 果 我 不 马 上 采 取 行 动 的 话 事 情 会 变 得 很 难 看。 但 愿 你 不 是 站 在 指 望 失 败 了 还 能 得 到 赏 钱。 麻 烦 你 把 我 的 {reg19}法 郎 给 我， 了 结 我 们 的 交 易。 
 dlga_lord_active_mission_2:lord_hunt_down_fugitive_success|我 在 {s3}找 到 了 {s4}， 给 了 他 应 有 的 惩 罚。 
 dlga_lord_active_mission_2:lord_hunt_down_fugitive_fail|我 很 抱 歉 他 逃 走 了。 
-dlga_lord_hunt_down_fugitive_success:lord_hunt_down_fugitive_success_2|这 家 伙 的 消 失 让 我 们 都 好 过 多 了！ 感 谢 你 为 我 方 除 去 了 这 棵 深 藏 的 毒 刺， {playername}。 很 高 兴 可 以 依 赖 你 恰 到 好 处 地 圆 滑 处 置 事 务。 我 承 诺 过 一 笔 赏 金， 这 也 是 你 应 得 的。 300 第 纳 尔， 一 个 子 不 少。 
+dlga_lord_hunt_down_fugitive_success:lord_hunt_down_fugitive_success_2|这 家 伙 的 消 失 让 我 们 都 好 过 多 了！ 感 谢 你 为 我 方 除 去 了 这 棵 深 藏 的 毒 刺， {playername}。 很 高 兴 可 以 依 赖 你 恰 到 好 处 地 圆 滑 处 置 事 务。 我 承 诺 过 一 笔 赏 金， 这 也 是 你 应 得 的。 300 法 郎， 一 个 子 不 少。 
 dlga_lord_hunt_down_fugitive_success_2:lord_hunt_down_fugitive_reward_accept|我 接 受 这 笔 钱， {s65}， 谢 谢。 
 dlga_lord_hunt_down_fugitive_success_2:lord_hunt_down_fugitive_reward_reject|这 是 带 血 的 钱， 我 不 能 接 受。 
 dlga_lord_hunt_down_fugitive_reward_accept:lord_pretalk|当 然， {playername}。 给 你。 再 一 次 感 谢 你 替 我 除 掉 {s43}。 
@@ -1230,7 +1230,7 @@ dlga_lord_mercenary_service_verify:lord_mercenary_service_reject|我 考 虑 了
 dlga_lord_mercenary_service_verify_2:lord_mercenary_service_accept_3|行 了。 你 做 了 一 个 英 明 的 选 择， 我 的 朋 友。 {s9}不 会 亏 待 它 忠 心 的 战 士。 你 的 效 力 将 得 到 很 好 的 回 报。 
 dlga_lord_mercenary_service_accept_3:lord_pretalk|现 在， 我 建 议 你 准 备 一 支 正 规 军。 平 时 尽 你 所 能 操 练 并 且 装 备 你 的 士 兵， 受 到 召 集 的 时 候 要 迅 速 反 应。 
 dlga_lord_mercenary_service_reject:lord_pretalk|听 到 这 个 我 很 遗 憾。 你 要 相 信 你 找 不 到 比 {s9}更 好 的 地 方 了。 
-dlga_lord_mercenary_elaborate_pay:lord_mercenary_elaborate_1|我 可 以 和 你 签 署 一 份 为 期 一 个 月 的 合 约。 一 个 月 期 满 的 时 候， 可 以 逐 月 延 长。 先 付 给 你 {reg12}第 纳 尔 作 为 定 金。 以 后， 依 据 你 军 队 士 兵 的 质 量 和 数 量， 你 将 每 周 从 {s10}那 里 领 到 军 饷。 你 依 然 有 在 战 场 上 缴 获 战 利 品 和 扣 押 俘 虏 的 权 利。 战 争 有 时 回 报 很 丰 厚 ……
+dlga_lord_mercenary_elaborate_pay:lord_mercenary_elaborate_1|我 可 以 和 你 签 署 一 份 为 期 一 个 月 的 合 约。 一 个 月 期 满 的 时 候， 可 以 逐 月 延 长。 先 付 给 你 {reg12}法 郎 作 为 定 金。 以 后， 依 据 你 军 队 士 兵 的 质 量 和 数 量， 你 将 每 周 从 {s10}那 里 领 到 军 饷。 你 依 然 有 在 战 场 上 缴 获 战 利 品 和 扣 押 俘 虏 的 权 利。 战 争 有 时 回 报 很 丰 厚 ……
 dlga_lord_mercenary_service_elaborate_duty:lord_mercenary_elaborate_1|职 责 ……都 是 一 些 很 简 单 的 事。 第 一 件 事 就 是 宣 布 你 的 忠 心。 向 我 们 的 事 业 宣 誓 效 忠。 一 旦 宣 誓 之 后， 你 就 需 要 履 行 某 些 职 责。 你 将 参 与 军 事 行 动， 执 行 你 的 指 挥 官 交 给 你 的 任 何 任 务， 最 重 要 的 是 在 任 何 时 候 攻 击 你 所 发 现 我 国 的 敌 人。 
 dlga_lord_mercenary_elaborate_1:lord_mercenary_service_elaborate_duty|我 作 为 雇 佣 军 有 什 么 职 责？ 
 dlga_lord_mercenary_elaborate_1:lord_mercenary_elaborate_castle|我 可 以 占 有 我 攻 打 下 来 的 城 堡 吗？ 
@@ -1238,24 +1238,24 @@ dlga_lord_mercenary_elaborate_1:lord_mercenary_elaborate_banner|我 可 以 使 
 dlga_lord_mercenary_elaborate_1:lord_mercenary_elaborate_pay|你 会 付 给 我 多 少？ 
 dlga_lord_mercenary_elaborate_1:lord_mercenary_service_accept|听 上 去 不 错。 我 想 作 为 雇 佣 军 加 入 你。 
 dlga_lord_mercenary_elaborate_1:lord_mercenary_service_reject|抱 歉， 我 的 武 力 不 受 别 人 收 买。 
-dlga_lord_mercenary_elaborate_castle:lord_mercenary_elaborate_1|只 有 我 忠 心 的 封 臣 可 以 在 我 的 治 下 拥 有 自 己 的 领 地 和 城 堡 — — 而 我 所 有 的 封 臣 都 是 男 人。 \ 我 不 打 算 在 没 有 一 个 很 好 的 理 由 的 前 提 下 就 打 破 这 个 传 统。 如 果 你 在 战 斗 中 证 明 了 你 自 己， 你 可 以 宣 誓 对 我 效 忠 并 且 成 为 我 的 封 臣。 \ 那 时 我 们 也 许 可 以 讨 论 你 怎 样 才 能 得 到 一 座 城 堡。 
-dlga_lord_mercenary_elaborate_castle:lord_mercenary_elaborate_1.1|嗯 ……只 有 忠 心 的 {s10}封 臣 可 以 拥 有 自 己 的 领 地 和 城 堡。 而 国 王 们 有 时 候 会 接 受 那 些 在 战 争 中 证 明 了 自 己 的 人 为 属 臣， 授 予 他 们 领 地， 我 从 没 听 说 过 哪 个 国 王 给 女 人 封 地。 你 最 好 和 {s10}本 人 谈 谈 那 个。 
-dlga_lord_mercenary_elaborate_castle:lord_mercenary_elaborate_1.2|只 有 我 忠 心 的 封 臣 可 以 在 我 的 治 下 拥 有 自 己 的 领 地 和 城 堡。 而 雇 佣 军 不 会 得 到 如 此 信 任。 无 论 如 何， 经 过 一 段 时 间 的 效 力， 你 可 以 宣 誓 对 我 的 敬 意 并 且 成 为 我 的 封 臣。 那 时 你 将 得 到 封 地 的 奖 赏。 
-dlga_lord_mercenary_elaborate_castle:lord_mercenary_elaborate_1.3|只 有 {s10}忠 实 的 封 臣 才 能 拥 有 城 堡 和 领 地。 你 知 道， 一 个 雇 佣 兵 不 能 委 以 如 此 重 托。 不 过， 等 你 服 务 一 段 时 间 以 后， 也 许 你 能 够 获 得 向 {s10}效 忠 的 机 会 并 成 为 他 的 封 臣， 这 样 你 就 会 得 到 一 片 封 地 作 为 奖 励。 
-dlga_lord_mercenary_elaborate_banner:lord_mercenary_elaborate_1|只 有 我 的 贵 族 封 臣 才 有 打 自 己 旗 帜 的 荣 耀。 不 过， 经 过 一 段 时 间 的 雇 佣 兵 服 务， 你 也 许 能 赢 得 宣 誓 对 我 的 效 忠 并 且 成 为 我 的 封 臣 的 机 会， 获 得 选 择 一 面 自 己 的 旗 帜 并 且 在 飘 扬 的 旗 帜 下 战 斗 的 权 力。 
-dlga_lord_mercenary_elaborate_banner:lord_mercenary_elaborate_1.1|只 有 {s10}的 贵 族 封 臣 才 有 打 自 己 旗 帜 的 荣 耀。 不 过， 经 过 一 段 时 间 的 雇 佣 兵 服 务， 你 也 许 能 赢 得 宣 誓 对 {s10}的 敬 意 并 且 成 为 他 的 封 臣 的 机 会， 获 得 选 择 一 面 自 己 的 旗 帜 并 且 在 飘 扬 的 旗 帜 下 战 斗 的 权 力。 
+dlga_lord_mercenary_elaborate_castle:lord_mercenary_elaborate_1|只 有 我 忠 心 的 麾 下 将 领 可 以 在 我 的 治 下 拥 有 自 己 的 领 地 和 城 堡 — — 而 我 所 有 的 麾 下 将 领 都 是 男 人。 \ 我 不 打 算 在 没 有 一 个 很 好 的 理 由 的 前 提 下 就 打 破 这 个 传 统。 如 果 你 在 战 斗 中 证 明 了 你 自 己， 你 可 以 宣 誓 对 我 效 忠 并 且 成 为 我 的 麾 下 将 领。 \ 那 时 我 们 也 许 可 以 讨 论 你 怎 样 才 能 得 到 一 座 城 堡。 
+dlga_lord_mercenary_elaborate_castle:lord_mercenary_elaborate_1.1|嗯 ……只 有 忠 心 的 {s10}麾 下 将 领 可 以 拥 有 自 己 的 领 地 和 城 堡。 而 国 王 们 有 时 候 会 接 受 那 些 在 战 争 中 证 明 了 自 己 的 人 为 属 臣， 授 予 他 们 领 地， 我 从 没 听 说 过 哪 个 国 王 给 女 人 封 地。 你 最 好 和 {s10}本 人 谈 谈 那 个。 
+dlga_lord_mercenary_elaborate_castle:lord_mercenary_elaborate_1.2|只 有 我 忠 心 的 麾 下 将 领 可 以 在 我 的 治 下 拥 有 自 己 的 领 地 和 城 堡。 而 雇 佣 军 不 会 得 到 如 此 信 任。 无 论 如 何， 经 过 一 段 时 间 的 效 力， 你 可 以 宣 誓 对 我 的 敬 意 并 且 成 为 我 的 麾 下 将 领。 那 时 你 将 得 到 封 地 的 奖 赏。 
+dlga_lord_mercenary_elaborate_castle:lord_mercenary_elaborate_1.3|只 有 {s10}忠 实 的 麾 下 将 领 才 能 拥 有 城 堡 和 领 地。 你 知 道， 一 个 雇 佣 兵 不 能 委 以 如 此 重 托。 不 过， 等 你 服 务 一 段 时 间 以 后， 也 许 你 能 够 获 得 向 {s10}效 忠 的 机 会 并 成 为 他 的 麾 下 将 领， 这 样 你 就 会 得 到 一 片 封 地 作 为 奖 励。 
+dlga_lord_mercenary_elaborate_banner:lord_mercenary_elaborate_1|只 有 我 的 贵 族 麾 下 将 领 才 有 打 自 己 旗 帜 的 荣 耀。 不 过， 经 过 一 段 时 间 的 雇 佣 兵 服 务， 你 也 许 能 赢 得 宣 誓 对 我 的 效 忠 并 且 成 为 我 的 麾 下 将 领 的 机 会， 获 得 选 择 一 面 自 己 的 旗 帜 并 且 在 飘 扬 的 旗 帜 下 战 斗 的 权 力。 
+dlga_lord_mercenary_elaborate_banner:lord_mercenary_elaborate_1.1|只 有 {s10}的 贵 族 麾 下 将 领 才 有 打 自 己 旗 帜 的 荣 耀。 不 过， 经 过 一 段 时 间 的 雇 佣 兵 服 务， 你 也 许 能 赢 得 宣 誓 对 {s10}的 敬 意 并 且 成 为 他 的 麾 下 将 领 的 机 会， 获 得 选 择 一 面 自 己 的 旗 帜 并 且 在 飘 扬 的 旗 帜 下 战 斗 的 权 力。 
 dlga_lord_request_mission_ask:lord_pretalk|你 还 没 有 完 成 我 上 次 交 给 你 的 任 务， {playername}。 你 应 该 继 续 做 那 件 事， 而 不 是 要 求 做 别 的 事 情。 
 dlga_lord_request_mission_ask:lord_pretalk.1|我 现 在 没 有 什 么 工 作 让 你 做。 
 dlga_lord_request_mission_ask:lord_tell_mission|任 务？ 
 dlga_lord_request_mission_ask:lord_pretalk.2|尊 敬 的 女 士， 根 据 求 爱 的 传 统， 我 应 该 为 你 效 劳。 不 巧 的 是， 我 现 在 没 多 少 时 间， 所 以 我 祈 求 你 收 下 我 对 你 表 达 的 敬 意 作 为 代 替。 
-dlga_lord_tell_mission:lord_tell_mission_sworn_vassal|我 有 一 些 小 差 事 需 要 人 去 办， 不 过 它 们 更 适 合 交 给 我 手 下 的 某 个 人 去 做， 而 不 是 国 家 的 某 个 同 僚 封 臣。 
+dlga_lord_tell_mission:lord_tell_mission_sworn_vassal|我 有 一 些 小 差 事 需 要 人 去 办， 不 过 它 们 更 适 合 交 给 我 手 下 的 某 个 人 去 做， 而 不 是 国 家 的 某 个 同 僚 麾 下 将 领。 
 dlga_lord_tell_mission_sworn_vassal:lord_pretalk|如 果 你 希 望 对 我 们 敌 人 采 取 行 动， 你 可 以 参 加 我 们 对 {s4}的 进 攻。 敌 军 可 能 会 武 力 对 抗 我 们， 所 以 人 手 越 多 越 好。 
 dlga_lord_tell_mission_sworn_vassal:lord_pretalk.1|如 果 你 在 寻 求 对 我 们 敌 人 采 取 行 动， 你 可 以 试 着 去 {s4}冒 一 下 险。 我 们 得 到 消 息 一 股 {s5}军 队 在 那 个 地 方， 而 我 自 己 正 要 过 去。 当 然， 我 不 能 保 证 当 你 赶 到 时 我 们 的 敌 人 会 出 现 在 那 里。 
 dlga_lord_tell_mission_sworn_vassal:lord_pretalk.2|如 果 你 在 寻 求 对 我 们 敌 人 采 取 行 动， 你 可 以 试 着 去 {s4}冒 一 下 险。 我 们 得 到 消 息 一 股 {s5}军 队 在 那 个 地 方。 我 现 在 不 往 那 个 方 向 去， 但 是 也 许 会 有 其 他 人。 当 然， 我 不 能 保 证 当 你 赶 到 时 我 们 的 敌 人 会 出 现 在 那 里。 
 dlga_lord_tell_mission_sworn_vassal:lord_pretalk.3|改 日 如 果 有 值 得 一 做 的 任 务， 我 仍 然 会 很 乐 意 叫 你 去 做。 
 dlga_lord_tell_mission:destroy_lair_quest_brief|是 的 — — 有 些 事 情 你 可 以 帮 我 们 做。 我 们 接 到 汇 报 说 有 一 群 {s4}已 经 悄 悄 盘 踞 在 这 片 区 域 的 某 个 地 方， 并 且 袭 击 路 人。 如 果 你 能 找 到 他 们 的 老 窝 并 且 摧 毁 它， 我 们 将 非 常 感 激。 
 dlga_lord_tell_mission:lord_mission_rescue_prisoner|我 的 {s11}， {s13}， 被 {s15}的 {s14}俘 虏 了， 一 般 来 说， 高 尚 的 贵 族 会 给 与 拥 有 高 贵 血 统 的 囚 犯 假 释 的 权 利， 并 且 在 他 们 承 诺 不 试 图 在 赎 金 到 来 之 前 逃 跑 的 前 提 下， 将 他 们 视 为 上 宾。 但 是 {s14}不 但 不 给 {s13}假 释 还 会 把 我 的 {s11}关 在 地 牢 — — 毫 无 疑 问 他 这 样 做 是 为 了 向 我 们 要 求 更 多 的 赎 金。 
-dlga_lord_mission_rescue_prisoner:lord_mission_rescue_prisoner_confirm|我 们 需 要 你 把 我 的 {s11}救 出 来。 你 可 以 通 过 支 付 赎 金 — — 为 此 我 们 可 以 为 你 负 担 至 多 5000 第 纳 尔。 如 果 你 在 {s24}有 关 系 网， 你 可 以 利 用 他 们 把 他 偷 偷 的 救 出 来。 或 则 你 可 以 尝 试 一 些 更 直 接 的 方 式 — — 走 向 监 狱 守 卫， 用 武 力 夺 取 他 们 的 钥 匙， 然 后 杀 出 一 条 血 路。 你 能 帮 我 们 这 个 忙 么？ 
+dlga_lord_mission_rescue_prisoner:lord_mission_rescue_prisoner_confirm|我 们 需 要 你 把 我 的 {s11}救 出 来。 你 可 以 通 过 支 付 赎 金 — — 为 此 我 们 可 以 为 你 负 担 至 多 5000 法 郎。 如 果 你 在 {s24}有 关 系 网， 你 可 以 利 用 他 们 把 他 偷 偷 的 救 出 来。 或 则 你 可 以 尝 试 一 些 更 直 接 的 方 式 — — 走 向 监 狱 守 卫， 用 武 力 夺 取 他 们 的 钥 匙， 然 后 杀 出 一 条 血 路。 你 能 帮 我 们 这 个 忙 么？ 
 dlga_lord_mission_rescue_prisoner_confirm:lord_mission_rescue_prisoner_accepted|我 可 以 试 试。 
 dlga_lord_mission_rescue_prisoner_confirm:lord_mission_rescue_prisoner_rejected|我 认 为 我 帮 不 了 你 们。 
 dlga_lord_mission_rescue_prisoner_rejected:close_window|这 不 是 一 项 简 单 的 任 务， 也 许 我 们 应 该 想 其 他 的 办 法。 
@@ -1299,7 +1299,7 @@ dlga_lord_mission_collect_taxes_told:lord_mission_collect_taxes_accepted|不 错
 dlga_lord_mission_collect_taxes_told:lord_mission_collect_taxes_rejected|很 抱 歉， 我 没 有 时 间 干 这 个。 
 dlga_lord_mission_collect_taxes_accepted:close_window|那 太 好 了， {playername}。 这 件 事 就 托 付 给 你 了。 记 住， 那 些 {reg9?市 民 :村 民 }都 是 狡 猾 的 畜 牲。 他 们 会 找 各 种 借 口 逃 避 缴 纳 我 合 法 的 税 收。 不 要 被 他 们 愚 弄 了。 
 dlga_lord_mission_collect_taxes_rejected:lord_pretalk|哦， 好 吧。 那 么， 祝 你 好 运。 
-dlga_lord_tell_mission:lord_mission_hunt_down_fugitive_told|有 件 事 需 要 你 帮 忙， 事 关 一 个 叫 {s4}的 不 法 恶 棍。 他 谋 杀 了 我 的 一 个 部 下， 然 后 逍 遥 法 外。 我 不 能 让 他 逃 脱 法 网， 所 以 我 拿 出 300 第 纳 尔 的 赏 金 要 他 的 人 头。 我 的 人 认 为 他 躲 在 {s3}， 被 他 的 亲 党 包 庇。 你 或 许 能 亲 自 给 他 应 有 的 报 应， 然 后 领 取 赏 金。 
+dlga_lord_tell_mission:lord_mission_hunt_down_fugitive_told|有 件 事 需 要 你 帮 忙， 事 关 一 个 叫 {s4}的 不 法 恶 棍。 他 谋 杀 了 我 的 一 个 部 下， 然 后 逍 遥 法 外。 我 不 能 让 他 逃 脱 法 网， 所 以 我 拿 出 300 法 郎 的 赏 金 要 他 的 人 头。 我 的 人 认 为 他 躲 在 {s3}， 被 他 的 亲 党 包 庇。 你 或 许 能 亲 自 给 他 应 有 的 报 应， 然 后 领 取 赏 金。 
 dlga_lord_mission_hunt_down_fugitive_told:lord_mission_hunt_down_fugitive_accepted|我 马 上 去 追 捕 他， 将 其 正 法。 
 dlga_lord_mission_hunt_down_fugitive_told:lord_mission_hunt_down_fugitive_rejected|非 常 抱 歉， 我 太 忙 了， 没 有 时 间 去 追 捕 他。 
 dlga_lord_mission_hunt_down_fugitive_accepted:close_window|太 棒 了， {playername}。 我 及 被 害 者 的 家 人 会 非 常 感 激 你 的。 当 然 如 果 你 能 抓 到 他， 那 个 赏 金 也 就 归 你 了。 好 的， 祝 你 好 运。 
@@ -1352,14 +1352,14 @@ dlga_lord_mission_lend_companion_told:lord_tell_mission_lend_companion_accepted|
 dlga_lord_mission_lend_companion_told:lord_tell_mission_lend_companion_rejected|抱 歉， 但 我 的 队 伍 不 能 缺 {s3}整 整 一 周。 
 dlga_lord_tell_mission_lend_companion_accepted:close_window|我 对 你 的 感 激 难 以 言 表！ 别 担 心， {playername}， 你 的 伙 伴 很 快 就 会 回 到 你 队 伍 中 的。 
 dlga_lord_tell_mission_lend_companion_rejected:lord_pretalk|哦， 这 还 真 是 不 走 运， 不 过 我 想 我 不 能 强 迫 你 或 者 {s3}同 意。 那 就 算 了 吧。 
-dlga_lord_tell_mission:lord_tell_mission_collect_debt|前 些 时 候， 我 借 了 {reg4}第 纳 尔 给 {s3}。 他 本 应 该 在 一 个 月 之 内 还 给 我， 但 是 已 经 几 个 月 过 去 了， 我 什 么 也 没 有 收 到。 如 果 你 能 代 我 去 向 他 收 回 这 笔 债 款， 我 就 会 很 感 激 你， 并 拿 出 这 笔 债 款 的 五 分 之 一 酬 谢 你。 你 意 下 如 何？ 
+dlga_lord_tell_mission:lord_tell_mission_collect_debt|前 些 时 候， 我 借 了 {reg4}法 郎 给 {s3}。 他 本 应 该 在 一 个 月 之 内 还 给 我， 但 是 已 经 几 个 月 过 去 了， 我 什 么 也 没 有 收 到。 如 果 你 能 代 我 去 向 他 收 回 这 笔 债 款， 我 就 会 很 感 激 你， 并 拿 出 这 笔 债 款 的 五 分 之 一 酬 谢 你。 你 意 下 如 何？ 
 dlga_lord_tell_mission_collect_debt:lord_tell_mission_collect_debt_2|你 知 道 我 在 哪 里 可 以 找 到 {s3}吗， {s65}？ 
 dlga_lord_tell_mission_collect_debt_2:lord_tell_mission_collect_debt_3|如 果 你 现 在 就 出 发， 你 应 该 能 在 {s4}找 到 他， 我 确 信 他 将 为 自 己 的 行 为 而 感 到 惭 愧， 并 会 把 欠 我 的 钱 交 给 你。 
 dlga_lord_tell_mission_collect_debt_3:lord_tell_mission_collect_debt_accepted|那 我 就 去 代 你 同 {s3}谈 一 下。 
 dlga_lord_tell_mission_collect_debt_3:lord_tell_mission_collect_debt_rejected|很 抱 歉， {s65}， 我 去 恐 怕 不 会 比 你 亲 自 去 更 有 效。 
 dlga_lord_tell_mission_collect_debt_accepted:close_window|你 愿 意 帮 这 个 忙 我 很 高 兴， {playername}。 就 麻 烦 你 同 {s3}交 涉， 没 有 拿 到 钱 就 不 要 离 开 他。 
 dlga_lord_tell_mission_collect_debt_rejected:lord_pretalk|大 概 吧， {playername}。 看 来 我 应 该 打 消 把 钱 拿 回 来 的 念 头。 
-dlga_lord_tell_mission:lord_tell_mission_incriminate_commander|让 我 告 诉 你， 那 个 肥 头 大 耳 的 傻 瓜 {s13}根 本 不 配 统 治 {s14}。 要 不 是 因 为 他 的 封 臣 {s15}， 他 早 就 下 台 了。 只 要 他 的 封 臣 还 在 支 持 他， 击 败 他 将 非 常 艰 难。 所 以， 我 需 要 除 掉 {s15}， 我 已 经 计 划 好 了， 有 你 相 助， 就 能 水 到 渠 成。 
+dlga_lord_tell_mission:lord_tell_mission_incriminate_commander|让 我 告 诉 你， 那 个 肥 头 大 耳 的 傻 瓜 {s13}根 本 不 配 统 治 {s14}。 要 不 是 因 为 他 的 麾 下 将 领 {s15}， 他 早 就 下 台 了。 只 要 他 的 麾 下 将 领 还 在 支 持 他， 击 败 他 将 非 常 艰 难。 所 以， 我 需 要 除 掉 {s15}， 我 已 经 计 划 好 了， 有 你 相 助， 就 能 水 到 渠 成。 
 dlga_lord_tell_mission_incriminate_commander:lord_tell_mission_incriminate_commander_2|{s66}， 我 听 你 的 吩 咐。 
 dlga_lord_tell_mission_incriminate_commander:lord_tell_mission_incriminate_commander_rejected|我 不 会 参 与 任 何 反 对 {s15}的 不 光 彩 的 行 动 
 dlga_lord_tell_mission_incriminate_commander_rejected:lord_pretalk|不 光 彩？ 别 开 玩 笑 了， 我 还 以 为 能 指 望 你 呢， {playername}。 看 来 我 看 走 了 眼。 我 应 该 去 寻 找 那 些 更 可 靠 的 人 才 对。 
@@ -1374,7 +1374,7 @@ dlga_lord_tell_mission_incriminate_commander_8:lord_tell_mission_incriminate_com
 dlga_lord_tell_mission_incriminate_commander_9:lord_tell_mission_incriminate_commander_10|听 我 说， {playername}。 你 可 以 感 情 用 事， 但 不 是 现 在。 相 信 我， 你 会 得 到 足 够 的 补 偿， 至 于 那 些 士 兵， 他 们 的 使 命 不 就 是 服 从 我 们 的 命 令 赴 死 吗？ 
 dlga_lord_tell_mission_incriminate_commander_10:lord_tell_mission_incriminate_commander_fin|我 会 派 出 一 名 {s8}的。 
 dlga_lord_tell_mission_incriminate_commander_10:lord_tell_mission_incriminate_commander_rejected|不， 我 绝 不 会 牺 牲 那 些 我 挑 选 出 来 的 战 士！ 
-dlga_lord_tell_mission_incriminate_commander_fin:lord_pretalk|听 到 你 这 么 说 我 的 喜 悦 难 以 言 表， {playername}， 你 将 替 我 去 掉 我 整 个 计 划 中 最 大 的 阻 碍 之 一， 现 在 拿 着 这 封 信 和 这 300 第 纳 尔 的 费 用。 牢 牢 记 住， 成 败 在 此 一 举。 
+dlga_lord_tell_mission_incriminate_commander_fin:lord_pretalk|听 到 你 这 么 说 我 的 喜 悦 难 以 言 表， {playername}， 你 将 替 我 去 掉 我 整 个 计 划 中 最 大 的 阻 碍 之 一， 现 在 拿 着 这 封 信 和 这 300 法 郎 的 费 用。 牢 牢 记 住， 成 败 在 此 一 举。 
 dlga_lord_tell_mission:lord_mission_told.2|我 的 一 群 士 兵 在 最 近 的 一 场 小 规 模 战 斗 中 被 俘 虏 了。 幸 亏 我 们 有 双 边 交 换 战 俘 的 协 议， 他 们 会 释 放 我 的 人， 但 是 他 们 想 让 我 们 也 放 同 等 数 量、 相 同 军 衔 的 俘 虏 作 为 交 换。 所 以 我 需 要 找 到 {reg1}个 {s3}作 为 俘 虏， 那 样 我 才 能 换 回 我 那 些 被 俘 虏 的 士 兵。 
 dlga_lord_tell_mission:lord_pretalk|不， {playername}。 我 现 在 不 需 要 你 为 我 服 务。 
 dlga_lord_mission_told:lord_mission_accepted|包 在 我 身 上， {s65}。 
@@ -1421,7 +1421,7 @@ dlga_spouse_feast_added_items:spouse_evaluate_larder_for_feast|好 的—— 让
 dlga_spouse_feast_confirm:spouse_feast_confirm_yes|我 们 发 请 柬 吧。 
 dlga_spouse_feast_confirm:spouse_pretalk|那 再 等 等 吧。 
 dlga_spouse_feast_confirm_yes:spouse_pretalk|如 此 ，我 将 发 出 话 去， 宣 布 我 们 会 在 国 家 条 件 允 许 的 情 况 下 举 行 一 场 宴 会。 你 最 好 让 我 们 的 储 物 室 更 充 实 一 些， 好 赢 得 待 客 周 到 的 美 名。 
-dlga_spouse_feast_confirm_yes:spouse_pretalk.1|太 好 了。 那 么， 让 我 们 马 上 在 {s9}{reg4?这 儿:}的 大 厅 举 办 宴 会 吧。 你 也 许 还 得 继 续 丰 富 我 们 的 贮 藏， 那 样 我 们 也 许 可 以 不 负 我 们 好 客 的 名 声。 你 随 时 可 以 宣 布 宴 会 结 束， 或 者 通 过 开 始 一 场 战 役， 或 者 让 封 臣 们 知 道 他 们 可 以 回 家 了。 
+dlga_spouse_feast_confirm_yes:spouse_pretalk.1|太 好 了。 那 么， 让 我 们 马 上 在 {s9}{reg4?这 儿:}的 大 厅 举 办 宴 会 吧。 你 也 许 还 得 继 续 丰 富 我 们 的 贮 藏， 那 样 我 们 也 许 可 以 不 负 我 们 好 客 的 名 声。 你 随 时 可 以 宣 布 宴 会 结 束， 或 者 通 过 开 始 一 场 战 役， 或 者 让 麾 下 将 领 们 知 道 他 们 可 以 回 家 了。 
 dlga_start:close_window.13|再 过 一 会 儿 我 们 就 要 结 婚 了， 多 美 好 啊…… 不 过 我 需 要 说 明， 在 剩 下 的 几 天 里， 我 们 不 方 便 在 一 起 说 太 多 的 话。 
 dlga_start:close_window.14|呃， {playername}, 也 许 你 不 熟 悉 我 们 的 婚 礼 习 俗， 我 想 得 有 人 告 诉 你…… 先 去 和 我 的 {s11}， {s4}谈 谈 吧 
 dlga_start:close_window.15|我 不 知 道 到 哪 里 才 能 找 到 我 的 {s11}{s10}， 那 个 按 照 传 统 应 该 主 持 我 们 婚 礼 的 人。 也 许 我 们 该 等 到 他 被 找 到 为 止…… 
@@ -1589,10 +1589,10 @@ dlga_lady_restore_relation:lady_restore_relation_2|嗯。 我 猜 你 与 某 �
 dlga_lady_restore_relation_2:lady_restore_relation_2b|{s1}
 dlga_lady_restore_relation_2:lady_pretalk|没 事， 我 和 所 有 人 的 关 系 都 不 错。 
 dlga_lady_restore_relation_2b:lady_restore_relation_3|呃， 我 可 以 尽 力 帮 助 你。 我 认 为 一 点 昂 贵 的 小 礼 物 将 使 {s10}见 到 你 的 时 候 更 加 善 意。 
-dlga_lady_restore_relation_3:lady_restore_relation_4|你 可 以 送 {s10}一 个 价 值 {reg10}第 纳 尔 的 礼 物 来 改 善 关 系。 但 是 如 果 你 能 出 到 {reg11}第 纳 尔， 你 将 会 给 {reg4?她 :他 }留 下 一 个 很 良 好 的 印 象。 而 你 能 出 到 {reg12}第 纳 尔 的 话， 很 多 事 情 就 可 以 一 笔 勾 销 了。 
-dlga_lady_restore_relation_4:lady_restore_relation_5|我 想 我 就 出 个 {reg10}第 纳 尔 的 礼 物 吧。 
-dlga_lady_restore_relation_4:lady_restore_relation_5.1|也 许 我 能 出 {reg11}第 纳 尔。 
-dlga_lady_restore_relation_4:lady_restore_relation_5.2|如 果 真 是 那 样 的 话， 我 准 备 出 {reg12}第 纳 尔。 
+dlga_lady_restore_relation_3:lady_restore_relation_4|你 可 以 送 {s10}一 个 价 值 {reg10}法 郎 的 礼 物 来 改 善 关 系。 但 是 如 果 你 能 出 到 {reg11}法 郎， 你 将 会 给 {reg4?她 :他 }留 下 一 个 很 良 好 的 印 象。 而 你 能 出 到 {reg12}法 郎 的 话， 很 多 事 情 就 可 以 一 笔 勾 销 了。 
+dlga_lady_restore_relation_4:lady_restore_relation_5|我 想 我 就 出 个 {reg10}法 郎 的 礼 物 吧。 
+dlga_lady_restore_relation_4:lady_restore_relation_5.1|也 许 我 能 出 {reg11}法 郎。 
+dlga_lady_restore_relation_4:lady_restore_relation_5.2|如 果 真 是 那 样 的 话， 我 准 备 出 {reg12}法 郎。 
 dlga_lady_restore_relation_4:lady_restore_relation_cant_afford|我 想 我 目 前 还 买 不 起 礼 物。 
 dlga_lady_restore_relation_5:lady_restore_relation_6|非 常 好。 那 么 我 就 替 你 挑 选 一 个 合 适 的 礼 物 送 给 {s10}， 并 替 你 美 言 几 句。 我 相 信 {reg4?她 :他 }会 领 情 的。 
 dlga_lady_restore_relation_6:lady_pretalk|多 谢 你 帮 忙， 夫 人。 
@@ -1600,13 +1600,13 @@ dlga_lady_restore_relation_cant_afford:lady_pretalk|如 果 那 样 的 话， �
 dlga_lady_talk:lady_leave|请 让 我 离 开。 
 dlga_lady_leave:close_window|{s12}
 dlga_convince_begin:convince_options|我 还 是 不 明 白 为 什 么 我 要 照 你 说 的 做。 
-dlga_convince_options:convince_bribe|我 不 会 让 你 白 做 的。 （ {reg8}第 纳 尔 ） 
+dlga_convince_options:convince_bribe|我 不 会 让 你 白 做 的。 （ {reg8}法 郎 ） 
 dlga_convince_options:convince_friendship|拜 托 你， 看 在 我 们 友 情 的 份 上。 （－{reg9}点 关 系 ） 
 dlga_convince_options:convince_persuade_begin|或 许 我 能 说 服 你。 （ 说 服 ） 
 dlga_convince_options:lord_pretalk|没 事。 
-dlga_convince_bribe:convince_bribe_verify|嗯…… 一 份 慷 慨 的 小 礼 物 会 对 此 很 有 帮 助…… 如 果 你 愿 意 的 话， 付 我 {reg8}第 纳 尔， 然 后 我 会 按 照 你 的 建 议 去 做。 
+dlga_convince_bribe:convince_bribe_verify|嗯…… 一 份 慷 慨 的 小 礼 物 会 对 此 很 有 帮 助…… 如 果 你 愿 意 的 话， 付 我 {reg8}法 郎， 然 后 我 会 按 照 你 的 建 议 去 做。 
 dlga_convince_bribe_verify:convince_bribe_cant_afford|恐 怕 我 的 资 金 不 足 以 支 付 这 份 礼 物。 
-dlga_convince_bribe_verify:convince_bribe_goon|很 好， 请 收 下 这 {reg8}第 纳 尔 和 我 的 谢 意。 
+dlga_convince_bribe_verify:convince_bribe_goon|很 好， 请 收 下 这 {reg8}法 郎 和 我 的 谢 意。 
 dlga_convince_bribe_verify:convince_begin|让 我 再 想 想。 
 dlga_convince_bribe_cant_afford:convince_options|啊， 这 样 的 话， 我 也 无 能 为 力， 除 非 你 拿 出 更 好 的 理 由。 
 dlga_convince_bribe_goon:convince_accept|我 的 好 {playername}， 你 的 慷 慨 赠 与 让 我 重 新 考 虑 了 你 的 提 议， 我 认 为 你 的 提 议 很 不 错。 
@@ -1656,7 +1656,7 @@ dlga_seneschal_ask_location:seneschal_ask_location_2|没 错， 做 我 这 份 
 dlga_seneschal_ask_location_2:seneschal_ask_location_3|{s1}
 dlga_seneschal_ask_location_2:seneschal_pretalk|没 事。 
 dlga_seneschal_ask_location_3:seneschal_pretalk|{s1}
-dlga_start:close_window.20|那 儿！ 我 可 以 看 到 远 处 {s3}的 城 墙。 我 们 安 全 到 达 了 这 里。 给， 拿 上 我 承 诺 过 的 这 {reg3}第 纳 尔。 我 希 望 哪 天 能 再 和 你 结 伴 而 行。 
+dlga_start:close_window.20|那 儿！ 我 可 以 看 到 远 处 {s3}的 城 墙。 我 们 安 全 到 达 了 这 里。 给， 拿 上 我 承 诺 过 的 这 {reg3}法 郎。 我 希 望 哪 天 能 再 和 你 结 伴 而 行。 
 dlga_start:talk_caravan_escort|我 们 已 经 走 了 这 么 远 了…… 前 方 安 全 吗？ 
 dlga_talk_caravan_escort:talk_caravan_escort_2a|周 围 也 许 有 强 盗。 跟 紧 我。 
 dlga_talk_caravan_escort_2a:close_window|相 信 我， {playername}， 我 们 已 经 跟 的 够 紧 了。 开 路 吧。 
@@ -1683,10 +1683,10 @@ dlga_merchant_trip_explanation:merchant_pretalk|我 们 正 要 从 {s11}赶 到
 dlga_merchant_talk:merchant_demand|你 有 些 东 西 是 我 要 的！ 
 dlga_merchant_demand:merchant_demand_2|你 想 干 什 么？ 
 dlga_merchant_demand_2:merchant_demand_toll|经 过 这 里 需 要 付 通 行 费！ 
-dlga_merchant_demand_toll:merchant_demand_toll_2|拜 托， 我 不 想 惹 麻 烦。 我 可 以 付 给 你 {reg6}第 纳 尔， 让 我 们 走 吧。 
-dlga_merchant_demand_toll:merchant_demand_toll_2.1|我 不 想 惹 麻 烦。 我 会 付 给 你 {reg6}第 纳 尔， 让 我 们 走 吧。 
+dlga_merchant_demand_toll:merchant_demand_toll_2|拜 托， 我 不 想 惹 麻 烦。 我 可 以 付 给 你 {reg6}法 郎， 让 我 们 走 吧。 
+dlga_merchant_demand_toll:merchant_demand_toll_2.1|我 不 想 惹 麻 烦。 我 会 付 给 你 {reg6}法 郎， 让 我 们 走 吧。 
 dlga_merchant_demand_toll_2:merchant_demand_toll_accept|成 交， 交 上 钱 你 们 就 可 以 走 了。 
-dlga_merchant_demand_toll_accept:close_window|那 太 好 了。 这 是 {reg6}第 纳 尔。 
+dlga_merchant_demand_toll_accept:close_window|那 太 好 了。 这 是 {reg6}法 郎。 
 dlga_merchant_demand_toll_2:merchant_pretalk|我 改 变 主 意 了， 我 不 能 收 你 的 钱。 
 dlga_merchant_demand_toll_2:merchant_attack|不， 我 想 要 你 所 有 东 西。 
 dlga_merchant_demand_2:merchant_attack_begin|立 刻 交 出 你 们 的 财 物！ 
@@ -1698,7 +1698,7 @@ dlga_merchant_attack_verify:merchant_attack|太 对 了， 这 是 一 次 抢 �
 dlga_merchant_attack:close_window|去 你 的， 你 得 先 打 赢 我 们 再 说。 
 dlga_caravan_offer_protection:caravan_offer_protection_2|这 些 路 看 起 来 真 的 很 危 险， 护 卫 总 是 受 欢 迎 的。 
 dlga_caravan_offer_protection_2:close_window|保 护？ 不 过 我 们 马 上 就 要 到 了， 不 管 怎 么 说， 多 谢 你 的 好 意。 
-dlga_caravan_offer_protection_2:caravan_offer_protection_3|我 们 正 前 往 {s1}。 如 果 你 护 送 我 们 去 那 里 的 话， 我 会 付 你 {reg2}第 纳 尔。 
+dlga_caravan_offer_protection_2:caravan_offer_protection_3|我 们 正 前 往 {s1}。 如 果 你 护 送 我 们 去 那 里 的 话， 我 会 付 你 {reg2}法 郎。 
 dlga_caravan_offer_protection_3:caravan_offer_protection_4|成 交。 
 dlga_caravan_offer_protection_4:caravan_offer_protection_5|我 希 望 你 一 路 上 不 要 离 我 们 太 远， 如 果 我 们 被 强 盗 埋 伏， 会 需 要 你 的 帮 助。 
 dlga_caravan_offer_protection_5:caravan_offer_protection_6|别 担 心， 包 在 我 身 上 了。 
@@ -1724,7 +1724,7 @@ dlga_prison_guard_visit_prison_2:close_window|好 的。 我 试 试 看。
 dlga_prison_guard_visit_prison_2:prison_guard_visit_prison_3|快 过 来。 你 是 这 儿 的 头 儿 吧？ 
 dlga_prison_guard_visit_prison_3:prison_guard_visit_prison_4|嘿—— 嗨。 你 猜 对 了。 不 过， 我 还 是 不 能 让 你 进 这 个 监 狱。 
 dlga_prison_guard_visit_prison_4:close_window|那 好 的。 我 这 就 走。 
-dlga_prison_guard_visit_prison_4:prison_guard_visit_prison_5|我 在 不 远 处 发 现 一 个 钱 包 里 面 有 100 第 纳 尔。 我 想 应 该 是 你 的。 
+dlga_prison_guard_visit_prison_4:prison_guard_visit_prison_5|我 在 不 远 处 发 现 一 个 钱 包 里 面 有 100 法 郎。 我 想 应 该 是 你 的。 
 dlga_prison_guard_visit_prison_5:close_window|啊！ 我 找 这 个 找 了 一 整 天。 你 能 把 它 找 回 来 真 是 太 好 了 {先 生/夫 人}。 好 了， 现 在 我 知 道 你 是 多 么 诚 实 的 一 个 {人 /人 }了， 让 像 你 这 样 的 人 进 去 不 会 有 任 何 危 险 的。 进 去 吧…… 不 过， 还 是 得 提 醒 你—— 你 要 是 想 放 跑 某 人， 我 可 是 会 攥 紧 钥 匙 的。 
 dlga_prison_guard_visit_prison_4:prison_guard_visit_break|马 上 把 牢 房 的 钥 匙 给 我！ 
 dlga_prison_guard_visit_break:close_window|来 人 哪！ 有 人 越 狱！ 
@@ -1881,17 +1881,17 @@ dlga_deserter_paid_talk_2b:close_window|你 在 胡 说 八 道 些 什 么？ �
 dlga_start:deserter_talk|我 们 是 自 由 的 弟 兄。 我 们 现 在 只 为 我 们 自 己 而 战。 要 么 交 钱， 要 么 尝 尝 我 们 手 里 兵 刃 的 滋 味。 
 dlga_deserter_talk:close_window|等 我 了 结 了 你 们， 你 们 会 后 悔 离 开 军 队 的。 
 dlga_deserter_talk:deserter_barter|没 必 要 动 手， 我 已 经 打 算 付 过 路 费 了。 
-dlga_deserter_barter:deserter_barter_2|很 好， 你 很 聪 明。 看 你 的 行 李， 我 猜 像 你 这 样 的 家 伙 应 该 能 很 容 易 拿 出 {reg5}第 纳 尔。 我 们 不 打 算 太 贪 心， 是 这 样 的 吧？ 付 给 我 们 钱， 你 就 可 以 走 了。 
-dlga_deserter_barter_2:deserter_barter_3a|好 吧， 这 里 是 你 的 {reg5}第 纳 尔。 
+dlga_deserter_barter:deserter_barter_2|很 好， 你 很 聪 明。 看 你 的 行 李， 我 猜 像 你 这 样 的 家 伙 应 该 能 很 容 易 拿 出 {reg5}法 郎。 我 们 不 打 算 太 贪 心， 是 这 样 的 吧？ 付 给 我 们 钱， 你 就 可 以 走 了。 
+dlga_deserter_barter_2:deserter_barter_3a|好 吧， 这 里 是 你 的 {reg5}法 郎。 
 dlga_deserter_barter_2:deserter_barter_3b|我 没 带 那 么 多 钱。 
 dlga_deserter_barter_3b:close_window|太 糟 了， 我 们 只 好 把 你 卖 给 奴 隶 贩 子 了。 
 dlga_deserter_barter_3a:close_window|嘿， 现 在 看 来， 那 样 做 并 不 难， 不 是 吗？ 好 了， 滚 吧。 
 dlga_start:tavernkeeper_talk|{先 生/夫 人}， 你 好， 有 什 么 需 要 帮 忙 的 吗？ 
 dlga_tavernkeeper_pretalk:tavernkeeper_talk|还 有 什 么 事 吗？ 
 dlga_tavernkeeper_talk:tavernkeeper_deliver_wine|有 人 叫 我 带 {reg9}单 位 的 {s4}给 你。 
-dlga_tavernkeeper_deliver_wine:tavernkeeper_pretalk|终 于 来 了！ 我 的 货 都 快 空 仓 了， 而 且 我 还 预 先 替 这 些 {s4}付 了 钱。 拿 去 吧， 这 {reg5}第 纳 尔 的 酬 劳， 这 应 该 够 你 的 报 酬 了。 顺 带 替 我 向 {s9}问 好。 下 次 我 遇 到 他 时 会 帮 你 说 好 话 的。 
+dlga_tavernkeeper_deliver_wine:tavernkeeper_pretalk|终 于 来 了！ 我 的 货 都 快 空 仓 了， 而 且 我 还 预 先 替 这 些 {s4}付 了 钱。 拿 去 吧， 这 {reg5}法 郎 的 酬 劳， 这 应 该 够 你 的 报 酬 了。 顺 带 替 我 向 {s9}问 好。 下 次 我 遇 到 他 时 会 帮 你 说 好 话 的。 
 dlga_tavernkeeper_talk:tavernkeeper_deliver_wine_incomplete|我 本 要 带 {reg9}单 位 的 {s4}给 你， 可 是 我 在 路 上 损 失 了 一 些 货 物。 
-dlga_tavernkeeper_deliver_wine_incomplete:tavernkeeper_pretalk|给 强 盗 抢 了？ 你 能 活 下 来 真 是 运 气。 不 管 怎 么 说， 我 只 能 付 你 {reg5}第 纳 尔 作 为 酬 金。 我 会 告 诉 {s1}我 的 订 单 没 有 完 全 送 到， 你 也 许 会 为 此 赔 钱 的。 
+dlga_tavernkeeper_deliver_wine_incomplete:tavernkeeper_pretalk|给 强 盗 抢 了？ 你 能 活 下 来 真 是 运 气。 不 管 怎 么 说， 我 只 能 付 你 {reg5}法 郎 作 为 酬 金。 我 会 告 诉 {s1}我 的 订 单 没 有 完 全 送 到， 你 也 许 会 为 此 赔 钱 的。 
 dlga_tavernkeeper_talk:tavernkeeper_deliver_wine_lost|我 本 要 带 {reg9}单 位 的 {s4}给 你， 可 是 在 路 上 货 物 全 丢 了。 
 dlga_tavernkeeper_deliver_wine_lost:tavernkeeper_pretalk|什 么？！ 我 已 经 等 这 些 {s4}等 了 好 几 个 礼 拜 了！ 现 在 你 来 告 诉 我 你 把 它 们 全 搞 丢 了？ 哼， 我 会 让 {s1}知 道 这 一 切 的。 
 dlga_tavernkeeper_talk:tavernkeeper_buy_drinks|我 想 给 今 晚 每 个 到 这 里 来 的 人 买 一 罐 你 这 里 最 好 的 酒。 
@@ -1903,7 +1903,7 @@ dlga_tavernkeeper_talk:tavernkeeper_job_ask|你 知 道 在 这 个 国 家 有 
 dlga_tavernkeeper_job_ask:tavernkeeper_job_search|嗯…… 好 吧， {s10}经 常 会 找 一 些 雇 佣 兵 为 他 作 战。 {s9}
 dlga_tavernkeeper_job_search:tavernkeeper_job_result|让 我 再 想 想…… 
 dlga_tavernkeeper_job_result:tavernkeeper_job_search|我 听 说 {s7}{s9}{s10}你 可 以 和 {reg4?她 :他 }谈 谈。 
-dlga_tavernkeeper_job_result:tavernkeeper_job_result_2|你 还 可 以 试 试 别 的 工 作， 领 主 和 镇 长 们 常 常 有 一 些 活 我 们 不 知 道。 周 围 的 村 庄 也 常 常 需 要 帮 助， 不 过 村 民 们 大 多 是 用 温 热 的 奶 酪 和 善 意， 而 不 是 又 冷 又 硬 的 第 纳 尔 来 表 示 感 谢。 
+dlga_tavernkeeper_job_result:tavernkeeper_job_result_2|你 还 可 以 试 试 别 的 工 作， 领 主 和 镇 长 们 常 常 有 一 些 活 我 们 不 知 道。 周 围 的 村 庄 也 常 常 需 要 帮 助， 不 过 村 民 们 大 多 是 用 温 热 的 奶 酪 和 善 意， 而 不 是 又 冷 又 硬 的 法 郎 来 表 示 感 谢。 
 dlga_tavernkeeper_job_result_2:close_window|我 会 留 意 是 否 有 其 他 机 遇 的， 你 可 以 常 常 来 问 我。 
 dlga_tavernkeeper_talk:close_window|我 想 我 得 走 了。 
 dlga_start:ransom_broker_intro|欢 迎 你， {先 生/夫 人}。 看 上 去 你 好 像 应 该 认 识 我 一 下。 
@@ -1914,7 +1914,7 @@ dlga_ransom_broker_families:ransom_broker_info_talk|哦， 那 我 就 用 贩 �
 dlga_ransom_broker_info_talk:ransom_broker_prices|我 从 一 个 俘 虏 那 里 可 以 得 到 多 少？ 
 dlga_ransom_broker_prices:ransom_broker_info_talk|视 情 况 而 定。 我 认 为 我 对 于 评 估 赎 金 方 面 有 天 赋。 有 许 多 特 征 可 以 告 诉 你 一 个 人 是 个 穷 鬼 或 者 是 个 贵 族。 贵 族 们 的 交 易 有 赚 头， 而 如 果 你 打 算 做 我 这 一 行 你 得 掌 握 每 个 欧 洲 大 陆 上 世 家 的 信 息， 他 们 的 财 产， 他 们 的 纹 章， 他 们 的 合 法 后 代 或 者 私 生 子， 当 然， 还 有 他 们 做 生 意 是 不 是 有 信 用。 
 dlga_ransom_broker_info_talk:ransom_broker_ransom_me|如 果 我 被 俘 虏 了 你 会 赎 回 我 么？ 
-dlga_ransom_broker_ransom_me:ransom_broker_info_talk|当 然。 我 在 欧 洲 的 每 个 王 国 都 很 受 欢 迎。 还 没 几 个 人 能 这 么 说！ 所 以 要 保 证 自 己 随 时 都 藏 有 一 笔 第 纳 尔， 和 一 个 紧 急 时 候 可 以 找 到 这 笔 钱 的 忠 心 仆 人。 
+dlga_ransom_broker_ransom_me:ransom_broker_info_talk|当 然。 我 在 欧 洲 的 每 个 王 国 都 很 受 欢 迎。 还 没 几 个 人 能 这 么 说！ 所 以 要 保 证 自 己 随 时 都 藏 有 一 笔 法 郎， 和 一 个 紧 急 时 候 可 以 找 到 这 笔 钱 的 忠 心 仆 人。 
 dlga_ransom_broker_info_talk:ransom_broker_pretalk|我 明 白 了。 谢 谢 你。 
 dlga_start:ransom_broker_talk|欢 迎。 如 果 你 有 俘 虏， 我 很 乐 意 买 下 他 们。 
 dlga_ransom_broker_pretalk:ransom_broker_talk|不 管 怎 样， 如 果 你 有 俘 虏， 我 很 乐 意 买 下 他 们。 
@@ -1924,7 +1924,7 @@ dlga_ransom_broker_talk:ransom_broker_ransom_companion|我 想 要 向 你 赎 �
 dlga_ransom_broker_ransom_companion:ransom_broker_ransom_companion_choose|你 打 算 赎 回 谁？ 
 dlga_ransom_broker_ransom_companion_choose:ransom_broker_ransom_companion_name_sum|{s4}
 dlga_ransom_broker_ransom_companion_choose:ransom_broker_pretalk|没 事 
-dlga_ransom_broker_ransom_companion_name_sum:ransom_broker_ransom_companion_verify|让 我 查 查 我 的 账 簿， 这 里 这 里…… 啊， 你 的 朋 友 被 关 在 {s7}的 地 牢 里。 真 有 意 思！ 记 得 我 听 说 过 那 里 的 老 鼠 通 常 都 很 大 个—— 大 得 像 猛 犬， 他 们 说 的…… 那 么…… 一 个 很 合 理 价 位 一 共 是 {reg5}第 纳 尔， 包 括 了 赎 金 和 我 的 佣 金 以 及 开 销， 我 们 安 排 一 下， 那 样 {s5}就 能 重 拾 {reg4?她 的:他 的}自 由 了。 你 看 怎 么 样？ 
+dlga_ransom_broker_ransom_companion_name_sum:ransom_broker_ransom_companion_verify|让 我 查 查 我 的 账 簿， 这 里 这 里…… 啊， 你 的 朋 友 被 关 在 {s7}的 地 牢 里。 真 有 意 思！ 记 得 我 听 说 过 那 里 的 老 鼠 通 常 都 很 大 个—— 大 得 像 猛 犬， 他 们 说 的…… 那 么…… 一 个 很 合 理 价 位 一 共 是 {reg5}法 郎， 包 括 了 赎 金 和 我 的 佣 金 以 及 开 销， 我 们 安 排 一 下， 那 样 {s5}就 能 重 拾 {reg4?她 的:他 的}自 由 了。 你 看 怎 么 样？ 
 dlga_ransom_broker_ransom_companion_verify:ransom_broker_ransom_companion_accept|这 是 给 你 的 钱。 
 dlga_ransom_broker_ransom_companion_verify:ransom_broker_ransom_companion_refuse|我 现 在 付 不 起 那 么 多 钱。 
 dlga_ransom_broker_ransom_companion_accept:ransom_broker_talk|好 极 了！ 我 想， 过 不 了 几 天， 你 会 看 到 {s5}赶 来 重 新 归 队， 神 采 飞 扬 并 且 无 疑 非 常 感 激 你！ 还 有 什 么 别 的 能 帮 到 你 的 吗？ 
@@ -1943,7 +1943,7 @@ dlga_tavern_traveler_tell_kingdoms:tavern_traveler_tell_kingdoms_2|欧 洲 大 �
 dlga_tavern_traveler_tell_kingdoms_2:tavern_traveler_tell_kingdoms_3|再 仔 细 跟 我 谈 谈 这 些 良 机。 
 dlga_tavern_traveler_tell_kingdoms_2:close_window|谢 谢 你， 我 想 了 解 的 东 西 都 了 解 了。 
 dlga_tavern_traveler_tell_kingdoms_3:tavern_traveler_tell_kingdoms_4|很 好， 似 乎 我 告 诉 你 的 东 西 你 都 了 解 了。 你 干 得 不 错。 
-dlga_tavern_traveler_tell_kingdoms_3:tavern_traveler_tell_kingdoms_4a|交 战 中 的 国 家 会 付 给 雇 佣 兵 一 个 好 价 钱。。 如 果 你 干 出 点 小 成 绩， 跟 这 个 国 家 的 任 何 一 个 领 主 对 话， 他 们 也 许 会 提 供 给 你 一 份 雇 佣 合 同。 然 而 获 得 可 观 的 奖 励 还 是 当 你 设 法 成 为 国 王 手 下 的 一 个 封 臣 之 后 才 行。 封 臣 可 以 拥 有 村 子， 城 堡 和 城 镇， 而 且 能 靠 封 地 的 税 金 和 其 他 收 入 获 得 大 量 的 财 富。 通 常 情 况 下， 只 有 王 国 的 贵 族 才 拥 有 获 得 封 地 的 权 利， 但 是 在 战 争 年 代， 一 个 国 王 通 常 毫 不 犹 豫 地 接 受 某 个 在 战 场 上 表 现 卓 越 的 人 做 为 自 己 的 一 个 封 臣， 并 授 予 {他/她}拥 有 土 地 的 权 利。 
+dlga_tavern_traveler_tell_kingdoms_3:tavern_traveler_tell_kingdoms_4a|交 战 中 的 国 家 会 付 给 雇 佣 兵 一 个 好 价 钱。。 如 果 你 干 出 点 小 成 绩， 跟 这 个 国 家 的 任 何 一 个 领 主 对 话， 他 们 也 许 会 提 供 给 你 一 份 雇 佣 合 同。 然 而 获 得 可 观 的 奖 励 还 是 当 你 设 法 成 为 国 王 手 下 的 一 个 麾 下 将 领 之 后 才 行。 麾 下 将 领 可 以 拥 有 村 子， 城 堡 和 城 镇， 而 且 能 靠 封 地 的 税 金 和 其 他 收 入 获 得 大 量 的 财 富。 通 常 情 况 下， 只 有 王 国 的 贵 族 才 拥 有 获 得 封 地 的 权 利， 但 是 在 战 争 年 代， 一 个 国 王 通 常 毫 不 犹 豫 地 接 受 某 个 在 战 场 上 表 现 卓 越 的 人 做 为 自 己 的 一 个 麾 下 将 领， 并 授 予 {他/她}拥 有 土 地 的 权 利。 
 dlga_tavern_traveler_tell_kingdoms_4a:tavern_traveler_tell_kingdoms_4|在 欧 洲， 从 未 听 说 过 有 哪 个 冒 险 者 宣 布 放 弃 效 忠 任 何 一 个 国 王， 选 择 自 立 为 王， 并 以 自 己 的 名 义 占 有 领 地。  这 是 一 条 艰 难 的 道 路。 无 论 如 何， 那 些 家 世 显 赫 的 贵 族， 不 大 可 能 愿 意 接 受 一 个 新 兴 的 领 主 当 他 们 的 国 王。 这 样 的 统 治 者 必 须 在 建 立 王 权 的 过 程 中 慎 之 又 慎， 否 则， 将 会 遭 到 各 方 势 力 的 攻 击。 
 dlga_tavern_traveler_tell_kingdoms_4:tavern_traveler_tell_kingdoms_5|对 你 这 样 的 冒 险 者 来 说， 支 持 一 个 在 位 国 王 的 反 对 者， 也 许 更 容 易 一 些。 欧 洲 有 很 多 这 样 的 王 位 觊 觎 者， 他 们 都 出 身 于 正 当 的 家 族， 终 日 四 处 奔 走， 煽 动 民 众， 说 自 己 比 在 位 的 国 王 更 有 资 格 拥 有 王 权。 如 果 有 势 力 支 持 这 些 人， 他 们 就 能 挑 起 内 战， 甚 至 有 机 会 代 替 现 在 的 国 王。 
 dlga_tavern_traveler_tell_kingdoms_5:tavern_traveler_tell_kingdoms_6|很 有 趣。 到 哪 里 我 能 找 到 这 些 要 求 称 王 者？ 
@@ -1953,21 +1953,21 @@ dlga_tavern_traveler_talk:tavern_traveler_pretender_location|我 想 知 道 一
 dlga_tavern_traveler_pretender_location:tavern_traveler_pretender_location_ask|你 想 了 解 谁 的 位 置？ 
 dlga_tavern_traveler_pretender_location_ask:tavern_traveler_pretender_location_ask_2|{s11}
 dlga_tavern_traveler_pretender_location_ask:tavern_traveler_pretalk|没 事。 
-dlga_tavern_traveler_pretender_location_ask_2:tavern_traveler_pretender_location_ask_money|你 需 要 花 点 小 费， 我 才 能 把 这 个 信 息 透 露 给 你。 这 么 说 吧， 30 第 纳 尔。 
-dlga_tavern_traveler_pretender_location_ask_money:tavern_traveler_pretender_location_tell|好 的， 这 是 30 第 纳 尔。 
+dlga_tavern_traveler_pretender_location_ask_2:tavern_traveler_pretender_location_ask_money|你 需 要 花 点 小 费， 我 才 能 把 这 个 信 息 透 露 给 你。 这 么 说 吧， 30 法 郎。 
+dlga_tavern_traveler_pretender_location_ask_money:tavern_traveler_pretender_location_tell|好 的， 这 是 30 法 郎。 
 dlga_tavern_traveler_pretender_location_ask_money:tavern_traveler_pretalk|没 事。 
 dlga_tavern_traveler_pretender_location_tell:tavern_traveler_pretalk|{s15}现 在 在 {s11}。 
 dlga_tavern_traveler_talk:tavern_traveler_companion_location|我 正 在 找 寻 我 的 一 个 同 伴…… 
 dlga_tavern_traveler_companion_location:tavern_traveler_companion_location_ask|也 许 我 能 帮 助 你， 你 在 找 谁？ 
 dlga_tavern_traveler_companion_location_ask:tavern_traveler_companion_location_ask_2|{s11}
 dlga_tavern_traveler_companion_location_ask:tavern_traveler_pretalk|没 事。 
-dlga_tavern_traveler_companion_location_ask_2:tavern_traveler_companion_location_ask_money|我 猜 我 知 道 {s15}在 哪 里。 付 我 30 第 纳 尔， 我 就 告 诉 你。 
-dlga_tavern_traveler_companion_location_ask_money:tavern_traveler_companion_location_tell|好 的， 这 是 30 第 纳 尔。 
+dlga_tavern_traveler_companion_location_ask_2:tavern_traveler_companion_location_ask_money|我 猜 我 知 道 {s15}在 哪 里。 付 我 30 法 郎， 我 就 告 诉 你。 
+dlga_tavern_traveler_companion_location_ask_money:tavern_traveler_companion_location_tell|好 的， 这 是 30 法 郎。 
 dlga_tavern_traveler_companion_location_ask_money:tavern_traveler_pretalk|没 事。 
 dlga_tavern_traveler_companion_location_tell:tavern_traveler_pretalk|{s15}现 在 在 {s11}。 {s12}
 dlga_tavern_traveler_talk:close_window|再 见。 
-dlga_start:tavern_traveler_answer|欢 迎。 他 们 说 你 是 会 对 我 经 常 去 {s17}这 事 感 兴 趣 的 {人/人}。 如 果 你 付 我 100 第 纳 尔 我 就 告 诉 你 我 知 道 的 一 切。 
-dlga_tavern_traveler_answer:tavern_traveler_continue|这 是 100 第 纳 尔。 告 诉 我 你 都 知 道 些 什 么。 
+dlga_start:tavern_traveler_answer|欢 迎。 他 们 说 你 是 会 对 我 经 常 去 {s17}这 事 感 兴 趣 的 {人/人}。 如 果 你 付 我 100 法 郎 我 就 告 诉 你 我 知 道 的 一 切。 
+dlga_tavern_traveler_answer:tavern_traveler_continue|这 是 100 法 郎。 告 诉 我 你 都 知 道 些 什 么。 
 dlga_tavern_traveler_answer:close_window|抱 歉 朋 友。 我 没 兴 趣。 
 dlga_tavern_traveler_continue:close_window|好 了， 那 就 是 我 所 能 告 诉 你 的 了。 再 见。 
 dlga_start:bookseller_talk|你 好。 {先 生/夫 人}， 过 来 看 看 我 卖 的 书 怎 么 样？ 
@@ -1984,7 +1984,7 @@ dlga_minstrel_courtship_poem:minstrel_courtship_poem_teach.1|我 可 以 教 你
 dlga_minstrel_courtship_poem:minstrel_courtship_poem_teach.2|我 可 以 教 你 有 关 凯 斯 和 莱 亚 拉 的 故 事， 它 简 单 而 悲 伤—— 年 轻 的 羊 倌 凯 斯 和 贵 族 少 女 莱 亚 拉 彼 此 相 爱， 但 是 他 们 永 远 不 可 能 结 合。 这 首 诗 就 是 凯 斯 独 自 流 浪 时 的 悲 叹 与 恸 哭， 他 不 愿 意 忘 记 自 己 的 一 生 所 爱， 这 份 冲 动 和 激 情 在 漫 长 的 孤 独 中 几 乎 让 他 发 狂。 他 的 悲 伤 所 透 出 的 纯 情 让 许 多 女 士 们 黯 然 泪 下， 但 是 有 些 女 士 仅 仅 是 轻 蔑 他 的 自 怨 自 艾。 
 dlga_minstrel_courtship_poem:minstrel_courtship_poem_teach.3|我 可 以 教 你 一 部 分 海 格 雷 德 和 凯 拉 的 传 说， 这 是 一 个 充 满 血 腥 和 战 斗 的 英 雄 故 事。 少 女 盾 手 凯 拉 选 择 了 唯 一 能 打 败 她 的 战 士 海 格 雷 德 作 她 的 爱 人。 但 她 的 父 亲 已 经 把 她 许 配 给 了 另 一 个 男 人， 于 是 带 着 他 的 儿 子 们 和 部 下 们 准 备 杀 掉 海 格 雷 德。 海 格 雷 德 和 凯 拉 英 勇 地 作 战， 屠 杀 了 所 有 的 不 速 之 客—— 除 了 凯 拉 最 喜 欢 的 弟 弟， 而 他 在 多 年 后 为 了 替 自 己 的 父 亲 复 仇 杀 死 了 海 格 雷 德。 这 个 传 说 中 战 士 和 少 女 盾 手 间 平 等 的 描 写 能 够 打 动 不 少 女 士， 但 是 一 个 全 副 武 装， 所 到 之 处 血 流 成 河 的 女 英 雄 形 象 很 可 能 让 一 部 分 女 士 们 感 到 厌 恶。 
 dlga_minstrel_courtship_poem:minstrel_courtship_poem_teach.4|我 可 以 教 你 《 花 园 中 的 争 论 》 这 首 诗， 这 首 欢 乐 的 诗 巧 妙 的 讽 刺 了 传 统 的 宫 廷 式 婚 姻 延 续 下 来 的 习 俗。 一 个 恋 爱 中 的 小 伙 子 偷 偷 潜 入 了 科 布 伦 茨 的 一 座 花 园， 费 尽 口 舌， 说 遍 了 所 有 诙 谐 机 智 的 恭 维， 但 还 是 没 办 法 说 服 他 的 爱 人 给 他 一 个 拥 抱。 正 当 口 干 舌 燥 的 他 气 馁 不 已 时， 他 的 女 友 紧 紧 地 抱 住 了 他， 深 情 地 对 他 说， 她 会 永 远 爱 他， 她 也 很 想 拥 抱 他， 只 是 她 有 自 己 的 理 由， 而 不 是 他 罗 列 的 那 些。 一 位 拥 有 幽 默 感 的 女 士 很 容 易 被 其 中 幽 默 所 感 染， 不 过 那 些 死 板 严 肃 的 姑 娘 们 则 会 认 为 她 们 也 是 那 些 被 嘲 笑 的 女 士 中 的 一 员。 
-dlga_minstrel_courtship_poem_teach:minstrel_courtship_poem_teach_2|为 了 教 会 你 这 些 诗 歌 和 故 事， 我 需 要 和 你 花 几 个 小 时 的 时 间， 当 然， 还 有 一 些 第 纳 尔 作 为 学 费。 我 想 300 第 纳 尔 刚 刚 好。 
+dlga_minstrel_courtship_poem_teach:minstrel_courtship_poem_teach_2|为 了 教 会 你 这 些 诗 歌 和 故 事， 我 需 要 和 你 花 几 个 小 时 的 时 间， 当 然， 还 有 一 些 法 郎 作 为 学 费。 我 想 300 法 郎 刚 刚 好。 
 dlga_minstrel_courtship_poem:minstrel_pretalk|我 想 你 已 经 对 我 最 拿 手 的 那 些 诗 完 全 了 解 了。 
 dlga_minstrel_courtship_poem_teach_2:minstrel_courtship_poem_teach_3|是—— 教 我 那 个 
 dlga_minstrel_courtship_poem_teach_2:minstrel_pretalk|没 事 
@@ -2066,13 +2066,13 @@ dlga_farmer_from_bandit_village_accepted:close_window|上 帝 保 佑 你， {�
 dlga_farmer_from_bandit_village_denied:close_window|如 你 所 言， {先 生/夫 人}。 原 谅 我 们 打 扰 你 了。 
 dlga_farmer_from_bandit_village_barter:farmer_from_bandit_village_5|我 们 只 是 贫 穷 的 农 民， {先 生/夫 人}。 这 些 强 盗 几 乎 夺 走 我 们 在 这 个 世 界 上 的 大 部 分 东 西。 但 是 我 们 很 乐 意 与 你 分 享 任 何 我 们 有 的 东 西。 而 且 如 果 你 帮 助 我 们 的 话， 我 们 会 一 直 感 恩 于 你。 
 dlga_start:close_window.34|谢 谢 你 帮 我 们 对 付 那 些 恶 棍。 
-dlga_start:mercenary_tavern_talk|你 需 要 雇 佣 军 吗， {先 生/夫 人}？ {reg3?我 和 {reg4?{reg3}个 同 伴 :一 个 同 伴 }:我 }在 找 一 个 雇 主。 付 我 们 {reg5}第 纳 尔 我 们 就 加 入 你。 
+dlga_start:mercenary_tavern_talk|你 需 要 雇 佣 军 吗， {先 生/夫 人}？ {reg3?我 和 {reg4?{reg3}个 同 伴 :一 个 同 伴 }:我 }在 找 一 个 雇 主。 付 我 们 {reg5}法 郎 我 们 就 加 入 你。 
 dlga_start:mercenary_after_recruited|什 么 指 示， {先 生/夫 人}？ 
 dlga_mercenary_after_recruited:mercenary_after_recruited_2|做 好 准 备。 我 们 要 开 拔 了。 
 dlga_mercenary_after_recruited:mercenary_after_recruited_2.1|别 急， 我 们 还 要 在 这 个 镇 子 呆 上 一 段 时 间。 
 dlga_mercenary_after_recruited_2:close_window|好 的， {先 生/夫 人}。 你 叫 我 们 的 时 候， 我 们 就 会 做 好 出 发 的 准 备 的。 
-dlga_mercenary_tavern_talk:mercenary_tavern_talk_hire|好 的。 我 要 雇 佣 你 们 所 有 的 人。 这 是 {reg5}第 纳 尔。 
-dlga_mercenary_tavern_talk:mercenary_tavern_talk_hire.1|好 的。 但 是 我 只 能 雇 佣 {reg6}个 人。 这 是 {reg5}第 纳 尔。 
+dlga_mercenary_tavern_talk:mercenary_tavern_talk_hire|好 的。 我 要 雇 佣 你 们 所 有 的 人。 这 是 {reg5}法 郎。 
+dlga_mercenary_tavern_talk:mercenary_tavern_talk_hire.1|好 的。 但 是 我 只 能 雇 佣 {reg6}个 人。 这 是 {reg5}法 郎。 
 dlga_mercenary_tavern_talk_hire:close_window|{s17}
 dlga_mercenary_tavern_talk:tavern_mercenary_cant_lead|你 的 话 听 上 去 不 错。 但 是 我 现 在 没 有 足 够 的 佣 金 去 雇 佣 更 多 的 人 了。 
 dlga_tavern_mercenary_cant_lead:close_window|那 就 很 遗 憾 了。 好 吧， {reg3?我 们 会 :我 会 }在 这 附 近 逗 留 一 会 的， 如 果 你 需 要 雇 佣 兵 的 话。 
@@ -2128,12 +2128,12 @@ dlga_master_craftsman_talk:master_craftsman_accounts|让 我 们 检 查 一 下
 dlga_master_craftsman_talk:master_craftsman_pretalk|让 我 们 盘 点 一 下 存 货。 
 dlga_master_craftsman_talk:master_craftsman_pretalk.1|如 果 有 生 产 出 来 的 商 品 我 打 算 卖 掉 它 们。 
 dlga_master_craftsman_talk:master_craftsman_pretalk.2|我 希 望 在 我 到 来 之 前 你 将 所 有 的 商 品 都 存 在 仓 库 里。 
-dlga_master_craftsman_accounts:master_craftsman_pretalk|我 们 现 在 每 周 生 产 {s3}价 值 {reg1}第 纳 尔， 而 需 要 生 产 用 的 这 个 数 量 的 {s4}花 费 {reg2}， 而 人 工 和 维 修 费 要 {reg3}。 {s9}这 意 味 着 理 论 上 讲 我 们 每 周 获 得 {s12}的 {reg0}第 纳 尔， 假 如 我 们 存 货 里 没 有 原 材 料， 并 且 我 们 直 接 卖 往 市 场 的 话。 
+dlga_master_craftsman_accounts:master_craftsman_pretalk|我 们 现 在 每 周 生 产 {s3}价 值 {reg1}法 郎， 而 需 要 生 产 用 的 这 个 数 量 的 {s4}花 费 {reg2}， 而 人 工 和 维 修 费 要 {reg3}。 {s9}这 意 味 着 理 论 上 讲 我 们 每 周 获 得 {s12}的 {reg0}法 郎， 假 如 我 们 存 货 里 没 有 原 材 料， 并 且 我 们 直 接 卖 往 市 场 的 话。 
 dlga_master_craftsman_talk:master_craftsman_production_options|你 能 给 我 说 明 一 下 涉 及 生 产 的 选 项 吗？ 
 dlga_master_craftsman_production_options:master_craftsman_production_options_2|当 然， 我 的 {大 人/女 士}。 大 部 分 时 候， 对 你 来 说 最 有 利 可 图 的 事 情 就 是 让 我 们 买 原 材 料 然 后 把 成 品 直 接 卖 往 市 场。 由 于 我 们 和 当 地 商 人 的 长 期 合 作 关 系， 我 们 通 常 能 得 到 一 个 非 常 优 惠 的 价 格。 
 dlga_master_craftsman_production_options_2:master_craftsman_pretalk|不 过， 如 果 你 能 在 {s5}以 外 获 得 更 便 宜 的 原 材 料， 你 可 以 把 它 们 放 在 存 货 里， 我 们 会 使 用 它 们 而 不 是 从 市 场 购 买。 同 样 地， 如 果 你 觉 得 你 可 以 在 别 处 把 成 品 卖 的 更 好， 那 么 你 可 以 要 求 我 们 把 我 们 出 产 的 东 西 存 放 在 仓 库 让 你 到 时 候 来 取。 
 dlga_master_craftsman_talk:master_craftsman_auction_price|我 以 后 不 能 再 继 续 运 作 这 个 工 厂 了。 
-dlga_master_craftsman_auction_price:master_craftsman_auction_decide|可 惜 啊， 我 的 {大 人/女 士}。 如 果 我 们 卖 掉 这 块 地 以 及 设 备， 然 后 清 仓， 我 估 计 我 们 可 以 得 到 {reg4}第 纳 尔。 
+dlga_master_craftsman_auction_price:master_craftsman_auction_decide|可 惜 啊， 我 的 {大 人/女 士}。 如 果 我 们 卖 掉 这 块 地 以 及 设 备， 然 后 清 仓， 我 估 计 我 们 可 以 得 到 {reg4}法 郎。 
 dlga_master_craftsman_auction_decide:master_craftsman_liquidation|听 上 去 很 合 理。 请 开 始 这 个 生 意 吧。 
 dlga_master_craftsman_auction_decide:master_craftsman_pretalk|嗯。 这 事 先 拖 一 拖 再 说 吧。 
 dlga_master_craftsman_liquidation:close_window|如 你 所 愿。 很 荣 幸 成 为 你 雇 员。 
@@ -2141,39 +2141,39 @@ dlga_master_craftsman_talk:close_window.1|现 在 没 事 了。
 dlga_start:mayor_begin|你 好， 大 人。 
 dlga_start:mayor_talk|你 好， 陌 生 人， 你 似 乎 是 第 一 次 来 {s9}的。 我 是 这 里 的 镇 长。 
 dlga_start:mayor_begin.1|你 好， {playername}。 
-dlga_mayor_begin:lord_persuade_lords_to_make_peace_completed|{playername}， 能 让 {s14}和 {s15}获 得 和 平 实 在 是 太 令 人 难 以 置 信 了， 而 你 成 功 了。 你 的 出 现 不 仅 拯 救 了 我 们 的 城 镇， 也 挽 救 了 数 千 条 人 命， 也 终 止 了 这 场 痛 苦 的 战 争 带 来 的 灾 难。 作 为 {s19}人， 我 们 以 信 守 承 诺 成 名， 我 们 准 备 好 了 {reg12}第 纳 尔 给 你， 这 是 我 们 答 应 过 的。 
+dlga_mayor_begin:lord_persuade_lords_to_make_peace_completed|{playername}， 能 让 {s14}和 {s15}获 得 和 平 实 在 是 太 令 人 难 以 置 信 了， 而 你 成 功 了。 你 的 出 现 不 仅 拯 救 了 我 们 的 城 镇， 也 挽 救 了 数 千 条 人 命， 也 终 止 了 这 场 痛 苦 的 战 争 带 来 的 灾 难。 作 为 {s19}人， 我 们 以 信 守 承 诺 成 名， 我 们 准 备 好 了 {reg12}法 郎 给 你， 这 是 我 们 答 应 过 的。 
 dlga_lord_persuade_lords_to_make_peace_completed:lord_persuade_lords_to_make_peace_pay|谢 谢， 我 就 笑 纳 了。 
 dlga_lord_persuade_lords_to_make_peace_completed:lord_persuade_lords_to_make_peace_no_pay|不 需 要 这 些 钱， 我 只 做 认 为 是 对 的 事。 
-dlga_lord_persuade_lords_to_make_peace_pay:close_window|噢， 我 们 已 经 搞 到 给 你 的 钱 了， 为 表 示 我 们 真 诚 的 谢 意， 请 接 受 这 {reg12}第 纳 尔， 我 和 这 里 的 人 民 不 会 忘 记 你 的 帮 助 的。 
+dlga_lord_persuade_lords_to_make_peace_pay:close_window|噢， 我 们 已 经 搞 到 给 你 的 钱 了， 为 表 示 我 们 真 诚 的 谢 意， 请 接 受 这 {reg12}法 郎， 我 和 这 里 的 人 民 不 会 忘 记 你 的 帮 助 的。 
 dlga_lord_persuade_lords_to_make_peace_no_pay:close_window|你 真 是 一 个 杰 出 的 人， {先 生/夫 人}， 认 识 你 是 我 的 荣 幸。 你 不 仅 做 到 了 不 可 能 的 事， 更 终 止 了 这 场 可 怕 的 战 争， 但 你 却 不 接 受 任 何 奖 赏。 我 不 再 坚 持 给 你 钱， 但 你 将 获 得 我 们 永 恒 的 尊 敬 和 感 谢。 
-dlga_mayor_begin:lord_deal_with_night_bandits_completed|做 的 很 好， {playername}， 你 很 快 就 处 理 了 那 些 无 法 无 天 的 坏 蛋。 非 常 感 谢 你 的 帮 助， 请 接 受 这 150 第 纳 尔 的 奖 金。 
+dlga_mayor_begin:lord_deal_with_night_bandits_completed|做 的 很 好， {playername}， 你 很 快 就 处 理 了 那 些 无 法 无 天 的 坏 蛋。 非 常 感 谢 你 的 帮 助， 请 接 受 这 150 法 郎 的 奖 金。 
 dlga_lord_deal_with_night_bandits_completed:close_window|我 很 荣 幸， {s65}。 
 dlga_mayor_begin:mayor_looters_quest_response|啊 哈， {playername}。 你 有 什 么 进 展 要 报 告 的 吗？ 
 dlga_mayor_looters_quest_response:mayor_looters_quest_destroyed|我 杀 掉 了 一 些 劫 匪。 
 dlga_mayor_looters_quest_response:mayor_looters_quest_goods|我 带 了 一 些 货 物 给 你。 
 dlga_mayor_looters_quest_response:close_window|没 什 么， 先 生。 告 辞。 
-dlga_mayor_looters_quest_destroyed:mayor_looters_quest_destroyed_2|是， 我 的 斥 候 看 到 了 事 情 的 经 过。 那 将 会 让 任 何 人 在 犯 罪 之 前 有 所 顾 忌！ 赏 金 是 每 伙 40 第 纳 尔， 一 共 是 {reg1}第 纳 尔。 这 是 答 应 给 你 的 钱。 
+dlga_mayor_looters_quest_destroyed:mayor_looters_quest_destroyed_2|是， 我 的 斥 候 看 到 了 事 情 的 经 过。 那 将 会 让 任 何 人 在 犯 罪 之 前 有 所 顾 忌！ 赏 金 是 每 伙 40 法 郎， 一 共 是 {reg1}法 郎。 这 是 答 应 给 你 的 钱。 
 dlga_mayor_looters_quest_destroyed_2:close_window|这 不 仅 是 个 好 消 息！ 谢 谢 你， 那 些 劫 匪 被 吓 得 不 敢 出 动 了。 这 段 时 间 再 没 有 听 说 过 一 起 被 攻 击 的 事 件。 如 果 还 有 残 党， 他 们 也 都 逃 走 或 者 藏 起 来 了。 这 对 生 意 很 好， 对 生 意 好 的 话 也 就 是 对 镇 子 好！ 我 想 这 出 乎 我 们 的 预 料， {playername}。 请 接 受 这 些 钱 以 表 示 我 的 谢 意。 谢 谢 你， 告 辞。 
 dlga_mayor_looters_quest_destroyed_2:mayor_looters_quest_response|还 有 什 么？ 
-dlga_mayor_looters_quest_goods:mayor_looters_quest_goods_response|嘿， 我 知 道 我 可 以 指 望 你！ 告 诉 我 你 的 行 李 中 什 么 不 需 要 了， 我 会 派 人 去 找 找。 我 还 需 要 {reg1}第 纳 尔 的 东 西。 
+dlga_mayor_looters_quest_goods:mayor_looters_quest_goods_response|嘿， 我 知 道 我 可 以 指 望 你！ 告 诉 我 你 的 行 李 中 什 么 不 需 要 了， 我 会 派 人 去 找 找。 我 还 需 要 {reg1}法 郎 的 东 西。 
 dlga_mayor_looters_quest_goods_response:mayor_looters_quest_goods_2|{s5}。 
 dlga_mayor_looters_quest_goods_response:mayor_looters_quest_goods_3|现 在 没 有， 先 生。 
 dlga_mayor_looters_quest_goods_3:mayor_looters_quest_response|还 有 什 么？ 
-dlga_mayor_looters_quest_goods_2:mayor_looters_quest_goods_response|好 极 了， 这 是 给 你 {s6}的 钱。 你 还 有 别 的 东 西 给 我 吗？ 我 还 需 要 {reg1}第 纳 尔 的 东 西。 
+dlga_mayor_looters_quest_goods_2:mayor_looters_quest_goods_response|好 极 了， 这 是 给 你 {s6}的 钱。 你 还 有 别 的 东 西 给 我 吗？ 我 还 需 要 {reg1}法 郎 的 东 西。 
 dlga_mayor_looters_quest_goods_2:close_window|干 得 好， {playername}， 那 是 我 需 要 的 最 后 一 样 东 西。 这 是 给 你 {s6}的 钱， 以 及 对 于 你 给 我 帮 助 的 一 点 报 酬。 恐 怕 我 不 会 再 为 更 多 的 东 西 付 钱， 以 及 支 付 劫 匪 的 奖 金， 不 过 希 望 你 继 续 追 捕 那 些 剩 下 的 杂 种。 谢 谢 你 的 帮 助， 我 会 牢 记 的。 
-dlga_mayor_begin:close_window|很 高 兴 再 次 见 到 你， {playername}。 我 听 说 你 成 功 地 运 送 了 这 些 牛。 我 将 告 诉 商 人 们， 你 是 多 么 值 得 信 赖。 这 是 你 的 报 酬， {reg8}第 纳 尔。 
+dlga_mayor_begin:close_window|很 高 兴 再 次 见 到 你， {playername}。 我 听 说 你 成 功 地 运 送 了 这 些 牛。 我 将 告 诉 商 人 们， 你 是 多 么 值 得 信 赖。 这 是 你 的 报 酬， {reg8}法 郎。 
 dlga_mayor_begin:move_cattle_herd_failed|我 听 说 你 在 去 {s9}的 路 上 丢 失 了 一 些 牛， 我 没 有 时 间 向 牛 的 主 人 解 释 你 的 失 误， {先 生/夫 人}。 你 还 有 什 么 话 想 说 的？ 
 dlga_move_cattle_herd_failed:move_cattle_herd_failed_2|对 不 起。 但 是 我 在 路 上 被 人 袭 击 了。 
 dlga_move_cattle_herd_failed:move_cattle_herd_failed_2.1|对 不 起。 这 些 愚 蠢 的 动 物 在 晚 上 的 时 候 跑 丢 了。 
-dlga_move_cattle_herd_failed_2:merchant_ask_for_debts|话 说 回 来， 不 论 发 生 什 么 事 情， 你 都 有 责 任 安 全 地 运 送 这 些 牛。 你 应 该 知 道 牛 的 主 人 要 求 我 赔 偿 他 的 损 失， 我 不 得 不 付 给 他 1000 第 纳 尔。 所 以 你 现 在 欠 我 那 么 多 钱。 
-dlga_mayor_begin:close_window.1|{playername}—— 我 很 感 激 你 把 我 朋 友 的 女 儿 带 回 来。 请 收 下 这 事 先 说 好 的 {reg8}第 纳 尔。 我 的 朋 友 希 望 能 再 多 给 点， 可 是 那 些 赎 金 已 经 让 他 一 无 所 有 了。 
-dlga_mayor_begin:mayor_friendly_pretalk|好—— 看 来 像 你 这 样 的 人 有 能 力 追 捕 到 那 些 强 盗， 并 且 给 他 们 瞧 瞧 破 坏 商 路 的 下 场。 这 是 你 的 报 酬： {reg5}第 纳 尔。 你 应 得 的， 此 外 我 们 非 常 感 激 你。 
-dlga_mayor_begin:mayor_friendly_pretalk.1|我 听 说 了 你 的 事 迹。 你 给 了 那 些 强 盗 他 们 应 有 的 惩 罚。 你 确 实 名 不 虚 传。 这 里 是 你 的 奖 金： {reg5}第 纳 尔。 我 本 想 多 给 你 些， 可 是 那 些 强 盗 已 经 几 乎 把 我 给 抢 光 了。 
-dlga_mayor_begin:merchant_ask_for_debts|根 据 我 的 记 录， 你 还 欠 商 会 {reg1}第 纳 尔。 我 能 把 这 笔 钱 要 回 来 吗？ 
+dlga_move_cattle_herd_failed_2:merchant_ask_for_debts|话 说 回 来， 不 论 发 生 什 么 事 情， 你 都 有 责 任 安 全 地 运 送 这 些 牛。 你 应 该 知 道 牛 的 主 人 要 求 我 赔 偿 他 的 损 失， 我 不 得 不 付 给 他 1000 法 郎。 所 以 你 现 在 欠 我 那 么 多 钱。 
+dlga_mayor_begin:close_window.1|{playername}—— 我 很 感 激 你 把 我 朋 友 的 女 儿 带 回 来。 请 收 下 这 事 先 说 好 的 {reg8}法 郎。 我 的 朋 友 希 望 能 再 多 给 点， 可 是 那 些 赎 金 已 经 让 他 一 无 所 有 了。 
+dlga_mayor_begin:mayor_friendly_pretalk|好—— 看 来 像 你 这 样 的 人 有 能 力 追 捕 到 那 些 强 盗， 并 且 给 他 们 瞧 瞧 破 坏 商 路 的 下 场。 这 是 你 的 报 酬： {reg5}法 郎。 你 应 得 的， 此 外 我 们 非 常 感 激 你。 
+dlga_mayor_begin:mayor_friendly_pretalk.1|我 听 说 了 你 的 事 迹。 你 给 了 那 些 强 盗 他 们 应 有 的 惩 罚。 你 确 实 名 不 虚 传。 这 里 是 你 的 奖 金： {reg5}法 郎。 我 本 想 多 给 你 些， 可 是 那 些 强 盗 已 经 几 乎 把 我 给 抢 光 了。 
+dlga_mayor_begin:merchant_ask_for_debts|根 据 我 的 记 录， 你 还 欠 商 会 {reg1}法 郎。 我 能 把 这 笔 钱 要 回 来 吗？ 
 dlga_merchant_ask_for_debts:merchant_debts_paid|好 的。 我 会 付 你 钱 的。 
 dlga_merchant_debts_paid:mayor_pretalk|很 好， 我 会 让 其 他 商 会 成 员 知 道 你 已 经 付 清 欠 款 了。 
 dlga_merchant_ask_for_debts:merchant_debts_not_paid|我 很 抱 歉 我 付 不 起 那 么 多 钱。 
-dlga_merchant_debts_not_paid:close_window|在 这 种 情 况 下， 很 抱 歉， 我 不 能 和 你 做 生 意。 你 知 道 的， 商 会 的 规 矩。 等 你 能 付 {reg1}第 纳 尔 的 时 候 再 回 来。 记 住 我 们 对 你 的 欠 款 是 会 收 利 息 的， 所 以 越 早 还 越 好。 
+dlga_merchant_debts_not_paid:close_window|在 这 种 情 况 下， 很 抱 歉， 我 不 能 和 你 做 生 意。 你 知 道 的， 商 会 的 规 矩。 等 你 能 付 {reg1}法 郎 的 时 候 再 回 来。 记 住 我 们 对 你 的 欠 款 是 会 收 利 息 的， 所 以 越 早 还 越 好。 
 dlga_mayor_begin:mayor_talk|你 想 要 什 么？ 
 dlga_mayor_friendly_pretalk:mayor_talk|现 在 还 有 什 么 我 能 效 劳 的 吗？ 
 dlga_mayor_pretalk:mayor_talk|什 么？ 
@@ -2202,7 +2202,7 @@ dlga_investment_choose_enterprise:investment_summary.6|一 个 染 织 作 坊�
 dlga_investment_choose_enterprise:investment_summary.7|一 个 织 布 作 坊， 用 羊 毛 来 做 羊 毛 衣 服 
 dlga_investment_choose_enterprise:investment_summary.8|一 个 织 布 作 坊， 用 亚 麻 来 做 亚 麻 制 品 
 dlga_investment_choose_enterprise:mayor_pretalk|没 事 
-dlga_investment_summary:mayor_investment_confirm|很 好， 先 生。 你 可 以 用 来 建 造 你 的 {s3}的 用 地 和 原 料 一 共 要 花 {reg7}第 纳 尔。 眼 下， 你 的 {s3}每 周 出 产 的{s4}的 价 值 是 {reg1}第 纳 尔， 而 需 要 用 来 制 造 那 批 货 的 {s6}是 {reg2}同 时 人 工 和 维 护 需 要 {reg3}。 {s9}我 估 计 你 的 收 益 为 {reg0}第 纳 尔 每 周。 当 然， 这 些 首 先 得 假 设 价 格 能 保 持 不 变， 实 际 上 我 能 向 你 保 证， 价 格 是 不 会 变 的。 你 打 算 开 工 吗？ 
+dlga_investment_summary:mayor_investment_confirm|很 好， 先 生。 你 可 以 用 来 建 造 你 的 {s3}的 用 地 和 原 料 一 共 要 花 {reg7}法 郎。 眼 下， 你 的 {s3}每 周 出 产 的{s4}的 价 值 是 {reg1}法 郎， 而 需 要 用 来 制 造 那 批 货 的 {s6}是 {reg2}同 时 人 工 和 维 护 需 要 {reg3}。 {s9}我 估 计 你 的 收 益 为 {reg0}法 郎 每 周。 当 然， 这 些 首 先 得 假 设 价 格 能 保 持 不 变， 实 际 上 我 能 向 你 保 证， 价 格 是 不 会 变 的。 你 打 算 开 工 吗？ 
 dlga_mayor_investment_confirm:mayor_investment_purchase|是。 给 你 这 是 买 地 的 钱。 
 dlga_mayor_investment_confirm:mayor_pretalk|不—— 现 在 对 我 来 说 那 样 的 投 资 不 合 适。 
 dlga_mayor_investment_purchase:mayor_pretalk|很 好。 你 的 工 厂 会 在 大 约 一 个 星 期 之 内 开 工。 下 次 你 来 的 时 候，以 及 那 以 后， 你 可 以 和 你 的 {s4}交 谈 关 于 这 个 的 操 作。 
@@ -2226,7 +2226,7 @@ dlga_mayor_political_questions:mayor_internal_politics|你 对 王 国 的 政 �
 dlga_mayor_internal_politics:mayor_internal_politics_2|这 么 说 吧， 在 {s4}， 我 们 团 结 在 对 {s5}的 敬 爱 和 忠 诚 之 下， 我 们 主 张 {reg4?她 :他 }对 整 个 欧 洲 的 合 法 统 治 权。 而 在 其 他 的 国 家， 内 部 的 不 和 却 是 家 常 便 饭。 
 dlga_mayor_internal_politics_2:mayor_internal_politics_3|同 一 个 国 家 的 领 主 们 常 常 在 荣 誉 观 念， 战 略 以 及 贵 族 应 有 的 行 为 上 产 生 巨 大 的 分 歧， 除 此 以 外， 他 们 也 彼 此 竞 争， 不 仅 通 过 自 己 的 良 好 表 现 获 得 他 们 主 君 的 青 睐， 还 在 不 断 地 审 视 盘 算 所 有 人 的 立 场—— 包 括 他 们 自 己 的 立 场， 他 们 的 朋 友 和 家 人 的 立 场， 还 有 他 们 敌 人 的 立 场。 
 dlga_mayor_internal_politics_3:mayor_internal_politics_4|在 这 些 压 力 之 下， 一 个 领 主 很 可 能 会 离 弃 他 的 主 君 并 向 另 一 位 国 王 宣 誓 效 忠， 理 论 上 说， 每 位 领 主 都 立 下 过 对 主 君 忠 实 的 誓 言， 但 实 际 上 他 们 总 能 找 到 理 由 来 为 自 己 的 改 换 门 庭 开 脱。 他 可 能 宣 称 自 己 的 主 君 没 有 按 约 定 给 予 他 保 护 或 公 平 地 对 待 他。 更 有 甚 者， 他 们 宣 称 自 己 的 主 君 是 一 个 可 耻 的 篡 位 者， 王 冠 应 该 戴 在 它 真 正 的 主 人 头 上。 
-dlga_mayor_internal_politics_4:mayor_internal_politics_5|国 王 和 领 主 们 始 终 对 彼 此 抱 有 戒 心。 当 一 位 国 王 确 信 他 的 某 位 封 臣 将 要 投 敌 或 者 叛 乱 的 时 候， 他 会 以 叛 国 罪 指 控 这 位 领 主 并 剥 夺 他 的 所 有 财 产。 同 样， 当 一 位 领 主 有 足 够 的 理 由 担 忧 他 将 被 国 王 提 出 指 控 的 时 候， 他 将 会 叛 乱 以 保 全 自 己。 一 般 来 说， 先 下 手 为 强， 后 下 手 遭 殃 啊。 
+dlga_mayor_internal_politics_4:mayor_internal_politics_5|国 王 和 领 主 们 始 终 对 彼 此 抱 有 戒 心。 当 一 位 国 王 确 信 他 的 某 位 麾 下 将 领 将 要 投 敌 或 者 叛 乱 的 时 候， 他 会 以 叛 国 罪 指 控 这 位 领 主 并 剥 夺 他 的 所 有 财 产。 同 样， 当 一 位 领 主 有 足 够 的 理 由 担 忧 他 将 被 国 王 提 出 指 控 的 时 候， 他 将 会 叛 乱 以 保 全 自 己。 一 般 来 说， 先 下 手 为 强， 后 下 手 遭 殃 啊。 
 dlga_mayor_internal_politics_5:mayor_prepolitics|如 今， 人 们 不 会 相 信 一 个 朝 秦 暮 楚 的 领 主， 也 不 相 信 那 种 兔 死 狗 烹， 将 一 个 又 一 个 领 主 定 为 叛 国 贼 的 国 王。 国 王 和 领 主， 这 两 个 阵 营 构 成 了 整 个 国 家， 但 当 两 个 阵 营 彼 此 间 的 关 系 恶 化 时， 整 个 国 家 的 局 势 都 将 变 得 一 触 即 发…… 不 过 这 些 事 只 会 发 生 在 别 的 国 家， 绝 不 会 发 生 在 {s4}。 
 dlga_mayor_political_questions:mayor_pretalk|都 明 白 了。 谢 谢。 
 dlga_merchant_quest_about_job:merchant_quest_about_job_2|怎 么 了？ 
@@ -2245,7 +2245,7 @@ dlga_merchant_quest_requested:merchant_quest_brief|好， 你 看 上 去 够 �
 dlga_merchant_quest_brief:merchant_quest_looters_choice|最 近 在 {s5}附 近 有 一 些 战 斗， 一 切 混 乱 都 是 由 此 而 生， 一 些 不 正 直 的 家 伙 趁 火 打 劫， 借 着 混 乱 抢 劫 商 店 和 农 场， 抢 走 了 很 多 货 物。 我 正 需 要 有 人 去 夺 回 那 些 货 物， 并 教 训 一 下 这 些 畜 生， 正 好 你 来 了， 听 说 你 对 这 种 工 作 相 当 在 行，不 是 吗？ 
 dlga_merchant_quest_looters_choice:merchant_quest_looters_brief|是， 我 会 去 做 这 个。 
 dlga_merchant_quest_looters_choice:merchant_quest_stall|恐 怕 我 现 在 不 能 帮 你 的 忙。 
-dlga_merchant_quest_looters_brief:close_window|太 好 了！ 你 可 以 在 村 庄 周 围 发 现 游 逛 的 强 盗， 也 许 那 些 家 伙 正 打 算 抢 劫 更 多 善 良 的 人 们。杀 掉 他 们 还 是 俘 虏 他 们？ 哈， 我 才 懒 得 关 心 这 帮 混 账 的 死 活 呢。 你 每 消 灭 一 支 强 盗， 我 会 奖 励 你 40 第 纳 尔， 直 到 所 有 强 盗 都 被 消 灭。 
+dlga_merchant_quest_looters_brief:close_window|太 好 了！ 你 可 以 在 村 庄 周 围 发 现 游 逛 的 强 盗， 也 许 那 些 家 伙 正 打 算 抢 劫 更 多 善 良 的 人 们。杀 掉 他 们 还 是 俘 虏 他 们？ 哈， 我 才 懒 得 关 心 这 帮 混 账 的 死 活 呢。 你 每 消 灭 一 支 强 盗， 我 会 奖 励 你 40 法 郎， 直 到 所 有 强 盗 都 被 消 灭。 
 dlga_merchant_quest_requested:merchant_quest_explain_2|请 问， 你 能 否 帮 我 们 一 个 忙， 我 们 会 非 常 感 激 的。 不 知 你 是 否 已 经 听 说 过， 一 些 {s10}在 不 久 前 越 过 了 国 境 并 攻 击 了 我 们 的 人 民。 而 {s5}已 经 承 受 了 国 内 那 些 屡 次 要 求 开 战 的 好 战 领 主 们 非 常 大 的 压 力， 局 势 已 一 触 即 发。 最 不 幸 的 是 一 旦 开 战， 这 片 土 地 上 的 大 领 主 们 将 会 通 过 鲜 血 和 杀 戮 获 取 财 富， 而 我 们 这 些 平 民 却 要 被 夹 在 中 间， 承 受 所 有 的 痛 苦 和 损 失。 
 dlga_merchant_quest_explain_2:merchant_quest_brief|我 们 并 不 是 说 {s5}会 忽 视 这 次 的 攻 击， 实 际 上 远 非 如 此！ 但 是， 如 果 他 指 控 他 自 己 的 领 主 来 承 担 全 部 的 责 任， 一 连 串 的 冲 突 很 可 能 会 变 成 全 面 对 峙。 如 果 是 由 一 个 外 来 人 在 战 斗 中 打 败 了 {s10}的 领 主， 那 么 有 关 荣 誉 的 面 子 问 题 就 已 经 解 决 了， 同 时 也 能 减 弱 国 内 要 求 开 战 的 呼 声， 更 别 提 那 个 被 打 败 的 领 主 是 一 个 出 名 的 麻 烦 鬼—— {s7}的 时 候—— 这 么 一 来， {s10}就 很 可 能 会 对 这 场 战 斗 睁 一 只 眼 闭 一 只 眼。 
 dlga_merchant_quest_brief:merchant_quest_retaliate_confirm|我 们 需 要 一 个 人 去 击 败 {s7}。 首 先， 我 们 得 公 开 表 示 我 们 与 这 个 外 来 人 毫 无 关 系， 也 不 会 提 供 任 何 支 持。 这 次 的 行 动 并 不 是 一 次 轻 松 的 野 餐， 而 是 一 场 恶 战。 其 次， 这 场 战 斗 必 定 会 损 害 {他/她}与 {s10}的 关 系。 不 过， 这 个 人 也 会 得 到 我 们 由 衷 的 感 谢 以 及 一 大 笔 金 钱 作 为 酬 劳…… 那 么， 你 愿 意 帮 这 个 忙 吗？ 
@@ -2266,16 +2266,16 @@ dlga_merchant_quest_track_bandits_choice:merchant_quest_track_bandits_brief|是�
 dlga_merchant_quest_track_bandits_brief:close_window|很 好， 虽 然 那 群 恶 棍 不 会 在 这 个 地 区 逗 留 很 久， 不 过 我 们 仍 然 有 机 会 从 过 路 的 旅 人 口 中 得 到 有 关 他 们 去 向 的 讯 息。 
 dlga_merchant_quest_track_bandits_choice:merchant_quest_stall|恐 怕 我 现 在 不 能 帮 你 的 忙。 
 dlga_merchant_quest_requested:merchant_quest_brief.2|你 在 找 事 情 做 吗？ 事 实 上 我 在 找 人 给 我 运 送 一 些 {s4}。 希 望 你 能 帮 帮 忙…… 
-dlga_merchant_quest_brief:merchant_quest_brief_deliver_wine|我 有 一 些 {s6}需 要 送 到 {s4}的 酒 馆 中。 如 果 你 能 在 7 天 内 把 {reg5}个 {s6}送 到 {s4}， 你 将 得 到 {reg8}第 纳 尔。 你 说 呢？ 
+dlga_merchant_quest_brief:merchant_quest_brief_deliver_wine|我 有 一 些 {s6}需 要 送 到 {s4}的 酒 馆 中。 如 果 你 能 在 7 天 内 把 {reg5}个 {s6}送 到 {s4}， 你 将 得 到 {reg8}法 郎。 你 说 呢？ 
 dlga_merchant_quest_brief_deliver_wine:merchant_quest_taken|好 吧， 我 会 立 即 把 货 送 到。 
 dlga_merchant_quest_brief_deliver_wine:merchant_quest_stall|恐 怕 我 现 在 带 不 了 这 么 多 货 物。 
 dlga_merchant_quest_requested:merchant_quest_brief.3|你 在 找 事 情 做 吗？ 事 实 上 我 在 找 人 来 护 送 一 支 商 队。 希 望 你 能 帮 帮 忙…… 
-dlga_merchant_quest_brief:escort_merchant_caravan_quest_brief|我 正 打 算 让 商 队 把 我 的 货 物 运 送 到 {s8}。 然 而 路 上 全 是 强 盗 和 乱 军， 我 可 不 想 在 没 有 卫 队 保 护 的 情 况 下 把 他 们 派 遣 出 去。 如 果 你 能 在 15 天 内 把 商 队 送 到 {s8}， 你 就 可 以 得 到 {reg8}第 纳 尔。 当 然， 你 的 队 伍 至 少 要 达 到 {reg4}以 上 才 能 给 他 们 提 供 保 护。 
+dlga_merchant_quest_brief:escort_merchant_caravan_quest_brief|我 正 打 算 让 商 队 把 我 的 货 物 运 送 到 {s8}。 然 而 路 上 全 是 强 盗 和 乱 军， 我 可 不 想 在 没 有 卫 队 保 护 的 情 况 下 把 他 们 派 遣 出 去。 如 果 你 能 在 15 天 内 把 商 队 送 到 {s8}， 你 就 可 以 得 到 {reg8}法 郎。 当 然， 你 的 队 伍 至 少 要 达 到 {reg4}以 上 才 能 给 他 们 提 供 保 护。 
 dlga_escort_merchant_caravan_quest_brief:merchant_quest_taken|好 吧， 我 将 为 商 队 提 供 保 护。 
 dlga_escort_merchant_caravan_quest_brief:merchant_quest_stall|我 很 抱 歉 我 没 有 那 么 多 人。 
 dlga_escort_merchant_caravan_quest_brief:merchant_quest_stall.1|对 不 起， 我 现 在 不 能 做 这 件 事。 
 dlga_start:close_window.35|我 们 可 以 自 己 走 完 剩 下 的 路 了， 谢 谢。 
-dlga_start:close_window.36|那 么， 我 们 就 快 抵 达 {s21}了， 我 们 可 以 自 己 走 完 剩 下 的 路 了。 这 是 你 的 报 酬…… {reg14}第 纳 尔。 谢 谢 你 给 予 我 们 的 保 护， 祝 你 好 运！ 
+dlga_start:close_window.36|那 么， 我 们 就 快 抵 达 {s21}了， 我 们 可 以 自 己 走 完 剩 下 的 路 了。 这 是 你 的 报 酬…… {reg14}法 郎。 谢 谢 你 给 予 我 们 的 保 护， 祝 你 好 运！ 
 dlga_start:merchant_caravan_intro_1|很 高 兴 见 到 你， 你 一 定 是 我 们 的 护 卫， 对 吧？ 
 dlga_merchant_caravan_intro_1:merchant_caravan_intro_2|是 的， 我 就 是 {playername}。 我 将 把 你 们 护 送 到 {s1}。 
 dlga_merchant_caravan_intro_2:escort_merchant_caravan_talk|那 么， 我 很 高 兴 我 们 不 再 是 孤 独 的 旅 行 了。 你 现 在 想 要 我 们 做 什 么？ 
@@ -2285,14 +2285,14 @@ dlga_merchant_caravan_follow_lead:close_window|好 吧， 我 们 将 紧 紧 �
 dlga_escort_merchant_caravan_talk:merchant_caravan_stay_here|你 在 这 等 一 会 儿， 我 去 前 方 侦 察 一 下。 
 dlga_merchant_caravan_stay_here:close_window|好 吧， 我 们 在 这 里 等 你。 
 dlga_merchant_quest_requested:merchant_quest_brief.4|我 正 在 找 一 个 像 你 这 样 的 冒 险 者。 这 里 有 一 伙 特 别 难 对 付 的 强 盗， 他 们 在 镇 子 周 围 作 乱， 抢 劫 我 们 的 商 队。 他 们 避 开 了 所 有 的 军 队。 如 果 没 有 人 阻 止 他 们 的 话 我 就 破 产 了…… 
-dlga_merchant_quest_brief:troublesome_bandits_quest_brief|如 果 你 解 决 这 些 难 对 付 的 强 盗 的 话， 我 会 付 你 {reg8}第 纳 尔。 这 是 个 危 险 的 工 作， 不 过 我 相 信 你 是 那 个 能 对 付 他 们 的 {人/人}， 怎 么 样？ 
+dlga_merchant_quest_brief:troublesome_bandits_quest_brief|如 果 你 解 决 这 些 难 对 付 的 强 盗 的 话， 我 会 付 你 {reg8}法 郎。 这 是 个 危 险 的 工 作， 不 过 我 相 信 你 是 那 个 能 对 付 他 们 的 {人/人}， 怎 么 样？ 
 dlga_troublesome_bandits_quest_brief:merchant_quest_taken_bandits|很 好。 我 会 帮 你 解 决 那 些 强 盗 的。 
 dlga_merchant_quest_taken_bandits:close_window|你 愿 意？ 太 好 了。 祝 你 走 运。 
 dlga_troublesome_bandits_quest_brief:merchant_quest_stall|对 不 起， 我 现 在 没 时 间。 
 dlga_merchant_quest_requested:merchant_quest_brief.5|事 实 上， 我 在 找 一 个 可 靠 的 {人/人}去 完 成 一 个 重 要 的 任 务。 一 帮 强 盗 绑 架 了 我 一 个 朋 友 的 女 儿， 用 她 来 交 换 赎 金。 我 的 朋 友 打 算 付 钱， 可 我 们 需 要 有 个 人 把 钱 带 去 赎 回 这 个 女 孩， 把 她 安 全 的 带 回 来。 
-dlga_merchant_quest_brief:kidnapped_girl_quest_brief|这 些 强 盗 要 的 赎 金 数 额 是 {reg12}第 纳 尔。 如 果 你 接 受 任 务 的 话， 我 会 给 你 那 么 多 钱。 你 有 15 天 的 时 间 把 钱 带 到 强 盗 那 里 去， 他 们 会 在 {s4}镇 附 近 等 你。 这 些 狗 杂 种 说 如 果 到 时 候 他 们 拿 不 到 钱 就 会 杀 了 那 个 可 怜 的 女 孩。 等 你 把 她 带 回 来， 你 会 拿 到 你 的 酬 金 {reg8}第 纳 尔。 
+dlga_merchant_quest_brief:kidnapped_girl_quest_brief|这 些 强 盗 要 的 赎 金 数 额 是 {reg12}法 郎。 如 果 你 接 受 任 务 的 话， 我 会 给 你 那 么 多 钱。 你 有 15 天 的 时 间 把 钱 带 到 强 盗 那 里 去， 他 们 会 在 {s4}镇 附 近 等 你。 这 些 狗 杂 种 说 如 果 到 时 候 他 们 拿 不 到 钱 就 会 杀 了 那 个 可 怜 的 女 孩。 等 你 把 她 带 回 来， 你 会 拿 到 你 的 酬 金 {reg8}法 郎。 
 dlga_kidnapped_girl_quest_brief:kidnapped_girl_quest_taken|好 的。 我 会 把 赎 金 带 给 那 伙 强 盗， 然 后 赎 回 那 个 女 孩 的。 
-dlga_kidnapped_girl_quest_taken:close_window|好， 我 知 道 你 是 可 以 信 赖 的， 这 里 是 赎 金， {reg12}第 纳 尔。 收 之 前 先 数 好。 还 有， 千 万 不 要 乱 来， 记 住 女 孩 的 安 全 是 最 重 要 的。 
+dlga_kidnapped_girl_quest_taken:close_window|好， 我 知 道 你 是 可 以 信 赖 的， 这 里 是 赎 金， {reg12}法 郎。 收 之 前 先 数 好。 还 有， 千 万 不 要 乱 来， 记 住 女 孩 的 安 全 是 最 重 要 的。 
 dlga_kidnapped_girl_quest_brief:merchant_quest_stall|对 不 起， 我 现 在 没 时 间。 
 dlga_start:close_window.37|非 常 感 谢 你 把 我 救 回 来！ 我 迫 不 及 待 的 要 去 见 我 的 家 人。 再 见。 
 dlga_kidnapped_girl_liberated_map:kidnapped_girl_liberated_map_2a|是 啊， 跟 我 来， 我 们 回 家。 
@@ -2331,7 +2331,7 @@ dlga_kidnapped_girl_wait:close_window|哦， 求 求 你， {先 生/夫 人}，
 dlga_merchant_quest_about_job_2:lost_kidnapped_girl|很 不 幸， 我 在 回 来 的 路 上 把 女 孩 弄 丢 了。 
 dlga_lost_kidnapped_girl:lost_kidnapped_girl_2|哦， 不！ 你 叫 我 怎 么 跟 我 的 朋 友 讲？ 
 dlga_lost_kidnapped_girl_2:lost_kidnapped_girl_3|对 不 起， 我 对 此 无 能 为 力。 
-dlga_lost_kidnapped_girl_3:lost_kidnapped_girl_4|你 让 我 失 望 了， {playername}， 我 那 么 相 信 你。 我 会 让 别 人 知 道 你 的 无 能。 而 且， 你 得 把 我 给 你 的 赎 金 {reg8}第 纳 尔 还 给 我。 
+dlga_lost_kidnapped_girl_3:lost_kidnapped_girl_4|你 让 我 失 望 了， {playername}， 我 那 么 相 信 你。 我 会 让 别 人 知 道 你 的 无 能。 而 且， 你 得 把 我 给 你 的 赎 金 {reg8}法 郎 还 给 我。 
 dlga_lost_kidnapped_girl_4:merchant_quest_about_job_5a|好 吧， 拿 去…… 
 dlga_merchant_quest_about_job_5a:close_window|至 少 你 还 把 钱 还 给 了 我。 
 dlga_lost_kidnapped_girl_4:merchant_quest_about_job_5b|抱 歉， 我 没 带 那 么 多 钱。 
@@ -2350,7 +2350,7 @@ dlga_merchant_quest_persuade_peace_6:merchant_quest_persuade_peace_7|有 一 个
 dlga_merchant_quest_persuade_peace_7:merchant_quest_persuade_peace_8|看 来 很 困 难。 但 我 会 试 一 试。 
 dlga_merchant_quest_persuade_peace_7:merchant_quest_persuade_peace_8.1|如 果 代 价 合 适， 我 也 许 会。 
 dlga_merchant_quest_persuade_peace_7:merchant_quest_persuade_peace_8.2|忘 了 他 吧。 这 与 我 无 关。 
-dlga_merchant_quest_persuade_peace_8:merchant_quest_persuade_peace_9|镇 上 的 大 多 数 商 人 会 很 高 兴 地 打 开 他 们 的 钱 包 支 持 这 项 计 划。 我 认 为 我 们 能 募 捐 到 {reg12}第 纳 尔。 如 果 你 可 以 解 决 下 面 这 个 问 题， 我 们 会 很 高 兴 的 奖 励 你 这 些 数 目 的 第 纳 尔。 说 服 {s12}和 {s13}接 受 和 平 条 约， 如 果 双 方 都 很 顽 固， 那 就 把 他 抓 起 来， 直 到 和 平 条 约 已 稳 固 的 执 行 才 能 把 他 赎 回。 
+dlga_merchant_quest_persuade_peace_8:merchant_quest_persuade_peace_9|镇 上 的 大 多 数 商 人 会 很 高 兴 地 打 开 他 们 的 钱 包 支 持 这 项 计 划。 我 认 为 我 们 能 募 捐 到 {reg12}法 郎。 如 果 你 可 以 解 决 下 面 这 个 问 题， 我 们 会 很 高 兴 的 奖 励 你 这 些 数 目 的 法 郎。 说 服 {s12}和 {s13}接 受 和 平 条 约， 如 果 双 方 都 很 顽 固， 那 就 把 他 抓 起 来， 直 到 和 平 条 约 已 稳 固 的 执 行 才 能 把 他 赎 回。 
 dlga_merchant_quest_persuade_peace_9:merchant_quest_persuade_peace_10|好 的， 我 会 尽 力 去 做。 
 dlga_merchant_quest_persuade_peace_9:merchant_quest_persuade_peace_no|对 不 起， 我 不 能 这 么 做。 
 dlga_merchant_quest_persuade_peace_10:close_window|太 棒 了。 你 会 得 到 我 们 的 祝 福。 我 希 望 你 能 够 解 决 两 个 老 顽 固。 我 们 等 你 的 好 消 息！ 
@@ -2361,7 +2361,7 @@ dlga_merchant_quest_deal_with_night_bandits:deal_with_night_bandits_quest_taken|
 dlga_merchant_quest_deal_with_night_bandits:merchant_quest_stall|我 道 歉， 我 对 这 个 没 兴 趣。 
 dlga_deal_with_night_bandits_quest_taken:mayor_pretalk|这 对 我 来 说 可 是 一 个 不 小 的 负 担， {playername}。 如 果 你 能 成 功 的 回 来 你 就 能 赢 得 一 笔 不 菲 的 奖 金。 别 被 人 杀 了， 恩？ 
 dlga_merchant_quest_requested:merchant_quest_brief.6|这 的 一 位 商 人 正 在 寻 找 放 牧 人 把 他 的 牛 牵 到 {s13}的 市 场 去。 
-dlga_merchant_quest_brief:move_cattle_herd_quest_brief|放 牧 人 必 须 在 30 天 内 把 牛 牵 到 {s13}。 这 件 事 越 快 越 好， 但 一 定 不 能 超 过 30 天。 如 果 你 能 办 到， 我 将 付 你 {reg8}第 纳 尔。 感 兴 趣 吗？ 
+dlga_merchant_quest_brief:move_cattle_herd_quest_brief|放 牧 人 必 须 在 30 天 内 把 牛 牵 到 {s13}。 这 件 事 越 快 越 好， 但 一 定 不 能 超 过 30 天。 如 果 你 能 办 到， 我 将 付 你 {reg8}法 郎。 感 兴 趣 吗？ 
 dlga_move_cattle_herd_quest_brief:move_cattle_herd_quest_taken|好 的， 我 可 以 把 牛 牵 到 {s13}。 
 dlga_move_cattle_herd_quest_brief:merchant_quest_stall|我 很 抱 歉， 我 不 感 兴 趣。 
 dlga_move_cattle_herd_quest_taken:mayor_pretalk|太 好 了。 你 可 以 在 镇 外 找 到 放 牧 人。 在 你 把 这 些 动 物 带 到 {s13}之 后， 回 来 找 我， 我 会 给 你 报 酬。 
@@ -2401,24 +2401,24 @@ dlga_village_elder_ask_set_fire_explain_plan:village_elder_ask_set_fire_2|我 �
 dlga_village_elder_ask_set_fire_2:village_elder_ask_set_fire_9|如 你 所 愿， {先 生/尊 敬 的 女 士}。 你 是 这 个 村 子 的 朋 友， 并 且， 即 使 要 经 历 这 场 风 险， 我 们 将 很 高 兴 恢 复 一 如 既 往 的 友 好。 你 打 算 什 么 时 候 放 火？ 
 dlga_village_elder_ask_set_fire_2:close_window|对 不 起， {先 生/尊 敬 的 女 士}。 原 谅 我 要 这 么 说， 但 是 我 们 不 确 切 有 足 够 理 由 来 相 信 你。 这 事 太 危 险 了。 
 dlga_village_elder_ask_set_fire_2:village_elder_ask_set_fire_3|如 你 所 说， {先 生/尊 敬 的 女 士}。 但 是 要 做 这 事， 我 们 得 冒 很 大 的 风 险。 我 们 能 得 到 什 么 好 处？ 
-dlga_village_elder_ask_set_fire_3:village_elder_ask_set_fire_4|我 可 以 给 你 一 百 第 纳 尔。 
-dlga_village_elder_ask_set_fire_3:village_elder_ask_set_fire_6|我 可 以 给 你 二 百 第 纳 尔。 
-dlga_village_elder_ask_set_fire_3:village_elder_ask_set_fire_6.1|我 可 以 给 你 三 百 第 纳 尔。 
+dlga_village_elder_ask_set_fire_3:village_elder_ask_set_fire_4|我 可 以 给 你 一 百 法 郎。 
+dlga_village_elder_ask_set_fire_3:village_elder_ask_set_fire_6|我 可 以 给 你 二 百 法 郎。 
+dlga_village_elder_ask_set_fire_3:village_elder_ask_set_fire_6.1|我 可 以 给 你 三 百 法 郎。 
 dlga_village_elder_ask_set_fire_3:close_window|没 事。 
 dlga_village_elder_ask_set_fire_4:village_elder_talk|这 太 疯 狂 了。 我 不 能 冒 这 个 险。 
-dlga_village_elder_ask_set_fire_5:village_elder_ask_set_fire_7|那 我 把 给 你 的 报 酬 加 到 二 百 第 纳 尔。 
-dlga_village_elder_ask_set_fire_5:village_elder_ask_set_fire_6|那 我 把 给 你 的 报 酬 加 到 三 百 第 纳 尔。 
-dlga_village_elder_ask_set_fire_5:village_elder_ask_set_fire_6.1|那 我 把 给 你 的 报 酬 加 到 三 百 第 纳 尔。 这 是 我 最 后 的 价 码 了。 
+dlga_village_elder_ask_set_fire_5:village_elder_ask_set_fire_7|那 我 把 给 你 的 报 酬 加 到 二 百 法 郎。 
+dlga_village_elder_ask_set_fire_5:village_elder_ask_set_fire_6|那 我 把 给 你 的 报 酬 加 到 三 百 法 郎。 
+dlga_village_elder_ask_set_fire_5:village_elder_ask_set_fire_6.1|那 我 把 给 你 的 报 酬 加 到 三 百 法 郎。 这 是 我 最 后 的 价 码 了。 
 dlga_village_elder_ask_set_fire_5:close_window|没 事。 
 dlga_village_elder_ask_set_fire_6:village_elder_ask_set_fire_9|很 好。 你 要 我 去 冒 很 大 的 风 险， 但 是 我 会 去 做 的。 你 打 算 什 么 时 候 放 火？ 
-dlga_village_elder_ask_set_fire_7:village_elder_talk|我 不 能 为 了 区 区 二 百 第 纳 尔 做 这 么 危 险 的 事 情。 
+dlga_village_elder_ask_set_fire_7:village_elder_talk|我 不 能 为 了 区 区 二 百 法 郎 做 这 么 危 险 的 事 情。 
 dlga_village_elder_ask_set_fire_9:village_elder_ask_set_fire_10|继 续 你 的 准 备 工 作。 一 个 小 时 以 后， 我 需 要 那 场 火。 
 dlga_village_elder_ask_set_fire_9:village_elder_ask_set_fire_11|午 夜 时 分 动 手。 我 会 等 待 一 个 小 时 整。 
 dlga_village_elder_ask_set_fire_10:close_window|很 好， {先 生/尊 敬 的 女 士}。 我 们 去 做 准 备 了。 现 在 你 也 准 备 准 备 吧。 
 dlga_village_elder_ask_set_fire_11:close_window|如 你 所 愿， {先 生/尊 敬 的 女 士}。 愿 老 天 保 佑 你。 
 dlga_village_elder_talk:village_elder_recruit_start|这 个 村 子 里 有 想 在 战 争 中 寻 找 未 来 的 小 伙 子 吗？ 
 dlga_village_elder_talk:close_window|离 开。 
-dlga_village_elder_buy_cattle:village_elder_buy_cattle_2|我 有 {reg5}头 牛， 每 头 {reg6}第 纳 尔。 你 想 要 买 多 少？ 
+dlga_village_elder_buy_cattle:village_elder_buy_cattle_2|我 有 {reg5}头 牛， 每 头 {reg6}法 郎。 你 想 要 买 多 少？ 
 dlga_village_elder_buy_cattle:village_elder_buy_cattle_2.1|很 抱 歉， 我 们 村 子 里 没 有 牛 剩 余 了， {先 生/夫 人}。 
 dlga_village_elder_buy_cattle_2:village_elder_buy_cattle_complete|一。 
 dlga_village_elder_buy_cattle_2:village_elder_buy_cattle_complete.1|二。 
@@ -2428,7 +2428,7 @@ dlga_village_elder_buy_cattle_2:village_elder_buy_cattle_complete.4|五。
 dlga_village_elder_buy_cattle_2:village_elder_pretalk|算 了。 
 dlga_village_elder_buy_cattle_complete:village_elder_pretalk|我 将 告 诉 放 牧 人 把 这 些 动 物 集 中 到 一 起 再 交 给 你， {先 生/夫 人}。 我 相 信 你 会 对 你 购 买 的 东 西 感 到 十 分 满 意。 
 dlga_village_elder_recruit_start:village_elder_talk|我 认 为 没 有 人 会 对 此 感 兴 趣 的， {先 生/夫 人}。 还 有 别 的 什 么 事 情， 我 可 以 为 你 做 的 吗？ 
-dlga_village_elder_recruit_start:village_elder_recruit_decision|我 想 如 果 你 能 为 {reg7?他 们 每 个 人 的 装 备 :他 的 装 备 }付 10 第 纳 尔 的 话， 将 会 有 {reg5}个 人 跳 出 来 争 取 这 个 机 会。 这 个 中 你 的 意 吧？ 
+dlga_village_elder_recruit_start:village_elder_recruit_decision|我 想 如 果 你 能 为 {reg7?他 们 每 个 人 的 装 备 :他 的 装 备 }付 10 法 郎 的 话， 将 会 有 {reg5}个 人 跳 出 来 争 取 这 个 机 会。 这 个 中 你 的 意 吧？ 
 dlga_village_elder_recruit_decision:village_elder_pretalk|告 诉 {reg7?他 们 :他 }做 好 准 备。 
 dlga_village_elder_recruit_decision:village_elder_pretalk.1|不， 现 在 不 用。 
 dlga_village_elder_active_mission_1:village_elder_active_mission_2|是， {先 生/夫 人}， 你 的 进 展 如 何？ 
@@ -2481,21 +2481,21 @@ dlga_arena_intro_2:arena_intro_3|是 的。 在 比 赛 期 间 你 真 应 该 
 dlga_arena_intro_3:arena_training_melee_intro|和 我 说 说 真 剑 决 斗。 
 dlga_arena_training_melee_intro:arena_training_melee_intro_2|格 斗 家 们 和 骑 士 们 都 在 无 聊 的 等 待 着 下 一 场 比 赛， 所 以 他 们 就 发 明 了 训 练 赛。 非 常 简 单。 参 赛 者 拿 着 武 器 进 入 比 赛 场。 没 有 规 则， 不 分 队 伍。 大 家 互 相 对 战 直 到 最 后 一 个 站 着 的 人 为 止。 听 起 来 还 不 错 吧？ 
 dlga_arena_training_melee_intro_2:arena_training_melee_intro_reward|有 奖 金 吗？ 
-dlga_arena_training_melee_intro_reward:arena_training_melee_intro_2|有 啊， 实 际 上。 一 些 有 钱 的 市 民 拿 了 钱 出 来， 专 门 奖 励 那 些 在 战 斗 中 表 现 出 色 的 人。 如 果 你 能 打 败 {reg1}个 对 手， 你 可 以 获 得 {reg11}个 第 纳 尔， {reg2}个 对 手 是 {reg12}第 纳 尔， {reg3}个 对 手 是 {reg13}个 第 纳 尔， {reg4}个 则 是 {reg14}第 纳 尔， 如 果 你 是 最 后 一 个 站 着 的 人， {reg15}个 第 纳 尔 的 大 奖 就 归 你 了。 听 起 来 够 刺 激 吧？ 
-dlga_arena_training_melee_explain_reward:arena_master_melee_pretalk|一 些 有 钱 的 市 民 拿 了 钱 出 来， 专 门 奖 励 那 些 在 战 斗 中 表 现 出 色 的 人。 如 果 你 能 打 败 {reg1}个 对 手， 你 可 以 获 得 {reg11}个 第 纳 尔， {reg2}个 对 手 是 {reg12}第 纳 尔， {reg3}个 对 手 是 {reg13}个 第 纳 尔， {reg4}个 则 是 {reg14}第 纳 尔， 如 果 你 是 最 后 一 个 站 立 的 人， 大 奖 {reg15}个 第 纳 尔 就 归 你 了。 听 起 来 够 刺 激 吧？ 
+dlga_arena_training_melee_intro_reward:arena_training_melee_intro_2|有 啊， 实 际 上。 一 些 有 钱 的 市 民 拿 了 钱 出 来， 专 门 奖 励 那 些 在 战 斗 中 表 现 出 色 的 人。 如 果 你 能 打 败 {reg1}个 对 手， 你 可 以 获 得 {reg11}个 法 郎， {reg2}个 对 手 是 {reg12}法 郎， {reg3}个 对 手 是 {reg13}个 法 郎， {reg4}个 则 是 {reg14}法 郎， 如 果 你 是 最 后 一 个 站 着 的 人， {reg15}个 法 郎 的 大 奖 就 归 你 了。 听 起 来 够 刺 激 吧？ 
+dlga_arena_training_melee_explain_reward:arena_master_melee_pretalk|一 些 有 钱 的 市 民 拿 了 钱 出 来， 专 门 奖 励 那 些 在 战 斗 中 表 现 出 色 的 人。 如 果 你 能 打 败 {reg1}个 对 手， 你 可 以 获 得 {reg11}个 法 郎， {reg2}个 对 手 是 {reg12}法 郎， {reg3}个 对 手 是 {reg13}个 法 郎， {reg4}个 则 是 {reg14}法 郎， 如 果 你 是 最 后 一 个 站 立 的 人， 大 奖 {reg15}个 法 郎 就 归 你 了。 听 起 来 够 刺 激 吧？ 
 dlga_arena_training_melee_intro_2:arena_training_melee_intro_3|我 能 加 入 吗？ 
 dlga_arena_training_melee_intro_3:arena_master_melee_talk|哈 哈。 当 然 了， 如 果 不 去 你 才 真 的 疯 了。 无 论 什 么 人 都 可 以 参 加 真 剑 决 斗。 实 际 上 马 上 就 要 举 行 决 斗 了。 如 果 你 愿 意， 马 上 就 可 以 参 加。 
 dlga_start:arena_master_intro_1|你 好。 你 好 象 是 刚 来 的 吧。 怎 么 称 呼 你？ 
 dlga_arena_master_intro_1:arena_master_intro_2|我 叫 {playername}。 
-dlga_arena_master_intro_2:arena_master_pre_talk|很 高 兴 遇 见 你， {playername}。 我 是 {s1}竞 技 场 的 老 板。 如 果 你 想 参 加 比 赛 或 是 下 注， 就 来 找 我。 
+dlga_arena_master_intro_2:arena_master_pre_talk|很 高 兴 遇 见 你， {playername}。 我 是 {s1}演 武 场 的 老 板。 如 果 你 想 参 加 比 赛 或 是 下 注， 就 来 找 我。 
 dlga_start:arena_master_fight_result|。 
 dlga_arena_master_fight_result:arena_master_pre_talk|哈 哈， 受 了 重 伤？ 不 要 担 心， 人 总 会 受 伤。 最 重 要 的 是 你 得 站 起 来， 拍 掉 身 上 的 灰 尘， 继 续 打 下 去， 这 样 才 能 成 为 一 个 冠 军。 
 dlga_arena_master_fight_result:arena_master_pre_talk.1|嘿， 你 打 败 了 {reg8}个 对 手。 不 错， 不 过 你 拿 不 到 钱。 如 果 我 是 你， 我 会 打 回 去， 让 人 们 看 看 我 的 拳 头。 
-dlga_arena_master_fight_result:arena_master_pre_talk.2|你 打 的 不 错， 好 看， 和 你 吹 嘘 的 一 样， 打 败 了 {reg8}个 对 手， 这 {reg10}第 纳 尔 是 你 的 了。 
-dlga_arena_master_fight_result:arena_master_pre_talk.3|非 常 不 错 的 战 斗， 你 打 败 了 {reg8}个 对 手， 当 然， 这 {reg10}第 纳 尔 全 是 你 的。 
-dlga_arena_master_fight_result:arena_master_pre_talk.4|太 让 人 震 惊 了！ 毫 无 疑 问 你 是 当 之 无 愧 的 格 斗 高 手， 不 是 每 个 人 都 能 干 掉 {reg8}个 人， 这 是 你 应 得 的 奖 励： {reg10}第 纳 尔。 不 错 吧？ 
-dlga_arena_master_fight_result:arena_master_pre_talk.5|这 场 战 斗 太 他 妈 精 彩 了， {playername}。 你 的 动 作 和 技 巧 太 好 了， 打 败 {reg8}个 对 手， 你 有 资 格 获 得 {reg10}第 纳 尔。 
-dlga_arena_master_fight_result:arena_master_pre_talk.6|恭 喜 你！ 冠 军！ 你 的 战 斗 将 会 被 人 们 记 住！ 你 成 为 最 后 一 个 站 立 的 人， 你 理 所 当 然 应 该 获 得 大 奖： {reg10}个 第 纳 尔。 
+dlga_arena_master_fight_result:arena_master_pre_talk.2|你 打 的 不 错， 好 看， 和 你 吹 嘘 的 一 样， 打 败 了 {reg8}个 对 手， 这 {reg10}法 郎 是 你 的 了。 
+dlga_arena_master_fight_result:arena_master_pre_talk.3|非 常 不 错 的 战 斗， 你 打 败 了 {reg8}个 对 手， 当 然， 这 {reg10}法 郎 全 是 你 的。 
+dlga_arena_master_fight_result:arena_master_pre_talk.4|太 让 人 震 惊 了！ 毫 无 疑 问 你 是 当 之 无 愧 的 格 斗 高 手， 不 是 每 个 人 都 能 干 掉 {reg8}个 人， 这 是 你 应 得 的 奖 励： {reg10}法 郎。 不 错 吧？ 
+dlga_arena_master_fight_result:arena_master_pre_talk.5|这 场 战 斗 太 他 妈 精 彩 了， {playername}。 你 的 动 作 和 技 巧 太 好 了， 打 败 {reg8}个 对 手， 你 有 资 格 获 得 {reg10}法 郎。 
+dlga_arena_master_fight_result:arena_master_pre_talk.6|恭 喜 你！ 冠 军！ 你 的 战 斗 将 会 被 人 们 记 住！ 你 成 为 最 后 一 个 站 立 的 人， 你 理 所 当 然 应 该 获 得 大 奖： {reg10}个 法 郎。 
 dlga_start:arena_master_pre_talk|你 好 {playername}。 很 高 兴 又 见 到 你 了。 
 dlga_arena_master_pre_talk:arena_master_talk|你 想 做 点 什 么？ 
 dlga_arena_master_talk:arena_master_melee_pretalk|关 于 真 剑 决 斗。 
@@ -2515,7 +2515,7 @@ dlga_galeas_sell_prisoners_2:close_window|如 果 你 又 抓 到 俘 虏 了，
 dlga_bandit_introduce:bandit_talk|{s5}
 dlga_bandit_talk:close_window|除 了 让 你 尝 尝 我 手 里 的 兵 刃 的 滋 味， 我 没 什 么 可 以 给 你 的， 你 这 个 人 渣！ 
 dlga_bandit_talk:bandit_barter|没 必 要 打 架， 我 能 付 得 起 过 路 费。 
-dlga_bandit_barter:bandit_barter_2|只 谋 财 不 害 命， 这 是 我 们 最 希 望 见 到 的！ 嗯， 看 你 面 相， 我 估 摸 着 你 能 很 容 易 整 出 {reg5}第 纳 尔 来。 拿 出 来， 我 们 就 让 你 继 续 上 路。 
+dlga_bandit_barter:bandit_barter_2|只 谋 财 不 害 命， 这 是 我 们 最 希 望 见 到 的！ 嗯， 看 你 面 相， 我 估 摸 着 你 能 很 容 易 整 出 {reg5}法 郎 来。 拿 出 来， 我 们 就 让 你 继 续 上 路。 
 dlga_bandit_barter_2:bandit_barter_3a|好 吧。 这 些 钱 你 拿 去 吧。 
 dlga_bandit_barter_2:bandit_barter_3b|我 没 带 那 么 多 钱。 
 dlga_bandit_barter_3b:close_window|这 太 糟 了。 我 想 我 可 能 要 把 你 当 奴 隶 卖 了。 抓 住 {他/她}， 兄 弟 们 上！ 
@@ -2538,9 +2538,9 @@ dlga_party_encounter_routed_agents_are_caught:party_encounter_routed_agents_are_
 dlga_party_encounter_routed_agents_are_caught:close_window|好 吧， 这 次 我 们 就 发 善 心 放 过 你， 但 是 记 住， 下 一 次 你 就 不 会 有 这 么 好 的 运 气 了。 
 dlga_party_encounter_routed_agents_are_caught2:close_window|你 没 有 一 点 慈 悲 之 心 吗？ 好 吧， 我 们 将 会 拼 死 战 到 最 后 一 人！ 
 dlga_party_encounter_routed_agents_are_caught2:close_window.1|{s1}
-dlga_sell_prisoner_outlaws:sell_prisoner_outlaws|嗯。 每 一 个 劫 匪 我 给 你 10 第 纳 尔， 一 共 就 是 {reg1}第 纳 尔， 这 里 的 {reg0}个 人。 
-dlga_sell_prisoner_outlaws:sell_prisoner_outlaws.1|让 我 看 看。 你 带 来 {reg0}个 强 盗， 20 第 纳 尔 那 么 一 共 {reg1}第 纳 尔。 
-dlga_sell_prisoner_outlaws:sell_prisoner_outlaws.2|嗯 嗯， 你 抓 了 {reg0}个 土 匪。 他 们 每 个 值 30 第 纳 尔， 所 以 我 给 你 一 共 {reg1}第 纳 尔。 
+dlga_sell_prisoner_outlaws:sell_prisoner_outlaws|嗯。 每 一 个 劫 匪 我 给 你 10 法 郎， 一 共 就 是 {reg1}法 郎， 这 里 的 {reg0}个 人。 
+dlga_sell_prisoner_outlaws:sell_prisoner_outlaws.1|让 我 看 看。 你 带 来 {reg0}个 强 盗， 20 法 郎 那 么 一 共 {reg1}法 郎。 
+dlga_sell_prisoner_outlaws:sell_prisoner_outlaws.2|嗯 嗯， 你 抓 了 {reg0}个 土 匪。 他 们 每 个 值 30 法 郎， 所 以 我 给 你 一 共 {reg1}法 郎。 
 dlga_sell_prisoner_outlaws:sell_prisoner_outlaws_finished|我 估 计 这 样 就 可 以 了， 还 有 吗。 
 dlga_prisoner_chat:prisoner_chat_2|不 要 想 逃 跑 或 是 做 别 的 什 么 蠢 事， 我 盯 着 你 呢。 
 dlga_prisoner_chat_2:close_window|我 发 誓 我 不 会。 
@@ -2575,7 +2575,7 @@ dlga_town_dweller_ask_info:close_window|{s10}{s11}
 dlga_town_dweller_talk:town_dweller_ask_situation|这 里 的 生 活 状 态 如 何？ 
 dlga_town_dweller_ask_situation:town_dweller_poor|灾 难 降 临 在 我 家 里 面 了， {先 生/夫 人}。 我 们 自 己 没 有 地， 而 别 人 既 没 钱 雇 我 们， 也 帮 不 了 我 们。 我 可 怜 的 孩 子 躺 在 家 里 又 病 又 饿。 我 不 知 道 该 怎 么 办。 
 dlga_town_dweller_ask_situation:town_dweller_poor.1|我 的 命 太 苦 了， {先 生/夫 人}。 我 已 经 一 个 月 都 找 不 到 工 作 了， 我 可 怜 的 孩 子 每 天 都 饿 着 肚 子。 我 的 邻 居 也 同 样 很 穷， 他 们 根 本 帮 不 了 我。 
-dlga_town_dweller_poor:town_dweller_poor_paid|那 么 收 下 这 300 第 纳 尔。 我 希 望 这 可 以 帮 助 你 和 你 的 家 人。 
+dlga_town_dweller_poor:town_dweller_poor_paid|那 么 收 下 这 300 法 郎。 我 希 望 这 可 以 帮 助 你 和 你 的 家 人。 
 dlga_town_dweller_poor:town_dweller_poor_not_paid|很 明 显 你 需 要 去 别 的 地 方 试 试 运 气， 或 者 学 学 别 的 营 生。 
 dlga_town_dweller_poor_not_paid:close_window|是 的 {先 生/夫 人}。 我 会 照 你 说 的 做 的。 
 dlga_town_dweller_poor_paid:close_window|{我 的 大 人/尊 敬 的， 好 心 的 女 士}。 你 太 好 心 太 大 方 了。 我 要 告 诉 所 有 人 你 是 怎 么 帮 助 我 们 的。 
@@ -2631,7 +2631,7 @@ dlga_merchant_quest_1_prologue_2:merchant_quest_1_prologue_3|我 不 知 道 我
 dlga_merchant_quest_1_prologue_3:merchant_quest_1a|这 就 是 我 要 说 的。 你 看 上 去 像 是 个 会 舞 刀 弄 枪 的 人—— 而 更 重 要 的， 你 一 定 有 所 抱 负， 否 则 你 就 不 会 来 欧 洲 追 寻 你 的 命 运 了。 那 么， 我 要 你 去 做 的 就 是 ： 召 集 一 小 支 部 队， 跟 踪 这 些 强 盗 到 他 们 的 老 巢， 教 训 他 们 一 顿， 让 他 们 永 远 记 住 向 我 动 手 会 有 什 么 后 果， 然 后 把 我 的 兄 弟 安 全 地 带 回 来。 作 为 回 报， 你 会 得 到 我 永 久 的 感 激 和 一 大 笔 报 酬。 你 有 兴 趣 吗？ 
 dlga_merchant_quest_1a:merchant_quest_1b|我 有 兴 趣。 
 dlga_merchant_quest_1a:close_window|我 对 此 不 感 兴 趣， 我 有 更 重 要 的 事 情 去 做。 
-dlga_merchant_quest_1b:merchant_quest_1c|可 是， 你 没 法 自 己 一 个 人 去 办 这 件 事 情。 如 果 你 打 算 去 单 枪 匹 马 对 付 那 整 伙 人， 我 保 证， 猎 人 反 而 会 被 猎 物 杀 死。 你 首 先 得 去 召 集 一 群 志 愿 兵。 这 附 近 的 村 庄 里 总 是 有 些 小 伙 子， 希 望 能 找 到 比 耕 地 捕 鱼 更 有 趣 的 工 作 去 做。 如 果 你 付 他 们 钱 他 们 就 会 跟 你 走。 那 么…… 带 上 这 包 一 百 个 第 纳 尔。 就 把 它 当 作 你 报 酬 的 预 付 款 去 村 子 里 转 转， 用 这 些 钱 去 招 些 人 手。 我 估 计 你 至 少 需 要 五 个 部 下 才 能 去 对 付 那 些 强 盗。 
+dlga_merchant_quest_1b:merchant_quest_1c|可 是， 你 没 法 自 己 一 个 人 去 办 这 件 事 情。 如 果 你 打 算 去 单 枪 匹 马 对 付 那 整 伙 人， 我 保 证， 猎 人 反 而 会 被 猎 物 杀 死。 你 首 先 得 去 召 集 一 群 志 愿 兵。 这 附 近 的 村 庄 里 总 是 有 些 小 伙 子， 希 望 能 找 到 比 耕 地 捕 鱼 更 有 趣 的 工 作 去 做。 如 果 你 付 他 们 钱 他 们 就 会 跟 你 走。 那 么…… 带 上 这 包 一 百 个 法 郎。 就 把 它 当 作 你 报 酬 的 预 付 款 去 村 子 里 转 转， 用 这 些 钱 去 招 些 人 手。 我 估 计 你 至 少 需 要 五 个 部 下 才 能 去 对 付 那 些 强 盗。 
 dlga_merchant_quest_1c:merchant_quest_1d|很 好， 先 生。 我 会 去 周 围 的 村 庄 召 集 人 手。 
 dlga_merchant_quest_1d:close_window|好 的。 等 你 召 集 到 足 够 的 人 手 之 后 你 可 以 在 {s1}这 里 的 酒 馆 再 次 找 到 我。 那 时 我 们 再 商 量 下 一 步 怎 么 做。 
 dlga_start:battle_reason_stated.1|投 降 或 者 去 死， 你 自 己 选 
@@ -2643,7 +2643,7 @@ dlga_view_char:free|还 有 什 么 事 吗？
 dlga_end:close_window|【 完 成 】 
 dlga_start:threaten_1|不 想 死 的 话， 就 放 下 武 器 投 降 
 dlga_threaten_1:end|那 就 要 看 你 的 本 事 了
-dlga_member_direct_campaign:member_direct_campaign_choice|是， {我 的 大 人/尊 敬 的 女 士}。 你 要 送 什 么 消 息 给 封 臣 们？ 
+dlga_member_direct_campaign:member_direct_campaign_choice|是， {我 的 大 人/尊 敬 的 女 士}。 你 要 送 什 么 消 息 给 麾 下 将 领 们？ 
 dlga_member_direct_campaign_choice:member_direct_campaign_call_to_arms_verify|我 想 发 动 一 次 新 的 战 役， 我 们 把 部 队 都 召 集 到 这 里 吧。 
 dlga_member_direct_campaign_choice:member_give_order_disband_army_verify|我 想 停 止 战 役 并 让 所 有 人 都 回 去。 
 dlga_member_direct_campaign_choice:member_give_order_invite_feast_verify|我 想 邀 请 王 国 的 领 主 们 参 加 在 {s4}举 办 的 宴 会。
