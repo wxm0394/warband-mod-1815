@@ -1,5 +1,5 @@
 itemsfile version 3
-1052
+1136
  itm_no_item INVALID_ITEM INVALID_ITEM 1  invalid_item 0  12582914 9223388529554358287 3 0 1.500000 100 0 0 0 0 16384 103 0 90 0 522 528
  0
 0
@@ -4283,6 +4283,367 @@ itemsfile version 3
  itm_javelin_bow_ammo Shooting_Javelins Shooting_Javelins 2  javelin_bow_ammo 0  javelins_quiver_new 3458764513820540928  32773 2147483648 0 0 4.000000 100 0 0 0 0 0 0 0 75 15 290 0
  0
 0
+
+ itm_nwe_austrian_infantry_briquet [NWE]_Sword_Bayonet [NWE]_Sword_Bayonet 2  nwe_Austrian_infantry_briquet 0  nwe_Austrian_infantry_briquet_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 0.000000 100 0 0 0 0 22528 95 0 63 0 276 22
+ 0
+0
+
+ itm_nwe_austrian_infantry_briquet_black [NWE]_Sword_Bayonet [NWE]_Sword_Bayonet 2  nwe_Austrian_infantry_briquet 0  nwe_Austrian_infantry_briquet_black_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 0.000000 100 0 0 0 0 22528 95 0 63 0 276 22
+ 0
+0
+
+ itm_nwe_banhammer [NWE]_Banhammer [NWE]_Banhammer 1  nwe_ban_hammer 0  280253169668 9223635919670608096 169 8202 10.000000 100 0 0 0 0 59392 86 0 170 0 762 762
+ 0
+0
+
+ itm_nwe_british_baker_bayonet [NWE]_Sword_Bayonet [NWE]_Sword_Bayonet 2  nwe_British_baker_bayonet 0  nwe_British_baker_bayonet_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 0.000000 100 0 0 0 0 22528 95 0 63 0 276 22
+ 0
+0
+
+ itm_nwe_british_baker_rifle [NWE]_Rifle [NWE]_Rifle 1  nwe_baker_rifle 0  70369288454161 555393482752 683 0 3.000000 100 0 0 87 0 0 18 250 0 1 356 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_british_brown_bess [NWE]_British_Infantry_Musket [NWE]_British_Infantry_Musket 1  nwe_brown_bess_musket 0  70369556889617 555393482752 683 0 3.500000 100 0 0 75 0 0 23 250 0 1 356 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_british_carbine [NWE]_Cavalry_Carbine [NWE]_Cavalry_Carbine 1  nwe_paget_carabine 0  4573968914776081 555393482752 683 0 3.000000 100 0 0 65 0 0 27 250 0 1 356 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_british_heavy_cav_sword [NWE]_Heavy_Cavalry_Sword [NWE]_Heavy_Cavalry_Sword 2  nwe_1796_heavy_cavalry_sword 0  nwe_1796_heavy_cavalry_sword_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 3.000000 100 0 0 0 0 36864 91 0 111 0 288 36
+ 0
+0
+
+ itm_nwe_british_highlander_officer_sword [NWE]_Highlander_Officer_Sword [NWE]_Highlander_Officer_Sword 2  nwe_scottish_broadsword 0  nwe_scottish_broadsword_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 1.500000 100 0 0 0 0 32768 95 0 95 0 285 32
+ 0
+0
+
+ itm_nwe_british_light_cav_sabre [NWE]_Light_Cavalry_Sabre [NWE]_Light_Cavalry_Sabre 2  nwe_1796_light_cavalry_saber 0  nwe_1796_light_cavalry_saber_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 2.000000 100 0 0 0 0 33792 93 0 102 0 286 33
+ 0
+0
+
+ itm_nwe_british_officer_sword [NWE]_Officer_Sword [NWE]_Officer_Sword 2  nwe_Russian_officer_sword 0  nwe_British_officer_sword_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 1.500000 100 0 0 0 0 32768 95 0 100 0 285 32
+ 0
+0
+
+ itm_nwe_british_pistol [NWE]_Pistol [NWE]_Pistol 1  nwe_new_land_pattern_pistol 0  4503600168501264 483721150464 230 0 1.500000 100 0 0 25 0 0 30 200 0 1 316 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_french_art_off_sword [NWE]_Artillery_Officer_Sword [NWE]_Artillery_Officer_Sword 2  nwe_Artillery_officer_sword 0  nwe_Artillery_officer_sword_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 1.500000 100 0 0 0 0 32768 92 0 108 0 285 32
+ 0
+0
+
+ itm_nwe_french_briquet [NWE]_Sabre_Briquet [NWE]_Sabre_Briquet 2  nwe_Sabre_briquet_french 0  nwe_Sabre_briquet_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 0.000000 100 0 0 0 0 22528 95 0 63 0 276 22
+ 0
+0
+
+ itm_nwe_french_briquet_garde [NWE]_Guard_Sabre_Briquet [NWE]_Guard_Sabre_Briquet 2  nwe_Garde_briquet 0  nwe_Guard_briquet_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 0.000000 100 0 0 0 0 22528 95 0 77 0 276 22
+ 0
+0
+
+ itm_nwe_french_carabineer_sword [NWE]_Heavy_Cavalry_Sword [NWE]_Heavy_Cavalry_Sword 2  nwe_Carabineer_sword 0  nwe_Carabineer_sword_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 3.000000 100 0 0 0 0 36864 91 0 111 0 288 36
+ 0
+0
+
+ itm_nwe_french_cav_pistol [NWE]_Pistol [NWE]_Pistol 1  nwe_french_cav_pistol 0  4503600168501264 483721150464 230 0 1.500000 100 0 0 25 0 0 30 200 0 1 316 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_french_charleville [NWE]_French_Infantry_Musket [NWE]_French_Infantry_Musket 1  nwe_french_charleville 0  70369556889617 555393482752 683 0 3.500000 100 0 0 75 0 0 23 250 0 1 356 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_french_heavy_cav_off_sabre [NWE]_Heavy_Cavalry_Sabre [NWE]_Heavy_Cavalry_Sabre 2  nwe_Officer_heavy_cavalry_sword 0  nwe_Officer_heavy_cavalry_sword_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 3.000000 100 0 0 0 0 36864 91 0 111 0 288 36
+ 0
+0
+
+ itm_nwe_french_heavy_cav_sabre_garde [NWE]_Heavy_Cavalry_Sabre [NWE]_Heavy_Cavalry_Sabre 2  nwe_Guard_heavy_cavalry_sabre 0  nwe_Guard_heavy_cavalry_sabre_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 3.000000 100 0 0 0 0 36864 91 0 111 0 288 36
+ 0
+0
+
+ itm_nwe_french_inf_off_sabre [NWE]_Infantry_Sabre [NWE]_Infantry_Sabre 2  nwe_Infantry_officer_sword 0  nwe_Infantry_officer_sword_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 1.500000 100 0 0 0 0 32768 95 0 100 0 285 32
+ 0
+0
+
+ itm_nwe_french_inf_off_sabre_garde [NWE]_Imperial_Guard_Officer_Sabre [NWE]_Imperial_Guard_Officer_Sabre 2  nwe_Guard_infantry_officer_sabre 0  nwe_Guard_infantry_officer_sabre_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 1.500000 100 0 0 0 0 32768 95 0 97 0 285 32
+ 0
+0
+
+ itm_nwe_french_lance [NWE]_Lance [NWE]_Lance 1  nwe_Lance_french 0  11821952381763588 9007199456067840 180 8202 2.500000 100 0 0 0 0 25600 76 0 185 0 286 281
+ 0
+0
+
+ itm_nwe_french_light_cav_off_sabre [NWE]_Light_Cavalry_Sabre [NWE]_Light_Cavalry_Sabre 2  nwe_Officer_light_cav_sabre 0  nwe_Officer_light_cav_sabre_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 2.000000 100 0 0 0 0 33792 93 0 102 0 286 33
+ 0
+0
+
+ itm_nwe_french_light_cav_sabre [NWE]_Light_Cavalry_Sabre [NWE]_Light_Cavalry_Sabre 2  nwe_Sabre_cavalerie_legere 0  nwe_Sabre_cavalerie_legere_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 2.000000 100 0 0 0 0 33792 93 0 102 0 286 33
+ 0
+0
+
+ itm_nwe_french_light_cav_sabre_garde [NWE]_Light_Cavalry_Sabre [NWE]_Light_Cavalry_Sabre 2  nwe_Garde_light_cav_sabre 0  nwe_Garde_light_cav_sabre_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 2.000000 100 0 0 0 0 33792 93 0 102 0 286 33
+ 0
+0
+
+ itm_nwe_french_light_inf_off_sabre [NWE]_Light_Infantry_Sabre [NWE]_Light_Infantry_Sabre 2  nwe_Saber_voltigeur 0  nwe_Saber_voltigeur_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 1.500000 100 0 0 0 0 32768 95 0 97 0 285 32
+ 0
+0
+
+ itm_nwe_french_line_cav_sabre [NWE]_Line_Cavalry_Sabre [NWE]_Line_Cavalry_Sabre 2  nwe_Line_cav_ANXIII 0  nwe_Line_cav_ANXIII_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 3.000000 100 0 0 0 0 36864 91 0 111 0 288 36
+ 0
+0
+
+ itm_nwe_french_mousquiton [NWE]_Cavalry_Carbine [NWE]_Cavalry_Carbine 1  nwe_french_mousquiton 0  4573968914776081 555393482752 683 0 3.000000 100 0 0 65 0 0 27 250 0 1 356 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_french_mousquiton_light [NWE]_Light_Cavalry_Carbine [NWE]_Light_Cavalry_Carbine 1  nwe_french_mousquiton_light 0  4573968914776081 555393482752 683 0 3.000000 100 0 0 65 0 0 27 250 0 1 356 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_french_sappeur_sword [NWE]_Sapper_Sword [NWE]_Sapper_Sword 2  nwe_Sappeur_sword 0  nwe_Sappeur_sword_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 0.000000 100 0 0 0 0 22528 95 0 72 0 276 22
+ 0
+0
+
+ itm_nwe_french_versailles [NWE]_French_Infantry_Musket [NWE]_French_Infantry_Musket 1  nwe_french_versailles 0  70369556889617 555393482752 683 0 3.500000 100 0 0 75 0 0 23 250 0 1 356 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_nwe_es_dragoon_musket [NWE]_Cavalry_Musket [NWE]_Cavalry_Musket 1  nwe_nwe_es_dragoon_musket 0  4573968914776081 555393482752 683 0 3.000000 100 0 0 72 0 0 25 250 0 1 356 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_nwe_es_escopeta_carbine [NWE]_Catalonian_Escopeta_Carbine [NWE]_Catalonian_Escopeta_Carbine 1  nwe_nwe_es_escopeta_carbine 0  4573968914776081 555393482752 683 0 3.000000 100 0 0 87 0 0 18 250 0 1 356 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_nwe_es_heavy_cavalry_sabre [NWE]_Heavy_Cavalry_Sabre [NWE]_Heavy_Cavalry_Sabre 2  nwe_nwe_es_heavy_cavalry_sabre 0  nwe_nwe_es_heavy_cavalry_sabre_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 3.000000 100 0 0 0 0 36864 91 0 111 0 288 36
+ 0
+0
+
+ itm_nwe_nwe_es_infantry_briquet [NWE]_Sword_Bayonet [NWE]_Sword_Bayonet 2  nwe_nwe_es_infantry_briquet 0  nwe_nwe_es_infantry_briquet_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 0.000000 100 0 0 0 0 22528 95 0 63 0 276 22
+ 0
+0
+
+ itm_nwe_nwe_es_lance1 [NWE]_Lance [NWE]_Lance 1  nwe_nwe_es_lance1 0  11821952381763588 9007199456067840 180 8202 2.500000 100 0 0 0 0 25600 76 0 185 0 286 281
+ 0
+0
+
+ itm_nwe_nwe_es_light_cav_sabre [NWE]_Light_Cavalry_Sabre [NWE]_Light_Cavalry_Sabre 2  nwe_nwe_es_light_cav_sabre 0  nwe_nwe_es_light_cav_sabre_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 2.000000 100 0 0 0 0 33792 93 0 102 0 286 33
+ 0
+0
+
+ itm_nwe_nwe_es_musket_m1757 [NWE]_Spanish_Infantry_Musket [NWE]_Spanish_Infantry_Musket 1  nwe_nwe_es_musket_m1757 0  70369556889617 555393482752 683 0 3.500000 100 0 0 75 0 0 23 250 0 1 356 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_nwe_es_officer_sword [NWE]_Infantry_Sabre [NWE]_Infantry_Sabre 2  nwe_nwe_es_officer_sword 0  nwe_nwe_es_officer_sword_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 1.500000 100 0 0 0 0 32768 95 0 100 0 285 32
+ 0
+0
+
+ itm_nwe_nwe_es_pistol [NWE]_Pistol [NWE]_Pistol 1  nwe_nwe_es_pistol 0  4503600168501264 483721150464 230 0 1.500000 100 0 0 25 0 0 30 200 0 1 316 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_nwe_fr_rifle [NWE]_Rifle [NWE]_Rifle 1  nwe_french_mousquiton_light 0  70369288454161 555393482752 683 0 3.000000 100 0 0 87 0 0 18 250 0 1 356 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_nwe_ott_dragoon_musket [NWE]_Cavalry_Musket [NWE]_Cavalry_Musket 1  nwe_nwe_ott_dragoon_musket 0  4573968914776081 555393482752 683 0 3.000000 100 0 0 72 0 0 25 250 0 1 356 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_nwe_ott_lance [NWE]_Lance [NWE]_Lance 1  nwe_nwe_ott_lance 0  11821952381763588 9007199456067840 180 8202 2.500000 100 0 0 0 0 25600 76 0 185 0 286 281
+ 0
+0
+
+ itm_nwe_nwe_ott_musket [NWE]_Ottoman_Infantry_Musket [NWE]_Ottoman_Infantry_Musket 1  nwe_nwe_ott_musket 0  70369556889617 555393482752 683 0 3.500000 100 0 0 75 0 0 23 250 0 1 356 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_nwe_ott_rifle [NWE]_Rifle [NWE]_Rifle 1  nwe_nwe_ott_rifle 0  70369288454161 555393482752 683 0 3.000000 100 0 0 87 0 0 18 250 0 1 356 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_nwe_ott_short_carbine [NWE]_Short_Carbine [NWE]_Short_Carbine 1  nwe_nwe_ott_short_carbine 0  4573968377905169 555393482752 683 0 3.000000 100 0 0 40 0 0 29 250 0 1 356 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_nwe_ott_shotgun [NWE]_Musketoon [NWE]_Musketoon 1  nwe_nwe_ott_short_carbine 0  4573968914776081 555393482752 683 0 3.000000 100 0 0 54 0 0 18 180 0 1 326 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_nwe_pruss_brun_lance [NWE]_Lance [NWE]_Lance 1  nwe_nwe_pruss_brun_lance 0  11821952381763588 9007199456067840 180 8202 2.500000 100 0 0 0 0 25600 76 0 185 0 286 281
+ 0
+0
+
+ itm_nwe_prussian_musket_1806 [NWE]_Infantry_Musket [NWE]_Infantry_Musket 1  nwe_prussian_kuhfuss 0  70369556889617 555393482752 683 0 3.500000 100 0 0 75 0 0 23 250 0 1 356 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_prussian_potsdam [NWE]_Prussian_Infantry_Musket [NWE]_Prussian_Infantry_Musket 1  nwe_potsdam_musket 0  70369556889617 555393482752 683 0 3.500000 100 0 0 75 0 0 23 250 0 1 356 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_russian_briquet_1807 [NWE]_Sabre_Briquet [NWE]_Sabre_Briquet 2  nwe_Russian_briquet_1807 0  nwe_Tesak_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 0.000000 100 0 0 0 0 22528 95 0 63 0 276 22
+ 0
+0
+
+ itm_nwe_russian_briquet_1807_black [NWE]_Sabre_Briquet [NWE]_Sabre_Briquet 2  nwe_Russian_briquet_1807 0  nwe_Tesak_black_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 0.000000 100 0 0 0 0 22528 95 0 63 0 276 22
+ 0
+0
+
+ itm_nwe_russian_briquet_1807_black_blackbelt [NWE]_Sabre_Briquet [NWE]_Sabre_Briquet 2  nwe_Russian_briquet_1807 0  nwe_Tesak_black_blackbelt_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 0.000000 100 0 0 0 0 22528 95 0 63 0 276 22
+ 0
+0
+
+ itm_nwe_russian_briquet_1807_landwehr [NWE]_Sabre_Briquet [NWE]_Sabre_Briquet 2  nwe_Russian_briquet_1807 0  nwe_Tesak_landwehr_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 0.000000 100 0 0 0 0 22528 95 0 63 0 276 22
+ 0
+0
+
+ itm_nwe_russian_cavalry_stutzer_1803 [NWE]_Short_Carbine [NWE]_Short_Carbine 1  nwe_Russian_cavalry_stutzer_1803 0  4573968377905169 555393482752 683 0 3.000000 100 0 0 40 0 0 29 250 0 1 356 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_russian_cossack_pike [NWE]_Lance [NWE]_Lance 1  nwe_Russian_cossack_pike 0  11821952381763588 9007199456067840 180 8202 2.500000 100 0 0 0 0 25600 76 0 185 0 286 281
+ 0
+0
+
+ itm_nwe_russian_guard_off_sword [NWE]_Officer_Sword [NWE]_Officer_Sword 2  nwe_Russian_guard_off_sword 0  nwe_Russian_guard_off_sword_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 1.500000 100 0 0 0 0 33792 95 0 100 0 285 33
+ 0
+0
+
+ itm_nwe_russian_guard_sword_1799 [NWE]_Heavy_Cavalry_Sword [NWE]_Heavy_Cavalry_Sword 2  nwe_Russian_guard_sword_1799 0  nwe_Russian_guard_sword_1799_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 3.000000 100 0 0 0 0 36864 91 0 111 0 288 36
+ 0
+0
+
+ itm_nwe_russian_gusarskiy_karabin [NWE]_Musketoon [NWE]_Musketoon 1  nwe_Russian_gusarskiy_karabin 0  4573968914776081 555393482752 683 0 3.000000 100 0 0 54 0 0 18 180 0 1 326 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_russian_jaeger_bayonet [NWE]_Sword_Bayonet [NWE]_Sword_Bayonet 2  nwe_Russian_jaeger_bayonet 0  nwe_Kortik_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 0.000000 100 0 0 0 0 22528 95 0 63 0 276 22
+ 0
+0
+
+ itm_nwe_russian_jaeger_bayonet_jaeger [NWE]_Sword_Bayonet [NWE]_Sword_Bayonet 2  nwe_Russian_jaeger_bayonet 0  nwe_Kortik_jaeger_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 0.000000 100 0 0 0 0 22528 95 0 63 0 276 22
+ 0
+0
+
+ itm_nwe_russian_kindjal [NWE]_Cossack_Knife [NWE]_Cossack_Knife 1  nwe_Russian_kindjal 0  12664834 9223372037685248015 210 155668 1.000000 100 0 0 0 0 18432 96 0 45 0 274 18
+ 0
+0
+
+ itm_nwe_russian_lancer_pike [NWE]_Lance [NWE]_Lance 1  nwe_Russian_lancer_pike 0  11821952381763588 9007199456067840 180 8202 2.500000 100 0 0 0 0 25600 76 0 185 0 286 281
+ 0
+0
+
+ itm_nwe_russian_officer_sword [NWE]_Officer_Sword [NWE]_Officer_Sword 2  nwe_Russian_officer_sword 0  nwe_Russian_officer_sword_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 1.500000 100 0 0 0 0 32768 95 0 100 0 285 32
+ 0
+0
+
+ itm_nwe_russian_officer_sword_jaeger [NWE]_Officer_Sword [NWE]_Officer_Sword 2  nwe_Russian_officer_sword 0  nwe_jaeger_officer_sword_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 1.500000 100 0 0 0 0 32768 95 0 100 0 285 32
+ 0
+0
+
+ itm_nwe_russian_opolcheniye_pike [NWE]_Pike [NWE]_Pike 1  nwe_Russian_opolcheniye_pike 0  11821949431119876 13229324106727680 125 8202 3.000000 100 0 0 0 0 0 70 0 188 0 286 512
+ 0
+0
+
+ itm_nwe_russian_peasant_2handed_axe [NWE]_Lumber_Axe [NWE]_Lumber_Axe 1  nwe_Russian_peasant_2handed_axe 0  2251800222957572 9227594161530601696 125 8202 2.500000 100 0 0 0 0 35840 70 0 64 0 256 35
+ 0
+0
+
+ itm_nwe_russian_peasant_axe [NWE]_Hand_Axe [NWE]_Hand_Axe 1  nwe_Russian_peasant_axe 0  80019458 9223388529822793742 87 262164 1.500000 100 0 0 0 9 33792 90 0 50 0 256 33
+ 0
+0
+
+ itm_nwe_russian_peasant_axe_landwehr [NWE]_Hand_Axe [NWE]_Hand_Axe 2  nwe_Russian_peasant_axe 0  nwe_Axe_landwehr_scabbard 3458764513820540928  80019458 9223388564182532110 87 262164 0.000000 100 0 0 0 9 33792 90 0 50 0 256 33
+ 0
+0
+
+ itm_nwe_russian_peasant_knife [NWE]_Knife [NWE]_Knife 1  nwe_Russian_peasant_knife 0  12664834 9223372037685248015 210 155668 1.000000 100 0 0 0 0 18432 96 0 27 0 274 18
+ 0
+0
+
+ itm_nwe_russian_peasant_kuvalda [NWE]_Sledgehammer [NWE]_Sledgehammer 1  nwe_Russian_peasant_kuvalda 0  2251800222957572 9227594161530601696 125 8202 2.500000 100 0 0 0 0 30720 75 0 64 0 517 542
+ 0
+0
+
+ itm_nwe_russian_peasant_pike [NWE]_Pike [NWE]_Pike 1  nwe_Russian_peasant_pike 0  11821949430874116 9007199456067840 125 8202 3.000000 100 0 0 0 0 0 70 0 258 0 286 512
+ 0
+0
+
+ itm_nwe_russian_peasant_rogatina [NWE]_Hunting_Spear [NWE]_Hunting_Spear 1  nwe_Russian_peasant_rogatina 0  11821949431119876 13229324106727680 125 8202 2.500000 100 0 0 0 0 6144 75 0 159 0 281 518
+ 0
+0
+
+ itm_nwe_russian_rifle_1805 [NWE]_Rifle [NWE]_Rifle 1  nwe_Russian_rifle_1805 0  70369288454161 555393482752 683 0 3.000000 100 0 0 87 0 0 18 250 0 1 356 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_nwe_russian_sabre_1798 [NWE]_Light_Cavalry_Sabre [NWE]_Light_Cavalry_Sabre 2  nwe_Russian_sabre_1798 0  nwe_Russian_sabre_1798_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 2.000000 100 0 0 0 0 33792 93 0 102 0 286 33
+ 0
+0
+
+ itm_nwe_russian_sabre_1809 [NWE]_Light_Cavalry_Sabre [NWE]_Light_Cavalry_Sabre 2  nwe_Russian_sabre_1809 0  nwe_Russian_sabre_1809_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 2.000000 100 0 0 0 0 33792 93 0 102 0 286 33
+ 0
+0
+
+ itm_nwe_russian_sappeur_dagger [NWE]_Short_Sword [NWE]_Short_Sword 2  nwe_Russian_sappeur_dagger 0  nwe_Sappeur_dagger_in_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 0.000000 100 0 0 0 0 22528 95 0 64 0 276 22
+ 0
+0
+
+ itm_nwe_russian_sword_1810 [NWE]_Dragoon_Sword [NWE]_Dragoon_Sword 2  nwe_Russian_sword_1810 0  nwe_Russian_sword_1810_scabbard 3458764513820540928  4259842 9223388564182532111 210 155668 2.000000 100 0 0 0 0 33792 91 0 111 0 286 33
+ 0
+0
+
+ itm_nwe_sapper_axe [NWE]_Sapper_Axe [NWE]_Sapper_Axe 1  nwe_sapper_axe 0  476381188 9227594165825568992 125 8202 2.500000 100 0 0 0 0 40960 70 0 100 0 256 40
+ 0
+0
+
+ itm_nwe_sapper_axe_rus [NWE]_Sapper_Axe [NWE]_Sapper_Axe 1  nwe_Russian_sappeur_axe 0  476381188 9227594165825568992 125 8202 2.500000 100 0 0 0 0 40960 70 0 100 0 256 40
+ 0
+0
+
+ itm_nwe_saxon_lance [NWE]_Lance [NWE]_Lance 1  nwe_saxon_ulan_pike 0  11821952381763588 9007199456067840 180 8202 2.500000 100 0 0 0 0 25600 76 0 185 0 286 281
+ 0
+0
+
+ itm_nwe_shovel [NWE]_Spade [NWE]_Spade 1  nwe_shovel 0  9007200200884228 4222130757566720 125 8202 2.500000 100 0 0 0 0 6144 75 0 140 0 272 518
+ 0
+0
+
+ itm_nwe_sniper_rifle [NWE]_Sniper_Rifle [NWE]_Sniper_Rifle 1  nwe_Russian_rifle_1805 0  6357009 555393482752 683 0 3.000000 100 0 0 100 0 0 44 250 0 40 300 0
+ 0
+1
+-51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
 
  itm_ccoop_new_items_end Items_End Items_End 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
  0

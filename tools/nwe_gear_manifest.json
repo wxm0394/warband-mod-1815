@@ -1,0 +1,897 @@
+{
+  "counts": {
+    "items_total": 84,
+    "textures": 14,
+    "materials": 28,
+    "meshes": 361
+  },
+  "shader_rewrites": {
+    "envmap_shader_noskin_bump_colorspec -> specular_shader_noskin_bump_high": 10,
+    "envmap_shader_noskin_bump_colorspec -> specular_shader": 12,
+    "envmap_shader_noskin_bump -> specular_shader_noskin_bump_high": 1,
+    "pennon_shader -> standart_shader_bump_nospec_high": 3,
+    "pennon_shader -> standart_shader_nobump_nospec": 1
+  },
+  "items": [
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_austrian_infantry_briquet",
+      "new_itm": "itm_nwe_austrian_infantry_briquet",
+      "display_name": "[NWE] Sword Bayonet",
+      "type": 2,
+      "meshes": [
+        "nwe_Austrian_infantry_briquet",
+        "nwe_Austrian_infantry_briquet_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_austrian_infantry_briquet_black",
+      "new_itm": "itm_nwe_austrian_infantry_briquet_black",
+      "display_name": "[NWE] Sword Bayonet",
+      "type": 2,
+      "meshes": [
+        "nwe_Austrian_infantry_briquet",
+        "nwe_Austrian_infantry_briquet_black_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_banhammer",
+      "new_itm": "itm_nwe_banhammer",
+      "display_name": "[NWE] Banhammer",
+      "type": 4,
+      "meshes": [
+        "nwe_ban_hammer"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_british_baker_bayonet",
+      "new_itm": "itm_nwe_british_baker_bayonet",
+      "display_name": "[NWE] Sword Bayonet",
+      "type": 2,
+      "meshes": [
+        "nwe_British_baker_bayonet",
+        "nwe_British_baker_bayonet_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_british_baker_rifle",
+      "new_itm": "itm_nwe_british_baker_rifle",
+      "display_name": "[NWE] Rifle",
+      "type": 17,
+      "meshes": [
+        "nwe_baker_rifle"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_british_brown_bess",
+      "new_itm": "itm_nwe_british_brown_bess",
+      "display_name": "[NWE] British Infantry Musket",
+      "type": 17,
+      "meshes": [
+        "nwe_brown_bess_musket"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_british_carbine",
+      "new_itm": "itm_nwe_british_carbine",
+      "display_name": "[NWE] Cavalry Carbine",
+      "type": 17,
+      "meshes": [
+        "nwe_paget_carabine"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_british_heavy_cav_sword",
+      "new_itm": "itm_nwe_british_heavy_cav_sword",
+      "display_name": "[NWE] Heavy Cavalry Sword",
+      "type": 2,
+      "meshes": [
+        "nwe_1796_heavy_cavalry_sword",
+        "nwe_1796_heavy_cavalry_sword_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_british_highlander_officer_sword",
+      "new_itm": "itm_nwe_british_highlander_officer_sword",
+      "display_name": "[NWE] Highlander Officer Sword",
+      "type": 2,
+      "meshes": [
+        "nwe_scottish_broadsword",
+        "nwe_scottish_broadsword_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_british_light_cav_sabre",
+      "new_itm": "itm_nwe_british_light_cav_sabre",
+      "display_name": "[NWE] Light Cavalry Sabre",
+      "type": 2,
+      "meshes": [
+        "nwe_1796_light_cavalry_saber",
+        "nwe_1796_light_cavalry_saber_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_british_officer_sword",
+      "new_itm": "itm_nwe_british_officer_sword",
+      "display_name": "[NWE] Officer Sword",
+      "type": 2,
+      "meshes": [
+        "nwe_Russian_officer_sword",
+        "nwe_British_officer_sword_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_british_pistol",
+      "new_itm": "itm_nwe_british_pistol",
+      "display_name": "[NWE] Pistol",
+      "type": 16,
+      "meshes": [
+        "nwe_new_land_pattern_pistol"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_french_art_off_sword",
+      "new_itm": "itm_nwe_french_art_off_sword",
+      "display_name": "[NWE] Artillery Officer Sword",
+      "type": 2,
+      "meshes": [
+        "nwe_Artillery_officer_sword",
+        "nwe_Artillery_officer_sword_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_french_briquet",
+      "new_itm": "itm_nwe_french_briquet",
+      "display_name": "[NWE] Sabre Briquet",
+      "type": 2,
+      "meshes": [
+        "nwe_Sabre_briquet_french",
+        "nwe_Sabre_briquet_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_french_briquet_garde",
+      "new_itm": "itm_nwe_french_briquet_garde",
+      "display_name": "[NWE] Guard Sabre Briquet",
+      "type": 2,
+      "meshes": [
+        "nwe_Garde_briquet",
+        "nwe_Guard_briquet_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_french_carabineer_sword",
+      "new_itm": "itm_nwe_french_carabineer_sword",
+      "display_name": "[NWE] Heavy Cavalry Sword",
+      "type": 2,
+      "meshes": [
+        "nwe_Carabineer_sword",
+        "nwe_Carabineer_sword_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_french_cav_pistol",
+      "new_itm": "itm_nwe_french_cav_pistol",
+      "display_name": "[NWE] Pistol",
+      "type": 16,
+      "meshes": [
+        "nwe_french_cav_pistol"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_french_charleville",
+      "new_itm": "itm_nwe_french_charleville",
+      "display_name": "[NWE] French Infantry Musket",
+      "type": 17,
+      "meshes": [
+        "nwe_french_charleville"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_french_heavy_cav_off_sabre",
+      "new_itm": "itm_nwe_french_heavy_cav_off_sabre",
+      "display_name": "[NWE] Heavy Cavalry Sabre",
+      "type": 2,
+      "meshes": [
+        "nwe_Officer_heavy_cavalry_sword",
+        "nwe_Officer_heavy_cavalry_sword_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_french_heavy_cav_sabre_garde",
+      "new_itm": "itm_nwe_french_heavy_cav_sabre_garde",
+      "display_name": "[NWE] Heavy Cavalry Sabre",
+      "type": 2,
+      "meshes": [
+        "nwe_Guard_heavy_cavalry_sabre",
+        "nwe_Guard_heavy_cavalry_sabre_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_french_inf_off_sabre",
+      "new_itm": "itm_nwe_french_inf_off_sabre",
+      "display_name": "[NWE] Infantry Sabre",
+      "type": 2,
+      "meshes": [
+        "nwe_Infantry_officer_sword",
+        "nwe_Infantry_officer_sword_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_french_inf_off_sabre_garde",
+      "new_itm": "itm_nwe_french_inf_off_sabre_garde",
+      "display_name": "[NWE] Imperial Guard Officer Sabre",
+      "type": 2,
+      "meshes": [
+        "nwe_Guard_infantry_officer_sabre",
+        "nwe_Guard_infantry_officer_sabre_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_french_lance",
+      "new_itm": "itm_nwe_french_lance",
+      "display_name": "[NWE] Lance",
+      "type": 4,
+      "meshes": [
+        "nwe_Lance_french"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_french_light_cav_off_sabre",
+      "new_itm": "itm_nwe_french_light_cav_off_sabre",
+      "display_name": "[NWE] Light Cavalry Sabre",
+      "type": 2,
+      "meshes": [
+        "nwe_Officer_light_cav_sabre",
+        "nwe_Officer_light_cav_sabre_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_french_light_cav_sabre",
+      "new_itm": "itm_nwe_french_light_cav_sabre",
+      "display_name": "[NWE] Light Cavalry Sabre",
+      "type": 2,
+      "meshes": [
+        "nwe_Sabre_cavalerie_legere",
+        "nwe_Sabre_cavalerie_legere_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_french_light_cav_sabre_garde",
+      "new_itm": "itm_nwe_french_light_cav_sabre_garde",
+      "display_name": "[NWE] Light Cavalry Sabre",
+      "type": 2,
+      "meshes": [
+        "nwe_Garde_light_cav_sabre",
+        "nwe_Garde_light_cav_sabre_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_french_light_inf_off_sabre",
+      "new_itm": "itm_nwe_french_light_inf_off_sabre",
+      "display_name": "[NWE] Light Infantry Sabre",
+      "type": 2,
+      "meshes": [
+        "nwe_Saber_voltigeur",
+        "nwe_Saber_voltigeur_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_french_line_cav_sabre",
+      "new_itm": "itm_nwe_french_line_cav_sabre",
+      "display_name": "[NWE] Line Cavalry Sabre",
+      "type": 2,
+      "meshes": [
+        "nwe_Line_cav_ANXIII",
+        "nwe_Line_cav_ANXIII_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_french_mousquiton",
+      "new_itm": "itm_nwe_french_mousquiton",
+      "display_name": "[NWE] Cavalry Carbine",
+      "type": 17,
+      "meshes": [
+        "nwe_french_mousquiton"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_french_mousquiton_light",
+      "new_itm": "itm_nwe_french_mousquiton_light",
+      "display_name": "[NWE] Light Cavalry Carbine",
+      "type": 17,
+      "meshes": [
+        "nwe_french_mousquiton_light"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_french_sappeur_sword",
+      "new_itm": "itm_nwe_french_sappeur_sword",
+      "display_name": "[NWE] Sapper Sword",
+      "type": 2,
+      "meshes": [
+        "nwe_Sappeur_sword",
+        "nwe_Sappeur_sword_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_french_versailles",
+      "new_itm": "itm_nwe_french_versailles",
+      "display_name": "[NWE] French Infantry Musket",
+      "type": 17,
+      "meshes": [
+        "nwe_french_versailles"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_nwe_es_dragoon_musket",
+      "new_itm": "itm_nwe_nwe_es_dragoon_musket",
+      "display_name": "[NWE] Cavalry Musket",
+      "type": 17,
+      "meshes": [
+        "nwe_nwe_es_dragoon_musket"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_nwe_es_escopeta_carbine",
+      "new_itm": "itm_nwe_nwe_es_escopeta_carbine",
+      "display_name": "[NWE] Catalonian Escopeta Carbine",
+      "type": 17,
+      "meshes": [
+        "nwe_nwe_es_escopeta_carbine"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_nwe_es_heavy_cavalry_sabre",
+      "new_itm": "itm_nwe_nwe_es_heavy_cavalry_sabre",
+      "display_name": "[NWE] Heavy Cavalry Sabre",
+      "type": 2,
+      "meshes": [
+        "nwe_nwe_es_heavy_cavalry_sabre",
+        "nwe_nwe_es_heavy_cavalry_sabre_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_nwe_es_infantry_briquet",
+      "new_itm": "itm_nwe_nwe_es_infantry_briquet",
+      "display_name": "[NWE] Sword Bayonet",
+      "type": 2,
+      "meshes": [
+        "nwe_nwe_es_infantry_briquet",
+        "nwe_nwe_es_infantry_briquet_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_nwe_es_lance1",
+      "new_itm": "itm_nwe_nwe_es_lance1",
+      "display_name": "[NWE] Lance",
+      "type": 4,
+      "meshes": [
+        "nwe_nwe_es_lance1"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_nwe_es_light_cav_sabre",
+      "new_itm": "itm_nwe_nwe_es_light_cav_sabre",
+      "display_name": "[NWE] Light Cavalry Sabre",
+      "type": 2,
+      "meshes": [
+        "nwe_nwe_es_light_cav_sabre",
+        "nwe_nwe_es_light_cav_sabre_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_nwe_es_musket_m1757",
+      "new_itm": "itm_nwe_nwe_es_musket_m1757",
+      "display_name": "[NWE] Spanish Infantry Musket",
+      "type": 17,
+      "meshes": [
+        "nwe_nwe_es_musket_m1757"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_nwe_es_officer_sword",
+      "new_itm": "itm_nwe_nwe_es_officer_sword",
+      "display_name": "[NWE] Infantry Sabre",
+      "type": 2,
+      "meshes": [
+        "nwe_nwe_es_officer_sword",
+        "nwe_nwe_es_officer_sword_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_nwe_es_pistol",
+      "new_itm": "itm_nwe_nwe_es_pistol",
+      "display_name": "[NWE] Pistol",
+      "type": 16,
+      "meshes": [
+        "nwe_nwe_es_pistol"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_nwe_fr_rifle",
+      "new_itm": "itm_nwe_nwe_fr_rifle",
+      "display_name": "[NWE] Rifle",
+      "type": 17,
+      "meshes": [
+        "nwe_french_mousquiton_light"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_nwe_ott_dragoon_musket",
+      "new_itm": "itm_nwe_nwe_ott_dragoon_musket",
+      "display_name": "[NWE] Cavalry Musket",
+      "type": 17,
+      "meshes": [
+        "nwe_nwe_ott_dragoon_musket"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_nwe_ott_lance",
+      "new_itm": "itm_nwe_nwe_ott_lance",
+      "display_name": "[NWE] Lance",
+      "type": 4,
+      "meshes": [
+        "nwe_nwe_ott_lance"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_nwe_ott_musket",
+      "new_itm": "itm_nwe_nwe_ott_musket",
+      "display_name": "[NWE] Ottoman Infantry Musket",
+      "type": 17,
+      "meshes": [
+        "nwe_nwe_ott_musket"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_nwe_ott_rifle",
+      "new_itm": "itm_nwe_nwe_ott_rifle",
+      "display_name": "[NWE] Rifle",
+      "type": 17,
+      "meshes": [
+        "nwe_nwe_ott_rifle"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_nwe_ott_short_carbine",
+      "new_itm": "itm_nwe_nwe_ott_short_carbine",
+      "display_name": "[NWE] Short Carbine",
+      "type": 17,
+      "meshes": [
+        "nwe_nwe_ott_short_carbine"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_nwe_ott_shotgun",
+      "new_itm": "itm_nwe_nwe_ott_shotgun",
+      "display_name": "[NWE] Musketoon",
+      "type": 17,
+      "meshes": [
+        "nwe_nwe_ott_short_carbine"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_nwe_pruss_brun_lance",
+      "new_itm": "itm_nwe_nwe_pruss_brun_lance",
+      "display_name": "[NWE] Lance",
+      "type": 4,
+      "meshes": [
+        "nwe_nwe_pruss_brun_lance"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_prussian_musket_1806",
+      "new_itm": "itm_nwe_prussian_musket_1806",
+      "display_name": "[NWE] Infantry Musket",
+      "type": 17,
+      "meshes": [
+        "nwe_prussian_kuhfuss"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_prussian_potsdam",
+      "new_itm": "itm_nwe_prussian_potsdam",
+      "display_name": "[NWE] Prussian Infantry Musket",
+      "type": 17,
+      "meshes": [
+        "nwe_potsdam_musket"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_briquet_1807",
+      "new_itm": "itm_nwe_russian_briquet_1807",
+      "display_name": "[NWE] Sabre Briquet",
+      "type": 2,
+      "meshes": [
+        "nwe_Russian_briquet_1807",
+        "nwe_Tesak_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_briquet_1807_black",
+      "new_itm": "itm_nwe_russian_briquet_1807_black",
+      "display_name": "[NWE] Sabre Briquet",
+      "type": 2,
+      "meshes": [
+        "nwe_Russian_briquet_1807",
+        "nwe_Tesak_black_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_briquet_1807_black_blackbelt",
+      "new_itm": "itm_nwe_russian_briquet_1807_black_blackbelt",
+      "display_name": "[NWE] Sabre Briquet",
+      "type": 2,
+      "meshes": [
+        "nwe_Russian_briquet_1807",
+        "nwe_Tesak_black_blackbelt_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_briquet_1807_landwehr",
+      "new_itm": "itm_nwe_russian_briquet_1807_landwehr",
+      "display_name": "[NWE] Sabre Briquet",
+      "type": 2,
+      "meshes": [
+        "nwe_Russian_briquet_1807",
+        "nwe_Tesak_landwehr_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_cavalry_stutzer_1803",
+      "new_itm": "itm_nwe_russian_cavalry_stutzer_1803",
+      "display_name": "[NWE] Short Carbine",
+      "type": 17,
+      "meshes": [
+        "nwe_Russian_cavalry_stutzer_1803"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_cossack_pike",
+      "new_itm": "itm_nwe_russian_cossack_pike",
+      "display_name": "[NWE] Lance",
+      "type": 4,
+      "meshes": [
+        "nwe_Russian_cossack_pike"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_guard_off_sword",
+      "new_itm": "itm_nwe_russian_guard_off_sword",
+      "display_name": "[NWE] Officer Sword",
+      "type": 2,
+      "meshes": [
+        "nwe_Russian_guard_off_sword",
+        "nwe_Russian_guard_off_sword_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_guard_sword_1799",
+      "new_itm": "itm_nwe_russian_guard_sword_1799",
+      "display_name": "[NWE] Heavy Cavalry Sword",
+      "type": 2,
+      "meshes": [
+        "nwe_Russian_guard_sword_1799",
+        "nwe_Russian_guard_sword_1799_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_gusarskiy_karabin",
+      "new_itm": "itm_nwe_russian_gusarskiy_karabin",
+      "display_name": "[NWE] Musketoon",
+      "type": 17,
+      "meshes": [
+        "nwe_Russian_gusarskiy_karabin"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_jaeger_bayonet",
+      "new_itm": "itm_nwe_russian_jaeger_bayonet",
+      "display_name": "[NWE] Sword Bayonet",
+      "type": 2,
+      "meshes": [
+        "nwe_Russian_jaeger_bayonet",
+        "nwe_Kortik_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_jaeger_bayonet_jaeger",
+      "new_itm": "itm_nwe_russian_jaeger_bayonet_jaeger",
+      "display_name": "[NWE] Sword Bayonet",
+      "type": 2,
+      "meshes": [
+        "nwe_Russian_jaeger_bayonet",
+        "nwe_Kortik_jaeger_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_kindjal",
+      "new_itm": "itm_nwe_russian_kindjal",
+      "display_name": "[NWE] Cossack Knife",
+      "type": 2,
+      "meshes": [
+        "nwe_Russian_kindjal"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_lancer_pike",
+      "new_itm": "itm_nwe_russian_lancer_pike",
+      "display_name": "[NWE] Lance",
+      "type": 4,
+      "meshes": [
+        "nwe_Russian_lancer_pike"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_officer_sword",
+      "new_itm": "itm_nwe_russian_officer_sword",
+      "display_name": "[NWE] Officer Sword",
+      "type": 2,
+      "meshes": [
+        "nwe_Russian_officer_sword",
+        "nwe_Russian_officer_sword_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_officer_sword_jaeger",
+      "new_itm": "itm_nwe_russian_officer_sword_jaeger",
+      "display_name": "[NWE] Officer Sword",
+      "type": 2,
+      "meshes": [
+        "nwe_Russian_officer_sword",
+        "nwe_jaeger_officer_sword_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_opolcheniye_pike",
+      "new_itm": "itm_nwe_russian_opolcheniye_pike",
+      "display_name": "[NWE] Pike",
+      "type": 4,
+      "meshes": [
+        "nwe_Russian_opolcheniye_pike"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_peasant_2handed_axe",
+      "new_itm": "itm_nwe_russian_peasant_2handed_axe",
+      "display_name": "[NWE] Lumber Axe",
+      "type": 4,
+      "meshes": [
+        "nwe_Russian_peasant_2handed_axe"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_peasant_axe",
+      "new_itm": "itm_nwe_russian_peasant_axe",
+      "display_name": "[NWE] Hand Axe",
+      "type": 2,
+      "meshes": [
+        "nwe_Russian_peasant_axe"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_peasant_axe_landwehr",
+      "new_itm": "itm_nwe_russian_peasant_axe_landwehr",
+      "display_name": "[NWE] Hand Axe",
+      "type": 2,
+      "meshes": [
+        "nwe_Russian_peasant_axe",
+        "nwe_Axe_landwehr_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_peasant_knife",
+      "new_itm": "itm_nwe_russian_peasant_knife",
+      "display_name": "[NWE] Knife",
+      "type": 2,
+      "meshes": [
+        "nwe_Russian_peasant_knife"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_peasant_kuvalda",
+      "new_itm": "itm_nwe_russian_peasant_kuvalda",
+      "display_name": "[NWE] Sledgehammer",
+      "type": 4,
+      "meshes": [
+        "nwe_Russian_peasant_kuvalda"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_peasant_pike",
+      "new_itm": "itm_nwe_russian_peasant_pike",
+      "display_name": "[NWE] Pike",
+      "type": 4,
+      "meshes": [
+        "nwe_Russian_peasant_pike"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_peasant_rogatina",
+      "new_itm": "itm_nwe_russian_peasant_rogatina",
+      "display_name": "[NWE] Hunting Spear",
+      "type": 4,
+      "meshes": [
+        "nwe_Russian_peasant_rogatina"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_rifle_1805",
+      "new_itm": "itm_nwe_russian_rifle_1805",
+      "display_name": "[NWE] Rifle",
+      "type": 17,
+      "meshes": [
+        "nwe_Russian_rifle_1805"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_sabre_1798",
+      "new_itm": "itm_nwe_russian_sabre_1798",
+      "display_name": "[NWE] Light Cavalry Sabre",
+      "type": 2,
+      "meshes": [
+        "nwe_Russian_sabre_1798",
+        "nwe_Russian_sabre_1798_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_sabre_1809",
+      "new_itm": "itm_nwe_russian_sabre_1809",
+      "display_name": "[NWE] Light Cavalry Sabre",
+      "type": 2,
+      "meshes": [
+        "nwe_Russian_sabre_1809",
+        "nwe_Russian_sabre_1809_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_sappeur_dagger",
+      "new_itm": "itm_nwe_russian_sappeur_dagger",
+      "display_name": "[NWE] Short Sword",
+      "type": 2,
+      "meshes": [
+        "nwe_Russian_sappeur_dagger",
+        "nwe_Sappeur_dagger_in_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_russian_sword_1810",
+      "new_itm": "itm_nwe_russian_sword_1810",
+      "display_name": "[NWE] Dragoon Sword",
+      "type": 2,
+      "meshes": [
+        "nwe_Russian_sword_1810",
+        "nwe_Russian_sword_1810_scabbard"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_sapper_axe",
+      "new_itm": "itm_nwe_sapper_axe",
+      "display_name": "[NWE] Sapper Axe",
+      "type": 4,
+      "meshes": [
+        "nwe_sapper_axe"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_sapper_axe_rus",
+      "new_itm": "itm_nwe_sapper_axe_rus",
+      "display_name": "[NWE] Sapper Axe",
+      "type": 4,
+      "meshes": [
+        "nwe_Russian_sappeur_axe"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_saxon_lance",
+      "new_itm": "itm_nwe_saxon_lance",
+      "display_name": "[NWE] Lance",
+      "type": 4,
+      "meshes": [
+        "nwe_saxon_ulan_pike"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_shovel",
+      "new_itm": "itm_nwe_shovel",
+      "display_name": "[NWE] Spade",
+      "type": 4,
+      "meshes": [
+        "nwe_shovel"
+      ]
+    },
+    {
+      "source_mod": "[NWE]",
+      "orig_itm": "itm_sniper_rifle",
+      "new_itm": "itm_nwe_sniper_rifle",
+      "display_name": "[NWE] Sniper Rifle",
+      "type": 17,
+      "meshes": [
+        "nwe_Russian_rifle_1805"
+      ]
+    }
+  ]
+}

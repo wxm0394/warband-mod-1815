@@ -673,4 +673,23 @@ animations = [
   ['unused_horse_anim_98', 0, 0, [1.0, 'anim_horse', 0, 1, 0, 0, (0.0, 0.0, 0.0), 0.0]],
   ['unused_horse_anim_99', 0, 0, [1.0, 'anim_horse', 0, 1, 0, 0, (0.0, 0.0, 0.0), 0.0]],
   ['unused_horse_anim_100', 0, 0, [1.0, 'anim_horse', 0, 1, 0, 0, (0.0, 0.0, 0.0), 0.0]],
+
+
+  # === Imported from Napoleonic Wars Extended (firearm/cannon animations) ===
+  ['reload_musket_full', 0, 35651644, [3.0, 'man_reload', 0, 340, 67109380, 0, (0.0, 0.0, 0.0), 0.0]],
+  ['reload_musket_two_third', 0, 35651644, [1.9, 'man_reload', 110, 340, 67108868, 0, (0.0, 0.0, 0.0), 0.0]],
+  ['reload_musket_one_third', 0, 35651644, [0.8, 'man_reload', 270, 340, 67108868, 0, (0.0, 0.0, 0.0), 0.0]],
+  ['reload_pistol_half', 0, 35651644, [1.2, 'reload_pistol_new', 125, 250, 4, 0, (0.0, 0.0, 0.0), 0.0]],
+  ['reload_pistol_new', 0, 35651644, [1.2, 'reload_pistol_new', 125, 250, 4, 0, (0.0, 0.0, 0.0), 0.0]],
+  ['crouch_ready_pistol', 1679818752, 606093322, [0.3, 'crouch_fire_pistol', 1, 12, 7, 0, (0.0, 0.0, 0.0), 0.0]],
+  ['crouch_fire_pistol', 0, 35651644, [0.3, 'crouch_fire_pistol', 1, 12, 7, 0, (0.0, 0.0, 0.0), 0.0]],
+  ['ready_overswing_musket', 524288, 1679818762, [0.35, 'musket_upper_swing_butt', 12, 24, 7, 0, (0.0, 0.0, 0.0), 0.0]],
+  ['ready_thrust_musket', 524288, 1679818762, [0.5, 'musket_upper_swing', 1, 19, 7, 0, (0.0, 0.0, 0.0), 0.0]],
+  ['equip_bayonet', 0, 184549446, [0.3, 'equip_musket', 5, 13, 1, 0, (0.0, 0.0, 0.0), 0.0]],
+  ['unequip_bayonet', 0, 184549446, [0.3, 'equip_musket', 5, 13, 1, 0, (0.0, 0.0, 0.0), 0.0]],
+  ['cannon_load', 0, 33554496, [2.0, 'cannon_load', 0, 44, 6, 0, (0.0, 0.0, 0.0), 0.0]],
+  ['cannon_reload', 0, 33554496, [2.0, 'cannon_load', 0, 44, 6, 0, (0.0, 0.0, 0.0), 0.0]],
+  ['cannon_fire', 0, 33554496, [0.8, 'cannon_fire', 0, 32, 6, 0, (0.0, 0.0, 0.0), 0.0]],
+  ['rocket_load', 0, 33554496, [4.0, 'rocket_reload_anim', 0, 44, 6, 0, (0.0, 0.0, 0.0), 0.0]],
+  ['rocket_reload_anim', 0, 33554496, [4.0, 'rocket_reload_anim', 0, 44, 6, 0, (0.0, 0.0, 0.0), 0.0]],
 ]

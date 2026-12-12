@@ -1,3 +1,4 @@
+from nwe_gear_items import NWE_GEAR_ITEMS
 from module_constants import *
 from ID_factions import *
 from header_items import *
@@ -1057,5 +1058,8 @@ items = [
   ['kicking_boots', 'Kicking Boots', [('sarranid_camel_boots', 0)], 536874766, 0, 0, 129807421463370690713262408433139712, 704643238],
   ['restore_health_armour', 'Restore Health Armour', [('samurai_armor', 0)], 16777229, 0, 0, 129807421463370690713262409036536576, 704643236],
   ['javelin_bow_ammo', 'Shooting Javelins', [('javelin_bow_ammo', 0), ('javelins_quiver_new', 3458764513820540928)], 32773, 2147483648, 0, 19014759092302159812592649895936, 0],
-  ['ccoop_new_items_end', 'Items End', [('shield_round_a', 0)], 0, 0, 1, 0, 0],
+  # === BEGIN NWE GEAR IMPORT ===
+] + NWE_GEAR_ITEMS + [
+# === END NWE GEAR IMPORT ===
+['ccoop_new_items_end', 'Items End', [('shield_round_a', 0)], 0, 0, 1, 0, 0],
 ]

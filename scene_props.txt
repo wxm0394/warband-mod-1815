@@ -1,5 +1,5 @@
 scene_propsfile version 1
- 1119
+ 1159
 spr_invalid_object 0 0 question_mark 0 0
 
 
@@ -3455,5 +3455,125 @@ spr_sillon_verde2 0 0 sillon_verde2 bo_sillon_verde2 0
 
 
 spr_wine 0 0 wine 0 0
+
+
+spr_nwe_ship_gondola 33554432 32 nwe_ship_gondola nwe_ship_gondola_col 0
+
+
+spr_nwe_ship_gondola_rudder 33554432 32 mmrudder 0 0
+
+
+spr_nwe_ship_gondola_rudder_control 301989888 32 mmrudder bo_mmrudder 0
+
+
+spr_nwe_ship_gondola_hit_detect 33554432 32 0 nwe_ship_gondola_hit_detect 0
+
+
+spr_nwe_ship_gondola_hit_detect_back 33554432 32 0 nwe_ship_gondola_hit_detect_back 0
+
+
+spr_ctf_flag_kingdom_o 33554432 32 nwe_ctf_flag_ottoman 0 0
+
+
+spr_ctf_flag_kingdom_it 33554432 32 nwe_ctf_flag_italy 0 0
+
+
+spr_ctf_flag_kingdom_es 33554432 32 nwe_ctf_flag_spain 0 0
+
+
+spr_ctf_flag_kingdom_pt 33554432 32 nwe_ctf_flag_portugal 0 0
+
+
+spr_headquarters_flag_ottoman 33685504 32 nwe_ottoman_flag 0 0
+
+
+spr_headquarters_flag_italy 33685504 32 nwe_italy_flag 0 0
+
+
+spr_headquarters_flag_spain 33685504 32 nwe_spain_flag 0 0
+
+
+spr_headquarters_flag_portugal 33685504 32 nwe_portugal_flag 0 0
+
+
+spr_nwe_egypt_obelisk 0 0 nwe_egypt_obelisk nwe_egypt_obelisk_col 0
+
+
+spr_nwe_egypt_sphinx 0 0 nwe_egypt_sphinx nwe_egypt_sphinx_col 0
+
+
+spr_nwe_egypt_sphinx2 0 0 nwe_egypt_sphinx2 nwe_egypt_sphinx2_col 0
+
+
+spr_nwe_egypt_ruins1 0 0 nwe_egypt_ruins1 nwe_egypt_ruins1_col 0
+
+
+spr_nwe_egypt_ruins2 0 0 nwe_egypt_ruins2 nwe_egypt_ruins2_col 0
+
+
+spr_nwe_egypt_ruins3 0 0 nwe_egypt_ruins3 nwe_egypt_ruins3_col 0
+
+
+spr_nwe_egypt_ruins4 0 0 nwe_egypt_ruins4 nwe_egypt_ruins4_col 0
+
+
+spr_nwe_egypt_tomb 0 0 nwe_egypt_tomb nwe_egypt_tomb_col 0
+
+
+spr_nwe_egypt_temple 0 0 nwe_egypt_temple nwe_egypt_temple_col 0
+
+
+spr_nwe_spain_column 0 0 nwe_spain_column nwe_spain_column_col 0
+
+
+spr_nwe_roman_pillar 0 0 nwe_roman_pillar nwe_roman_pillar_col 0
+
+
+spr_nwe_greek_temple 0 0 nwe_greek_temple nwe_greek_temple_col 0
+
+
+spr_nwe_statue_lion1 0 0 nwe_statue_lion1 nwe_statue_lion1_col 0
+
+
+spr_nwe_statue_lion2 0 0 nwe_statue_lion2 nwe_statue_lion2_col 0
+
+
+spr_nwe_statue_centaur 0 0 nwe_statue_centaur nwe_statue_centaur_col 0
+
+
+spr_nwe_statue_winged_hussar 0 0 nwe_statue_winged_hussar nwe_statue_winged_hussar_col 0
+
+
+spr_nwe_statue_angel 0 0 nwe_statue_angel nwe_statue_angel_col 0
+
+
+spr_nwe_statue_boar 0 0 nwe_statue_boar nwe_statue_boar_col 0
+
+
+spr_nwe_bridge_stone 0 0 nwe_bridge_stone nwe_bridge_stone_col 0
+
+
+spr_nwe_bridge_wood 0 0 nwe_bridge_wood nwe_bridge_wood_col 0
+
+
+spr_nwe_bridge_venetian 0 0 nwe_bridge_venetian nwe_bridge_venetian_col 0
+
+
+spr_nwe_fence_stone 0 0 nwe_fence_stone nwe_fence_stone_col 0
+
+
+spr_nwe_fence_wood 0 0 nwe_fence_wood nwe_fence_wood_col 0
+
+
+spr_nwe_fence_white 0 0 nwe_fence_white nwe_fence_white_col 0
+
+
+spr_nwe_fence_white_corner 0 0 nwe_fence_white_corner nwe_fence_white_corner_col 0
+
+
+spr_nwe_well 0 0 nwe_well nwe_well_col 0
+
+
+spr_nwe_vendome_column 0 0 nwe_vendome_column nwe_vendome_column_col 0
 
 

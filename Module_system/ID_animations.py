@@ -668,5 +668,21 @@ anim_unused_horse_anim_97 = 666
 anim_unused_horse_anim_98 = 667
 anim_unused_horse_anim_99 = 668
 anim_unused_horse_anim_100 = 669
+anim_reload_musket_full = 670
+anim_reload_musket_two_third = 671
+anim_reload_musket_one_third = 672
+anim_reload_pistol_half = 673
+anim_reload_pistol_new = 674
+anim_crouch_ready_pistol = 675
+anim_crouch_fire_pistol = 676
+anim_ready_overswing_musket = 677
+anim_ready_thrust_musket = 678
+anim_equip_bayonet = 679
+anim_unequip_bayonet = 680
+anim_cannon_load = 681
+anim_cannon_reload = 682
+anim_cannon_fire = 683
+anim_rocket_load = 684
+anim_rocket_reload_anim = 685
 
 
