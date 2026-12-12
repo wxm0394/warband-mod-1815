@@ -6062,6 +6062,7 @@ dialogs = [
                           (str_store_faction_name, s6, "$g_talk_troop_faction"),
                           (assign, reg4, 0),
                           (str_store_troop_name, s4, "$g_talk_troop"),
+                          (call_script, "script_nap_apply_first_impression", "$g_talk_troop"),
                           (try_begin),
                             (eq, ":faction_leader", "$g_talk_troop"),
                             (str_store_string, s9, "@I am {s4}, the ruler of {s6}", 0),
@@ -11335,6 +11336,145 @@ dialogs = [
     (neg|troop_slot_ge, "$g_talk_troop", slot_troop_prisoner_of_party, 0),
   ],
    "I wish to ask you something.", "lord_talk_ask_something",[]],
+
+  # --- PR #26-A: 1815 Military Rank & Dual-Track Promotion Dialogs ---
+  [anyone|plyr, "lord_talk", [
+      (is_between, "$g_talk_troop_faction", npc_kingdoms_begin, npc_kingdoms_end),
+      (store_relation, ":fac_rel", "$g_talk_troop_faction", "fac_player_supporters_faction"),
+      (ge, ":fac_rel", 0),
+      (neg|troop_slot_ge, "$g_talk_troop", slot_troop_prisoner_of_party, 0),
+    ],
+    "I wish to discuss my military rank and commission.", "nap_rank_menu", []],
+
+  [anyone, "nap_rank_menu", [
+      (troop_get_slot, ":rank", "trp_player", slot_troop_military_rank),
+      (call_script, "script_nap_store_rank_name", ":rank"),
+      (str_store_string, s11, s0),
+      (troop_get_slot, ":rfac", "trp_player", slot_troop_rank_faction),
+      (try_begin),
+        (gt, ":rfac", 0),
+        (str_store_faction_name, s12, ":rfac"),
+      (else_try),
+        (str_store_string, s12, "@Uncommissioned"),
+      (try_end),
+      (troop_get_slot, reg11, "trp_player", slot_troop_merit_points),
+      (troop_get_slot, reg12, "trp_player", slot_troop_renown),
+      (store_relation, reg13, "$g_talk_troop_faction", "fac_player_supporters_faction"),
+    ],
+    "Your dossier records your rank as {s11} ({s12}). Merit: {reg11}, Renown: {reg12}, Faction Relation: {reg13}. What do you seek?", "nap_rank_options", []],
+
+  # Option 1: Enlist as Private (Rank 0 -> 1)
+  [anyone|plyr, "nap_rank_options", [
+      (troop_slot_eq, "trp_player", slot_troop_military_rank, 0),
+      (str_store_faction_name, s14, "$g_talk_troop_faction"),
+    ],
+    "I wish to enlist in the regular army of {s14} as a Private (requires 50 Merit & 20 Renown).", "nap_rank_enlist_check", []],
+
+  [anyone, "nap_rank_enlist_check", [
+      (troop_slot_ge, "trp_player", slot_troop_merit_points, 50),
+      (troop_slot_ge, "trp_player", slot_troop_renown, 20),
+    ],
+    "Welcome to the colors, Private! Your name is entered on the regimental rolls, and you may now draw Rank 1 gear from our Military Depot.", "lord_pretalk", [
+      (troop_set_slot, "trp_player", slot_troop_military_rank, 1),
+      (troop_set_slot, "trp_player", slot_troop_rank_faction, "$g_talk_troop_faction"),
+      (call_script, "script_change_player_relation_with_faction", "$g_talk_troop_faction", 2),
+    ]],
+
+  [anyone, "nap_rank_enlist_check", [],
+    "Prove yourself on the field first. You need at least 50 Battlefield Merit and 20 Renown to receive regular army papers.", "lord_pretalk", []],
+
+  # Option 2: Merit Promotion (Rank 1..8 -> next rank)
+  [anyone|plyr, "nap_rank_options", [
+      (troop_get_slot, ":rank", "trp_player", slot_troop_military_rank),
+      (is_between, ":rank", 1, 9),
+      (troop_slot_eq, "trp_player", slot_troop_rank_faction, "$g_talk_troop_faction"),
+      (store_add, ":next_rank", ":rank", 1),
+      (call_script, "script_nap_store_rank_name", ":next_rank"),
+      (str_store_string, s15, s0),
+      (call_script, "script_nap_get_rank_thresholds", ":next_rank"),
+      (assign, reg14, reg0),
+      (assign, reg15, reg1),
+      (assign, reg16, reg3),
+    ],
+    "Request merit promotion to {s15} (Merit {reg14}, Renown {reg15}, Relation {reg16}).", "nap_rank_merit_check", []],
+
+  [anyone, "nap_rank_merit_check", [
+      (troop_get_slot, ":rank", "trp_player", slot_troop_military_rank),
+      (store_add, ":next_rank", ":rank", 1),
+      (call_script, "script_nap_get_rank_thresholds", ":next_rank"),
+      (assign, ":req_merit", reg0),
+      (assign, ":req_renown", reg1),
+      (assign, ":req_rel", reg3),
+      (troop_slot_ge, "trp_player", slot_troop_merit_points, ":req_merit"),
+      (troop_slot_ge, "trp_player", slot_troop_renown, ":req_renown"),
+      (store_relation, ":fac_rel", "$g_talk_troop_faction", "fac_player_supporters_faction"),
+      (ge, ":fac_rel", ":req_rel"),
+      (call_script, "script_nap_store_rank_name", ":next_rank"),
+      (str_store_string, s15, s0),
+    ],
+    "Well earned on the field of honor! By order of headquarters, you are hereby promoted to {s15}. Your command limit and Depot privileges have been expanded.", "lord_pretalk", [
+      (troop_get_slot, ":rank", "trp_player", slot_troop_military_rank),
+      (val_add, ":rank", 1),
+      (troop_set_slot, "trp_player", slot_troop_military_rank, ":rank"),
+      (call_script, "script_change_player_relation_with_faction", "$g_talk_troop_faction", 2),
+      (call_script, "script_change_player_relation_with_troop", "$g_talk_troop", 2),
+    ]],
+
+  [anyone, "nap_rank_merit_check", [],
+    "Your service record does not yet satisfy the Merit, Renown, and Faction Relation requirements for that rank.", "lord_pretalk", []],
+
+  # Option 3: Commission Purchase (Dual-Track, faction-specific)
+  [anyone|plyr, "nap_rank_options", [
+      (troop_get_slot, ":rank", "trp_player", slot_troop_military_rank),
+      (lt, ":rank", 8),
+      (assign, ":target_rank", 4),
+      (try_begin),
+        (ge, ":rank", 4),
+        (store_add, ":target_rank", ":rank", 1),
+      (try_end),
+      (call_script, "script_nap_get_commission_price", ":target_rank", "$g_talk_troop_faction"),
+      (gt, reg0, 0),
+      (assign, reg17, reg0),
+      (call_script, "script_nap_store_rank_name", ":target_rank"),
+      (str_store_string, s16, s0),
+    ],
+    "Purchase an officer commission for {s16} ({reg17} Francs).", "nap_rank_buy_check", []],
+
+  [anyone, "nap_rank_buy_check", [
+      (troop_get_slot, ":rank", "trp_player", slot_troop_military_rank),
+      (assign, ":target_rank", 4),
+      (try_begin),
+        (ge, ":rank", 4),
+        (store_add, ":target_rank", ":rank", 1),
+      (try_end),
+      (call_script, "script_nap_get_commission_price", ":target_rank", "$g_talk_troop_faction"),
+      (assign, ":price", reg0),
+      (gt, ":price", 0),
+      (store_troop_gold, ":gold", "trp_player"),
+      (ge, ":gold", ":price"),
+      (call_script, "script_nap_store_rank_name", ":target_rank"),
+      (str_store_string, s16, s0),
+    ],
+    "The War Office accepts your payment. Your commission as {s16} is sealed—report to our Military Depot for your officer uniform.", "lord_pretalk", [
+      (troop_get_slot, ":rank", "trp_player", slot_troop_military_rank),
+      (assign, ":target_rank", 4),
+      (try_begin),
+        (ge, ":rank", 4),
+        (store_add, ":target_rank", ":rank", 1),
+      (try_end),
+      (call_script, "script_nap_get_commission_price", ":target_rank", "$g_talk_troop_faction"),
+      (troop_remove_gold, "trp_player", reg0),
+      (troop_set_slot, "trp_player", slot_troop_military_rank, ":target_rank"),
+      (troop_set_slot, "trp_player", slot_troop_rank_faction, "$g_talk_troop_faction"),
+    ]],
+
+  [anyone, "nap_rank_buy_check", [],
+    "You lack the funds to purchase this commission right now.", "lord_pretalk", []],
+
+  # Option 4: Back
+  [anyone|plyr, "nap_rank_options", [],
+    "Never mind, let us speak of other matters.", "lord_pretalk", []],
+
 
   [anyone,"lord_talk_ask_something", [],
    "Aye? What is it?", "lord_talk_ask_something_2",[]],
@@ -16967,9 +17107,9 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
   
   [anyone, "lady_meet", [
   (troop_slot_ge, "trp_player", slot_troop_renown, 200),
-  ],  "Of course. How splendid to finally make your acquaintance.", "lady_meet_end", []],
+  ],  "Of course. How splendid to finally make your acquaintance.", "lady_meet_end", [(call_script, "script_nap_apply_first_impression", "$g_talk_troop")]],
   
-  [anyone, "lady_meet", [],  "{playername}? I do not believe I've heard of you before.", "lady_meet_end", []],
+  [anyone, "lady_meet", [],  "{playername}? I do not believe I've heard of you before.", "lady_meet_end", [(call_script, "script_nap_apply_first_impression", "$g_talk_troop")]],
 
   [anyone, "lady_meet_end", [
 	(eq, "$lady_flirtation_location", "$g_encountered_party"),

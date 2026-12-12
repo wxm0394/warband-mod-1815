@@ -489,6 +489,11 @@ lord_give_order_disband_army_verify
 lord_give_order_disband_army_2
 lord_give_order_disband_army
 lord_talk_ask_something
+nap_rank_menu
+nap_rank_options
+nap_rank_enlist_check
+nap_rank_merit_check
+nap_rank_buy_check
 lord_talk_ask_something_2
 lord_talk_ask_location
 lord_tell_objective

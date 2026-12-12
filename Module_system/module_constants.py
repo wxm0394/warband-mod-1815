@@ -2000,3 +2000,26 @@ slot_agent_nap_cannon_prop = 33
 nap_cannon_canister_range = 7000    # <= 70m auto-switches to Canister Shot
 nap_cannon_max_range      = 22000   # 220m max Solid Shot engagement range
 nap_cannon_crew_radius    = 550     # 5.5m crew operating radius around gun
+
+# =============================================================================
+# PR #26-A: 1815 Military Rank, Military Depot, Attire Sociology & Fiscal Slots
+# =============================================================================
+slot_troop_military_rank        = 300   # 0:Civilian, 1-3:Enlisted/NCO, 4-6:Company Officer, 7-9:Field/General Officer
+slot_troop_merit_points         = 301   # Battlefield merit points
+slot_troop_rank_faction         = 302   # Enlisted regular army faction ID (0 = none)
+slot_troop_merchant_debt        = 303   # Merchant credit debt principal+interest (PR #26-B)
+slot_troop_attire_impression_done = 304 # 1 once noble first-impression check applied
+
+slot_item_req_rank              = 80    # Minimum military rank required at Military Depot (0-9)
+slot_item_req_faction           = 81    # Faction restriction at Depot (0=any, else fac_kingdom_*)
+slot_item_impression_tier       = 82    # 0:Civilian/Tattered(-5), 1:Ranker(0), 2:Officer(+3), 3:Field/Guard(+8)
+
+# Faction fiscal pressure slots (placed at 200+ to avoid Native slot_faction_sum_advice_about_factions_begin=150)
+slot_faction_fiscal_pressure    = 200   # 0-100 national fiscal stress index (PR #26-B)
+slot_faction_subsidy_rate       = 201   # Weekly army wage subsidy % (75 -> 40 -> 15) (PR #26-B)
+slot_faction_overextension      = 202   # Extra centers captured beyond baseline (PR #26-B)
+slot_faction_initial_centers    = 203   # Baseline center count recorded at game start (PR #26-B)
+
+nap_maintenance_multiplier      = 4     # 4x Native weekly wage multiplier (PR #26-B)
+nap_base_subsidy_min            = 50    # Normal minimum subsidy %
+nap_base_subsidy_max            = 75    # Normal maximum subsidy %

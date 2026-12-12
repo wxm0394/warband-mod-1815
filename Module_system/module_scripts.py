@@ -912,6 +912,7 @@ scripts = [
       (try_for_range, ":party_no", centers_begin, centers_end),
         (party_set_note_available, ":party_no", 1),
       (try_end),
+      (call_script, "script_nap_init_depot_and_attire_slots"),
     ]),
 
   #script_game_get_use_string
@@ -4517,6 +4518,12 @@ scripts = [
       (troop_get_slot, ":troop_renown", ":troop_no", slot_troop_renown),
       (store_div, ":renown_bonus", ":troop_renown", 25),
       (val_add, ":limit", ":renown_bonus"),
+      (troop_get_slot, ":mil_rank", ":troop_no", slot_troop_military_rank),
+      (try_begin),
+        (gt, ":mil_rank", 0),
+        (call_script, "script_nap_get_rank_thresholds", ":mil_rank"),
+        (val_add, ":limit", reg4),
+      (try_end),
 
       (assign, reg0, ":limit"),
       (set_trigger_result, reg0),
@@ -51163,3 +51170,6 @@ scripts = [
     ]),
 
 ] + formation_scripts + formAI_scripts + napoleonic_scripts
+
+from napoleonic_economy import napoleonic_economy_scripts
+scripts += napoleonic_economy_scripts

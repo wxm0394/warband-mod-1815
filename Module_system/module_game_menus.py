@@ -4448,6 +4448,7 @@ game_menus = [
            #add new party to map (routed_warriors)
           (call_script, "script_add_routed_party"),
         (end_try),
+        (call_script, "script_nap_award_battle_merit"),
         		
 		(try_begin),
 			(check_quest_active, "qst_track_down_bandits"),
@@ -8798,6 +8799,20 @@ game_menus = [
            (jump_to_menu, "mnu_town_tournament"),
         ]),
       
+      ("town_nap_military_depot",[
+          (party_slot_eq, "$current_town", slot_party_type, spt_town),
+          (eq, "$entry_to_town_forbidden", 0),
+          (this_or_next|eq, "$current_town", "p_town_1"),
+          (this_or_next|eq, "$current_town", "p_town_2"),
+          (this_or_next|eq, "$current_town", "p_town_11"),
+          (this_or_next|eq, "$current_town", "p_town_12"),
+          (this_or_next|eq, "$current_town", "p_town_19"),
+          (eq, "$current_town", "p_town_22"),
+        ],"Visit the Military Depot.",
+       [
+          (jump_to_menu, "mnu_nap_military_depot"),
+       ]),
+
       ("town_castle",[        
           (party_slot_eq,"$current_town",slot_party_type, spt_town),        
           (eq,"$entry_to_town_forbidden",0),        
@@ -14528,4 +14543,57 @@ game_menus = [
   
 
   
- ]
+ 
+  ("nap_military_depot", 0,
+   "You enter the {s11} Military Depot in {s12}.^^Your Commission: {s13} ({s14})^Battlefield Merit: {reg11} | Attire First Impression: {s15}^Quartermasters strictly enforce rank ceilings for uniforms, cuirasses, sabres, and officers' pistols.",
+   "none",
+   [
+      (store_faction_of_party, ":depot_fac", "$current_town"),
+      (str_store_faction_name, s11, ":depot_fac"),
+      (str_store_party_name, s12, "$current_town"),
+      (troop_get_slot, ":rank", "trp_player", slot_troop_military_rank),
+      (call_script, "script_nap_store_rank_name", ":rank"),
+      (str_store_string, s13, s0),
+      (troop_get_slot, ":rank_fac", "trp_player", slot_troop_rank_faction),
+      (try_begin),
+        (gt, ":rank_fac", 0),
+        (str_store_faction_name, s14, ":rank_fac"),
+      (else_try),
+        (str_store_string, s14, "@Uncommissioned"),
+      (try_end),
+      (troop_get_slot, reg11, "trp_player", slot_troop_merit_points),
+      (call_script, "script_nap_get_uniform_impression_bonus"),
+      (assign, reg12, reg0),
+      (try_begin),
+        (gt, reg12, 0),
+        (str_store_string, s15, "@+{reg12} Relation"),
+      (else_try),
+        (str_store_string, s15, "@{reg12} Relation"),
+      (try_end),
+   ],
+   [
+      ("depot_kit_tier1", [],
+       "Draw Rank 1-3 Enlisted & NCO Kit (Uniform, Musket/Rifle, Ammo & Sidearm - 400 Francs).",
+       [
+          (store_faction_of_party, ":depot_fac", "$current_town"),
+          (call_script, "script_nap_depot_issue_kit", ":depot_fac", 1),
+       ]),
+      ("depot_kit_tier2", [],
+       "Commission Rank 4-6 Company Officer Kit (Officer Coat/Cuirass, Sabre & Pistol - 2,400 Francs).",
+       [
+          (store_faction_of_party, ":depot_fac", "$current_town"),
+          (call_script, "script_nap_depot_issue_kit", ":depot_fac", 2),
+       ]),
+      ("depot_kit_tier3", [],
+       "Commission Rank 7-9 Field Officer & Guard Kit (Gilded Guard Uniform, Guard Sabre & Officer Pistol - 8,500 Francs).",
+       [
+          (store_faction_of_party, ":depot_fac", "$current_town"),
+          (call_script, "script_nap_depot_issue_kit", ":depot_fac", 3),
+       ]),
+      ("depot_leave", [],
+       "Return to town.",
+       [
+          (jump_to_menu, "mnu_town"),
+       ]),
+   ]),
+]
