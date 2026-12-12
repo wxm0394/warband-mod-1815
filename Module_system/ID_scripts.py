@@ -664,5 +664,10 @@ script_nap_apply_first_impression = 662
 script_nap_depot_can_access_item = 663
 script_nap_award_battle_merit = 664
 script_nap_depot_issue_kit = 665
+script_nap_init_fiscal_state = 666
+script_nap_get_player_effective_subsidy = 667
+script_nap_weekly_fiscal_tick = 668
+script_nap_merchant_borrow = 669
+script_nap_merchant_repay = 670
 
 

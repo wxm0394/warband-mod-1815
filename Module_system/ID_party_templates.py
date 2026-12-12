@@ -72,3 +72,4 @@ pt_dplmc_recruiter = 70
 pt_entrench = 71
 pt_russian_cossack_vanguard = 72
 pt_russian_steppe_raiders = 73
+pt_vendee_royalist_rebels = 74

@@ -1,5 +1,5 @@
 partytemplatesfile version 1
-74
+75
 pt_none none 2 0 1 7 -1 -1 -1 -1 -1 -1 
 pt_rescued_prisoners Rescued_Prisoners 2 0 1 7 -1 -1 -1 -1 -1 -1 
 pt_enemy Enemy 2 0 29 7 -1 -1 -1 -1 -1 -1 
@@ -74,3 +74,4 @@ pt_dplmc_recruiter Recruiter 4194306 0 3 7 1097 1 1 0 37 10 50 0 -1 -1 -1 -1
 pt_entrench Entrenchment 541893 0 3 312 -1 -1 -1 -1 -1 -1 
 pt_russian_cossack_vanguard Russian_Cossack_Vanguard 4259844 0 16 137 1222 20 30 0 1223 8 14 0 1224 8 14 0 -1 -1 -1 
 pt_russian_steppe_raiders Russian_Steppe_Flying_Detachment 4259844 0 16 137 1224 14 22 0 1225 14 22 0 1222 10 16 0 1102 3 6 0 -1 -1 
+pt_vendee_royalist_rebels Vendee_Royalist_Insurgents 4259844 0 2 137 1002 16 26 0 57 10 16 0 51 6 12 0 55 4 8 0 -1 -1 

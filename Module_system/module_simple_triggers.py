@@ -4078,4 +4078,9 @@ simple_triggers = [
    []),
   (24,
    []),
+  # PR #26-B: Weekly 1815 Fiscal Pressure, Subsidies, Vendee Revolt & Coalition Sterling Engine
+  (168,
+   [
+      (call_script, "script_nap_weekly_fiscal_tick"),
+   ]),
 ]
