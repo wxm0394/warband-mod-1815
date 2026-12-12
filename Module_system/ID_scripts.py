@@ -651,5 +651,9 @@ script_napoleonic_front_rank_crouch_tick = 649
 script_napoleonic_square_anti_cavalry_tick = 650
 script_napoleonic_ai_tactical_director = 651
 script_napoleonic_ballistic_and_smoke_tick = 652
+script_napoleonic_artillery_deploy = 653
+script_napoleonic_cannon_fire_solid_shot = 654
+script_napoleonic_cannon_fire_canister = 655
+script_napoleonic_artillery_tick = 656
 
 
