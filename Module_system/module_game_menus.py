@@ -62,9 +62,9 @@ game_menus = [
  In these turbulent Hundred Days which hold great dangers and even greater opportunities, you believe you may leave your past behind and forge a new destiny.\
  Drawn by the events unfolding across Europe and its rival nations, you...",
     "none",
-    [],
+    [(assign, "$current_startup_quest_phase", 0),],
     [
-      ("town_1",[(eq, "$current_startup_quest_phase", 0),],"travel to Lille, in France.",
+      ("town_1",[],"travel to Lille, in France.",
        [
          (assign, "$current_town", "p_town_1"),
          (assign, "$g_starting_town", "$current_town"),
@@ -72,7 +72,7 @@ game_menus = [
 		 (jump_to_menu, "mnu_start_phase_2_5"),
        ]),
        
-      ("town_2",[(eq, "$current_startup_quest_phase", 0),],"travel to Kouten, in Prussia.",
+      ("town_2",[],"travel to Kouten, in Prussia.",
        [
          (assign, "$current_town", "p_town_11"),
          (assign, "$g_starting_town", "$current_town"),
@@ -80,7 +80,7 @@ game_menus = [
 		 (jump_to_menu, "mnu_start_phase_2_5"),
        ]),
        
-      ("town_3",[(eq, "$current_startup_quest_phase", 0),],"travel to Brussel, under British command.",
+      ("town_3",[],"travel to Brussel, under British command.",
        [
          (assign, "$current_town", "p_town_2"),
          (assign, "$g_starting_town", "$current_town"),
@@ -88,7 +88,7 @@ game_menus = [
 		 (jump_to_menu, "mnu_start_phase_2_5"),
        ]),
        
-      ("town_4",[(eq, "$current_startup_quest_phase", 0),],"travel to Lovie, in the Netherlands.",
+      ("town_4",[],"travel to Lovie, in the Netherlands.",
        [
          (assign, "$current_town", "p_town_12"),
          (assign, "$g_starting_town", "$current_town"),
@@ -96,7 +96,7 @@ game_menus = [
 		 (jump_to_menu, "mnu_start_phase_2_5"),
        ]),
        
-      ("town_5",[(eq, "$current_startup_quest_phase", 0),],"travel to Koblenz, in the German Alliance.",
+      ("town_5",[],"travel to Koblenz, in the German Alliance.",
        [
          (assign, "$current_town", "p_town_21"),
          (assign, "$g_starting_town", "$current_town"),
@@ -104,7 +104,7 @@ game_menus = [
 		 (jump_to_menu, "mnu_start_phase_2_5"),
        ]),
        
-      ("town_6",[(eq, "$current_startup_quest_phase", 0),],"travel to Luxembourg, in the Habsburg Empire.",
+      ("town_6",[],"travel to Luxembourg, in the Habsburg Empire.",
        [
          (assign, "$current_town", "p_town_19"),
          (assign, "$g_starting_town", "$current_town"),
@@ -113,7 +113,18 @@ game_menus = [
        ]),
 
 	   
-      ("tutorial_cheat",[(eq,1,0)],"{!}CHEAT!",
+            ("skip_tutorial_map", [], "Skip the introductory skirmish and enter the 1815 campaign map directly.",
+       [
+         (assign, "$current_town", "p_town_2"),
+         (assign, "$g_starting_town", "p_town_2"),
+         (assign, "$current_startup_quest_phase", 100),
+         (assign, "$town_entered", 0),
+         (party_relocate_near_party, "p_main_party", "p_town_2", 2),
+         (set_show_messages, 1),
+         (change_screen_map),
+       ]),
+
+("tutorial_cheat",[(eq,1,0)],"{!}CHEAT!",
        [
          (change_screen_return),
          (assign, "$cheat_mode", 1),

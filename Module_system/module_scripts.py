@@ -33,6 +33,7 @@ scripts = [
   # INPUT: none
   ("game_start",
    [
+      (assign, "$current_startup_quest_phase", 0),
       (faction_set_slot, "fac_player_supporters_faction", slot_faction_state, sfs_inactive),
       (assign, "$g_player_luck", 200),
       (assign, "$g_player_luck", 200),
