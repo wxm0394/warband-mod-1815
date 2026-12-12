@@ -1,10 +1,10 @@
-menu_start_game_0|欢 迎 来 到《骑 马 与 砍 杀： 1815 百 日 王 朝》。 1815 年 春， 拿 破 仑 逃 离 厄 尔 巴 岛 重 返 巴 黎， 欧 洲 战 云 再 起。 开 始 征 程 前， 请 创 建 你 的 角 色——无 论 你 选 择 效 忠 法 兰 西 帝 国 还 是 第 七 次 反 法 同 盟， 硝 烟 与 荣 誉 都 在 尼 德 兰 与 莱 茵 兰 的 前 线 等 待 着 你。
+menu_start_game_0|欢 迎 来 到<骑 马 与 砍 杀: 1815 百 日 王 朝>。 1815 年 春， 拿 破 仑 逃 离 厄 尔 巴 岛 重 返 巴 黎， 欧 洲 战 云 再 起。 开 始 征 程 前， 请 创 建 你 的 角 色--无 论 你 选 择 效 忠 法 兰 西 帝 国 还 是 第 七 次 反 法 同 盟， 硝 烟 与 荣 誉 都 在 尼 德 兰 与 莱 茵 兰 的 前 线 等 待 着 你。
 
 mno_continue|继 续
 
 mno_go_back|后 退。
 
-menu_start_phase_2|1815 年 3 月 20 日， 拿 破 仑 重 登 杜 伊 勒 里 宫， 欧 洲 列 强 紧 急 动 员。 低 地 国 家 与 莱 茵 兰 正 成 为 决 定 欧 陆 命 运 的 暴 风 眼， 无 数 军 官、 雇 佣 兵、 商 人 与 冒 险 者 正 从 四 面 八 方 涌 向 前 线。 你 决 定 前 往 何 处 开 启 你 的 1815 征 程？
+menu_start_phase_2|1815 年 3 月 20 日， 拿 破 仑 重 登 杜 伊 勒 里 宫， 欧 洲 列 强 紧 急 动 员。 低 地 国 家 与 莱 茵 兰 正 成 为 决 定 欧 陆 命 运 的 暴 风 眼， 无 数 军 官、 雇 佣 兵、 商 人 与 冒 险 者 正 从 四 面 八 方 涌 向 前 线。 你 决 定 前 往 何 处 开 启 你 的 1815 征 程?
 
 mno_town_1|随 补 给 车 队 前 往 法 兰 西 帝 国 的 里 尔。
 
@@ -24,7 +24,7 @@ menu_tutorial|你 进 入 了 训 练 场， 不 少 当 地 人 都 在 里 面
 
 mno_go_back_dot|后 退。
 
-menu_reports|角 色 声 望： {reg5}^ 荣 誉 级 别： {reg6}^ 部 队 士 气： {reg8}^ 部 队 上 限： {reg7}^
+menu_reports|角 色 声 望: {reg5}^ 荣 誉 级 别: {reg6}^ 部 队 士 气: {reg8}^ 部 队 上 限: {reg7}^
 
 mno_view_character_report|角 色 状 态。
 
@@ -130,7 +130,7 @@ menu_party_size_report|{s1}
 
 menu_faction_relations_report|{s1}
 
-menu_camp|营 地 已 经 建 好 了， 你 想 要 做 什 么？
+menu_camp|营 地 已 经 建 好 了， 你 想 要 做 什 么?
 
 mno_camp_action|干 点 事 情。
 
@@ -138,11 +138,11 @@ mno_camp_wait_here|在 这 里 待 一 会 儿。
 
 mno_camp_cheat|作 弊 啦！
 
-menu_camp_cheat|选 择 作 弊 项 目：
+menu_camp_cheat|选 择 作 弊 项 目:
 
 mno_camp_cheat_find_item|改 变 天 气……
 
-menu_camp_action|选 择 你 要 做 的 事：
+menu_camp_action|选 择 你 要 做 的 事:
 
 mno_camp_recruit_prisoners|从 俘 虏 中 募 兵。
 
@@ -162,7 +162,7 @@ mno_camp_recruit_prisoners_reject|拒 绝。
 
 menu_camp_no_prisoners|你 没 有 俘 虏 可 以 招 募。
 
-menu_camp_action_read_book|选 一 本 书 读：
+menu_camp_action_read_book|选 一 本 书 读:
 
 mno_action_read_book_1|{s1}。
 
@@ -180,7 +180,7 @@ mno_action_read_book_7|{s1}。
 
 menu_camp_action_read_book_start|{s1}
 
-menu_retirement_verify|你 现 在 的 时 间 是 {reg0}天。 运 气 是 {reg1}。 你 确 实 想 要 从 这 场 冒 险 中 退 出 吗？
+menu_retirement_verify|你 现 在 的 时 间 是 {reg0}天。 运 气 是 {reg1}。 你 确 实 想 要 从 这 场 冒 险 中 退 出 吗?
 
 mno_retire_yes|是 的。
 
@@ -200,7 +200,7 @@ mno_cattle_kill|屠 宰 其 中 的 一 些。
 
 mno_leave|离 开
 
-menu_cattle_herd_kill|你 想 屠 宰 几 头？
+menu_cattle_herd_kill|你 想 屠 宰 几 头?
 
 mno_cattle_kill_1|一。
 
@@ -240,13 +240,13 @@ mno_order_attack_begin|下 令 攻 击。
 
 mno_call_back|后 撤。
 
-menu_order_attack_2|{s4}^^ 我 军 人 员 伤 亡： {s8}^^ 敌 军 人 员 伤 亡： {s9}
+menu_order_attack_2|{s4}^^ 我 军 人 员 伤 亡: {s8}^^ 敌 军 人 员 伤 亡: {s9}
 
 mno_order_attack_continue|继 续 攻 击。
 
 mno_order_retreat|让 你 的 士 兵 撤 回 来。
 
-menu_battle_debrief|{s11}伤 亡： ^^ 我 军 伤 亡： {s8}{s10}^^ 敌 军 伤 亡： {s9}
+menu_battle_debrief|{s11}伤 亡: ^^ 我 军 伤 亡: {s8}{s10}^^ 敌 军 伤 亡: {s9}
 
 menu_total_victory|你 不 该 看 这 个…… {s9}
 
@@ -272,27 +272,27 @@ mno_join_order_attack|仅 仅 让 你 的 士 兵 加 入 你 的 盟 友。
 
 mno_join_leave|离 开。
 
-menu_join_order_attack|{s4}^^ 我 军 伤 亡： {s8}^^ 盟 军 伤 亡： {s9}^^ 敌 军 伤 亡： {s10}
+menu_join_order_attack|{s4}^^ 我 军 伤 亡: {s8}^^ 盟 军 伤 亡: {s9}^^ 敌 军 伤 亡: {s10}
 
 menu_zendar|你 进 入 了 边 境 小 镇。
 
-mno_zendar_enter|【 进 入 】
+mno_zendar_enter|[ 进 入 ]
 
 mno_zendar_enter_door|去 镇 广 场。
 
-mno_zendar_tavern|【 进 入 】
+mno_zendar_tavern|[ 进 入 ]
 
 mno_zendar_tavern_door|进 入 酒 馆。
 
-mno_zendar_merchant|【 进 入 】
+mno_zendar_merchant|[ 进 入 ]
 
 mno_zendar_merchant_door|进 入 商 店。
 
-mno_zendar_arena|【 进 入 】
+mno_zendar_arena|[ 进 入 ]
 
 mno_zendar_arena_door|进 入 演 武 场。
 
-mno_town_1_leave|【 进 入 】
+mno_town_1_leave|[ 进 入 ]
 
 menu_salt_mine|你 进 入 了 盐 矿。
 
@@ -342,7 +342,7 @@ menu_castle_entry_granted|简 短 的 等 待 之 后， 守 卫 打 开 了 城
 
 menu_castle_entry_denied|城 堡 中 的 指 挥 官 拒 绝 了 你 的 请 求， 禁 止 你 走 近 城 池 一 步， 否 则 守 军 就 会 向 你 发 起 攻 击。
 
-menu_castle_meeting|你 想 要 见 谁？
+menu_castle_meeting|你 想 要 见 谁?
 
 mno_guard_meet_s5|{s5}。
 
@@ -378,9 +378,9 @@ menu_construct_siege_tower|队 员 中 最 高 工 程 技 能 为 {reg2}级， 
 
 mno_build_siege_tower_cont|开 始 建 造。
 
-menu_castle_attack_walls_simulate|{s4}^^ 我 军 伤 亡： {s8}^^ 敌 军 伤 亡： {s9}
+menu_castle_attack_walls_simulate|{s4}^^ 我 军 伤 亡: {s8}^^ 敌 军 伤 亡: {s9}
 
-menu_castle_attack_walls_with_allies_simulate|{s4}^^ 我 军 伤 亡： {s8}^^ 盟 军 伤 亡： {s9}^^ 敌 军 伤 亡： {s10}
+menu_castle_attack_walls_with_allies_simulate|{s4}^^ 我 军 伤 亡: {s8}^^ 盟 军 伤 亡: {s9}^^ 敌 军 伤 亡: {s10}
 
 menu_castle_taken_by_friends|这 里 已 经 没 什 么 好 看 的 了。
 
@@ -396,7 +396,7 @@ mno_castle_taken_no_claim|什 么 也 不 要 求。
 
 menu_requested_castle_granted_to_player|你 从 你 的 国 王 {s3}那 里 得 到 通 知。 ^^ {reg4? 她 : 他}决 定 将 {s2}{reg3? 和 附 近 的 {s4}村 :}封 给 你， 附 带 那 里 所 有 的 收 入 和 权 益， 条 件 是 在 这 期 间 你 要 保 持 宣 誓 效 忠 于 {reg4? 她 : 他}的 名 下。
 
-menu_requested_castle_granted_to_player_husband|你 从 你 的 国 王 {s3}那 里 得 到 通 知。 ^^ {reg4? 她 : 他}决 定 将 {s2}{reg3? 和 附 近 的 {s4}村 :}封 给 你 的 丈 夫， ｛ s7 ｝。
+menu_requested_castle_granted_to_player_husband|你 从 你 的 国 王 {s3}那 里 得 到 通 知。 ^^ {reg4? 她 : 他}决 定 将 {s2}{reg3? 和 附 近 的 {s4}村 :}封 给 你 的 丈 夫， { s7 }。
 
 menu_requested_castle_granted_to_another|你 从 你 的 国 王 {s3}那 里 得 到 通 知。 ^^ 我 听 说 你 很 英 勇 地 战 斗 并 把 {s2}给 攻 下 来 了。 你 的 胜 利 极 大 的 鼓 舞 了 我 们。 你 说 过 你 想 要 我 把 这 个 地 方 封 给 你， 但 恐 怕 我 并 不 能 同 意 你 的 要 求， 因 为 在 我 统 治 的 范 围 内， 你 已 经 有 了 封 地。 所 以 我 送 你 {reg6}法 郎 作 为 你 的 军 费 开 支， 而 {s2}， 我 把 它 封 给 {s5}了。
 
@@ -414,7 +414,7 @@ mno_leave_faction_hold|我 放 弃 我 的 誓 言。 并 以 自 己 的 名 �
 
 mno_leave_faction_cancel|我 改 变 主 意 了。 我 还 是 对 我 的 君 主 效 忠。
 
-menu_give_center_to_player|获 赐 新 封 地！ {s1}将 {s2}赏 赐 给 你。 你 的 选 择 是？
+menu_give_center_to_player|获 赐 新 封 地！ {s1}将 {s2}赏 赐 给 你。 你 的 选 择 是?
 
 mno_give_center_to_player_accept|接 受 这 个 建 议。
 
@@ -422,7 +422,7 @@ mno_give_center_to_player_reject|拒 绝， 你 不 想 要 {s2}。
 
 menu_give_center_to_player_2|短 暂 的 仪 式 之 后， 你 已 受 封 新 封 地。 你 现 在 是 {s2}{reg3? 和 从 属 的 {s4}村 :}的 领 主。 {reg3? 它 们 : 它}会 成 为 你 新 的 封 地。 你 可 以 在 这 里 横 征 暴 敛， 拉 壮 丁。 但 你 也 得 保 证 这 里 的 安 全 和 秩 序。
 
-menu_oath_fulfilled|你 已 经 发 誓 为 {s1}服 务 一 段 时 间。 你 的 誓 言 已 经 完 结 了。 你 将 准 备 怎 么 办？
+menu_oath_fulfilled|你 已 经 发 誓 为 {s1}服 务 一 段 时 间。 你 的 誓 言 已 经 完 结 了。 你 将 准 备 怎 么 办?
 
 mno_renew_oath|继 续 向 {s1}发 誓， 再 服 务 一 个 月。
 
@@ -434,7 +434,7 @@ mno_siege_defender_join_battle|参 加 战 斗。
 
 mno_siege_defender_troops_join_battle|坐 镇 指 挥， 让 你 的 部 队 攻 击。
 
-menu_siege_join_defense|{s4}^^ 我 军 伤 亡： {s8}^^ 盟 军 伤 亡： {s9}^^ 敌 军 伤 亡： {s10}
+menu_siege_join_defense|{s4}^^ 我 军 伤 亡: {s8}^^ 盟 军 伤 亡: {s9}^^ 敌 军 伤 亡: {s10}
 
 menu_enter_your_own_castle|{s10}
 
@@ -462,7 +462,7 @@ mno_village_hostile_action|做 一 些 带 有 敌 意 的 事 情。
 
 mno_village_leave|离 开……
 
-menu_village_hostile_action|你 现 在 打 算 做 些 什 么？
+menu_village_hostile_action|你 现 在 打 算 做 些 什 么?
 
 mno_village_take_food|强 征 给 养。
 
@@ -474,7 +474,7 @@ menu_recruit_volunteers|{s18}
 
 mno_continue_not_enough_gold|我 没 有 足 够 的 钱……
 
-mno_recruit_them|收 编 他 们 （ {reg6}法 郎 ）。
+mno_recruit_them|收 编 他 们 ( {reg6}法 郎 )。
 
 menu_village_hunt_down_fugitive_defeated|这 个 世 界 在 你 眼 前 一 暗。 当 你 再 次 睁 开 眼 睛 的 时 候， 你 意 识 到 自 己 浸 泡 在 自 己 的 鲜 血 里， 但 幸 运 的 是， 你 没 有 一 处 创 伤 是 致 命 的。
 
@@ -538,7 +538,7 @@ menu_village_loot_complete|在 你 的 命 令 下， 你 的 队 伍 洗 劫 �
 
 menu_village_loot_defeat|村 民 们 以 极 大 的 勇 气 和 决 心， 团 结 一 致， 赶 跑 了 你 的 军 队。
 
-menu_village_loot_continue|你 还 想 继 续 洗 劫 这 个 村 子 吗？
+menu_village_loot_continue|你 还 想 继 续 洗 劫 这 个 村 子 吗?
 
 mno_disembark_yes|是 的。
 
@@ -574,7 +574,7 @@ mno_town_arena|进 入 演 武 场。
 
 mno_town_arena_door|进 入 演 武 场。
 
-mno_town_dungeon|永 无 可 能： 进 入 地 牢。
+mno_town_dungeon|永 无 可 能: 进 入 地 牢。
 
 mno_town_dungeon_door|地 牢 大 门。
 
@@ -606,7 +606,7 @@ mno_town_leave_door|离 开 此 地。
 
 menu_cannot_enter_court|领 主 的 大 厅 里 正 在 举 行 一 场 宴 会， 但 是 你 还 没 有 足 够 资 格 进 入。 或 者 想 办 法 增 加 声 望 来 赢 得 入 场 劵， 或 者 在 竞 技 大 会 上 胜 出 也 是 个 捷 径。
 
-menu_lady_visit|你 想 要 拜 访 谁 呢？
+menu_lady_visit|你 想 要 拜 访 谁 呢?
 
 mno_visit_lady_1|拜 访 {s12}
 
@@ -638,13 +638,13 @@ mno_tournament_join_next_fight|进 入 下 一 轮。
 
 mno_leave_tournament|从 竞 技 大 会 中 退 出。
 
-menu_tournament_withdraw_verify|你 确 认 要 从 竞 技 大 会 中 退 出 吗？
+menu_tournament_withdraw_verify|你 确 认 要 从 竞 技 大 会 中 退 出 吗?
 
 mno_tournament_withdraw_yes|是 的， 这 是 毫 无 希 望 的 努 力。
 
 mno_tournament_withdraw_no|不， 只 要 还 有 一 丝 机 会 胜 利！
 
-menu_tournament_bet|现 在 的 比 率 是 {reg5}比 {reg6}。 {reg1? 你 已 经 在 自 己 身 上 下 了 {reg1}法 郎 的 赌 注， 如 果 你 获 得 优 胜 的 话， 你 将 会 赢 得 {reg2}法 郎。 :}你 还 想 再 赌 多 少？
+menu_tournament_bet|现 在 的 比 率 是 {reg5}比 {reg6}。 {reg1? 你 已 经 在 自 己 身 上 下 了 {reg1}法 郎 的 赌 注， 如 果 你 获 得 优 胜 的 话， 你 将 会 赢 得 {reg2}法 郎。 :}你 还 想 再 赌 多 少?
 
 mno_bet_100_denars|100 法 郎。
 
@@ -656,7 +656,7 @@ mno_bet_10_denars|10 法 郎。
 
 mno_bet_5_denars|5 法 郎。
 
-menu_tournament_bet_confirm|如 果 你 下 {reg1}法 郎 的 赌 注 的 话， 在 你 获 得 优 胜 时， 你 将 会 赢 得 {reg2}法 郎。 这 样 可 以 吗？
+menu_tournament_bet_confirm|如 果 你 下 {reg1}法 郎 的 赌 注 的 话， 在 你 获 得 优 胜 时， 你 将 会 赢 得 {reg2}法 郎。 这 样 可 以 吗?
 
 mno_tournament_bet_accept|可 以。
 
@@ -680,7 +680,7 @@ menu_collect_taxes_revolt_warning|{s3}的 人 们 对 你 要 求 的 高 税 �
 
 mno_continue_collecting_taxes|依 然 像 以 前 那 样 征 税。
 
-mno_halve_taxes|同 意 减 轻 一 半 的 税 款。 （ {s1}也 许 会 不 满 ）。
+mno_halve_taxes|同 意 减 轻 一 半 的 税 款。 ( {s1}也 许 会 不 满 )。
 
 menu_collect_taxes_revolt|当 你 在 {s3}收 取 税 款 的 时 候， 突 然 看 见 一 大 群 愤 怒 的 {reg9? 农 民 : 居 民}已 经 对 你 提 出 的 高 税 款 忍 无 可 忍， 正 挥 舞 着 火 把 和 武 器 逐 渐 向 你 逼 近。 这 是 要 向 你 开 战！
 
@@ -704,19 +704,19 @@ menu_train_peasants_against_bandits_attack_result|{s9}
 
 menu_train_peasants_against_bandits_success|这 些 强 盗 被 打 败 了！ 那 些 还 活 着 的 和 意 识 还 清 醒 的 都 夹 着 尾 巴 逃 跑 了， 他 们 惧 怕 这 些 农 民 和 他 们 的 新 教 官。 经 过 他 们 的 抢 劫 以 后， 村 民 几 乎 没 有 什 么 东 西 剩 下 了， 但 他 们 还 是 拿 出 了 任 何 他 们 有 的 东 西 以 表 达 感 激 之 情。
 
-menu_disembark|想 上 岸 吗？
+menu_disembark|想 上 岸 吗?
 
-menu_ship_reembark|想 上 船 吗？
+menu_ship_reembark|想 上 船 吗?
 
 mno_reembark_yes|是 的。
 
 mno_reembark_no|不。
 
-menu_center_reports|镇 名： {s1}^ 租 金 收 入： {reg1}法 郎 ^ 税 收： {reg2}法 郎 ^ 食 物 储 备： 供 应 {reg3}日
+menu_center_reports|镇 名: {s1}^ 租 金 收 入: {reg1}法 郎 ^ 税 收: {reg2}法 郎 ^ 食 物 储 备: 供 应 {reg3}日
 
 mno_to_price_and_productions|报 告 价 格 与 产 品。
 
-menu_price_and_production|产 品 有： ^（ 提 示： 基 础 的/ 原 材 料 加 工 而 来 的/ 材 料 加 工 并 加 以 修 饰 的 )^{s1}^^价 格 因 素 有： ^{s2}
+menu_price_and_production|产 品 有: ^( 提 示: 基 础 的/ 原 材 料 加 工 而 来 的/ 材 料 加 工 并 加 以 修 饰 的 )^{s1}^^价 格 因 素 有: ^{s2}
 
 menu_town_trade|你 向 市 场 走 去。
 
@@ -754,7 +754,7 @@ mno_ransom_accept|接 受 这 个 建 议。
 
 mno_ransom_reject|拒 绝 这 个 建 议。
 
-menu_training_ground|你 到 达 了 训 练 场。 在 这 里 你 可 以 提 升 你 的 战 斗 技 巧。 你 想 要 进 行 哪 种 训 练？
+menu_training_ground|你 到 达 了 训 练 场。 在 这 里 你 可 以 提 升 你 的 战 斗 技 巧。 你 想 要 进 行 哪 种 训 练?
 
 mno_camp_trainer|和 教 练 交 谈。
 
@@ -764,7 +764,7 @@ mno_camp_train_archery|射 击 练 习。
 
 mno_camp_train_mounted|骑 乘 练 习。
 
-menu_training_ground_selection_details_melee_1|你 想 要 同 时 面 对 几 个 对 手？
+menu_training_ground_selection_details_melee_1|你 想 要 同 时 面 对 几 个 对 手?
 
 mno_camp_train_melee_num_men_1|一。
 
@@ -774,11 +774,11 @@ mno_camp_train_melee_num_men_3|三。
 
 mno_camp_train_melee_num_men_4|四。
 
-menu_training_ground_selection_details_melee_2|选 择 你 的 {reg1}号 对 手：
+menu_training_ground_selection_details_melee_2|选 择 你 的 {reg1}号 对 手:
 
 mno_training_ground_selection_details_melee_random|随 机 选 择。
 
-menu_training_ground_selection_details_mounted|你 想 要 用 哪 种 武 器 进 行 训 练？
+menu_training_ground_selection_details_mounted|你 想 要 用 哪 种 武 器 进 行 训 练?
 
 mno_camp_train_mounted_details_1|单 手。
 
@@ -788,7 +788,7 @@ mno_camp_train_mounted_details_3|弓 箭。
 
 mno_camp_train_mounted_details_4|投 掷。
 
-menu_training_ground_selection_details_ranged_1|你 想 要 用 哪 种 远 程 武 器 进 行 训 练？
+menu_training_ground_selection_details_ranged_1|你 想 要 用 哪 种 远 程 武 器 进 行 训 练?
 
 mno_camp_train_ranged_weapon_bow|弓 箭。
 
@@ -796,7 +796,7 @@ mno_camp_train_ranged_weapon_crossbow|弩。
 
 mno_camp_train_ranged_weapon_thrown|飞 刀。
 
-menu_training_ground_selection_details_ranged_2|你 想 要 在 距 标 靶 多 远 的 距 离 练 习？
+menu_training_ground_selection_details_ranged_2|你 想 要 在 距 标 靶 多 远 的 距 离 练 习?
 
 mno_camp_train_ranged_details_1|10 码。
 
@@ -850,7 +850,7 @@ menu_captivity_castle_check|Stub
 
 menu_captivity_end_exchanged_with_prisoner|经 过 了 数 天 的 关 押， 抓 你 的 人 用 你 交 换 了 他 们 的 一 名 俘 虏， 你 自 由 了。
 
-menu_captivity_end_propose_ransom|在 阴 暗 的 地 牢 中 不 知 道 过 了 多 久 以 后， 抓 你 的 人 给 了 你 一 个 选 择： 从 你 藏 钱 的 地 方 交 出 {reg5}法 郎， 他 们 就 会 放 了 你。 你 决 定……
+menu_captivity_end_propose_ransom|在 阴 暗 的 地 牢 中 不 知 道 过 了 多 久 以 后， 抓 你 的 人 给 了 你 一 个 选 择: 从 你 藏 钱 的 地 方 交 出 {reg5}法 郎， 他 们 就 会 放 了 你。 你 决 定……
 
 mno_captivity_end_ransom_accept|接 受 这 个 建 议。
 
@@ -876,7 +876,7 @@ menu_invite_player_to_faction|你 收 到 了 一 份 麾 下 将 领 的 邀 �
 
 menu_invite_player_to_faction_accepted|如 果 你 想 要 成 为 麾 下 将 领 的 话 你 必 须 去 找 {s3}宣 誓。 {s5}
 
-menu_question_peace_offer|你 收 到 了 一 份 停 战 的 邀 请 ^^{s1}发 给 你 一 份 停 战 邀 请。 你 将 如 何 回 复？
+menu_question_peace_offer|你 收 到 了 一 份 停 战 的 邀 请 ^^{s1}发 给 你 一 份 停 战 邀 请。 你 将 如 何 回 复?
 
 mno_peace_offer_accept|接 受
 
@@ -886,15 +886,15 @@ menu_notification_truce_expired|停 战 协 定 到 期 ^^{s1}和 {s2}之 间 �
 
 menu_notification_feast_quest_expired|{s10}
 
-menu_notification_sortie_possible|敌 报： 已 经 在 {s4}的 城 墙 外 发 现 敌 人。 {s5}和 其 他 领 主 正 准 备 出 击。 如 果 愿 意 的 话 你 可 以 加 入 他 们。
+menu_notification_sortie_possible|敌 报: 已 经 在 {s4}的 城 墙 外 发 现 敌 人。 {s5}和 其 他 领 主 正 准 备 出 击。 如 果 愿 意 的 话 你 可 以 加 入 他 们。
 
 menu_notification_casus_belli_expired|王 国 没 有 回 应 ^^{s1}没 有 回 应 {s2}的 挑 衅， 这 导 致 {s3}在 {reg4? 她 : 他}手 下 的 好 战 派 中 威 信 扫 地…… ^
 
-menu_notification_lord_defects|背 叛： {s4}已 经 抛 弃 了 {s5}并 且 加 入 了 {s7}， 带 着 {reg4?她:他}的 封 地 一 起
+menu_notification_lord_defects|背 叛: {s4}已 经 抛 弃 了 {s5}并 且 加 入 了 {s7}， 带 着 {reg4?她:他}的 封 地 一 起
 
 menu_notification_treason_indictment|叛 国 控 告 ^^{s9}
 
-menu_notification_border_incident|边 界 冲 突 ^^ 有 消 息 传 来， {s9}。 虽 然 传 言 真 假 未 知， 但 有 件 事 是 确 定 的—— 这 件 看 来 很 小 的 事 件 在 {s4}内 部 已 经 掀 起 轩 然 大 波， 使 得 与 {s3}的 战 争 一 触 即 发……
+menu_notification_border_incident|边 界 冲 突 ^^ 有 消 息 传 来， {s9}。 虽 然 传 言 真 假 未 知， 但 有 件 事 是 确 定 的-- 这 件 看 来 很 小 的 事 件 在 {s4}内 部 已 经 掀 起 轩 然 大 波， 使 得 与 {s3}的 战 争 一 触 即 发……
 
 menu_notification_player_faction_active|现 在， 这 片 土 地 被 冠 以 你 的 名 字， 而 不 跟 其 他 王 国 有 任 何 关 系。 你 成 为 了 一 位 能 独 立 行 使 权 力 的 君 王， 你 的 宫 廷 暂 时 坐 落 在 {s12}。 然 而， 欧 洲 其 他 国 王 的 第 一 反 应， 是 把 你 当 做 一 个 威 胁， 因 为， 如 果 每 一 个 强 势 的 军 阀， 都 可 以 夺 取 王 位， 那 么 国 王 的 权 威 无 疑 会 受 到 质 疑。 ^^你 可 能 觉 得 这 个 时 候 宣 誓 效 忠 于 一 个 现 有 的 国 家， 是 个 非 常 不 错 的 选 择。 如 果 你 想 继 续 当 一 个 拥 有 主 权 的 君 王， 那 么 首 先 你 必 须 建 立 自 己 独 立 的 统 治 权。 这 可 以 通 过 多 个 办 法 进 行， 比 如 与 出 身 高 贵 的 家 族 联 姻， 吸 纳 新 的 领 主， 管 理 你 的 领 地， 应 付 其 他 国 王， 以 及 派 遣 你 的 盟 友 去 执 行 任 务。 ^^无 论 如 何， 你 首 先 要 从 你 的 盟 友 当 中， 任 命 一 位 首 席 大 臣， 来 处 理 各 种 事 务。 不 同 的 盟 友 有 不 同 的 才 能。 ^你 可 以 不 时 地 更 换 你 的 大 臣 人 选， 还 可 以 通 过 与 大 臣 对 话， 改 变 你 的 宫 廷 的 所 在 地。
 
@@ -972,7 +972,7 @@ menu_notification_player_should_consult|你 的 首 席 大 臣 传 话 来 说�
 
 menu_notification_player_feast_in_progress|筹 备 宴 会 ^^ 你 的 夫 人 正 在 {s11}的 大 厅 里 筹 备 宴 会。
 
-menu_notification_lady_requests_visit|一 位 老 妇 人 找 到 了 你 的 部 队， 给 了 你 手 下 一 封 纯 蜡 密 封 着 的 信。 地 址 是 写 给 你 的。 当 你 打 这 封 信 时， 发 现 是 {s15}写 来 的。 上 面 说：“ 上 次 来 访， 相 聚 甚 欢。 {s14}。 我 现 在 {s10}， {s12}。”
+menu_notification_lady_requests_visit|一 位 老 妇 人 找 到 了 你 的 部 队， 给 了 你 手 下 一 封 纯 蜡 密 封 着 的 信。 地 址 是 写 给 你 的。 当 你 打 这 封 信 时， 发 现 是 {s15}写 来 的。 上 面 说:" 上 次 来 访， 相 聚 甚 欢。 {s14}。 我 现 在 {s10}， {s12}。"
 
 menu_garden|{s12}
 
@@ -980,7 +980,7 @@ mno_nurse|在 泉 水 边 等 待
 
 menu_kill_local_merchant_begin|你 探 明 你 的 猎 物 转 弯 走 进 了 一 条 背 街 的 巷 子。 这 将 是 你 袭 击 他 的 最 好 时 机。
 
-menu_debug_alert_from_s65|调 试 警 报： {s65}
+menu_debug_alert_from_s65|调 试 警 报: {s65}
 
 menu_auto_return_to_map|树 桩
 
@@ -1002,20 +1002,20 @@ mno_accept|接 受 任 命
 
 mno_decline|拒 绝 任 命
 
-menu_start_phase_3|{s16}^^抵 达 {s1}的 驿 站 旅 馆 时， 你 已 风 尘 仆 仆。 然 而 天 未 亮 你 便 被 街 头 的 鼓 声 与 马 蹄 声 惊 醒——战 争 的 脚 步 近 在 咫 尺。
+menu_start_phase_3|{s16}^^抵 达 {s1}的 驿 站 旅 馆 时， 你 已 风 尘 仆 仆。 然 而 天 未 亮 你 便 被 街 头 的 鼓 声 与 马 蹄 声 惊 醒--战 争 的 脚 步 近 在 咫 尺。
 
 menu_start_phase_4|{s11}
 
 menu_lost_tavern_duel|{s11}
 
-menu_establish_court|要 将 {s4}建 为 你 的 都 城 需 要 重 新 翻 修 一 番。 具 体 来 说， 你 需 要 一 套 工 具 以 及 一 卷 天 鹅 绒。 也 许 还 需 要 花 点 时 间 来 让 你 的 一 些 部 下 重 新 部 署 一 下 这 里。 你 要 继 续 吗？
+menu_establish_court|要 将 {s4}建 为 你 的 都 城 需 要 重 新 翻 修 一 番。 具 体 来 说， 你 需 要 一 套 工 具 以 及 一 卷 天 鹅 绒。 也 许 还 需 要 花 点 时 间 来 让 你 的 一 些 部 下 重 新 部 署 一 下 这 里。 你 要 继 续 吗?
 
 mno_establish|将 {s4}建 为 你 的 都 城
 
 menu_notification_relieved_as_marshal|{s4}想 要 通 知 你 不 再 需 要 你 继 续 担 当 元 帅 之 职 了。 不 过， 在 过 去 的{reg4} 天 里 你 为 了 国 家 的 利 益 表 现 英 勇， 为 了 表 示 对 你 的 敬 意， {reg8?她:他} 赏 赐 给 你{reg5} 法 郎。
 
-mno_dev_jump|DEV JUMP: 快 速 进 入 沙 盒 （ 跳 过 身 世 直 接 进 大 地 图 ）
+mno_dev_jump|DEV JUMP: 快 速 进 入 沙 盒 ( 跳 过 身 世 直 接 进 大 地 图 )
 
 mno_dev_jump_map|DEV JUMP: 传 送 到 大 地 图
 
-mno_finalize_new_game_fast|快 速 开 局 (布 鲁 塞 尔 · 自 由 人)
+mno_finalize_new_game_fast|快 速 开 局 (布 鲁 塞 尔 . 自 由 人)
