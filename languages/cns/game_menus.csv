@@ -1027,3 +1027,9 @@ mno_depot_kit_tier1|申 领 1-3 阶 士 兵/ 士 官 制 式 装 备 (制 服、
 mno_depot_kit_tier2|定 制 4-6 阶 尉 官 军 备 (尉 官 礼 服/ 胸 甲、 军 官 佩 剑 与 手 枪 - 2400 法 郎)。
 mno_depot_kit_tier3|定 制 7-9 阶 校 将 与 近 卫 特 供 (烫 金 近 卫 礼 服、 近 卫 剑 与 高 级 手 枪 - 8500 法 郎)。
 mno_depot_leave|返 回 城 镇。
+mno_town_nap_treasury_credit|查 阅 帝 国 财 政 账 本 与 大 商 人 信 贷。
+menu_nap_treasury_credit|1815 战 争 财 政 与 商 业 信 贷 账 本^^法 兰 西 帝 国 财 政 压 力:{reg21}/100(巴 黎 公 债:{reg22} 法 郎)^你 当 前 的 国 家 军 费 补 贴:{reg23}%(基 础 维 护 费 为 原 生 4 倍)^大 商 人 借 贷 本 息:{reg24} 法 郎 (周 息 10% , 含 息 超 30000 违 约 )| 当 前 授 信 上 限:{reg25} 法 郎^贵 族 联 姻 家 族 基 金:{s21}
+mno_credit_borrow_3000|签 署 商 业 期 票 借 入 3000 法 郎 (周 息 10% , 含 息 超 30000 违 约 )。
+mno_credit_repay_3000|偿 还 3000 法 郎 商 业 债 务。
+mno_credit_repay_all|一 次 结 清 全 部 大 商 人 欠 款。
+mno_credit_leave|返 回 城 镇。

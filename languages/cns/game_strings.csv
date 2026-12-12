@@ -2851,3 +2851,14 @@ str_nap_depot_wrong_faction|军 需 官: 你 必 须 持 有 本 国 正 规 军
 str_nap_depot_rank_too_low|军 需 官: 你 的 当 前 军 衔 不 足， 至 少 需 要 {reg1} 阶 军 衔。
 str_nap_depot_no_gold|军 需 官: 军 费 不 足， 该 档 制 式 军 备 需 要 {reg1} 法 郎。
 str_nap_depot_issued|军 需 官: 制 式 军 服 与 武 器 已 配 发 至 你 的 行 囊。
+str_nap_fiscal_warn_strain|巴 黎 财 政 简 报: 帝 国 公 债 跌 至 {reg22} 法 郎 (财 政 压 力 {reg21}/100)， 法 军 周 军 费 补 贴 降 至 40%！
+str_nap_fiscal_warn_crisis|帝 国 国 库 告 急: 巴 黎 公 债 暴 跌 至 {reg22} 法 郎 (压 力 {reg21}/100)， 军 饷 拖 欠， 法 军 补 贴 骤 降 至 15%！
+str_nap_vendee_uprising_msg|西 部 急 报: 旺 代 保 王 党 叛 军 在 法 国 后 方 暴 动， 正 在 劫 掠 补 给 线！
+str_nap_british_sterling_msg|伦 敦 战 争 补 贴: 英 国 金 镑 源 源 不 断 注 入 反 法 同 盟， 普 鲁 士、 荷 兰 及 俄 军 草 原 游 击 队 增 援 加 速！
+str_nap_marriage_stipend_msg|联 姻 家 族 基 金: 你 的 贵 族 姻 亲 家 族 本 周 划 拨 +{reg23} 法 郎 以 补 贴 军 团 开 支。
+str_nap_merchant_interest_msg|大 商 人 行 会: 本 周 商 业 借 贷 计 息 +{reg24} 法 郎 (10% 周 息)， 当 前 欠 款 {reg25} 法 郎。
+str_nap_merchant_default_msg|大 商 人 行 会: 你 的 战 争 债 务 已 超 30000 法 郎 且 逾 期 未 清， 个 人 信 誉 受 损 (荣 誉 -1)。
+str_nap_credit_borrowed|大 商 人 行 会: 已 签 署 期 票 借 入 +{reg1} 法 郎 (累 计 欠 款 {reg2} 法 郎)。
+str_nap_credit_limit_hit|大 商 人 行 会: 授 信 被 拒， 你 当 前 的 军 官 装 束 与 军 衔 最 高 仅 可 授 信 {reg1} 法 郎。
+str_nap_credit_no_debt|大 商 人 行 会: 你 的 账 目 已 全 部 结 清， 当 前 无 未 偿 债 务。
+str_nap_credit_repaid|大 商 人 行 会: 已 偿 还 {reg1} 法 郎 (剩 余 欠 款 {reg2} 法 郎)。

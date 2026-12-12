@@ -8799,6 +8799,14 @@ game_menus = [
            (jump_to_menu, "mnu_town_tournament"),
         ]),
       
+      ("town_nap_treasury_credit",[
+          (party_slot_eq, "$current_town", slot_party_type, spt_town),
+          (eq, "$entry_to_town_forbidden", 0),
+        ],"Consult the Treasury Ledger & Merchant Bankers.",
+       [
+          (jump_to_menu, "mnu_nap_treasury_credit"),
+       ]),
+
       ("town_nap_military_depot",[
           (party_slot_eq, "$current_town", slot_party_type, spt_town),
           (eq, "$entry_to_town_forbidden", 0),
@@ -14591,6 +14599,61 @@ game_menus = [
           (call_script, "script_nap_depot_issue_kit", ":depot_fac", 3),
        ]),
       ("depot_leave", [],
+       "Return to town.",
+       [
+          (jump_to_menu, "mnu_town"),
+       ]),
+   ]),
+
+  ("nap_treasury_credit", 0,
+   "1815 War Treasury & Merchant Credit Ledger^^French Empire Fiscal Pressure: {reg21}/100 (La Rente Bond: {reg22} Francs)^Your Active State Wage Subsidy: {reg23} pct (Base Upkeep: 4x Native)^Merchant Bank Debt: {reg24} Francs (10 pct weekly interest, default > 30,000) | Principal Cap: {reg25} Francs^Noble Marriage Trust Stipend: {s21}",
+   "none",
+   [
+      (faction_get_slot, reg21, "fac_kingdom_1", slot_faction_fiscal_pressure),
+      (store_sub, ":la_rente", 78, reg21),
+      (val_div, ":la_rente", 2),
+      (val_add, ":la_rente", 35),
+      (val_clamp, ":la_rente", 40, 75),
+      (assign, reg22, ":la_rente"),
+      (call_script, "script_nap_get_player_effective_subsidy"),
+      (assign, reg23, reg0),
+      (troop_get_slot, reg24, "trp_player", slot_troop_merchant_debt),
+      (call_script, "script_nap_get_uniform_impression_bonus"),
+      (assign, reg25, 9000),
+      (try_begin),
+        (eq, reg1, 3),
+        (assign, reg25, 25000),
+      (else_try),
+        (eq, reg1, 2),
+        (assign, reg25, 15000),
+      (try_end),
+      (try_begin),
+        (troop_slot_ge, "trp_player", slot_troop_spouse, 0),
+        (str_store_string, s21, "@Active (1,200-2,000 Francs/week)"),
+      (else_try),
+        (str_store_string, s21, "@None (Unmarried)"),
+      (try_end),
+   ],
+   [
+      ("credit_borrow_3000", [],
+       "Sign promissory note to borrow 3,000 Francs (10 pct weekly interest).",
+       [
+          (call_script, "script_nap_merchant_borrow", 3000),
+          (jump_to_menu, "mnu_nap_treasury_credit"),
+       ]),
+      ("credit_repay_3000", [],
+       "Repay 3,000 Francs toward merchant debt.",
+       [
+          (call_script, "script_nap_merchant_repay", 3000),
+          (jump_to_menu, "mnu_nap_treasury_credit"),
+       ]),
+      ("credit_repay_all", [],
+       "Settle all outstanding merchant debt in full.",
+       [
+          (call_script, "script_nap_merchant_repay", 0),
+          (jump_to_menu, "mnu_nap_treasury_credit"),
+       ]),
+      ("credit_leave", [],
        "Return to town.",
        [
           (jump_to_menu, "mnu_town"),

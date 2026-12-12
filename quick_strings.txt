@@ -1,4 +1,4 @@
-721
+723
 qstr_Next_Page Next_Page
 qstr_Game_Rules:^ Game_Rules:^
 qstr_0 0
@@ -574,6 +574,8 @@ qstr_^^Note_that_so_long_ ^^Note_that_so_long_as_you_remain_marshal,_the_lords_o
 qstr_Uncommissioned Uncommissioned
 qstr_+{reg12}_Relation +{reg12}_Relation
 qstr_{reg12}_Relation {reg12}_Relation
+qstr_Active__1,200_2,000_ Active_(1,200-2,000_Francs/week)
+qstr_None__Unmarried_ None_(Unmarried)
 qstr_Breaking_camp... Breaking_camp...
 qstr_{!}{s3}_commander_of {!}{s3}_commander_of_party_#{reg4}_which_is_not_his_troop_leaded_party_{reg5}
 qstr_{!}DEBUG____Doing_po {!}DEBUG_--_Doing_political_calculations_for_{s9}

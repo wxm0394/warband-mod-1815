@@ -4359,4 +4359,17 @@ We apologize sincerely if you contributed your suggestions and feedback but were
   ("nap_depot_rank_too_low", "Quartermaster: Your current rank is insufficient. Minimum Rank {reg1} required."),
   ("nap_depot_no_gold", "Quartermaster: Insufficient funds. This regulation kit requires {reg1} Francs."),
   ("nap_depot_issued", "Quartermaster: Regulation uniform and arms issued to your baggage."),
+
+  # PR #26-B: 1815 Fiscal Pressure, Subsidies, Credit & Balance Strings
+  ("nap_fiscal_warn_strain", "Paris Treasury Report: La Rente bond drops to {reg22} Francs (Fiscal Pressure {reg21}/100). French army subsidy cut to 40 pct!"),
+  ("nap_fiscal_warn_crisis", "IMPERIAL TREASURY CRISIS: La Rente plunges to {reg22} Francs (Pressure {reg21}/100). Army pay arrears hit—French subsidy slashed to 15 pct!"),
+  ("nap_vendee_uprising_msg", "Dispatch from the West: Royalist Vendee insurgents have risen in the French rear, raiding supply lines!"),
+  ("nap_british_sterling_msg", "London War Subsidies: British sterling funds flow into Coalition armies, accelerating Prussian, Dutch, and Russian steppe reinforcements!"),
+  ("nap_marriage_stipend_msg", "Family Trust Stipend: Your noble marriage house transfers +{reg23} Francs to offset your regimental upkeep."),
+  ("nap_merchant_interest_msg", "Merchant Bankers: Weekly 10 pct credit interest accrued (+{reg24} Francs). Outstanding debt: {reg25} Francs."),
+  ("nap_merchant_default_msg", "Merchant Bankers: Your unpaid war debt exceeds 30,000 Francs! Your credit standing and honor suffer (-1 Honor)."),
+  ("nap_credit_borrowed", "Merchant Bankers: Promissory note signed for +{reg1} Francs (Total Debt: {reg2} Francs)."),
+  ("nap_credit_limit_hit", "Merchant Bankers: Denied. Your current attire and rank cap your credit line at {reg1} Francs."),
+  ("nap_credit_no_debt", "Merchant Bankers: Your ledger is completely clear—no outstanding debt."),
+  ("nap_credit_repaid", "Merchant Bankers: Repaid {reg1} Francs (Remaining Debt: {reg2} Francs)."),
 ]

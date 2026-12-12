@@ -3415,5 +3415,16 @@ str_nap_depot_wrong_faction = 3413
 str_nap_depot_rank_too_low = 3414
 str_nap_depot_no_gold = 3415
 str_nap_depot_issued = 3416
+str_nap_fiscal_warn_strain = 3417
+str_nap_fiscal_warn_crisis = 3418
+str_nap_vendee_uprising_msg = 3419
+str_nap_british_sterling_msg = 3420
+str_nap_marriage_stipend_msg = 3421
+str_nap_merchant_interest_msg = 3422
+str_nap_merchant_default_msg = 3423
+str_nap_credit_borrowed = 3424
+str_nap_credit_limit_hit = 3425
+str_nap_credit_no_debt = 3426
+str_nap_credit_repaid = 3427
 
 
