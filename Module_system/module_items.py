@@ -1061,5 +1061,17 @@ items = [
   # === BEGIN NWE GEAR IMPORT ===
 ] + NWE_GEAR_ITEMS + [
 # === END NWE GEAR IMPORT ===
+# === BEGIN 1815 CIVILIAN OUTFITS (FROM 1794_civilian_outfits) ===
+  ['civ1815_frak_1', 'Burgher Tailcoat', [('frak', 0)], 553648141, 0, 120, weight(2.5)|body_armor(10)|leg_armor(5), 704643236],
+  ['civ1815_frak_2', 'Gentleman Tailcoat', [('frak_b', 0)], 553648141, 0, 140, weight(2.5)|body_armor(11)|leg_armor(5), 704643236],
+  ['civ1815_frak_3', 'Merchant Frock Coat', [('frak_c', 0)], 553648141, 0, 130, weight(2.5)|body_armor(10)|leg_armor(5), 704643236],
+  ['civ1815_frak_4', 'Dark Bourgeois Coat', [('frak_d', 0)], 553648141, 0, 135, weight(2.5)|body_armor(11)|leg_armor(5), 704643236],
+  ['civ1815_frak_5', 'Fine Woolen Tailcoat', [('frak_e', 0)], 553648141, 0, 150, weight(2.5)|body_armor(12)|leg_armor(6), 704643236],
+  ['civ1815_apron', 'Craftsman Apron', [('civ1815_apron', 0)], 553648141, 0, 75, weight(2.5)|body_armor(12)|leg_armor(6), 123731968],
+  ['civ1815_dress', 'European Town Dress', [('civ1815_dress', 0)], 553648141, 0, 95, weight(1.5)|body_armor(7)|leg_armor(3), 123731968],
+  ['civ1815_trousers_1', 'Civilian Breeches', [('civil_pants', 0)], 536874766, 0, 45, weight(1.0)|leg_armor(6), 123731968],
+  ['civ1815_trousers_2', 'Dark Civilian Trousers', [('civil_pants_a', 0)], 536874766, 0, 50, weight(1.0)|leg_armor(6), 123731968],
+  ['civ1815_trousers_3', 'Merchant Trousers', [('civil_pants_b', 0)], 536874766, 0, 55, weight(1.0)|leg_armor(7), 123731968],
+# === END 1815 CIVILIAN OUTFITS ===
 ['ccoop_new_items_end', 'Items End', [('shield_round_a', 0)], 0, 0, 1, 0, 0],
 ]
