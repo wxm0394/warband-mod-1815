@@ -1222,3 +1222,5 @@ trp_coop_companion_equipment_ui_1 = 1220
 trp_coop_companion_equipment_sets_end = 1221
 trp_russian_cossack = 1222
 trp_russian_cossack_veteran = 1223
+trp_russian_kalmyk_rider = 1224
+trp_russian_bashkir_archer = 1225
