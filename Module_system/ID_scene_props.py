@@ -1157,3 +1157,5 @@ spr_nwe_fence_white = 1155
 spr_nwe_fence_white_corner = 1156
 spr_nwe_well = 1157
 spr_nwe_vendome_column = 1158
+spr_portrait3 = 1159
+spr_piano = 1160

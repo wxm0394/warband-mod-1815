@@ -4090,3 +4090,171 @@ itm_items_end|Items End
 
 itm_items_end_pl|Items End
 
+itm_nwe_austrian_infantry_briquet|奥 地 利 步 兵 短 刀 刺 刀
+itm_nwe_austrian_infantry_briquet_pl|奥 地 利 步 兵 短 刀 刺 刀
+itm_nwe_austrian_infantry_briquet_black|奥 地 利 黑 鞘 步 兵 短 刀
+itm_nwe_austrian_infantry_briquet_black_pl|奥 地 利 黑 鞘 步 兵 短 刀
+itm_nwe_banhammer|军 法 惩 戒 锤
+itm_nwe_banhammer_pl|军 法 惩 戒 锤
+itm_nwe_british_baker_bayonet|英 军 贝 克 步 枪 刺 刀
+itm_nwe_british_baker_bayonet_pl|英 军 贝 克 步 枪 刺 刀
+itm_nwe_british_baker_rifle|英 军 贝 克 线 膛 步 枪
+itm_nwe_british_baker_rifle_pl|英 军 贝 克 线 膛 步 枪
+itm_nwe_british_brown_bess|英 军 褐 贝 丝 步 兵 滑 膛 枪
+itm_nwe_british_brown_bess_pl|英 军 褐 贝 丝 步 兵 滑 膛 枪
+itm_nwe_british_carbine|英 军 骑 兵 卡 宾 枪
+itm_nwe_british_carbine_pl|英 军 骑 兵 卡 宾 枪
+itm_nwe_british_heavy_cav_sword|英 军 重 骑 兵 直 剑
+itm_nwe_british_heavy_cav_sword_pl|英 军 重 骑 兵 直 剑
+itm_nwe_british_highlander_officer_sword|苏 格 兰 高 地 军 官 阔 剑
+itm_nwe_british_highlander_officer_sword_pl|苏 格 兰 高 地 军 官 阔 剑
+itm_nwe_british_light_cav_sabre|英 军 轻 骑 兵 马 刀
+itm_nwe_british_light_cav_sabre_pl|英 军 轻 骑 兵 马 刀
+itm_nwe_british_officer_sword|英 军 军 官 佩 剑
+itm_nwe_british_officer_sword_pl|英 军 军 官 佩 剑
+itm_nwe_british_pistol|英 军 燧 发 手 枪
+itm_nwe_british_pistol_pl|英 军 燧 发 手 枪
+itm_nwe_french_art_off_sword|法 军 炮 兵 军 官 佩 剑
+itm_nwe_french_art_off_sword_pl|法 军 炮 兵 军 官 佩 剑
+itm_nwe_french_briquet|法 军 步 兵 短 弯 刀
+itm_nwe_french_briquet_pl|法 军 步 兵 短 弯 刀
+itm_nwe_french_briquet_garde|法 军 帝 国 近 卫 步 兵 短 刀
+itm_nwe_french_briquet_garde_pl|法 军 帝 国 近 卫 步 兵 短 刀
+itm_nwe_french_carabineer_sword|法 军 卡 宾 重 骑 兵 直 剑
+itm_nwe_french_carabineer_sword_pl|法 军 卡 宾 重 骑 兵 直 剑
+itm_nwe_french_cav_pistol|法 军 骑 兵 燧 发 手 枪
+itm_nwe_french_cav_pistol_pl|法 军 骑 兵 燧 发 手 枪
+itm_nwe_french_charleville|法 军 夏 尔 维 尔 滑 膛 枪
+itm_nwe_french_charleville_pl|法 军 夏 尔 维 尔 滑 膛 枪
+itm_nwe_french_heavy_cav_off_sabre|法 军 重 骑 兵 军 官 马 刀
+itm_nwe_french_heavy_cav_off_sabre_pl|法 军 重 骑 兵 军 官 马 刀
+itm_nwe_french_heavy_cav_sabre_garde|法 军 近 卫 重 骑 兵 马 刀
+itm_nwe_french_heavy_cav_sabre_garde_pl|法 军 近 卫 重 骑 兵 马 刀
+itm_nwe_french_inf_off_sabre|法 军 步 兵 军 官 马 刀
+itm_nwe_french_inf_off_sabre_pl|法 军 步 兵 军 官 马 刀
+itm_nwe_french_inf_off_sabre_garde|法 军 帝 国 近 卫 军 官 马 刀
+itm_nwe_french_inf_off_sabre_garde_pl|法 军 帝 国 近 卫 军 官 马 刀
+itm_nwe_french_lance|法 军 枪 骑 兵 长 矛
+itm_nwe_french_lance_pl|法 军 枪 骑 兵 长 矛
+itm_nwe_french_light_cav_off_sabre|法 军 轻 骑 兵 军 官 马 刀
+itm_nwe_french_light_cav_off_sabre_pl|法 军 轻 骑 兵 军 官 马 刀
+itm_nwe_french_light_cav_sabre|法 军 轻 骑 兵 马 刀
+itm_nwe_french_light_cav_sabre_pl|法 军 轻 骑 兵 马 刀
+itm_nwe_french_light_cav_sabre_garde|法 军 近 卫 轻 骑 兵 马 刀
+itm_nwe_french_light_cav_sabre_garde_pl|法 军 近 卫 轻 骑 兵 马 刀
+itm_nwe_french_light_inf_off_sabre|法 军 轻 步 兵 军 官 马 刀
+itm_nwe_french_light_inf_off_sabre_pl|法 军 轻 步 兵 军 官 马 刀
+itm_nwe_french_line_cav_sabre|法 军 战 列 骑 兵 马 刀
+itm_nwe_french_line_cav_sabre_pl|法 军 战 列 骑 兵 马 刀
+itm_nwe_french_mousquiton|法 军 骑 兵 卡 宾 枪
+itm_nwe_french_mousquiton_pl|法 军 骑 兵 卡 宾 枪
+itm_nwe_french_mousquiton_light|法 军 轻 骑 兵 卡 宾 枪
+itm_nwe_french_mousquiton_light_pl|法 军 轻 骑 兵 卡 宾 枪
+itm_nwe_french_sappeur_sword|法 军 工 兵 锯 背 短 剑
+itm_nwe_french_sappeur_sword_pl|法 军 工 兵 锯 背 短 剑
+itm_nwe_french_versailles|法 军 凡 尔 赛 造 步 兵 滑 膛 枪
+itm_nwe_french_versailles_pl|法 军 凡 尔 赛 造 步 兵 滑 膛 枪
+itm_nwe_nwe_es_dragoon_musket|西 班 牙 龙 骑 兵 火 枪
+itm_nwe_nwe_es_dragoon_musket_pl|西 班 牙 龙 骑 兵 火 枪
+itm_nwe_nwe_es_escopeta_carbine|加 泰 罗 尼 亚 卡 宾 枪
+itm_nwe_nwe_es_escopeta_carbine_pl|加 泰 罗 尼 亚 卡 宾 枪
+itm_nwe_nwe_es_heavy_cavalry_sabre|西 班 牙 重 骑 兵 马 刀
+itm_nwe_nwe_es_heavy_cavalry_sabre_pl|西 班 牙 重 骑 兵 马 刀
+itm_nwe_nwe_es_infantry_briquet|西 班 牙 步 兵 短 刀
+itm_nwe_nwe_es_infantry_briquet_pl|西 班 牙 步 兵 短 刀
+itm_nwe_nwe_es_lance1|西 班 牙 枪 骑 兵 长 矛
+itm_nwe_nwe_es_lance1_pl|西 班 牙 枪 骑 兵 长 矛
+itm_nwe_nwe_es_light_cav_sabre|西 班 牙 轻 骑 兵 马 刀
+itm_nwe_nwe_es_light_cav_sabre_pl|西 班 牙 轻 骑 兵 马 刀
+itm_nwe_nwe_es_musket_m1757|西 班 牙 1 7 5 7 型 步 兵 滑 膛 枪
+itm_nwe_nwe_es_musket_m1757_pl|西 班 牙 1 7 5 7 型 步 兵 滑 膛 枪
+itm_nwe_nwe_es_officer_sword|西 班 牙 步 兵 军 官 马 刀
+itm_nwe_nwe_es_officer_sword_pl|西 班 牙 步 兵 军 官 马 刀
+itm_nwe_nwe_es_pistol|西 班 牙 燧 发 手 枪
+itm_nwe_nwe_es_pistol_pl|西 班 牙 燧 发 手 枪
+itm_nwe_nwe_fr_rifle|法 军 凡 尔 赛 线 膛 步 枪
+itm_nwe_nwe_fr_rifle_pl|法 军 凡 尔 赛 线 膛 步 枪
+itm_nwe_nwe_ott_dragoon_musket|奥 斯 曼 骑 兵 火 枪
+itm_nwe_nwe_ott_dragoon_musket_pl|奥 斯 曼 骑 兵 火 枪
+itm_nwe_nwe_ott_lance|奥 斯 曼 骑 兵 长 矛
+itm_nwe_nwe_ott_lance_pl|奥 斯 曼 骑 兵 长 矛
+itm_nwe_nwe_ott_musket|奥 斯 曼 步 兵 火 枪
+itm_nwe_nwe_ott_musket_pl|奥 斯 曼 步 兵 火 枪
+itm_nwe_nwe_ott_rifle|奥 斯 曼 线 膛 长 枪
+itm_nwe_nwe_ott_rifle_pl|奥 斯 曼 线 膛 长 枪
+itm_nwe_nwe_ott_short_carbine|奥 斯 曼 短 卡 宾 枪
+itm_nwe_nwe_ott_short_carbine_pl|奥 斯 曼 短 卡 宾 枪
+itm_nwe_nwe_ott_shotgun|奥 斯 曼 喇 叭 口 火 铳
+itm_nwe_nwe_ott_shotgun_pl|奥 斯 曼 喇 叭 口 火 铳
+itm_nwe_nwe_pruss_brun_lance|普 鲁 士 不 伦 瑞 克 骑 枪
+itm_nwe_nwe_pruss_brun_lance_pl|普 鲁 士 不 伦 瑞 克 骑 枪
+itm_nwe_prussian_musket_1806|普 鲁 士 1 8 0 6 型 步 兵 滑 膛 枪
+itm_nwe_prussian_musket_1806_pl|普 鲁 士 1 8 0 6 型 步 兵 滑 膛 枪
+itm_nwe_prussian_potsdam|普 鲁 士 波 茨 坦 步 兵 滑 膛 枪
+itm_nwe_prussian_potsdam_pl|普 鲁 士 波 茨 坦 步 兵 滑 膛 枪
+itm_nwe_russian_briquet_1807|俄 军 1 8 0 7 型 步 兵 短 刀
+itm_nwe_russian_briquet_1807_pl|俄 军 1 8 0 7 型 步 兵 短 刀
+itm_nwe_russian_briquet_1807_black|俄 军 黑 鞘 1 8 0 7 型 短 刀
+itm_nwe_russian_briquet_1807_black_pl|俄 军 黑 鞘 1 8 0 7 型 短 刀
+itm_nwe_russian_briquet_1807_black_blackbelt|俄 军 黑 带 1 8 0 7 型 短 刀
+itm_nwe_russian_briquet_1807_black_blackbelt_pl|俄 军 黑 带 1 8 0 7 型 短 刀
+itm_nwe_russian_briquet_1807_landwehr|俄 军 民 兵 1 8 0 7 型 短 刀
+itm_nwe_russian_briquet_1807_landwehr_pl|俄 军 民 兵 1 8 0 7 型 短 刀
+itm_nwe_russian_cavalry_stutzer_1803|俄 军 1 8 0 3 型 骑 兵 短 线 膛 枪
+itm_nwe_russian_cavalry_stutzer_1803_pl|俄 军 1 8 0 3 型 骑 兵 短 线 膛 枪
+itm_nwe_russian_cossack_pike|俄 军 哥 萨 克 骑 枪
+itm_nwe_russian_cossack_pike_pl|俄 军 哥 萨 克 骑 枪
+itm_nwe_russian_guard_off_sword|俄 军 近 卫 军 官 佩 剑
+itm_nwe_russian_guard_off_sword_pl|俄 军 近 卫 军 官 佩 剑
+itm_nwe_russian_guard_sword_1799|俄 军 1 7 9 9 型 近 卫 重 骑 兵 剑
+itm_nwe_russian_guard_sword_1799_pl|俄 军 1 7 9 9 型 近 卫 重 骑 兵 剑
+itm_nwe_russian_gusarskiy_karabin|俄 军 轻 骑 兵 喇 叭 口 卡 宾 枪
+itm_nwe_russian_gusarskiy_karabin_pl|俄 军 轻 骑 兵 喇 叭 口 卡 宾 枪
+itm_nwe_russian_jaeger_bayonet|俄 军 猎 兵 刺 刀
+itm_nwe_russian_jaeger_bayonet_pl|俄 军 猎 兵 刺 刀
+itm_nwe_russian_jaeger_bayonet_jaeger|俄 军 近 卫 猎 兵 刺 刀
+itm_nwe_russian_jaeger_bayonet_jaeger_pl|俄 军 近 卫 猎 兵 刺 刀
+itm_nwe_russian_kindjal|哥 萨 克 高 加 索 短 剑
+itm_nwe_russian_kindjal_pl|哥 萨 克 高 加 索 短 剑
+itm_nwe_russian_lancer_pike|俄 军 乌 兰 枪 骑 兵 长 矛
+itm_nwe_russian_lancer_pike_pl|俄 军 乌 兰 枪 骑 兵 长 矛
+itm_nwe_russian_officer_sword|俄 军 军 官 佩 剑
+itm_nwe_russian_officer_sword_pl|俄 军 军 官 佩 剑
+itm_nwe_russian_officer_sword_jaeger|俄 军 猎 兵 军 官 佩 剑
+itm_nwe_russian_officer_sword_jaeger_pl|俄 军 猎 兵 军 官 佩 剑
+itm_nwe_russian_opolcheniye_pike|俄 军 民 兵 长 矛
+itm_nwe_russian_opolcheniye_pike_pl|俄 军 民 兵 长 矛
+itm_nwe_russian_peasant_2handed_axe|双 手 伐 木 斧
+itm_nwe_russian_peasant_2handed_axe_pl|双 手 伐 木 斧
+itm_nwe_russian_peasant_axe|农 用 单 手 斧
+itm_nwe_russian_peasant_axe_pl|农 用 单 手 斧
+itm_nwe_russian_peasant_axe_landwehr|民 兵 手 斧
+itm_nwe_russian_peasant_axe_landwehr_pl|民 兵 手 斧
+itm_nwe_russian_peasant_knife|农 用 匕 首
+itm_nwe_russian_peasant_knife_pl|农 用 匕 首
+itm_nwe_russian_peasant_kuvalda|重 铁 锤
+itm_nwe_russian_peasant_kuvalda_pl|重 铁 锤
+itm_nwe_russian_peasant_pike|简 易 长 矛
+itm_nwe_russian_peasant_pike_pl|简 易 长 矛
+itm_nwe_russian_peasant_rogatina|猎 熊 长 矛
+itm_nwe_russian_peasant_rogatina_pl|猎 熊 长 矛
+itm_nwe_russian_rifle_1805|俄 军 1 8 0 5 型 线 膛 步 枪
+itm_nwe_russian_rifle_1805_pl|俄 军 1 8 0 5 型 线 膛 步 枪
+itm_nwe_russian_sabre_1798|俄 军 1 7 9 8 型 轻 骑 兵 马 刀
+itm_nwe_russian_sabre_1798_pl|俄 军 1 7 9 8 型 轻 骑 兵 马 刀
+itm_nwe_russian_sabre_1809|俄 军 1 8 0 9 型 轻 骑 兵 马 刀
+itm_nwe_russian_sabre_1809_pl|俄 军 1 8 0 9 型 轻 骑 兵 马 刀
+itm_nwe_russian_sappeur_dagger|俄 军 工 兵 短 剑
+itm_nwe_russian_sappeur_dagger_pl|俄 军 工 兵 短 剑
+itm_nwe_russian_sword_1810|俄 军 1 8 1 0 型 龙 骑 兵 剑
+itm_nwe_russian_sword_1810_pl|俄 军 1 8 1 0 型 龙 骑 兵 剑
+itm_nwe_sapper_axe|工 兵 破 障 长 斧
+itm_nwe_sapper_axe_pl|工 兵 破 障 长 斧
+itm_nwe_sapper_axe_rus|俄 军 工 兵 破 障 长 斧
+itm_nwe_sapper_axe_rus_pl|俄 军 工 兵 破 障 长 斧
+itm_nwe_saxon_lance|萨 克 森 枪 骑 兵 长 矛
+itm_nwe_saxon_lance_pl|萨 克 森 枪 骑 兵 长 矛
+itm_nwe_shovel|军 用 工 兵 铲
+itm_nwe_shovel_pl|军 用 工 兵 铲
+itm_nwe_sniper_rifle|精 密 狙 击 线 膛 步 枪
+itm_nwe_sniper_rifle_pl|精 密 狙 击 线 膛 步 枪

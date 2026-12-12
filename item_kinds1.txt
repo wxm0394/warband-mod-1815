@@ -4466,7 +4466,7 @@ itemsfile version 3
 1
 -51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
 
- itm_nwe_nwe_ott_dragoon_musket [NWE]_Cavalry_Musket [NWE]_Cavalry_Musket 1  nwe_nwe_ott_dragoon_musket 0  4573968914776081 555393482752 683 0 3.000000 100 0 0 72 0 0 25 250 0 1 356 0
+ itm_nwe_nwe_ott_dragoon_musket [NWE]_Cavalry_Musket [NWE]_Cavalry_Musket 1  nwe_nwe_ott_dragoon_musket 0  4573968914710545 555393482752 683 0 3.000000 100 0 0 72 0 0 25 250 0 1 356 0
  0
 1
 -51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
@@ -4475,22 +4475,22 @@ itemsfile version 3
  0
 0
 
- itm_nwe_nwe_ott_musket [NWE]_Ottoman_Infantry_Musket [NWE]_Ottoman_Infantry_Musket 1  nwe_nwe_ott_musket 0  70369556889617 555393482752 683 0 3.500000 100 0 0 75 0 0 23 250 0 1 356 0
+ itm_nwe_nwe_ott_musket [NWE]_Ottoman_Infantry_Musket [NWE]_Ottoman_Infantry_Musket 1  nwe_nwe_ott_musket 0  70369556824081 555393482752 683 0 3.500000 100 0 0 75 0 0 23 250 0 1 356 0
  0
 1
 -51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
 
- itm_nwe_nwe_ott_rifle [NWE]_Rifle [NWE]_Rifle 1  nwe_nwe_ott_rifle 0  70369288454161 555393482752 683 0 3.000000 100 0 0 87 0 0 18 250 0 1 356 0
+ itm_nwe_nwe_ott_rifle [NWE]_Rifle [NWE]_Rifle 1  nwe_nwe_ott_rifle 0  70369288388625 555393482752 683 0 3.000000 100 0 0 87 0 0 18 250 0 1 356 0
  0
 1
 -51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
 
- itm_nwe_nwe_ott_short_carbine [NWE]_Short_Carbine [NWE]_Short_Carbine 1  nwe_nwe_ott_short_carbine 0  4573968377905169 555393482752 683 0 3.000000 100 0 0 40 0 0 29 250 0 1 356 0
+ itm_nwe_nwe_ott_short_carbine [NWE]_Short_Carbine [NWE]_Short_Carbine 1  nwe_nwe_ott_short_carbine 0  4573968377839633 555393482752 683 0 3.000000 100 0 0 40 0 0 29 250 0 1 356 0
  0
 1
 -51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
 
- itm_nwe_nwe_ott_shotgun [NWE]_Musketoon [NWE]_Musketoon 1  nwe_nwe_ott_short_carbine 0  4573968914776081 555393482752 683 0 3.000000 100 0 0 54 0 0 18 180 0 1 326 0
+ itm_nwe_nwe_ott_shotgun [NWE]_Musketoon [NWE]_Musketoon 1  nwe_nwe_ott_short_carbine 0  4573968914710545 555393482752 683 0 3.000000 100 0 0 54 0 0 18 180 0 1 326 0
  0
 1
 -51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 

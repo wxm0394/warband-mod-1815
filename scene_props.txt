@@ -1,5 +1,5 @@
 scene_propsfile version 1
- 1159
+ 1161
 spr_invalid_object 0 0 question_mark 0 0
 
 
@@ -3292,7 +3292,7 @@ spr_cart01 0 0 cart01 bo_cart01 0
 spr_coffee 0 0 coffee 0 0
 
 
-spr_eu_cheval_de_frise_a 0 0 eu_cheval_de_frise_a bo_eu_cheval_de_frise_a 0
+spr_eu_cheval_de_frise_a 0 0 eu_cheval_de_frise_a bo_cheval_de_frise_a 0
 
 
 spr_eu_square_fort 0 0 eu_square_fort bo_eu_square_fort 0
@@ -3460,10 +3460,10 @@ spr_wine 0 0 wine 0 0
 spr_nwe_ship_gondola 33554432 32 nwe_ship_gondola nwe_ship_gondola_col 0
 
 
-spr_nwe_ship_gondola_rudder 33554432 32 mmrudder 0 0
+spr_nwe_ship_gondola_rudder 33554432 32 0 0 0
 
 
-spr_nwe_ship_gondola_rudder_control 301989888 32 mmrudder bo_mmrudder 0
+spr_nwe_ship_gondola_rudder_control 301989888 32 0 0 0
 
 
 spr_nwe_ship_gondola_hit_detect 33554432 32 0 nwe_ship_gondola_hit_detect 0
@@ -3472,28 +3472,28 @@ spr_nwe_ship_gondola_hit_detect 33554432 32 0 nwe_ship_gondola_hit_detect 0
 spr_nwe_ship_gondola_hit_detect_back 33554432 32 0 nwe_ship_gondola_hit_detect_back 0
 
 
-spr_ctf_flag_kingdom_o 33554432 32 nwe_ctf_flag_ottoman 0 0
+spr_ctf_flag_kingdom_o 33554432 32 0 0 0
 
 
-spr_ctf_flag_kingdom_it 33554432 32 nwe_ctf_flag_italy 0 0
+spr_ctf_flag_kingdom_it 33554432 32 0 0 0
 
 
-spr_ctf_flag_kingdom_es 33554432 32 nwe_ctf_flag_spain 0 0
+spr_ctf_flag_kingdom_es 33554432 32 0 0 0
 
 
-spr_ctf_flag_kingdom_pt 33554432 32 nwe_ctf_flag_portugal 0 0
+spr_ctf_flag_kingdom_pt 33554432 32 0 0 0
 
 
-spr_headquarters_flag_ottoman 33685504 32 nwe_ottoman_flag 0 0
+spr_headquarters_flag_ottoman 33685504 32 0 0 0
 
 
-spr_headquarters_flag_italy 33685504 32 nwe_italy_flag 0 0
+spr_headquarters_flag_italy 33685504 32 0 0 0
 
 
-spr_headquarters_flag_spain 33685504 32 nwe_spain_flag 0 0
+spr_headquarters_flag_spain 33685504 32 0 0 0
 
 
-spr_headquarters_flag_portugal 33685504 32 nwe_portugal_flag 0 0
+spr_headquarters_flag_portugal 33685504 32 0 0 0
 
 
 spr_nwe_egypt_obelisk 0 0 nwe_egypt_obelisk nwe_egypt_obelisk_col 0
@@ -3575,5 +3575,11 @@ spr_nwe_well 0 0 nwe_well nwe_well_col 0
 
 
 spr_nwe_vendome_column 0 0 nwe_vendome_column nwe_vendome_column_col 0
+
+
+spr_portrait3 0 0 portrait1 0 0
+
+
+spr_piano 0 0 grand_piano bo_piano 0
 
 
