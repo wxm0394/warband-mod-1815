@@ -30,13 +30,13 @@ tracks = [
   ("bogus", "cant_find_this.ogg", 0, 0),
   ("mount_and_blade_title_screen", "mount_and_blade_title_screen.ogg", mtf_module_track|mtf_sit_main_title|mtf_start_immediately, 0),
 
-  ("ambushed_by_neutral", "middle_eastern_action.ogg", mtf_module_track|mtf_sit_ambushed|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight),
+  ("ambushed_by_neutral", "siege_1815_charge.ogg", mtf_module_track|mtf_sit_ambushed|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight),
   ("ambushed_by_khergit", "fight_1.ogg", mtf_module_track|mtf_culture_3|mtf_sit_ambushed|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_culture_all),
   ("ambushed_by_nord", "fight_2.ogg", mtf_module_track|mtf_culture_4|mtf_sit_ambushed|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_culture_all),
   ("ambushed_by_rhodok", "fight_as_vaegir.ogg", mtf_module_track|mtf_culture_5|mtf_sit_ambushed|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_culture_all),
-  ("ambushed_by_swadian", "middle_eastern_action.ogg", mtf_module_track|mtf_culture_1|mtf_sit_ambushed|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_culture_all),
+  ("ambushed_by_swadian", "siege_1815_charge.ogg", mtf_module_track|mtf_culture_1|mtf_sit_ambushed|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_culture_all),
   ("ambushed_by_vaegir", "fight_1.ogg", mtf_module_track|mtf_culture_2|mtf_sit_ambushed|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_culture_all),
-  ("ambushed_by_sarranid", "middle_eastern_action.ogg", mtf_module_track|mtf_culture_6|mtf_sit_ambushed|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_culture_all),
+  ("ambushed_by_sarranid", "siege_1815_charge.ogg", mtf_module_track|mtf_culture_6|mtf_sit_ambushed|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_culture_all),
   
   ("arena_1", "travel_1815_campaign.ogg", mtf_module_track|mtf_sit_arena, 0),
 #  ("arena_2", "travel_swadian.ogg", mtf_module_track|mtf_looping|mtf_sit_arena, 0),
@@ -86,9 +86,9 @@ tracks = [
   ("outdoor_beautiful_land", "travel_swadian.ogg", mtf_module_track|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_night|mtf_sit_tavern),
   ("retreat", "travel_1815_campaign.ogg", mtf_module_track|mtf_persist_until_finished|mtf_sit_killed, 0),
 
-  ("seige_neutral", "middle_eastern_action.ogg", mtf_module_track|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_sit_ambushed),
-  ("enter_the_juggernaut", "fight_1.ogg", mtf_module_track|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_sit_ambushed),  
-  ("siege_attempt", "fight_2.ogg", mtf_module_track|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_sit_ambushed),  
+  ("seige_neutral", "siege_1815_charge.ogg", mtf_module_track|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_sit_ambushed),
+  ("enter_the_juggernaut", "siege_1815_charge.ogg", mtf_module_track|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_sit_ambushed),  
+  ("siege_attempt", "siege_1815_charge.ogg", mtf_module_track|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_sit_ambushed),  
   ("crazy_battle_music", "fight_as_vaegir.ogg", mtf_module_track|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_sit_ambushed),
   
   ("tavern_1", "tavern_1815_folk.ogg", mtf_module_track|mtf_sit_tavern|mtf_sit_feast, 0),
