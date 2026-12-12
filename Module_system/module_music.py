@@ -113,14 +113,14 @@ tracks = [
   ("hearth_and_brotherhood", "travel_1815_campaign.ogg", mtf_module_track|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_tavern),
   ("tragic_village", "travel_swadian.ogg", mtf_module_track|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_tavern),
 
-  ("victorious_evil", "victorious_swadian.ogg", mtf_module_track|mtf_persist_until_finished, 0),
-  ("victorious_neutral_1", "victorious_vaegir.ogg", mtf_module_track|mtf_persist_until_finished|mtf_sit_victorious, 0),
-  ("victorious_neutral_2", "victorious_swadian.ogg", mtf_module_track|mtf_persist_until_finished|mtf_sit_victorious, 0),
-  ("victorious_neutral_3", "victorious_vaegir.ogg", mtf_module_track|mtf_persist_until_finished|mtf_sit_victorious, 0),
+  ("victorious_evil", "victory_1815_triumph.ogg", mtf_module_track|mtf_persist_until_finished, 0),
+  ("victorious_neutral_1", "victory_1815_triumph.ogg", mtf_module_track|mtf_persist_until_finished|mtf_sit_victorious, 0),
+  ("victorious_neutral_2", "victory_1815_triumph.ogg", mtf_module_track|mtf_persist_until_finished|mtf_sit_victorious, 0),
+  ("victorious_neutral_3", "victory_1815_triumph.ogg", mtf_module_track|mtf_persist_until_finished|mtf_sit_victorious, 0),
 
-  ("victorious_swadian", "victorious_swadian.ogg", mtf_module_track|mtf_persist_until_finished|mtf_culture_1|mtf_sit_victorious, 0),
-  ("victorious_vaegir", "victorious_vaegir.ogg", mtf_module_track|mtf_persist_until_finished|mtf_culture_2|mtf_sit_victorious, 0),
-  ("victorious_vaegir_2", "victorious_swadian.ogg", mtf_module_track|mtf_persist_until_finished|mtf_culture_2|mtf_sit_victorious, 0),
+  ("victorious_swadian", "victory_1815_triumph.ogg", mtf_module_track|mtf_persist_until_finished|mtf_culture_1|mtf_sit_victorious, 0),
+  ("victorious_vaegir", "victory_1815_triumph.ogg", mtf_module_track|mtf_persist_until_finished|mtf_culture_2|mtf_sit_victorious, 0),
+  ("victorious_vaegir_2", "victory_1815_triumph.ogg", mtf_module_track|mtf_persist_until_finished|mtf_culture_2|mtf_sit_victorious, 0),
   ("wedding", "town_1815_salon.ogg", mtf_module_track|mtf_persist_until_finished, 0),
 
   ("coronation", "town_1815_salon.ogg", mtf_module_track|mtf_persist_until_finished, 0),
