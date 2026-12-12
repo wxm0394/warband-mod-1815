@@ -1,4 +1,4 @@
-714
+718
 qstr_Next_Page Next_Page
 qstr_Game_Rules:^ Game_Rules:^
 qstr_0 0
@@ -371,6 +371,10 @@ qstr_[1815_Tactics]_Line_ [1815_Tactics]_Line_Formation_(2-3_ranks,_front_rank_k
 qstr_[1815_Tactics]_Assau [1815_Tactics]_Assault_Column_Formation_(fast_maneuver_&_breakthrough).
 qstr_[1815_Tactics]_Hollo [1815_Tactics]_Hollow_Anti-Cavalry_Square_(bayonets_braced_outward!).
 qstr_[1815_Tactics]_Forma [1815_Tactics]_Formation_released_(free_maneuver).
+qstr_[1815_Artillery]_No_ [1815_Artillery]_No_field_6lb_cannon_deployed_for_your_side_(need_18+_infantry).
+qstr_[1815_Artillery]_Amm [1815_Artillery]_Ammo_mode:_AUTO_(Solid_Shot_>_70m,_Canister_<=_70m).
+qstr_[1815_Artillery]_Ammo [1815_Artillery]_Ammo_mode:_SOLID_SHOT_(penetrating_+_ground_ricochet).
+qstr_[1815_Artillery]_Ammo_ [1815_Artillery]_Ammo_mode:_CANISTER_SHOT_(close-range_shrapnel_fan).
 qstr_You_must_stay_behind You_must_stay_behind_the_line_on_the_ground!_Point_is_not_counted.
 qstr_Tutorial Tutorial
 qstr_{!}sending_prisoner_ {!}sending_prisoner_cart_6_feet_underground!

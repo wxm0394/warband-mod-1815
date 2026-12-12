@@ -1096,6 +1096,7 @@ napoleonic_scripts = [
         (eq, ":ateam", ":team_no"),
         (agent_get_horse, ":horse", ":agent"),
         (lt, ":horse", 0),
+        (agent_slot_eq, ":agent", slot_agent_nap_cannon_prop, 0),
         (agent_clear_scripted_mode, ":agent"),
         (agent_set_speed_modifier, ":agent", 100),
         (agent_set_crouch_mode, ":agent", 0),
@@ -1219,6 +1220,7 @@ napoleonic_scripts = [
         (eq, ":ateam", ":team_no"),
         (agent_get_horse, ":horse", ":agent"),
         (lt, ":horse", 0),
+        (agent_slot_eq, ":agent", slot_agent_nap_cannon_prop, 0),
 
         (copy_position, pos62, pos60),
 
@@ -1563,6 +1565,503 @@ napoleonic_scripts = [
       (try_end),
     (try_end),
   ]),
+
+  # ==========================================================================
+  # PR #24: Napoleonic 1815 Field 6lb Artillery System
+  #   - Automatic battery deployment & 3-man crew binding (spr_cannon_6lb)
+  #   - Crew survival & station guard (prevents L'Aigle reload-lock bug)
+  #   - Dual-munition physics: Solid Shot (penetration + ground ricochet)
+  #     & Canister Shot (cone-shaped close-range shrapnel fan <= 70m)
+  #   - Recoil kickback & crew push-back reset via prop_instance_animate_to_position
+  # ==========================================================================
+
+  # script_napoleonic_artillery_deploy
+  # Spawns 1-2 field 6lb cannons per active team (>=18 footmen) & binds 3 crew agents per gun.
+  ("napoleonic_artillery_deploy", [
+    (set_fixed_point_multiplier, 100),
+    (get_player_agent_no, ":player_agent"),
+
+    # Clear agent cannon binding slot first
+    (try_for_agents, ":a"),
+      (agent_set_slot, ":a", slot_agent_nap_cannon_prop, 0),
+    (try_end),
+
+    (try_for_range, ":team", 0, 4),
+      # Count eligible foot soldiers & compute team center
+      (assign, ":foot_cnt", 0),
+      (assign, ":tx", 0),
+      (assign, ":ty", 0),
+      (try_for_agents, ":a"),
+        (neq, ":a", ":player_agent"),
+        (agent_is_alive, ":a"),
+        (agent_is_human, ":a"),
+        (agent_get_team, ":at", ":a"),
+        (eq, ":at", ":team"),
+        (agent_get_horse, ":h", ":a"),
+        (lt, ":h", 0),
+        (agent_get_position, pos1, ":a"),
+        (position_get_x, ":ax", pos1),
+        (position_get_y, ":ay", pos1),
+        (val_add, ":tx", ":ax"),
+        (val_add, ":ty", ":ay"),
+        (val_add, ":foot_cnt", 1),
+      (try_end),
+
+      (ge, ":foot_cnt", 18),
+      (val_div, ":tx", ":foot_cnt"),
+      (val_div, ":ty", ":foot_cnt"),
+
+      # Compute enemy center for initial battery facing
+      (assign, ":en_cnt", 0),
+      (assign, ":ex", 0),
+      (assign, ":ey", 0),
+      (try_for_agents, ":e"),
+        (agent_is_alive, ":e"),
+        (agent_is_human, ":e"),
+        (agent_get_team, ":et", ":e"),
+        (teams_are_enemies, ":team", ":et"),
+        (agent_get_position, pos1, ":e"),
+        (position_get_x, ":x2", pos1),
+        (position_get_y, ":y2", pos1),
+        (val_add, ":ex", ":x2"),
+        (val_add, ":ey", ":y2"),
+        (val_add, ":en_cnt", 1),
+      (try_end),
+
+      (init_position, pos50),
+      (position_set_x, pos50, ":tx"),
+      (position_set_y, pos50, ":ty"),
+      (position_set_z_to_ground_level, pos50),
+      (try_begin),
+        (gt, ":en_cnt", 0),
+        (val_div, ":ex", ":en_cnt"),
+        (val_div, ":ey", ":en_cnt"),
+        (init_position, pos51),
+        (position_set_x, pos51, ":ex"),
+        (position_set_y, pos51, ":ey"),
+        (position_set_z_to_ground_level, pos51),
+        (call_script, "script_point_y_toward_position", pos50, pos51),
+      (try_end),
+
+      # Determine gun count: 1 gun (18..45 footmen), 2 guns (>45 footmen)
+      (assign, ":num_guns", 1),
+      (try_begin),
+        (gt, ":foot_cnt", 45),
+        (assign, ":num_guns", 2),
+      (try_end),
+
+      (try_for_range, ":g_idx", 0, ":num_guns"),
+        (copy_position, pos52, pos50),
+        # Place battery 8m behind infantry center and offset laterally (+7m / -7m)
+        (position_move_y, pos52, -800),
+        (try_begin),
+          (eq, ":g_idx", 0),
+          (position_move_x, pos52, 700),
+        (else_try),
+          (position_move_x, pos52, -700),
+        (try_end),
+        (position_set_z_to_ground_level, pos52),
+
+        (set_spawn_position, pos52),
+        (spawn_scene_prop, "spr_cannon_6lb"),
+        (assign, ":cannon_prop", reg0),
+
+        # Spawn accompanying cannonballs pile 1.6m to the right rear
+        (copy_position, pos53, pos52),
+        (position_move_x, pos53, 160),
+        (position_move_y, pos53, -90),
+        (position_set_z_to_ground_level, pos53),
+        (set_spawn_position, pos53),
+        (spawn_scene_prop, "spr_cannon_balls"),
+
+        # Initialize cannon state machine slots
+        (scene_prop_set_slot, ":cannon_prop", slot_prop_cannon_team, ":team"),
+        (scene_prop_set_slot, ":cannon_prop", slot_prop_cannon_state, nap_cannon_state_loading),
+        (store_random_in_range, ":init_timer", 5, 9),
+        (scene_prop_set_slot, ":cannon_prop", slot_prop_cannon_timer, ":init_timer"),
+        (scene_prop_set_slot, ":cannon_prop", slot_prop_cannon_ammo, nap_ammo_auto),
+        (scene_prop_set_slot, ":cannon_prop", slot_prop_cannon_crew_1, -1),
+        (scene_prop_set_slot, ":cannon_prop", slot_prop_cannon_crew_2, -1),
+        (scene_prop_set_slot, ":cannon_prop", slot_prop_cannon_crew_3, -1),
+
+        (position_get_x, ":hx", pos52),
+        (position_get_y, ":hy", pos52),
+        (position_get_z, ":hz", pos52),
+        (scene_prop_set_slot, ":cannon_prop", slot_prop_cannon_home_x, ":hx"),
+        (scene_prop_set_slot, ":cannon_prop", slot_prop_cannon_home_y, ":hy"),
+        (scene_prop_set_slot, ":cannon_prop", slot_prop_cannon_home_z, ":hz"),
+
+        # Bind 3 nearest unbound foot soldiers as crew (Loader, Gunner, Commander)
+        (assign, ":bound", 0),
+        (try_for_agents, ":cand"),
+          (lt, ":bound", 3),
+          (neq, ":cand", ":player_agent"),
+          (agent_is_alive, ":cand"),
+          (agent_is_human, ":cand"),
+          (agent_get_team, ":ct", ":cand"),
+          (eq, ":ct", ":team"),
+          (agent_get_horse, ":ch", ":cand"),
+          (lt, ":ch", 0),
+          (agent_slot_eq, ":cand", slot_agent_nap_cannon_prop, 0),
+
+          (agent_set_slot, ":cand", slot_agent_nap_cannon_prop, ":cannon_prop"),
+          (copy_position, pos54, pos52),
+          (try_begin),
+            (eq, ":bound", 0),
+            (scene_prop_set_slot, ":cannon_prop", slot_prop_cannon_crew_1, ":cand"),
+            (position_move_x, pos54, -120),
+            (position_move_y, pos54, -60),
+          (else_try),
+            (eq, ":bound", 1),
+            (scene_prop_set_slot, ":cannon_prop", slot_prop_cannon_crew_2, ":cand"),
+            (position_move_x, pos54, 120),
+            (position_move_y, pos54, -60),
+          (else_try),
+            (scene_prop_set_slot, ":cannon_prop", slot_prop_cannon_crew_3, ":cand"),
+            (position_move_y, pos54, -200),
+          (try_end),
+          (position_set_z_to_ground_level, pos54),
+          (agent_set_scripted_destination, ":cand", pos54, 1),
+          (val_add, ":bound", 1),
+        (try_end),
+      (try_end),
+    (try_end),
+  ]),
+
+  # script_napoleonic_cannon_fire_solid_shot
+  # INPUT: param1 = cannon_prop, param2 = firing_crew_agent, param3 = owning_team
+  # Expects aimed cannon muzzle frame in pos60 (Y-axis pointing at target).
+  # Simulates straight-line penetrating solid shot + secondary ground ricochet bounce.
+  ("napoleonic_cannon_fire_solid_shot", [
+    (store_script_param, ":cannon_prop", 1),
+    (store_script_param, ":gunner", 2),
+    (store_script_param, ":team", 3),
+
+    (set_fixed_point_multiplier, 100),
+    (copy_position, pos61, pos60),
+    (position_move_y, pos61, 160),  # muzzle tip
+    (position_move_z, pos61, 110),  # barrel height ~1.1m
+
+    # Muzzle blast & smoke
+    (play_sound_at_position, "snd_cannon_fire_a", pos61),
+    (particle_system_burst, "psys_flash", pos61, 20),
+    (particle_system_burst, "psys_grenade_smoke", pos61, 18),
+    (particle_system_burst, "psys_musket_smoke", pos61, 12),
+    (val_add, "$g_nap_smoke_density", 12),
+
+    # Primary flight beam (16 steps x 9m = 144m) + ground ricochet bounce (8 steps x 6m = +48m)
+    (copy_position, pos62, pos61),
+    (assign, ":bounced", 0),
+    (assign, ":hits_remaining", 5), # Max 5 soldiers penetrated per solid shot
+    (try_for_range, ":step", 1, 25),
+      (gt, ":step", 0),
+      (gt, ":hits_remaining", 0),
+      (try_begin),
+        (eq, ":bounced", 0),
+        (position_move_y, pos62, 900),
+        (position_move_z, pos62, -18), # gravity drop
+        (position_get_distance_to_ground_level, ":alt", pos62),
+        (try_begin),
+          (le, ":alt", 40),
+          # First ground impact -> trigger ricochet bounce ("skipping" solid shot)
+          (assign, ":bounced", 1),
+          (position_set_z_to_ground_level, pos62),
+          (position_move_z, pos62, 85), # bounce grazing height ~0.85m
+          (particle_system_burst, "psys_grenade_smoke", pos62, 12),
+          (particle_system_burst, "psys_grenade_explosion2", pos62, 6),
+        (try_end),
+      (else_try),
+        # Secondary ricochet grazing leg (low, devastating against deep columns & squares)
+        (position_move_y, pos62, 600),
+        (position_set_z_to_ground_level, pos62),
+        (position_move_z, pos62, 80),
+      (try_end),
+
+      # Penetrating cylinder hit check along trajectory
+      (try_for_agents, ":target"),
+        (gt, ":hits_remaining", 0),
+        (agent_is_alive, ":target"),
+        (agent_is_active, ":target"),
+        (agent_get_team, ":tt", ":target"),
+        (teams_are_enemies, ":team", ":tt"),
+        (agent_get_position, pos63, ":target"),
+        (get_distance_between_positions, ":d", pos62, pos63),
+        (le, ":d", 150), # 1.5m lethal corridor
+
+        (try_begin),
+          (eq, ":bounced", 0),
+          (store_random_in_range, ":dmg", 70, 115),
+        (else_try),
+          (store_random_in_range, ":dmg", 48, 82),
+        (try_end),
+
+        (try_begin),
+          (ge, ":gunner", 0),
+          (agent_is_active, ":gunner"),
+          (agent_deliver_damage_to_agent, ":gunner", ":target", ":dmg"),
+        (else_try),
+          (agent_deliver_damage_to_agent, ":target", ":target", ":dmg"),
+        (try_end),
+
+        (try_begin),
+          (agent_is_alive, ":target"),
+          (agent_is_human, ":target"),
+          (agent_get_horse, ":th", ":target"),
+          (lt, ":th", 0),
+          (agent_set_animation, ":target", "anim_strike_fall_back_rise"),
+        (try_end),
+        (val_sub, ":hits_remaining", 1),
+      (try_end),
+    (try_end),
+
+    # Terminal impact dust burst
+    (position_set_z_to_ground_level, pos62),
+    (particle_system_burst, "psys_grenade_smoke", pos62, 14),
+    (particle_system_burst, "psys_grenade_explosion", pos62, 8),
+    (assign, ":cannon_prop", ":cannon_prop"), # silence unused warning
+  ]),
+
+  # script_napoleonic_cannon_fire_canister
+  # INPUT: param1 = cannon_prop, param2 = firing_crew_agent, param3 = owning_team
+  # Expects aimed cannon frame in pos60. Projects a 15m..70m expanding shrapnel cone.
+  ("napoleonic_cannon_fire_canister", [
+    (store_script_param, ":cannon_prop", 1),
+    (store_script_param, ":gunner", 2),
+    (store_script_param, ":team", 3),
+
+    (set_fixed_point_multiplier, 100),
+    (copy_position, pos61, pos60),
+    (position_move_y, pos61, 160),
+    (position_move_z, pos61, 110),
+
+    # Intense canister muzzle blast & wide smoke cloud
+    (play_sound_at_position, "snd_cannon_fire_a", pos61),
+    (particle_system_burst, "psys_flash", pos61, 28),
+    (particle_system_burst, "psys_grenade_explosion", pos61, 14),
+    (particle_system_burst, "psys_grenade_smoke", pos61, 24),
+    (particle_system_burst, "psys_musket_smoke", pos61, 18),
+    (val_add, "$g_nap_smoke_density", 16),
+
+    # 5 expanding cone slices from 14m to 66m ahead of muzzle
+    (try_for_range, ":slice", 0, 5),
+      (store_mul, ":dist_cm", ":slice", 1300),
+      (val_add, ":dist_cm", 1400),        # 14m, 27m, 40m, 53m, 66m
+      (store_mul, ":cone_r", ":slice", 200),
+      (val_add, ":cone_r", 350),          # 3.5m, 5.5m, 7.5m, 9.5m, 11.5m
+      (store_mul, ":dmg_drop", ":slice", 15),
+      (store_sub, ":base_dmg", 88, ":dmg_drop"), # 88 -> 73 -> 58 -> 43 -> 28
+
+      (copy_position, pos62, pos60),
+      (position_move_y, pos62, ":dist_cm"),
+      (position_set_z_to_ground_level, pos62),
+      (position_move_z, pos62, 100),
+      (particle_system_burst, "psys_musket_smoke", pos62, 4),
+
+      (try_for_agents, ":target"),
+        (agent_is_alive, ":target"),
+        (agent_is_active, ":target"),
+        (agent_get_team, ":tt", ":target"),
+        (teams_are_enemies, ":team", ":tt"),
+        (agent_get_position, pos63, ":target"),
+        (get_distance_between_positions, ":d", pos62, pos63),
+        (le, ":d", ":cone_r"),
+
+        # 65% pellet hit probability per target in cone slice
+        (store_random_in_range, ":roll", 0, 100),
+        (lt, ":roll", 65),
+        (store_random_in_range, ":var", 75, 120),
+        (store_mul, ":dmg", ":base_dmg", ":var"),
+        (val_div, ":dmg", 100),
+
+        (try_begin),
+          (ge, ":gunner", 0),
+          (agent_is_active, ":gunner"),
+          (agent_deliver_damage_to_agent, ":gunner", ":target", ":dmg"),
+        (else_try),
+          (agent_deliver_damage_to_agent, ":target", ":target", ":dmg"),
+        (try_end),
+      (try_end),
+    (try_end),
+    (assign, ":cannon_prop", ":cannon_prop"), # silence unused warning
+  ]),
+
+  # script_napoleonic_artillery_tick
+  # Runs every 1.0s: validates crew survival & proximity, drives reload -> fire -> recoil -> push-back cycle.
+  ("napoleonic_artillery_tick", [
+    (set_fixed_point_multiplier, 100),
+    (try_for_prop_instances, ":cannon", "spr_cannon_6lb"),
+      (scene_prop_get_slot, ":team", ":cannon", slot_prop_cannon_team),
+      (scene_prop_get_slot, ":state", ":cannon", slot_prop_cannon_state),
+      (scene_prop_get_slot, ":timer", ":cannon", slot_prop_cannon_timer),
+      (scene_prop_get_slot, ":ammo_mode", ":cannon", slot_prop_cannon_ammo),
+      (scene_prop_get_slot, ":c1", ":cannon", slot_prop_cannon_crew_1),
+      (scene_prop_get_slot, ":c2", ":cannon", slot_prop_cannon_crew_2),
+      (scene_prop_get_slot, ":c3", ":cannon", slot_prop_cannon_crew_3),
+
+      (prop_instance_get_position, pos60, ":cannon"),
+
+      # Check living crew count & station presence (prevents uncrewed firing or reload deadlock)
+      (assign, ":alive_crew", 0),
+      (assign, ":on_station", 0),
+      (assign, ":active_gunner", -1),
+
+      (try_for_range, ":slot_idx", 0, 3),
+        (try_begin),
+          (eq, ":slot_idx", 0),
+          (assign, ":crew", ":c1"),
+        (else_try),
+          (eq, ":slot_idx", 1),
+          (assign, ":crew", ":c2"),
+        (else_try),
+          (assign, ":crew", ":c3"),
+        (try_end),
+
+        (ge, ":crew", 0),
+        (agent_is_active, ":crew"),
+        (agent_is_alive, ":crew"),
+        (val_add, ":alive_crew", 1),
+        (assign, ":active_gunner", ":crew"),
+
+        # Keep crew stationed beside the carriage
+        (copy_position, pos1, pos60),
+        (try_begin),
+          (eq, ":slot_idx", 0),
+          (position_move_x, pos1, -120),
+          (position_move_y, pos1, -60),
+        (else_try),
+          (eq, ":slot_idx", 1),
+          (position_move_x, pos1, 120),
+          (position_move_y, pos1, -60),
+        (else_try),
+          (position_move_y, pos1, -200),
+        (try_end),
+        (position_set_z_to_ground_level, pos1),
+        (agent_set_scripted_destination, ":crew", pos1, 1),
+
+        (agent_get_position, pos2, ":crew"),
+        (get_distance_between_positions, ":cd", pos60, pos2),
+        (try_begin),
+          (le, ":cd", nap_cannon_crew_radius),
+          (val_add, ":on_station", 1),
+        (try_end),
+      (try_end),
+
+      # Only advance artillery state machine if at least 1 living crewman is on station
+      (try_begin),
+        (gt, ":alive_crew", 0),
+        (gt, ":on_station", 0),
+
+        (try_begin),
+          (eq, ":state", nap_cannon_state_loading),
+        # Reload faster with full 3-man crew
+        (assign, ":tick_dec", 1),
+        (try_begin),
+          (ge, ":on_station", 3),
+          (assign, ":tick_dec", 2),
+        (try_end),
+        (val_sub, ":timer", ":tick_dec"),
+
+        (try_begin),
+          (le, ":timer", 0),
+          # Acquire best enemy target within max range (220m)
+          (assign, ":best_target", -1),
+          (assign, ":best_dist", nap_cannon_max_range),
+          (try_for_agents, ":en"),
+            (agent_is_alive, ":en"),
+            (agent_is_human, ":en"),
+            (agent_get_team, ":et", ":en"),
+            (teams_are_enemies, ":team", ":et"),
+            (agent_get_position, pos2, ":en"),
+            (get_distance_between_positions, ":d", pos60, pos2),
+            (gt, ":d", 1000), # >10m safety
+            (lt, ":d", ":best_dist"),
+            (assign, ":best_dist", ":d"),
+            (assign, ":best_target", ":en"),
+          (try_end),
+
+          (try_begin),
+            (ge, ":best_target", 0),
+            # Aim cannon toward target
+            (agent_get_position, pos2, ":best_target"),
+            (call_script, "script_point_y_toward_position", pos60, pos2),
+            (prop_instance_set_position, ":cannon", pos60),
+
+            # Save home firing position for push-back reset
+            (position_get_x, ":hx", pos60),
+            (position_get_y, ":hy", pos60),
+            (position_get_z, ":hz", pos60),
+            (scene_prop_set_slot, ":cannon", slot_prop_cannon_home_x, ":hx"),
+            (scene_prop_set_slot, ":cannon", slot_prop_cannon_home_y, ":hy"),
+            (scene_prop_set_slot, ":cannon", slot_prop_cannon_home_z, ":hz"),
+
+            # Select munition: Auto switches to Canister <= 70m, Solid Shot > 70m
+            (assign, ":use_canister", 0),
+            (try_begin),
+              (eq, ":ammo_mode", nap_ammo_canister),
+              (assign, ":use_canister", 1),
+            (else_try),
+              (eq, ":ammo_mode", nap_ammo_auto),
+              (le, ":best_dist", nap_cannon_canister_range),
+              (assign, ":use_canister", 1),
+            (try_end),
+
+            (try_begin),
+              (eq, ":use_canister", 1),
+              (call_script, "script_napoleonic_cannon_fire_canister", ":cannon", ":active_gunner", ":team"),
+            (else_try),
+              (call_script, "script_napoleonic_cannon_fire_solid_shot", ":cannon", ":active_gunner", ":team"),
+            (try_end),
+
+            # Trigger physical recoil kickback (-1.4m backward in 0.25s)
+            (copy_position, pos3, pos60),
+            (position_move_y, pos3, -140),
+            (position_set_z_to_ground_level, pos3),
+            (prop_instance_animate_to_position, ":cannon", pos3, 25),
+            (scene_prop_set_slot, ":cannon", slot_prop_cannon_state, nap_cannon_state_recoiling),
+            (scene_prop_set_slot, ":cannon", slot_prop_cannon_timer, 2),
+          (else_try),
+            # No target in range yet; hold loaded and re-check in 2s
+            (scene_prop_set_slot, ":cannon", slot_prop_cannon_timer, 2),
+          (try_end),
+        (else_try),
+          (scene_prop_set_slot, ":cannon", slot_prop_cannon_timer, ":timer"),
+        (try_end),
+
+      (else_try),
+        (eq, ":state", nap_cannon_state_recoiling),
+        (val_sub, ":timer", 1),
+        (try_begin),
+          (le, ":timer", 0),
+          # Crew pushes carriage smoothly back to home firing position (2.2s)
+          (scene_prop_get_slot, ":hx", ":cannon", slot_prop_cannon_home_x),
+          (scene_prop_get_slot, ":hy", ":cannon", slot_prop_cannon_home_y),
+          (scene_prop_get_slot, ":hz", ":cannon", slot_prop_cannon_home_z),
+          (copy_position, pos3, pos60),
+          (position_set_x, pos3, ":hx"),
+          (position_set_y, pos3, ":hy"),
+          (position_set_z, pos3, ":hz"),
+          (prop_instance_animate_to_position, ":cannon", pos3, 220),
+          (scene_prop_set_slot, ":cannon", slot_prop_cannon_state, nap_cannon_state_resetting),
+          (scene_prop_set_slot, ":cannon", slot_prop_cannon_timer, 3),
+        (else_try),
+          (scene_prop_set_slot, ":cannon", slot_prop_cannon_timer, ":timer"),
+        (try_end),
+
+      (else_try),
+        (eq, ":state", nap_cannon_state_resetting),
+        (val_sub, ":timer", 1),
+        (try_begin),
+          (le, ":timer", 0),
+          # Carriage back in battery -> begin next reload cycle (10 ticks = 5-10s)
+          (scene_prop_set_slot, ":cannon", slot_prop_cannon_state, nap_cannon_state_loading),
+          (scene_prop_set_slot, ":cannon", slot_prop_cannon_timer, 10),
+        (else_try),
+          (scene_prop_set_slot, ":cannon", slot_prop_cannon_timer, ":timer"),
+        (try_end),
+        (try_end),
+      (try_end),
+    (try_end),
+  ]),
 ]
 
 # ============================================================================
@@ -1744,12 +2243,62 @@ napoleonic_battle_triggers = [
   napoleonic_ballistic_smoke_trigger,
 ]
 
+napoleonic_artillery_deploy_trigger = (
+  0, 1.5, ti_once, [], [
+    (call_script, "script_napoleonic_artillery_deploy"),
+  ]
+)
+
+napoleonic_artillery_tick_trigger = (
+  1.0, 0, 0, [], [
+    (call_script, "script_napoleonic_artillery_tick"),
+  ]
+)
+
+napoleonic_artillery_ammo_hotkey = (
+  0, 0, 0.5, [
+    (key_clicked, key_nap_artillery_ammo),
+    (neg|main_hero_fallen),
+  ], [
+    (get_player_agent_no, ":player_agent"),
+    (agent_get_team, ":player_team", ":player_agent"),
+    (assign, ":new_mode", nap_ammo_auto),
+    (assign, ":found_gun", 0),
+    (try_for_prop_instances, ":cannon", "spr_cannon_6lb"),
+      (scene_prop_slot_eq, ":cannon", slot_prop_cannon_team, ":player_team"),
+      (try_begin),
+        (eq, ":found_gun", 0),
+        (scene_prop_get_slot, ":cur", ":cannon", slot_prop_cannon_ammo),
+        (store_add, ":new_mode", ":cur", 1),
+        (val_mod, ":new_mode", 3),
+        (assign, ":found_gun", 1),
+      (try_end),
+      (scene_prop_set_slot, ":cannon", slot_prop_cannon_ammo, ":new_mode"),
+    (try_end),
+    (try_begin),
+      (eq, ":found_gun", 0),
+      (display_message, "@[1815 Artillery] No field 6lb cannon deployed for your side (need 18+ infantry).", 0xFFCCCCCC),
+    (else_try),
+      (eq, ":new_mode", nap_ammo_auto),
+      (display_message, "@[1815 Artillery] Ammo mode: AUTO (Solid Shot > 70m, Canister <= 70m).", 0xFF99DDFF),
+    (else_try),
+      (eq, ":new_mode", nap_ammo_solid),
+      (display_message, "@[1815 Artillery] Ammo mode: SOLID SHOT (penetrating + ground ricochet).", 0xFFFFCC66),
+    (else_try),
+      (display_message, "@[1815 Artillery] Ammo mode: CANISTER SHOT (close-range shrapnel fan).", 0xFFFF6644),
+    (try_end),
+  ]
+)
+
 napoleonic_field_tactical_triggers = [
   napoleonic_player_line_hotkey,
   napoleonic_player_column_hotkey,
   napoleonic_player_square_hotkey,
   napoleonic_player_undo_hotkey,
   napoleonic_ai_tactical_trigger,
+  napoleonic_artillery_deploy_trigger,
+  napoleonic_artillery_tick_trigger,
+  napoleonic_artillery_ammo_hotkey,
 ]
 
 def attach_napoleonic_mechanics(mission_templates):

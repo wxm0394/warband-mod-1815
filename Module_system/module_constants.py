@@ -1972,3 +1972,31 @@ nap_smoke_decay_per_sec   = 8
 nap_cavalry_threat_dist   = 4200    # 42m -> AI infantry auto-forms hollow square
 nap_square_brace_dist     = 320     # 3.2m -> braced bayonet anti-cavalry contact radius
 nap_square_min_troops     = 16
+
+# Napoleonic 1815 Field 6lb Artillery System (PR #24)
+key_nap_artillery_ammo    = key_g
+
+nap_cannon_state_loading   = 0
+nap_cannon_state_recoiling = 1
+nap_cannon_state_resetting = 2
+
+nap_ammo_auto             = 0
+nap_ammo_solid            = 1
+nap_ammo_canister         = 2
+
+slot_prop_cannon_team     = 10
+slot_prop_cannon_state    = 11
+slot_prop_cannon_timer    = 12
+slot_prop_cannon_crew_1   = 13
+slot_prop_cannon_crew_2   = 14
+slot_prop_cannon_crew_3   = 15
+slot_prop_cannon_ammo     = 16
+slot_prop_cannon_home_x   = 17
+slot_prop_cannon_home_y   = 18
+slot_prop_cannon_home_z   = 19
+
+slot_agent_nap_cannon_prop = 33
+
+nap_cannon_canister_range = 7000    # <= 70m auto-switches to Canister Shot
+nap_cannon_max_range      = 22000   # 220m max Solid Shot engagement range
+nap_cannon_crew_radius    = 550     # 5.5m crew operating radius around gun
