@@ -646,5 +646,10 @@ script_battlegroup_get_weapon_length = 644
 script_get_nearest_enemy_battlegroup_location = 645
 script_napoleonic_aoe_explosion = 646
 script_napoleonic_auto_bayonet_tick = 647
+script_napoleonic_apply_formation_matrix = 648
+script_napoleonic_front_rank_crouch_tick = 649
+script_napoleonic_square_anti_cavalry_tick = 650
+script_napoleonic_ai_tactical_director = 651
+script_napoleonic_ballistic_and_smoke_tick = 652
 
 
