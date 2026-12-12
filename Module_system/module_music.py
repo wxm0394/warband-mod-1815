@@ -41,7 +41,7 @@ tracks = [
   ("arena_1", "travel_1815_campaign.ogg", mtf_module_track|mtf_sit_arena, 0),
 #  ("arena_2", "travel_swadian.ogg", mtf_module_track|mtf_looping|mtf_sit_arena, 0),
   ("armorer", "town_1815_salon.ogg", mtf_module_track|mtf_sit_travel, 0),
-  ("bandit_fight", "fight_1.ogg", mtf_module_track|mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_sit_ambushed, 0),
+  ("bandit_fight", "infiltration_1815_night.ogg", mtf_module_track|mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_sit_ambushed, 0),
 
   ("calm_night_1", "town_1815_salon.ogg", mtf_module_track|mtf_sit_night, mtf_sit_town|mtf_sit_tavern|mtf_sit_travel),
   ("captured", "defeat_1815_elegy.ogg", mtf_module_track|mtf_persist_until_finished, 0),
@@ -50,8 +50,8 @@ tracks = [
   ("defeated_by_neutral_3", "defeat_1815_elegy.ogg", mtf_module_track|mtf_persist_until_finished|mtf_sit_killed, 0),
 
   ("empty_village", "defeat_1815_elegy.ogg", mtf_module_track|mtf_persist_until_finished, 0),
-  ("encounter_hostile_nords", "travel_swadian.ogg", mtf_module_track|mtf_persist_until_finished|mtf_sit_encounter_hostile, 0),
-  ("escape", "travel_1815_campaign.ogg", mtf_module_track|mtf_persist_until_finished, 0),
+  ("encounter_hostile_nords", "infiltration_1815_night.ogg", mtf_module_track|mtf_persist_until_finished|mtf_sit_encounter_hostile, 0),
+  ("escape", "infiltration_1815_night.ogg", mtf_module_track|mtf_persist_until_finished, 0),
 
   ("fight_1", "fight_1.ogg", mtf_module_track|mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_sit_ambushed, 0),
   ("fight_2", "fight_2.ogg", mtf_module_track|mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_sit_ambushed, 0),
@@ -66,7 +66,7 @@ tracks = [
   ("fight_while_mounted_2", "cavalry_1815_charge.ogg", mtf_module_track|mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_sit_ambushed, 0),
   ("fight_while_mounted_3", "cavalry_1815_charge.ogg", mtf_module_track|mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_sit_ambushed, 0),
   
-  ("infiltration_khergit", "fight_2.ogg", mtf_module_track|mtf_culture_3|mtf_sit_town_infiltrate, mtf_culture_all),
+  ("infiltration_khergit", "infiltration_1815_night.ogg", mtf_module_track|mtf_culture_3|mtf_sit_town_infiltrate, mtf_culture_all),
 
   ("killed_by_khergit", "defeat_1815_elegy.ogg", mtf_module_track|mtf_persist_until_finished|mtf_culture_3|mtf_sit_killed, 0),
 #  ("killed_by_neutral", "travel_1815_campaign.ogg", mtf_module_track|mtf_persist_until_finished|mtf_culture_6|mtf_sit_killed, 0),
@@ -82,7 +82,7 @@ tracks = [
   ("lords_hall_vaegir", "town_1815_salon.ogg", mtf_module_track|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_tavern),
 
   ("mounted_snow_terrain_calm", "travel_1815_campaign.ogg", mtf_module_track|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_night|mtf_sit_tavern),
-  ("neutral_infiltration", "fight_as_vaegir.ogg", mtf_module_track|mtf_sit_town_infiltrate, 0),
+  ("neutral_infiltration", "infiltration_1815_night.ogg", mtf_module_track|mtf_sit_town_infiltrate, 0),
   ("outdoor_beautiful_land", "travel_swadian.ogg", mtf_module_track|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_night|mtf_sit_tavern),
   ("retreat", "defeat_1815_elegy.ogg", mtf_module_track|mtf_persist_until_finished|mtf_sit_killed, 0),
 
@@ -109,7 +109,7 @@ tracks = [
   ("travel_vaegir", "travel_swadian.ogg", mtf_module_track|mtf_culture_2|mtf_sit_travel, mtf_sit_town|mtf_sit_tavern|mtf_sit_night|mtf_culture_all),
   ("travel_sarranid", "travel_1815_campaign.ogg", mtf_module_track|mtf_culture_6|mtf_sit_travel, mtf_sit_town|mtf_sit_tavern|mtf_sit_night|mtf_culture_all),
 
-  ("uncertain_homestead", "travel_swadian.ogg", mtf_module_track|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_tavern),
+  ("uncertain_homestead", "infiltration_1815_night.ogg", mtf_module_track|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_tavern),
   ("hearth_and_brotherhood", "travel_1815_campaign.ogg", mtf_module_track|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_tavern),
   ("tragic_village", "defeat_1815_elegy.ogg", mtf_module_track|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_tavern),
 
