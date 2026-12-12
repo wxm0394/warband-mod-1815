@@ -91,8 +91,8 @@ tracks = [
   ("siege_attempt", "fight_2.ogg", mtf_module_track|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_sit_ambushed),  
   ("crazy_battle_music", "fight_as_vaegir.ogg", mtf_module_track|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_sit_ambushed),
   
-  ("tavern_1", "town_1815_salon.ogg", mtf_module_track|mtf_sit_tavern|mtf_sit_feast, 0),
-  ("tavern_2", "town_1815_salon.ogg", mtf_module_track|mtf_sit_tavern|mtf_sit_feast, 0),
+  ("tavern_1", "tavern_1815_folk.ogg", mtf_module_track|mtf_sit_tavern|mtf_sit_feast, 0),
+  ("tavern_2", "tavern_1815_folk.ogg", mtf_module_track|mtf_sit_tavern|mtf_sit_feast, 0),
 
   ("town_neutral", "town_1815_salon.ogg", mtf_module_track|mtf_sit_town|mtf_sit_travel, mtf_sit_tavern|mtf_sit_night),
   ("town_khergit", "town_1815_salon.ogg", mtf_module_track|mtf_culture_3|mtf_sit_town|mtf_sit_travel, mtf_sit_tavern|mtf_sit_night|mtf_culture_all),
