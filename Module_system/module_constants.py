@@ -1945,3 +1945,30 @@ key_for_volley            = key_v
 nap_bayonet_close_dist    = 1400    # 14m -> switch musket to bayonet melee
 nap_bayonet_far_dist      = 2200    # 22m -> switch bayonet back to musket
 slot_agent_nap_bayonet_mode = 29
+
+# Napoleonic 1815 Tactical Formations, Crouch Volley, Anti-Cavalry Square & Smoke Occlusion (PR #23)
+nap_form_none             = 0
+nap_form_line             = 1
+nap_form_column           = 2
+nap_form_square           = 3
+
+key_nap_column            = key_b
+key_nap_crouch_toggle     = key_n
+
+slot_team_nap_formation   = 10
+slot_team_nap_volley_state = 11
+slot_team_nap_volley_timer = 12
+slot_team_nap_anchor_x    = 13
+slot_team_nap_anchor_y    = 14
+slot_team_nap_anchor_rot  = 15
+
+slot_agent_nap_rank_idx   = 30
+slot_agent_nap_in_square  = 31
+slot_agent_nap_crouching  = 32
+
+nap_smoke_mid_density     = 90
+nap_smoke_max_density     = 150
+nap_smoke_decay_per_sec   = 8
+nap_cavalry_threat_dist   = 4200    # 42m -> AI infantry auto-forms hollow square
+nap_square_brace_dist     = 320     # 3.2m -> braced bayonet anti-cavalry contact radius
+nap_square_min_troops     = 16

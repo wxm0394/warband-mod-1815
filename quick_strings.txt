@@ -1,4 +1,4 @@
-708
+714
 qstr_Next_Page Next_Page
 qstr_Game_Rules:^ Game_Rules:^
 qstr_0 0
@@ -365,6 +365,12 @@ qstr_You_got_keys_of_dung You_got_keys_of_dungeon.
 qstr_[Volley_Fire_ON]_Lin [Volley_Fire_ON]_Line_infantry_holding_fire_to_reload...
 qstr_[Volley_Fire_OFF]_Fr [Volley_Fire_OFF]_Free_fire_resumed_(Fire_at_Will).
 qstr_Make_ready..._PRESEN Make_ready..._PRESENT..._FIRE!
+qstr_[1815_Tactics]_Front [1815_Tactics]_Front-rank_kneel_volley:_OFF_(all_ranks_standing).
+qstr_[1815_Tactics]_Front_ [1815_Tactics]_Front-rank_kneel_volley:_ON_(front_rank_kneels_in_Line).
+qstr_[1815_Tactics]_Line_ [1815_Tactics]_Line_Formation_(2-3_ranks,_front_rank_kneel-fire_ready).
+qstr_[1815_Tactics]_Assau [1815_Tactics]_Assault_Column_Formation_(fast_maneuver_&_breakthrough).
+qstr_[1815_Tactics]_Hollo [1815_Tactics]_Hollow_Anti-Cavalry_Square_(bayonets_braced_outward!).
+qstr_[1815_Tactics]_Forma [1815_Tactics]_Formation_released_(free_maneuver).
 qstr_You_must_stay_behind You_must_stay_behind_the_line_on_the_ground!_Point_is_not_counted.
 qstr_Tutorial Tutorial
 qstr_{!}sending_prisoner_ {!}sending_prisoner_cart_6_feet_underground!

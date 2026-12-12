@@ -1051,8 +1051,9 @@ napoleonic_scripts = [
         (agent_set_wielded_item, ":agent", ":melee_itm"),
         (agent_set_slot, ":agent", slot_agent_nap_bayonet_mode, 1),
       (else_try),
-        # Enemy far -> switch back to musket (item_id - 1) if not charging
+        # Enemy far -> switch back to musket (item_id - 1) if not braced in anti-cavalry square
         (eq, ":in_bayonet", 1),
+        (agent_slot_eq, ":agent", slot_agent_nap_in_square, 0),
         (gt, ":nearest_dist", nap_bayonet_far_dist),
         (item_get_type, ":itype", ":wielded"),
         (eq, ":itype", itp_type_polearm),
@@ -1066,6 +1067,502 @@ napoleonic_scripts = [
       (try_end),
     (try_end),
   ]),
+
+  # ==========================================================================
+  # PR #23: Napoleonic 1815 Tactical Formations, Crouch Volley,
+  #         Anti-Cavalry Hollow Square & Dynamic Smoke/Ballistic Occlusion
+  # ==========================================================================
+
+  # script_napoleonic_apply_formation_matrix
+  # INPUT: param1 = team_no, param2 = form_mode (0=none, 1=line, 2=column, 3=square)
+  #        param3 = use_player_anchor (1 if player issued order, 0 for AI team center)
+  ("napoleonic_apply_formation_matrix", [
+    (store_script_param, ":team_no", 1),
+    (store_script_param, ":form_mode", 2),
+    (store_script_param, ":use_player_anchor", 3),
+
+    (set_fixed_point_multiplier, 100),
+    (get_player_agent_no, ":player_agent"),
+
+    # Handle release / undo formation cleanly
+    (try_begin),
+      (eq, ":form_mode", nap_form_none),
+      (team_set_slot, ":team_no", slot_team_nap_formation, nap_form_none),
+      (try_for_agents, ":agent"),
+        (neq, ":agent", ":player_agent"),
+        (agent_is_alive, ":agent"),
+        (agent_is_human, ":agent"),
+        (agent_get_team, ":ateam", ":agent"),
+        (eq, ":ateam", ":team_no"),
+        (agent_get_horse, ":horse", ":agent"),
+        (lt, ":horse", 0),
+        (agent_clear_scripted_mode, ":agent"),
+        (agent_set_speed_modifier, ":agent", 100),
+        (agent_set_crouch_mode, ":agent", 0),
+        (agent_set_slot, ":agent", slot_agent_nap_in_square, 0),
+        (agent_set_slot, ":agent", slot_agent_nap_crouching, 0),
+        (agent_set_slot, ":agent", slot_agent_nap_rank_idx, -1),
+      (try_end),
+    (else_try),
+      # Count eligible foot soldiers & compute team average anchor (X_ref, Y_ref)
+      (assign, ":count", 0),
+      (assign, ":sum_x", 0),
+      (assign, ":sum_y", 0),
+      (try_for_agents, ":agent"),
+        (neq, ":agent", ":player_agent"),
+        (agent_is_alive, ":agent"),
+        (agent_is_human, ":agent"),
+        (agent_get_team, ":ateam", ":agent"),
+        (eq, ":ateam", ":team_no"),
+        (agent_get_horse, ":horse", ":agent"),
+        (lt, ":horse", 0),
+        (agent_get_position, pos1, ":agent"),
+        (position_get_x, ":ax", pos1),
+        (position_get_y, ":ay", pos1),
+        (val_add, ":sum_x", ":ax"),
+        (val_add, ":sum_y", ":ay"),
+        (val_add, ":count", 1),
+      (try_end),
+
+      (gt, ":count", 0),
+
+      # Compute enemy average center in pos61 for facing angle theta
+      (assign, ":en_count", 0),
+      (assign, ":en_x", 0),
+      (assign, ":en_y", 0),
+      (try_for_agents, ":enemy"),
+        (agent_is_alive, ":enemy"),
+        (agent_is_human, ":enemy"),
+        (agent_get_team, ":eteam", ":enemy"),
+        (teams_are_enemies, ":team_no", ":eteam"),
+        (agent_get_position, pos1, ":enemy"),
+        (position_get_x, ":ex", pos1),
+        (position_get_y, ":ey", pos1),
+        (val_add, ":en_x", ":ex"),
+        (val_add, ":en_y", ":ey"),
+        (val_add, ":en_count", 1),
+      (try_end),
+
+      # Build reference frame in pos60: origin = (X_ref, Y_ref), Y-axis facing enemy (angle theta)
+      (init_position, pos60),
+      (try_begin),
+        (eq, ":use_player_anchor", 1),
+        (ge, ":player_agent", 0),
+        (agent_is_alive, ":player_agent"),
+        (agent_get_position, pos60, ":player_agent"),
+        (position_move_y, pos60, 400), # 4m ahead of commander
+      (else_try),
+        (store_div, ":ref_x", ":sum_x", ":count"),
+        (store_div, ":ref_y", ":sum_y", ":count"),
+        (position_set_x, pos60, ":ref_x"),
+        (position_set_y, pos60, ":ref_y"),
+        (position_set_z_to_ground_level, pos60),
+        (try_begin),
+          (gt, ":en_count", 0),
+          (init_position, pos61),
+          (val_div, ":en_x", ":en_count"),
+          (val_div, ":en_y", ":en_count"),
+          (position_set_x, pos61, ":en_x"),
+          (position_set_y, pos61, ":en_y"),
+          (position_set_z_to_ground_level, pos61),
+          (call_script, "script_point_y_toward_position", pos60, pos61),
+        (try_end),
+      (try_end),
+
+      # If square requested with too few troops, fall back gracefully to tight line
+      (try_begin),
+        (eq, ":form_mode", nap_form_square),
+        (lt, ":count", nap_square_min_troops),
+        (assign, ":form_mode", nap_form_line),
+      (try_end),
+
+      (team_set_slot, ":team_no", slot_team_nap_formation, ":form_mode"),
+
+      # Precompute grid dimensions per formation mode
+      (assign, ":cols", 1),
+      (assign, ":d_col", 115),
+      (assign, ":d_row", 145),
+      (assign, ":side_len", 4),
+      (try_begin),
+        (eq, ":form_mode", nap_form_line),
+        # 2 ranks up to 40 men, 3 ranks above 40
+        (try_begin),
+          (gt, ":count", 40),
+          (store_div, ":cols", ":count", 3),
+        (else_try),
+          (store_div, ":cols", ":count", 2),
+        (try_end),
+        (val_add, ":cols", 1),
+        (assign, ":d_col", 115),
+        (assign, ":d_row", 145),
+      (else_try),
+        (eq, ":form_mode", nap_form_column),
+        # Narrow 4-column assault column
+        (assign, ":cols", 4),
+        (assign, ":d_col", 110),
+        (assign, ":d_row", 135),
+      (else_try),
+        (eq, ":form_mode", nap_form_square),
+        # Hollow 4-sided square: perimeter divided across 4 faces
+        (store_div, ":side_len", ":count", 4),
+        (val_max, ":side_len", 4),
+        (assign, ":d_col", 115),
+      (try_end),
+
+      # Apply relative coordinate transform matrix to each foot soldier
+      (assign, ":idx", 0),
+      (try_for_agents, ":agent"),
+        (neq, ":agent", ":player_agent"),
+        (agent_is_alive, ":agent"),
+        (agent_is_human, ":agent"),
+        (agent_get_team, ":ateam", ":agent"),
+        (eq, ":ateam", ":team_no"),
+        (agent_get_horse, ":horse", ":agent"),
+        (lt, ":horse", 0),
+
+        (copy_position, pos62, pos60),
+
+        (try_begin),
+          (eq, ":form_mode", nap_form_square),
+          # Distribute along 4 outward-facing edges (0=North, 1=East, 2=South, 3=West)
+          (store_div, ":face", ":idx", ":side_len"),
+          (val_mod, ":face", 4),
+          (store_mod, ":pos_on_edge", ":idx", ":side_len"),
+          (store_mul, ":half_span", ":side_len", ":d_col"),
+          (val_div, ":half_span", 2),
+          (store_mul, ":x_rel", ":pos_on_edge", ":d_col"),
+          (val_sub, ":x_rel", ":half_span"),
+
+          (store_mul, ":rot_deg", ":face", 90),
+          (position_rotate_z, pos62, ":rot_deg"),
+          (position_move_x, pos62, ":x_rel"),
+          (position_move_y, pos62, ":half_span"),
+          (position_set_z_to_ground_level, pos62),
+
+          (agent_set_scripted_destination, ":agent", pos62, 1),
+          (agent_set_speed_modifier, ":agent", 75),
+          (agent_set_crouch_mode, ":agent", 0),
+          (agent_set_slot, ":agent", slot_agent_nap_rank_idx, 0),
+          (agent_set_slot, ":agent", slot_agent_nap_in_square, 1),
+          (agent_set_slot, ":agent", slot_agent_nap_crouching, 0),
+
+          # Force bayonet/polearm mode + brace defense action
+          (agent_get_wielded_item, ":wielded", ":agent", 0),
+          (try_begin),
+            (gt, ":wielded", 0),
+            (item_get_type, ":itype", ":wielded"),
+            (eq, ":itype", itp_type_musket),
+            (store_add, ":melee_itm", ":wielded", 1),
+            (item_get_type, ":mtype", ":melee_itm"),
+            (eq, ":mtype", itp_type_polearm),
+            (agent_set_wielded_item, ":agent", ":melee_itm"),
+            (agent_set_slot, ":agent", slot_agent_nap_bayonet_mode, 1),
+          (try_end),
+          (agent_set_defend_action, ":agent", 3, 1800),
+        (else_try),
+          # Line or Column: (row i, col j) -> local (x_rel, y_rel) rotated by pos60's theta
+          (store_div, ":row", ":idx", ":cols"),
+          (store_mod, ":col", ":idx", ":cols"),
+          (store_mul, ":half_w", ":cols", ":d_col"),
+          (val_div, ":half_w", 2),
+          (store_mul, ":x_rel", ":col", ":d_col"),
+          (val_sub, ":x_rel", ":half_w"),
+          (store_mul, ":y_rel", ":row", ":d_row"),
+          (val_mul, ":y_rel", -1), # rear ranks stand behind front rank
+
+          (position_move_x, pos62, ":x_rel"),
+          (position_move_y, pos62, ":y_rel"),
+          (position_set_z_to_ground_level, pos62),
+
+          (agent_set_scripted_destination, ":agent", pos62, 1),
+          (agent_set_slot, ":agent", slot_agent_nap_rank_idx, ":row"),
+          (agent_set_slot, ":agent", slot_agent_nap_in_square, 0),
+
+          (try_begin),
+            (eq, ":form_mode", nap_form_line),
+            # Line: disciplined marching pace; front rank eligible for kneel-fire
+            (agent_set_speed_modifier, ":agent", 86),
+            (try_begin),
+              (eq, ":row", 0),
+              (eq, "$g_nap_front_crouch", 1),
+              (agent_ai_set_can_crouch, ":agent", 1),
+              (agent_set_slot, ":agent", slot_agent_nap_crouching, 1),
+            (else_try),
+              (agent_set_crouch_mode, ":agent", 0),
+              (agent_set_slot, ":agent", slot_agent_nap_crouching, 0),
+            (try_end),
+          (else_try),
+            # Column: fast maneuver speed, upright posture
+            (agent_set_speed_modifier, ":agent", 112),
+            (agent_set_crouch_mode, ":agent", 0),
+            (agent_set_slot, ":agent", slot_agent_nap_crouching, 0),
+          (try_end),
+        (try_end),
+
+        (val_add, ":idx", 1),
+      (try_end),
+    (try_end),
+  ]),
+
+  # script_napoleonic_front_rank_crouch_tick
+  # Keeps stationary front-rank Line musketeers cleanly crouched (NWE anims) and stands them up in melee/move.
+  ("napoleonic_front_rank_crouch_tick", [
+    (set_fixed_point_multiplier, 100),
+    (get_player_agent_no, ":player_agent"),
+    (try_for_agents, ":agent"),
+      (neq, ":agent", ":player_agent"),
+      (agent_is_alive, ":agent"),
+      (agent_is_human, ":agent"),
+      (agent_get_horse, ":horse", ":agent"),
+      (lt, ":horse", 0),
+
+      (agent_get_slot, ":want_crouch", ":agent", slot_agent_nap_crouching),
+      (agent_get_slot, ":in_bayonet", ":agent", slot_agent_nap_bayonet_mode),
+      (agent_get_slot, ":in_square", ":agent", slot_agent_nap_in_square),
+      (try_begin),
+        (eq, ":want_crouch", 1),
+        (eq, ":in_bayonet", 0),
+        (eq, ":in_square", 0),
+        (eq, "$g_nap_front_crouch", 1),
+        (agent_get_wielded_item, ":wielded", ":agent", 0),
+        (gt, ":wielded", 0),
+        (item_get_type, ":itype", ":wielded"),
+        (eq, ":itype", itp_type_musket),
+        (agent_ai_set_can_crouch, ":agent", 1),
+        (agent_set_crouch_mode, ":agent", 1),
+      (else_try),
+        (agent_get_crouch_mode, ":cur_crouch", ":agent"),
+        (eq, ":cur_crouch", 1),
+        (agent_set_crouch_mode, ":agent", 0),
+      (try_end),
+    (try_end),
+  ]),
+
+  # script_napoleonic_square_anti_cavalry_tick
+  # Anti-cavalry bayonet wall: charging horses hitting braced hollow-square infantry take piercing stop damage.
+  ("napoleonic_square_anti_cavalry_tick", [
+    (set_fixed_point_multiplier, 100),
+    (try_for_agents, ":inf"),
+      (agent_is_alive, ":inf"),
+      (agent_is_human, ":inf"),
+      (agent_slot_eq, ":inf", slot_agent_nap_in_square, 1),
+      (agent_get_team, ":inf_team", ":inf"),
+      (agent_get_position, pos1, ":inf"),
+      # Keep bayonet brace defense active
+      (agent_set_defend_action, ":inf", 3, 1200),
+
+      (try_for_agents, ":cav"),
+        (agent_is_alive, ":cav"),
+        (agent_is_human, ":cav"),
+        (agent_get_horse, ":horse", ":cav"),
+        (ge, ":horse", 0),
+        (agent_is_alive, ":horse"),
+        (agent_get_team, ":cav_team", ":cav"),
+        (teams_are_enemies, ":inf_team", ":cav_team"),
+        (agent_get_position, pos2, ":cav"),
+        (get_distance_between_positions, ":d", pos1, pos2),
+        (le, ":d", nap_square_brace_dist),
+
+        # Deliver bayonet wall impact to horse and rider
+        (store_random_in_range, ":horse_dmg", 18, 33),
+        (store_random_in_range, ":rider_dmg", 10, 22),
+        (agent_deliver_damage_to_agent, ":inf", ":horse", ":horse_dmg"),
+        (agent_deliver_damage_to_agent, ":inf", ":cav", ":rider_dmg"),
+      (try_end),
+    (try_end),
+  ]),
+
+  # script_napoleonic_ai_tactical_director
+  # Autonomous 1815 tactical AI for non-player teams (and player team after player falls):
+  #   - Cavalry threat <= 42m -> Hollow Anti-Cavalry Square
+  #   - Enemy > 110m -> Fast Assault Column
+  #   - Enemy 24m..110m -> Disciplined Line with front-rank crouch & synchronized Volley Fire
+  #   - Enemy < 22m (infantry clash) -> Bayonet Charge
+  ("napoleonic_ai_tactical_director", [
+    (set_fixed_point_multiplier, 100),
+    (get_player_agent_no, ":player_agent"),
+    (assign, ":player_team", -1),
+    (try_begin),
+      (ge, ":player_agent", 0),
+      (neg|main_hero_fallen),
+      (agent_get_team, ":player_team", ":player_agent"),
+    (try_end),
+
+    (try_for_range, ":team", 0, 4),
+      (neq, ":team", ":player_team"),
+
+      # Compute team infantry count & center
+      (assign, ":inf_count", 0),
+      (assign, ":cx", 0),
+      (assign, ":cy", 0),
+      (try_for_agents, ":a"),
+        (agent_is_alive, ":a"),
+        (agent_is_human, ":a"),
+        (agent_get_team, ":at", ":a"),
+        (eq, ":at", ":team"),
+        (agent_get_horse, ":h", ":a"),
+        (lt, ":h", 0),
+        (agent_get_position, pos1, ":a"),
+        (position_get_x, ":ax", pos1),
+        (position_get_y, ":ay", pos1),
+        (val_add, ":cx", ":ax"),
+        (val_add, ":cy", ":ay"),
+        (val_add, ":inf_count", 1),
+      (try_end),
+
+      (gt, ":inf_count", 0),
+      (val_div, ":cx", ":inf_count"),
+      (val_div, ":cy", ":inf_count"),
+      (init_position, pos55),
+      (position_set_x, pos55, ":cx"),
+      (position_set_y, pos55, ":cy"),
+      (position_set_z_to_ground_level, pos55),
+
+      # Measure nearest enemy & nearest enemy cavalry
+      (assign, ":min_enemy_d", 999999),
+      (assign, ":min_cav_d", 999999),
+      (try_for_agents, ":e"),
+        (agent_is_alive, ":e"),
+        (agent_is_human, ":e"),
+        (agent_get_team, ":et", ":e"),
+        (teams_are_enemies, ":team", ":et"),
+        (agent_get_position, pos2, ":e"),
+        (get_distance_between_positions, ":d", pos55, pos2),
+        (try_begin),
+          (lt, ":d", ":min_enemy_d"),
+          (assign, ":min_enemy_d", ":d"),
+        (try_end),
+        (agent_get_horse, ":eh", ":e"),
+        (ge, ":eh", 0),
+        (lt, ":d", ":min_cav_d"),
+        (assign, ":min_cav_d", ":d"),
+      (try_end),
+
+      (lt, ":min_enemy_d", 999999),
+
+      (try_begin),
+        # 1. Cavalry threat -> Hollow Anti-Cavalry Square
+        (le, ":min_cav_d", nap_cavalry_threat_dist),
+        (ge, ":inf_count", nap_square_min_troops),
+        (team_give_order, ":team", grc_infantry, mordr_hold_fire),
+        (call_script, "script_napoleonic_apply_formation_matrix", ":team", nap_form_square, 0),
+      (else_try),
+        # 2. Close infantry clash -> Release to bayonet charge
+        (lt, ":min_enemy_d", 2200),
+        (call_script, "script_napoleonic_apply_formation_matrix", ":team", nap_form_none, 0),
+        (team_give_order, ":team", grc_infantry, mordr_charge),
+        (team_give_order, ":team", grc_infantry, mordr_fire_at_will),
+      (else_try),
+        # 3. Medium range (22m..110m) -> Line formation + synchronized AI Volley Fire
+        (le, ":min_enemy_d", 11000),
+        (call_script, "script_napoleonic_apply_formation_matrix", ":team", nap_form_line, 0),
+        (team_get_slot, ":vtimer", ":team", slot_team_nap_volley_timer),
+        (team_get_slot, ":vstate", ":team", slot_team_nap_volley_state),
+        (val_sub, ":vtimer", 2),
+        (try_begin),
+          (le, ":vtimer", 0),
+          (try_begin),
+            (eq, ":vstate", 0),
+            (team_set_slot, ":team", slot_team_nap_volley_state, 1),
+            (team_set_slot, ":team", slot_team_nap_volley_timer, 2),
+            (team_give_order, ":team", grc_infantry, mordr_fire_at_will),
+            (team_give_order, ":team", grc_archers, mordr_fire_at_will),
+          (else_try),
+            (team_set_slot, ":team", slot_team_nap_volley_state, 0),
+            (team_set_slot, ":team", slot_team_nap_volley_timer, 4),
+            (team_give_order, ":team", grc_infantry, mordr_hold_fire),
+            (team_give_order, ":team", grc_archers, mordr_hold_fire),
+          (try_end),
+        (else_try),
+          (team_set_slot, ":team", slot_team_nap_volley_timer, ":vtimer"),
+        (try_end),
+      (else_try),
+        # 4. Long range (>110m) -> Advance rapidly in Assault Column
+        (call_script, "script_napoleonic_apply_formation_matrix", ":team", nap_form_column, 0),
+        (team_give_order, ":team", grc_infantry, mordr_hold_fire),
+      (try_end),
+    (try_end),
+  ]),
+
+  # script_napoleonic_ballistic_and_smoke_tick
+  # Decays global black-powder smoke density and applies exponential distance accuracy decay
+  # P_hit(d) = P0 * exp(-lambda * d) + smoke occlusion penalty to ranged musketeers.
+  ("napoleonic_ballistic_and_smoke_tick", [
+    (set_fixed_point_multiplier, 100),
+
+    # Decay smoke density
+    (val_sub, "$g_nap_smoke_density", nap_smoke_decay_per_sec),
+    (val_clamp, "$g_nap_smoke_density", 0, 220),
+
+    # Compute smoke occlusion penalty (0..35%)
+    (assign, ":smoke_pen", 0),
+    (try_begin),
+      (ge, "$g_nap_smoke_density", nap_smoke_max_density),
+      (assign, ":smoke_pen", 35),
+    (else_try),
+      (ge, "$g_nap_smoke_density", nap_smoke_mid_density),
+      (assign, ":smoke_pen", 20),
+    (else_try),
+      (ge, "$g_nap_smoke_density", 45),
+      (assign, ":smoke_pen", 10),
+    (try_end),
+
+    (get_player_agent_no, ":player_agent"),
+    (try_for_agents, ":agent"),
+      (neq, ":agent", ":player_agent"),
+      (agent_is_alive, ":agent"),
+      (agent_is_human, ":agent"),
+      (agent_get_wielded_item, ":wielded", ":agent", 0),
+      (gt, ":wielded", 0),
+      (item_get_type, ":itype", ":wielded"),
+      (this_or_next|eq, ":itype", itp_type_musket),
+      (eq, ":itype", itp_type_pistol),
+
+      (agent_get_team, ":my_team", ":agent"),
+      (agent_get_position, pos1, ":agent"),
+
+      # Estimate distance to nearest enemy in cm
+      (assign, ":nearest_d", 12000),
+      (try_for_agents, ":en"),
+        (agent_is_alive, ":en"),
+        (agent_is_human, ":en"),
+        (agent_get_team, ":et", ":en"),
+        (teams_are_enemies, ":my_team", ":et"),
+        (agent_get_position, pos2, ":en"),
+        (get_distance_between_positions, ":d", pos1, pos2),
+        (lt, ":d", ":nearest_d"),
+        (assign, ":nearest_d", ":d"),
+      (try_end),
+
+      # Piecewise exponential decay curve P_hit(d) = P0 * exp(-lambda * d)
+      (try_begin),
+        (le, ":nearest_d", 2500),
+        (assign, ":acc", 100),
+      (else_try),
+        (le, ":nearest_d", 4500),
+        (assign, ":acc", 86),
+      (else_try),
+        (le, ":nearest_d", 7000),
+        (assign, ":acc", 68),
+      (else_try),
+        (le, ":nearest_d", 9500),
+        (assign, ":acc", 48),
+      (else_try),
+        (assign, ":acc", 30),
+      (try_end),
+
+      (val_sub, ":acc", ":smoke_pen"),
+      (val_clamp, ":acc", 15, 100),
+      (agent_set_accuracy_modifier, ":agent", ":acc"),
+
+      # Extreme smoke blinds long-range (>75m) musketeers
+      (try_begin),
+        (ge, "$g_nap_smoke_density", nap_smoke_max_density),
+        (gt, ":nearest_d", 7500),
+        (agent_set_attack_action, ":agent", -2, 0),
+      (try_end),
+    (try_end),
+  ]),
 ]
 
 # ============================================================================
@@ -1076,6 +1573,13 @@ napoleonic_battle_init = (
     (assign, "$g_nap_volley_mode", 0),
     (assign, "$g_nap_volley_state", 0), # 0 = reloading/holding, 1 = firing
     (assign, "$g_nap_volley_timer", 0),
+    (assign, "$g_nap_smoke_density", 0),
+    (assign, "$g_nap_front_crouch", 1), # Front-rank kneel-fire enabled by default in Line
+    (try_for_range, ":t", 0, 4),
+      (team_set_slot, ":t", slot_team_nap_formation, nap_form_none),
+      (team_set_slot, ":t", slot_team_nap_volley_state, 0),
+      (team_set_slot, ":t", slot_team_nap_volley_timer, 3),
+    (try_end),
   ]
 )
 
@@ -1139,11 +1643,113 @@ napoleonic_auto_bayonet_trigger = (
   ]
 )
 
+napoleonic_player_line_hotkey = (
+  0, 0, 0.5, [
+    (this_or_next|key_clicked, key_for_ranks),
+    (key_clicked, key_for_shieldwall),
+    (neg|main_hero_fallen),
+  ], [
+    (get_player_agent_no, ":player_agent"),
+    (agent_get_team, ":player_team", ":player_agent"),
+    (call_script, "script_napoleonic_apply_formation_matrix", ":player_team", nap_form_line, 1),
+    (display_message, "@[1815 Tactics] Line Formation (2-3 ranks, front rank kneel-fire ready).", 0xFF99EE99),
+  ]
+)
+
+napoleonic_player_column_hotkey = (
+  0, 0, 0.5, [
+    (key_clicked, key_nap_column),
+    (neg|main_hero_fallen),
+  ], [
+    (get_player_agent_no, ":player_agent"),
+    (agent_get_team, ":player_team", ":player_agent"),
+    (call_script, "script_napoleonic_apply_formation_matrix", ":player_team", nap_form_column, 1),
+    (display_message, "@[1815 Tactics] Assault Column Formation (fast maneuver & breakthrough).", 0xFF88CCFF),
+  ]
+)
+
+napoleonic_player_square_hotkey = (
+  0, 0, 0.5, [
+    (key_clicked, key_for_square),
+    (neg|main_hero_fallen),
+  ], [
+    (get_player_agent_no, ":player_agent"),
+    (agent_get_team, ":player_team", ":player_agent"),
+    (team_give_order, ":player_team", grc_infantry, mordr_hold_fire),
+    (call_script, "script_napoleonic_apply_formation_matrix", ":player_team", nap_form_square, 1),
+    (display_message, "@[1815 Tactics] Hollow Anti-Cavalry Square (bayonets braced outward!).", 0xFFFFAA55),
+  ]
+)
+
+napoleonic_player_undo_hotkey = (
+  0, 0, 0.5, [
+    (key_clicked, key_for_undo),
+    (neg|main_hero_fallen),
+  ], [
+    (get_player_agent_no, ":player_agent"),
+    (agent_get_team, ":player_team", ":player_agent"),
+    (call_script, "script_napoleonic_apply_formation_matrix", ":player_team", nap_form_none, 0),
+    (display_message, "@[1815 Tactics] Formation released (free maneuver).", 0xFFCCCCCC),
+  ]
+)
+
+napoleonic_crouch_toggle_hotkey = (
+  0, 0, 0.5, [
+    (key_clicked, key_nap_crouch_toggle),
+    (neg|main_hero_fallen),
+  ], [
+    (try_begin),
+      (eq, "$g_nap_front_crouch", 1),
+      (assign, "$g_nap_front_crouch", 0),
+      (display_message, "@[1815 Tactics] Front-rank kneel volley: OFF (all ranks standing).", 0xFFCCCCCC),
+    (else_try),
+      (assign, "$g_nap_front_crouch", 1),
+      (display_message, "@[1815 Tactics] Front-rank kneel volley: ON (front rank kneels in Line).", 0xFF99EE99),
+    (try_end),
+  ]
+)
+
+napoleonic_front_rank_crouch_trigger = (
+  0.6, 0, 0, [], [
+    (call_script, "script_napoleonic_front_rank_crouch_tick"),
+  ]
+)
+
+napoleonic_square_anti_cavalry_trigger = (
+  0.4, 0, 0, [], [
+    (call_script, "script_napoleonic_square_anti_cavalry_tick"),
+  ]
+)
+
+napoleonic_ballistic_smoke_trigger = (
+  1.0, 0, 0, [], [
+    (call_script, "script_napoleonic_ballistic_and_smoke_tick"),
+  ]
+)
+
+napoleonic_ai_tactical_trigger = (
+  2.0, 0, 0, [], [
+    (call_script, "script_napoleonic_ai_tactical_director"),
+  ]
+)
+
 napoleonic_battle_triggers = [
   napoleonic_battle_init,
   napoleonic_volley_toggle,
   napoleonic_volley_tick,
   napoleonic_auto_bayonet_trigger,
+  napoleonic_crouch_toggle_hotkey,
+  napoleonic_front_rank_crouch_trigger,
+  napoleonic_square_anti_cavalry_trigger,
+  napoleonic_ballistic_smoke_trigger,
+]
+
+napoleonic_field_tactical_triggers = [
+  napoleonic_player_line_hotkey,
+  napoleonic_player_column_hotkey,
+  napoleonic_player_square_hotkey,
+  napoleonic_player_undo_hotkey,
+  napoleonic_ai_tactical_trigger,
 ]
 
 def attach_napoleonic_mechanics(mission_templates):
@@ -1162,4 +1768,5 @@ def attach_napoleonic_mechanics(mission_templates):
         if name in field_missions:
             mt[5].extend(formations_triggers)
             mt[5].extend(AI_triggers)
+            mt[5].extend(napoleonic_field_tactical_triggers)
             mt[5].extend(common_vader_deathcam)

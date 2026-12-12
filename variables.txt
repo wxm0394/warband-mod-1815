@@ -1211,6 +1211,8 @@ g_ccoop_currently_dropping_item
 g_nap_volley_mode
 g_nap_volley_state
 g_nap_volley_timer
+g_nap_smoke_density
+g_nap_front_crouch
 autorotate_at_player
 infantry_formation_type
 archer_formation_type
