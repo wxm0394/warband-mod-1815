@@ -80,5 +80,5 @@ party_templates = [
   ('entrench', 'Entrenchment', 541893, 0, fac_neutral, 312, []),
   ('russian_cossack_vanguard', 'Russian Cossack Vanguard', 4259844, 0, fac_kingdom_2, 137, [(trp_russian_cossack, 20, 30), (trp_russian_cossack_veteran, 8, 14), (trp_russian_kalmyk_rider, 8, 14)]),
   ('russian_steppe_raiders', 'Russian Steppe Flying Detachment', 4259844, 0, fac_kingdom_2, 137, [(trp_russian_kalmyk_rider, 14, 22), (trp_russian_bashkir_archer, 14, 22), (trp_russian_cossack, 10, 16), (trp_russian_hussar_veteran, 3, 6)]),
-  ('vendee_royalist_rebels', 'Vendee Royalist Insurgents', 4259844, 0, fac_outlaws, 137, [(trp_tax_rebel, 16, 26), (trp_swadian_deserter, 10, 16), (trp_french_voltigeur, 6, 12), (trp_french_hussard, 4, 8)]),
+  ('vendee_royalist_rebels', 'Vendee Royalist Insurgents', 4259844, 0, fac_kingdom_3, 137, [(trp_tax_rebel, 16, 26), (trp_swadian_deserter, 10, 16), (trp_french_voltigeur, 6, 12), (trp_french_hussard, 4, 8)]),
 ]

@@ -4081,7 +4081,7 @@ scripts = [
   ("game_get_troop_wage",
     [
       (store_script_param_1, ":troop_id"),
-      (store_script_param_2, ":unused"), #party id
+      (store_script_param_2, ":party_id"), #party id
       
       (assign,":wage", 0),
       (try_begin),
@@ -4121,7 +4121,20 @@ scripts = [
       (val_mul, ":wage", ":leadership_factor"),  #wage = wage * (100 - 5*leadership)/100
       (val_div, ":wage", 100),
       # PR #26-B: 4x 1815 regular army maintenance multiplier + dynamic state subsidy offset
+      # Scoped strictly to player party, player-owned garrisons, and player wage preview (<=0) to prevent AI lord bankruptcy
+      (assign, ":apply_1815_wage", 0),
       (try_begin),
+        (this_or_next|le, ":party_id", 0),
+        (eq, ":party_id", "p_main_party"),
+        (assign, ":apply_1815_wage", 1),
+      (else_try),
+        (party_is_active, ":party_id"),
+        (is_between, ":party_id", walled_centers_begin, walled_centers_end),
+        (party_slot_eq, ":party_id", slot_town_lord, "trp_player"),
+        (assign, ":apply_1815_wage", 1),
+      (try_end),
+      (try_begin),
+        (eq, ":apply_1815_wage", 1),
         (gt, ":wage", 0),
         (val_mul, ":wage", nap_maintenance_multiplier),
         (call_script, "script_nap_get_player_effective_subsidy"),

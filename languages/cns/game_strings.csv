@@ -2857,7 +2857,7 @@ str_nap_vendee_uprising_msg|西 部 急 报: 旺 代 保 王 党 叛 军 在 法
 str_nap_british_sterling_msg|伦 敦 战 争 补 贴: 英 国 金 镑 源 源 不 断 注 入 反 法 同 盟， 普 鲁 士、 荷 兰 及 俄 军 草 原 游 击 队 增 援 加 速！
 str_nap_marriage_stipend_msg|联 姻 家 族 基 金: 你 的 贵 族 姻 亲 家 族 本 周 划 拨 +{reg23} 法 郎 以 补 贴 军 团 开 支。
 str_nap_merchant_interest_msg|大 商 人 行 会: 本 周 商 业 借 贷 计 息 +{reg24} 法 郎 (10% 周 息)， 当 前 欠 款 {reg25} 法 郎。
-str_nap_merchant_default_msg|大 商 人 行 会: 你 的 战 争 债 务 已 超 25000 法 郎 且 逾 期 未 清， 个 人 信 誉 受 损 (荣 誉 -1)。
+str_nap_merchant_default_msg|大 商 人 行 会: 你 的 战 争 债 务 已 超 30000 法 郎 且 逾 期 未 清， 个 人 信 誉 受 损 (荣 誉 -1)。
 str_nap_credit_borrowed|大 商 人 行 会: 已 签 署 期 票 借 入 +{reg1} 法 郎 (累 计 欠 款 {reg2} 法 郎)。
 str_nap_credit_limit_hit|大 商 人 行 会: 授 信 被 拒， 你 当 前 的 军 官 装 束 与 军 衔 最 高 仅 可 授 信 {reg1} 法 郎。
 str_nap_credit_no_debt|大 商 人 行 会: 你 的 账 目 已 全 部 结 清， 当 前 无 未 偿 债 务。

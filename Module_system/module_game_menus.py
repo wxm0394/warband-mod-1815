@@ -14606,7 +14606,7 @@ game_menus = [
    ]),
 
   ("nap_treasury_credit", 0,
-   "1815 War Treasury & Merchant Credit Ledger^^French Empire Fiscal Pressure: {reg21}/100 (La Rente Bond: {reg22} Francs)^Your Active State Wage Subsidy: {reg23} pct (Base Upkeep: 4x Native)^Merchant Bank Debt: {reg24} Francs (10 pct weekly interest) | Credit Limit: {reg25} Francs^Noble Marriage Trust Stipend: {s21}",
+   "1815 War Treasury & Merchant Credit Ledger^^French Empire Fiscal Pressure: {reg21}/100 (La Rente Bond: {reg22} Francs)^Your Active State Wage Subsidy: {reg23} pct (Base Upkeep: 4x Native)^Merchant Bank Debt: {reg24} Francs (10 pct weekly interest, default > 30,000) | Principal Cap: {reg25} Francs^Noble Marriage Trust Stipend: {s21}",
    "none",
    [
       (faction_get_slot, reg21, "fac_kingdom_1", slot_faction_fiscal_pressure),
