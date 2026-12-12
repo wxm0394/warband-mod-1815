@@ -924,7 +924,7 @@ scn_castle_1_exterior castle_1_exterior 256 none none 0.000000 0.000000 100.0000
   0 
   0 
  outer_terrain_steppe 
-scn_castle_1_interior castle_1_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_1_interior castle_1_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  645 
  0 
@@ -936,7 +936,7 @@ scn_castle_2_exterior castle_2_exterior 256 none none 0.000000 0.000000 100.0000
   0 
   0 
  outer_terrain_plain 
-scn_castle_2_interior castle_2_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_2_interior castle_2_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  646 
  0 
@@ -948,7 +948,7 @@ scn_castle_3_exterior castle_3_exterior 256 none none 0.000000 0.000000 100.0000
   0 
   0 
  outer_terrain_plain 
-scn_castle_3_interior castle_3_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_3_interior castle_3_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  647 
  0 
@@ -960,7 +960,7 @@ scn_castle_4_exterior castle_4_exterior 256 none none 0.000000 0.000000 100.0000
   0 
   0 
  outer_terrain_plain 
-scn_castle_4_interior castle_4_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_4_interior castle_4_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  648 
  0 
@@ -972,7 +972,7 @@ scn_castle_5_exterior castle_5_exterior 256 none none 0.000000 0.000000 100.0000
   0 
   0 
  outer_terrain_plain 
-scn_castle_5_interior castle_5_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_5_interior castle_5_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  649 
  0 
@@ -984,7 +984,7 @@ scn_castle_6_exterior castle_6_exterior 256 none none 0.000000 0.000000 100.0000
   0 
   0 
  outer_terrain_plain 
-scn_castle_6_interior castle_6_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_6_interior castle_6_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  650 
  0 
@@ -996,7 +996,7 @@ scn_castle_7_exterior castle_7_exterior 256 none none 0.000000 0.000000 100.0000
   0 
   0 
  outer_terrain_snow 
-scn_castle_7_interior castle_7_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_7_interior castle_7_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  651 
  0 
@@ -1008,7 +1008,7 @@ scn_castle_8_exterior castle_8_exterior 256 none none 0.000000 0.000000 100.0000
   0 
   0 
  outer_terrain_plain 
-scn_castle_8_interior castle_8_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_8_interior castle_8_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  652 
  0 
@@ -1020,7 +1020,7 @@ scn_castle_9_exterior castle_9_exterior 256 none none 0.000000 0.000000 100.0000
   0 
   0 
  outer_terrain_steppe 
-scn_castle_9_interior castle_9_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_9_interior castle_9_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  653 
  0 
@@ -1032,7 +1032,7 @@ scn_castle_10_exterior castle_10_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_castle_9 
-scn_castle_10_interior castle_10_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_10_interior castle_10_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  654 
  0 
@@ -1056,7 +1056,7 @@ scn_castle_12_exterior castle_12_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_town_thir_1 
-scn_castle_12_interior castle_12_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_12_interior castle_12_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  656 
  0 
@@ -1068,7 +1068,7 @@ scn_castle_13_exterior castle_13_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_13_interior castle_13_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_13_interior castle_13_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  657 
  0 
@@ -1080,7 +1080,7 @@ scn_castle_14_exterior castle_14_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_14_interior castle_14_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_14_interior castle_14_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  658 
  0 
@@ -1092,7 +1092,7 @@ scn_castle_15_exterior castle_15_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_15_interior castle_15_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_15_interior castle_15_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  659 
  0 
@@ -1164,7 +1164,7 @@ scn_castle_21_exterior castle_21_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_21_interior castle_21_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_21_interior castle_21_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  665 
  0 
@@ -1176,7 +1176,7 @@ scn_castle_22_exterior castle_22_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_22_interior castle_22_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_22_interior castle_22_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  666 
  0 
@@ -1188,7 +1188,7 @@ scn_castle_23_exterior castle_23_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_23_interior castle_23_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_23_interior castle_23_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  667 
  0 
@@ -1200,7 +1200,7 @@ scn_castle_24_exterior castle_24_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_24_interior castle_24_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_24_interior castle_24_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  668 
  0 
@@ -1212,7 +1212,7 @@ scn_castle_25_exterior castle_25_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_25_interior castle_25_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_25_interior castle_25_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  669 
  0 
@@ -1224,7 +1224,7 @@ scn_castle_26_exterior castle_26_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_26_interior castle_26_interior 1 mideast_interior_keep_b bo_mideast_interior_keep_b -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_26_interior castle_26_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  670 
  0 
@@ -1236,7 +1236,7 @@ scn_castle_27_exterior castle_27_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_27_interior castle_27_interior 1 mideast_interior_keep_b bo_mideast_interior_keep_b -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_27_interior castle_27_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  671 
  0 
@@ -1248,7 +1248,7 @@ scn_castle_28_exterior castle_28_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_28_interior castle_28_interior 1 mideast_interior_keep_b bo_mideast_interior_keep_b -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_28_interior castle_28_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  672 
  0 
@@ -1260,7 +1260,7 @@ scn_castle_29_exterior castle_29_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_snow 
-scn_castle_29_interior castle_29_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_29_interior castle_29_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  673 
  0 
@@ -1272,7 +1272,7 @@ scn_castle_30_exterior castle_30_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_30_interior castle_30_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_30_interior castle_30_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  674 
  0 
@@ -1284,7 +1284,7 @@ scn_castle_31_exterior castle_31_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_31_interior castle_31_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_31_interior castle_31_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  675 
  0 
@@ -1296,7 +1296,7 @@ scn_castle_32_exterior castle_32_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_32_interior castle_32_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_32_interior castle_32_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  676 
  0 
@@ -1308,7 +1308,7 @@ scn_castle_33_exterior castle_33_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_33_interior castle_33_interior 1 interior_palacio_c bo_interior_palacio_c -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_33_interior castle_33_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  677 
  0 
@@ -1320,7 +1320,7 @@ scn_castle_34_exterior castle_34_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_34_interior castle_34_interior 1 interior_palacio_c bo_interior_palacio_c -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_34_interior castle_34_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  678 
  0 
@@ -1332,7 +1332,7 @@ scn_castle_35_exterior castle_35_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_plain 
-scn_castle_35_interior castle_35_interior 1 mideast_interior_keep_a bo_mideast_interior_keep_a -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_35_interior castle_35_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  679 
  0 
@@ -1368,7 +1368,7 @@ scn_castle_38_exterior castle_38_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_steppe 
-scn_castle_38_interior castle_38_interior 1 mideast_interior_keep_b bo_mideast_interior_keep_b -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_38_interior castle_38_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  682 
  0 
@@ -1392,7 +1392,7 @@ scn_castle_40_exterior castle_40_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_steppe 
-scn_castle_40_interior castle_40_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_40_interior castle_40_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  684 
  0 
@@ -1416,7 +1416,7 @@ scn_castle_42_exterior castle_42_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_desert 
-scn_castle_42_interior castle_42_interior 1 interior_palacio_c bo_interior_palacio_c -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_42_interior castle_42_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  686 
  0 
@@ -1440,7 +1440,7 @@ scn_castle_44_exterior castle_44_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_desert 
-scn_castle_44_interior castle_44_interior 1 Rus_Town_Lord_Interier_8 bo_Rus_Town_Lord_Interier_8 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_44_interior castle_44_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  688 
  0 
@@ -1488,7 +1488,7 @@ scn_castle_48_exterior castle_48_exterior 256 none none 0.000000 0.000000 100.00
   0 
   0 
  outer_terrain_desert 
-scn_castle_48_interior castle_48_interior 1 interior_palacio_h bo_interior_palacio_h -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_castle_48_interior castle_48_interior 1 eu_interior4 bo_eu_interior4 -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  692 
  0 

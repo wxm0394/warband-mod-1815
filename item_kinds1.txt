@@ -1,5 +1,5 @@
 itemsfile version 3
-1136
+1146
  itm_no_item INVALID_ITEM INVALID_ITEM 1  invalid_item 0  12582914 9223388529554358287 3 0 1.500000 100 0 0 0 0 16384 103 0 90 0 522 528
  0
 0
@@ -4644,6 +4644,46 @@ itemsfile version 3
  0
 1
 -51.000000  4 600 1 1152921504606847102 720 2 1 27 721 2 1 42 1969 3 1008806316530991137 1 16 
+
+ itm_civ1815_frak_1 Burgher_Tailcoat Burgher_Tailcoat 1  frak 0  553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_civ1815_frak_2 Gentleman_Tailcoat Gentleman_Tailcoat 1  frak_b 0  553648141 0 140 704643236 2.500000 100 0 11 5 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_civ1815_frak_3 Merchant_Frock_Coat Merchant_Frock_Coat 1  frak_c 0  553648141 0 130 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_civ1815_frak_4 Dark_Bourgeois_Coat Dark_Bourgeois_Coat 1  frak_d 0  553648141 0 135 704643236 2.500000 100 0 11 5 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_civ1815_frak_5 Fine_Woolen_Tailcoat Fine_Woolen_Tailcoat 1  frak_e 0  553648141 0 150 704643236 2.500000 100 0 12 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_civ1815_apron Craftsman_Apron Craftsman_Apron 1  civ1815_apron 0  553648141 0 75 123731968 2.500000 100 0 12 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_civ1815_dress European_Town_Dress European_Town_Dress 1  civ1815_dress 0  553648141 0 95 123731968 1.500000 100 0 7 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_civ1815_trousers_1 Civilian_Breeches Civilian_Breeches 1  civil_pants 0  536874766 0 45 123731968 1.000000 100 0 0 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_civ1815_trousers_2 Dark_Civilian_Trousers Dark_Civilian_Trousers 1  civil_pants_a 0  536874766 0 50 123731968 1.000000 100 0 0 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_civ1815_trousers_3 Merchant_Trousers Merchant_Trousers 1  civil_pants_b 0  536874766 0 55 123731968 1.000000 100 0 0 7 0 0 0 0 0 0 0 0
+ 0
+0
 
  itm_ccoop_new_items_end Items_End Items_End 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
  0
