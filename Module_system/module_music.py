@@ -40,10 +40,10 @@ tracks = [
   
   ("arena_1", "travel_1815_campaign.ogg", mtf_module_track|mtf_sit_arena, 0),
 #  ("arena_2", "travel_swadian.ogg", mtf_module_track|mtf_looping|mtf_sit_arena, 0),
-  ("armorer", "travel_1815_campaign.ogg", mtf_module_track|mtf_sit_travel, 0),
+  ("armorer", "town_1815_salon.ogg", mtf_module_track|mtf_sit_travel, 0),
   ("bandit_fight", "fight_1.ogg", mtf_module_track|mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_sit_ambushed, 0),
 
-  ("calm_night_1", "travel_swadian.ogg", mtf_module_track|mtf_sit_night, mtf_sit_town|mtf_sit_tavern|mtf_sit_travel),
+  ("calm_night_1", "town_1815_salon.ogg", mtf_module_track|mtf_sit_night, mtf_sit_town|mtf_sit_tavern|mtf_sit_travel),
   ("captured", "travel_1815_campaign.ogg", mtf_module_track|mtf_persist_until_finished, 0),
   ("defeated_by_neutral", "travel_swadian.ogg", mtf_module_track|mtf_persist_until_finished|mtf_sit_killed, 0),
   ("defeated_by_neutral_2", "travel_1815_campaign.ogg", mtf_module_track|mtf_persist_until_finished|mtf_sit_killed, 0),
@@ -75,11 +75,11 @@ tracks = [
   ("killed_by_swadian", "travel_swadian.ogg", mtf_module_track|mtf_persist_until_finished|mtf_culture_1|mtf_sit_killed, 0),
 #  ("killed_by_vaegir", "travel_1815_campaign.ogg", mtf_module_track|mtf_persist_until_finished|mtf_culture_2|mtf_sit_killed, 0),
   
-  ("lords_hall_khergit", "travel_swadian.ogg", mtf_module_track|mtf_culture_3|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_tavern|mtf_culture_all),
-  ("lords_hall_nord", "travel_1815_campaign.ogg", mtf_module_track|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_tavern),
-  ("lords_hall_swadian", "travel_swadian.ogg", mtf_module_track|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_tavern),
-  ("lords_hall_rhodok", "travel_1815_campaign.ogg", mtf_module_track|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_tavern),
-  ("lords_hall_vaegir", "travel_swadian.ogg", mtf_module_track|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_tavern),
+  ("lords_hall_khergit", "town_1815_salon.ogg", mtf_module_track|mtf_culture_3|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_tavern|mtf_culture_all),
+  ("lords_hall_nord", "town_1815_salon.ogg", mtf_module_track|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_tavern),
+  ("lords_hall_swadian", "town_1815_salon.ogg", mtf_module_track|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_tavern),
+  ("lords_hall_rhodok", "town_1815_salon.ogg", mtf_module_track|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_tavern),
+  ("lords_hall_vaegir", "town_1815_salon.ogg", mtf_module_track|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_tavern),
 
   ("mounted_snow_terrain_calm", "travel_1815_campaign.ogg", mtf_module_track|mtf_sit_travel, mtf_sit_town|mtf_sit_night|mtf_sit_night|mtf_sit_tavern),
   ("neutral_infiltration", "fight_as_vaegir.ogg", mtf_module_track|mtf_sit_town_infiltrate, 0),
@@ -91,15 +91,15 @@ tracks = [
   ("siege_attempt", "fight_2.ogg", mtf_module_track|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_sit_ambushed),  
   ("crazy_battle_music", "fight_as_vaegir.ogg", mtf_module_track|mtf_sit_siege, mtf_sit_fight|mtf_sit_multiplayer_fight|mtf_sit_ambushed),
   
-  ("tavern_1", "travel_swadian.ogg", mtf_module_track|mtf_sit_tavern|mtf_sit_feast, 0),
-  ("tavern_2", "travel_1815_campaign.ogg", mtf_module_track|mtf_sit_tavern|mtf_sit_feast, 0),
+  ("tavern_1", "town_1815_salon.ogg", mtf_module_track|mtf_sit_tavern|mtf_sit_feast, 0),
+  ("tavern_2", "town_1815_salon.ogg", mtf_module_track|mtf_sit_tavern|mtf_sit_feast, 0),
 
-  ("town_neutral", "travel_swadian.ogg", mtf_module_track|mtf_sit_town|mtf_sit_travel, mtf_sit_tavern|mtf_sit_night),
-  ("town_khergit", "travel_1815_campaign.ogg", mtf_module_track|mtf_culture_3|mtf_sit_town|mtf_sit_travel, mtf_sit_tavern|mtf_sit_night|mtf_culture_all),
-  ("town_nord", "travel_swadian.ogg", mtf_module_track|mtf_culture_4|mtf_sit_town|mtf_sit_travel, mtf_sit_tavern|mtf_sit_night|mtf_culture_all),
-  ("town_rhodok", "travel_1815_campaign.ogg", mtf_module_track|mtf_culture_5|mtf_sit_town|mtf_sit_travel, mtf_sit_tavern|mtf_sit_night|mtf_culture_all),
-  ("town_swadian", "travel_swadian.ogg", mtf_module_track|mtf_culture_1|mtf_sit_town|mtf_sit_travel, mtf_sit_tavern|mtf_sit_night|mtf_culture_all),
-  ("town_vaegir", "travel_1815_campaign.ogg", mtf_module_track|mtf_culture_2|mtf_sit_town|mtf_sit_travel, mtf_sit_tavern|mtf_sit_night|mtf_culture_all),
+  ("town_neutral", "town_1815_salon.ogg", mtf_module_track|mtf_sit_town|mtf_sit_travel, mtf_sit_tavern|mtf_sit_night),
+  ("town_khergit", "town_1815_salon.ogg", mtf_module_track|mtf_culture_3|mtf_sit_town|mtf_sit_travel, mtf_sit_tavern|mtf_sit_night|mtf_culture_all),
+  ("town_nord", "town_1815_salon.ogg", mtf_module_track|mtf_culture_4|mtf_sit_town|mtf_sit_travel, mtf_sit_tavern|mtf_sit_night|mtf_culture_all),
+  ("town_rhodok", "town_1815_salon.ogg", mtf_module_track|mtf_culture_5|mtf_sit_town|mtf_sit_travel, mtf_sit_tavern|mtf_sit_night|mtf_culture_all),
+  ("town_swadian", "town_1815_salon.ogg", mtf_module_track|mtf_culture_1|mtf_sit_town|mtf_sit_travel, mtf_sit_tavern|mtf_sit_night|mtf_culture_all),
+  ("town_vaegir", "town_1815_salon.ogg", mtf_module_track|mtf_culture_2|mtf_sit_town|mtf_sit_travel, mtf_sit_tavern|mtf_sit_night|mtf_culture_all),
 
   ("travel_khergit", "travel_swadian.ogg", mtf_module_track|mtf_culture_3|mtf_sit_travel, mtf_sit_town|mtf_sit_tavern|mtf_sit_night|mtf_culture_all),
   ("travel_neutral", "travel_1815_campaign.ogg", mtf_module_track|mtf_sit_travel, mtf_sit_town|mtf_sit_tavern|mtf_sit_night),
@@ -121,9 +121,9 @@ tracks = [
   ("victorious_swadian", "victorious_swadian.ogg", mtf_module_track|mtf_persist_until_finished|mtf_culture_1|mtf_sit_victorious, 0),
   ("victorious_vaegir", "victorious_vaegir.ogg", mtf_module_track|mtf_persist_until_finished|mtf_culture_2|mtf_sit_victorious, 0),
   ("victorious_vaegir_2", "victorious_swadian.ogg", mtf_module_track|mtf_persist_until_finished|mtf_culture_2|mtf_sit_victorious, 0),
-  ("wedding", "victorious_vaegir.ogg", mtf_module_track|mtf_persist_until_finished, 0),
+  ("wedding", "town_1815_salon.ogg", mtf_module_track|mtf_persist_until_finished, 0),
 
-  ("coronation", "victorious_swadian.ogg", mtf_module_track|mtf_persist_until_finished, 0),
+  ("coronation", "town_1815_salon.ogg", mtf_module_track|mtf_persist_until_finished, 0),
 
 
 
