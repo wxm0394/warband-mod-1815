@@ -1969,9 +1969,13 @@ slot_agent_nap_crouching  = 32
 nap_smoke_mid_density     = 90
 nap_smoke_max_density     = 150
 nap_smoke_decay_per_sec   = 8
-nap_cavalry_threat_dist   = 4200    # 42m -> AI infantry auto-forms hollow square
+nap_cavalry_threat_dist   = 4200    # 42m -> trigger hollow square when >=3 enemy cavalry inside
+nap_cavalry_release_dist  = 5500    # 55m -> hysteresis release distance to break square
+nap_cavalry_min_count     = 3       # >=3 enemy cavalry within 42m to form square
+nap_cavalry_keep_count    = 2       # >=2 enemy cavalry within 55m to hold square (avoids 1-straggler pin)
 nap_square_brace_dist     = 320     # 3.2m -> braced bayonet anti-cavalry contact radius
 nap_square_min_troops     = 16
+slot_team_nap_square_hold = 16      # minimum hold ticks (each tick = 2s; 3 ticks = 6s anti-jitter)
 
 # Napoleonic 1815 Field 6lb Artillery System (PR #24)
 key_nap_artillery_ammo    = key_g

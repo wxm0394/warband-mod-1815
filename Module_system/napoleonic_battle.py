@@ -1235,32 +1235,47 @@ napoleonic_scripts = [
           (store_mul, ":x_rel", ":pos_on_edge", ":d_col"),
           (val_sub, ":x_rel", ":half_span"),
 
+          # Waterloo two-rank hollow square: outer ring (ring=0) braces bayonets, inner ring (ring=1) fires muskets
+          (store_mod, ":sq_ring", ":idx", 2),
           (store_mul, ":rot_deg", ":face", 90),
           (position_rotate_z, pos62, ":rot_deg"),
           (position_move_x, pos62, ":x_rel"),
-          (position_move_y, pos62, ":half_span"),
+          (assign, ":y_edge", ":half_span"),
+          (try_begin),
+            (eq, ":sq_ring", 1),
+            (val_sub, ":y_edge", 115), # inner firing rank stands 1.15m behind bayonet wall
+          (try_end),
+          (position_move_y, pos62, ":y_edge"),
           (position_set_z_to_ground_level, pos62),
 
           (agent_set_scripted_destination, ":agent", pos62, 1),
           (agent_set_speed_modifier, ":agent", 75),
-          (agent_set_crouch_mode, ":agent", 0),
-          (agent_set_slot, ":agent", slot_agent_nap_rank_idx, 0),
-          (agent_set_slot, ":agent", slot_agent_nap_in_square, 1),
-          (agent_set_slot, ":agent", slot_agent_nap_crouching, 0),
+          (agent_set_slot, ":agent", slot_agent_nap_rank_idx, ":sq_ring"),
 
-          # Force bayonet/polearm mode + brace defense action
-          (agent_get_wielded_item, ":wielded", ":agent", 0),
           (try_begin),
-            (gt, ":wielded", 0),
-            (item_get_type, ":itype", ":wielded"),
-            (eq, ":itype", itp_type_musket),
-            (store_add, ":melee_itm", ":wielded", 1),
-            (item_get_type, ":mtype", ":melee_itm"),
-            (eq, ":mtype", itp_type_polearm),
-            (agent_set_wielded_item, ":agent", ":melee_itm"),
-            (agent_set_slot, ":agent", slot_agent_nap_bayonet_mode, 1),
+            (eq, ":sq_ring", 0),
+            # Outer ring: braced bayonet wall
+            (agent_set_crouch_mode, ":agent", 0),
+            (agent_set_slot, ":agent", slot_agent_nap_in_square, 1),
+            (agent_set_slot, ":agent", slot_agent_nap_crouching, 0),
+            (agent_get_wielded_item, ":wielded", ":agent", 0),
+            (try_begin),
+              (gt, ":wielded", 0),
+              (item_get_type, ":itype", ":wielded"),
+              (eq, ":itype", itp_type_musket),
+              (store_add, ":melee_itm", ":wielded", 1),
+              (item_get_type, ":mtype", ":melee_itm"),
+              (eq, ":mtype", itp_type_polearm),
+              (agent_set_wielded_item, ":agent", ":melee_itm"),
+              (agent_set_slot, ":agent", slot_agent_nap_bayonet_mode, 1),
+            (try_end),
+            (agent_set_defend_action, ":agent", 3, 1800),
+          (else_try),
+            # Inner ring: standing musket firing rank (prevents "mute square" vs skirmishing cavalry)
+            (agent_set_crouch_mode, ":agent", 0),
+            (agent_set_slot, ":agent", slot_agent_nap_in_square, 0),
+            (agent_set_slot, ":agent", slot_agent_nap_crouching, 0),
           (try_end),
-          (agent_set_defend_action, ":agent", 3, 1800),
         (else_try),
           # Line or Column: (row i, col j) -> local (x_rel, y_rel) rotated by pos60's theta
           (store_div, ":row", ":idx", ":cols"),
@@ -1420,9 +1435,10 @@ napoleonic_scripts = [
       (position_set_y, pos55, ":cy"),
       (position_set_z_to_ground_level, pos55),
 
-      # Measure nearest enemy & nearest enemy cavalry
+      # Measure nearest enemy & cavalry counts inside 42m threat / 55m release hysteresis zones
       (assign, ":min_enemy_d", 999999),
-      (assign, ":min_cav_d", 999999),
+      (assign, ":cav_in_threat", 0),
+      (assign, ":cav_in_release", 0),
       (try_for_agents, ":e"),
         (agent_is_alive, ":e"),
         (agent_is_human, ":e"),
@@ -1436,17 +1452,57 @@ napoleonic_scripts = [
         (try_end),
         (agent_get_horse, ":eh", ":e"),
         (ge, ":eh", 0),
-        (lt, ":d", ":min_cav_d"),
-        (assign, ":min_cav_d", ":d"),
+        (try_begin),
+          (le, ":d", nap_cavalry_threat_dist),
+          (val_add, ":cav_in_threat", 1),
+        (try_end),
+        (try_begin),
+          (le, ":d", nap_cavalry_release_dist),
+          (val_add, ":cav_in_release", 1),
+        (try_end),
       (try_end),
 
       (lt, ":min_enemy_d", 999999),
 
+      # Read current formation & anti-jitter hold timer
+      (team_get_slot, ":cur_formation", ":team", slot_team_nap_formation),
+      (team_get_slot, ":hold_timer", ":team", slot_team_nap_square_hold),
       (try_begin),
-        # 1. Cavalry threat -> Hollow Anti-Cavalry Square
-        (le, ":min_cav_d", nap_cavalry_threat_dist),
+        (gt, ":hold_timer", 0),
+        (val_sub, ":hold_timer", 1),
+        (team_set_slot, ":team", slot_team_nap_square_hold, ":hold_timer"),
+      (try_end),
+
+      (assign, ":keep_square", 0),
+      (try_begin),
         (ge, ":inf_count", nap_square_min_troops),
-        (team_give_order, ":team", grc_infantry, mordr_hold_fire),
+        (try_begin),
+          # Not in square yet: require >=3 enemy cavalry within 42m
+          (neq, ":cur_formation", nap_form_square),
+          (ge, ":cav_in_threat", nap_cavalry_min_count),
+          (assign, ":keep_square", 1),
+          (team_set_slot, ":team", slot_team_nap_square_hold, 3), # min 6s hold (3 x 2s ticks)
+        (else_try),
+          # Already in square: hold while >=2 enemy cavalry within 55m OR min hold timer active
+          (eq, ":cur_formation", nap_form_square),
+          (this_or_next|ge, ":cav_in_release", nap_cavalry_keep_count),
+          (gt, ":hold_timer", 0),
+          (assign, ":keep_square", 1),
+        (try_end),
+      (try_end),
+
+      # If breaking out of square, explicitly restore fire-at-will before entering Line/Column/Charge
+      (try_begin),
+        (eq, ":cur_formation", nap_form_square),
+        (eq, ":keep_square", 0),
+        (team_give_order, ":team", grc_infantry, mordr_fire_at_will),
+        (team_give_order, ":team", grc_archers, mordr_fire_at_will),
+      (try_end),
+
+      (try_begin),
+        # 1. Cavalry threat -> Two-Rank Hollow Anti-Cavalry Square (outer bayonet wall + inner firing rank)
+        (eq, ":keep_square", 1),
+        (team_give_order, ":team", grc_infantry, mordr_fire_at_will),
         (call_script, "script_napoleonic_apply_formation_matrix", ":team", nap_form_square, 0),
       (else_try),
         # 2. Close infantry clash -> Release to bayonet charge
@@ -2078,6 +2134,7 @@ napoleonic_battle_init = (
       (team_set_slot, ":t", slot_team_nap_formation, nap_form_none),
       (team_set_slot, ":t", slot_team_nap_volley_state, 0),
       (team_set_slot, ":t", slot_team_nap_volley_timer, 3),
+      (team_set_slot, ":t", slot_team_nap_square_hold, 0),
     (try_end),
   ]
 )
@@ -2174,7 +2231,7 @@ napoleonic_player_square_hotkey = (
   ], [
     (get_player_agent_no, ":player_agent"),
     (agent_get_team, ":player_team", ":player_agent"),
-    (team_give_order, ":player_team", grc_infantry, mordr_hold_fire),
+    (team_give_order, ":player_team", grc_infantry, mordr_fire_at_will),
     (call_script, "script_napoleonic_apply_formation_matrix", ":player_team", nap_form_square, 1),
     (display_message, "@[1815 Tactics] Hollow Anti-Cavalry Square (bayonets braced outward!).", 0xFFFFAA55),
   ]
