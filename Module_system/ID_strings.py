@@ -3397,5 +3397,23 @@ str_npc13_1 = 3395
 str_npc14_1 = 3396
 str_npc15_1 = 3397
 str_npc16_1 = 3398
+str_nap_rank_0 = 3399
+str_nap_rank_1 = 3400
+str_nap_rank_2 = 3401
+str_nap_rank_3 = 3402
+str_nap_rank_4 = 3403
+str_nap_rank_5 = 3404
+str_nap_rank_6 = 3405
+str_nap_rank_7 = 3406
+str_nap_rank_8 = 3407
+str_nap_rank_9 = 3408
+str_nap_attire_msg_tier3 = 3409
+str_nap_attire_msg_tier2 = 3410
+str_nap_attire_msg_tier0 = 3411
+str_nap_merit_awarded = 3412
+str_nap_depot_wrong_faction = 3413
+str_nap_depot_rank_too_low = 3414
+str_nap_depot_no_gold = 3415
+str_nap_depot_issued = 3416
 
 

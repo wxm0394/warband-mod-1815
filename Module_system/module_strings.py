@@ -4339,4 +4339,24 @@ We apologize sincerely if you contributed your suggestions and feedback but were
   ("npc16_1","-Good with throwing and 1h^-Poor with 2h and crossbows"),
   #INVASION MODE END
   
+
+  # PR #26-A: 1815 Military Ranks, Attire Sociology & Military Depot Strings
+  ("nap_rank_0", "Civilian Volunteer"),
+  ("nap_rank_1", "Private"),
+  ("nap_rank_2", "Corporal"),
+  ("nap_rank_3", "Sergeant"),
+  ("nap_rank_4", "Ensign / Sous-Lieutenant"),
+  ("nap_rank_5", "Lieutenant"),
+  ("nap_rank_6", "Captain"),
+  ("nap_rank_7", "Major"),
+  ("nap_rank_8", "Colonel"),
+  ("nap_rank_9", "Brigadier General"),
+  ("nap_attire_msg_tier3", "Your gilded senior officer uniform makes a commanding impression on {s1} (+{reg2} relation)."),
+  ("nap_attire_msg_tier2", "Your crisp officer uniform earns respectful courtesy from {s1} (+{reg2} relation)."),
+  ("nap_attire_msg_tier0", "{s1} frowns at your civilian or tattered attire ({reg2} relation)."),
+  ("nap_merit_awarded", "Battlefield merit awarded: +{reg1} (Total Merit: {reg2})."),
+  ("nap_depot_wrong_faction", "Quartermaster: You must hold a commission in this nation's army to draw from this Military Depot."),
+  ("nap_depot_rank_too_low", "Quartermaster: Your current rank is insufficient. Minimum Rank {reg1} required."),
+  ("nap_depot_no_gold", "Quartermaster: Insufficient funds. This regulation kit requires {reg1} Francs."),
+  ("nap_depot_issued", "Quartermaster: Regulation uniform and arms issued to your baggage."),
 ]

@@ -2833,3 +2833,21 @@ str_disallow_ranged_weapons|禁 止 远 程 武 器
 str_ranged_weapons_are_disallowed|远 程 武 器 被 禁 止。 
 str_ranged_weapons_are_allowed|远 程 武 器 被 允 许。 
 str_duel_starts_in_reg0_seconds|决 斗 {reg0} 秒 钟 后 开 始…… 
+str_nap_rank_0|平 民 / 志 愿 兵
+str_nap_rank_1|列 兵
+str_nap_rank_2|下 士
+str_nap_rank_3|军 士
+str_nap_rank_4|少 尉
+str_nap_rank_5|中 尉
+str_nap_rank_6|上 尉
+str_nap_rank_7|少 校
+str_nap_rank_8|上 校
+str_nap_rank_9|旅 级 少 将
+str_nap_attire_msg_tier3|你 的 校 将 级 烫 金 礼 服 令 {s1} 肃 然 起 敬 (好 感 +{reg2})。
+str_nap_attire_msg_tier2|你 的 笔 挺 军 官 制 服 赢 得 了 {s1} 的 平 辈 礼 遇 (好 感 +{reg2})。
+str_nap_attire_msg_tier0|{s1} 对 你 寒 酸 或 平 民 化 的 装 束 皱 起 了 眉 头 (好 感 {reg2})。
+str_nap_merit_awarded|获 得 战 场 军 功:+{reg1}(累 计 军 功:{reg2})。
+str_nap_depot_wrong_faction|军 需 官: 你 必 须 持 有 本 国 正 规 军 军 衔， 方 可 在 本 军 火 库 申 领 装 备。
+str_nap_depot_rank_too_low|军 需 官: 你 的 当 前 军 衔 不 足， 至 少 需 要 {reg1} 阶 军 衔。
+str_nap_depot_no_gold|军 需 官: 军 费 不 足， 该 档 制 式 军 备 需 要 {reg1} 法 郎。
+str_nap_depot_issued|军 需 官: 制 式 军 服 与 武 器 已 配 发 至 你 的 行 囊。

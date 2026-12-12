@@ -655,5 +655,14 @@ script_napoleonic_artillery_deploy = 653
 script_napoleonic_cannon_fire_solid_shot = 654
 script_napoleonic_cannon_fire_canister = 655
 script_napoleonic_artillery_tick = 656
+script_nap_init_depot_and_attire_slots = 657
+script_nap_get_rank_thresholds = 658
+script_nap_get_commission_price = 659
+script_nap_store_rank_name = 660
+script_nap_get_uniform_impression_bonus = 661
+script_nap_apply_first_impression = 662
+script_nap_depot_can_access_item = 663
+script_nap_award_battle_merit = 664
+script_nap_depot_issue_kit = 665
 
 

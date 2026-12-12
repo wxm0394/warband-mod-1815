@@ -1,5 +1,5 @@
 stringsfile version 1
-3399
+3417
 str_no_string NO_STRING!
 str_empty_string _
 str_yes Yes.
@@ -3399,3 +3399,21 @@ str_npc13_1 -Good_with_1h_and_bows^-Poor_with_2h
 str_npc14_1 -Good_with_1h^-Good_all-rounder
 str_npc15_1 -Good_with_2h_and_bows^-Poor_with_crossbows_and_throwing
 str_npc16_1 -Good_with_throwing_and_1h^-Poor_with_2h_and_crossbows
+str_nap_rank_0 Civilian_Volunteer
+str_nap_rank_1 Private
+str_nap_rank_2 Corporal
+str_nap_rank_3 Sergeant
+str_nap_rank_4 Ensign_/_Sous-Lieutenant
+str_nap_rank_5 Lieutenant
+str_nap_rank_6 Captain
+str_nap_rank_7 Major
+str_nap_rank_8 Colonel
+str_nap_rank_9 Brigadier_General
+str_nap_attire_msg_tier3 Your_gilded_senior_officer_uniform_makes_a_commanding_impression_on_{s1}_(+{reg2}_relation).
+str_nap_attire_msg_tier2 Your_crisp_officer_uniform_earns_respectful_courtesy_from_{s1}_(+{reg2}_relation).
+str_nap_attire_msg_tier0 {s1}_frowns_at_your_civilian_or_tattered_attire_({reg2}_relation).
+str_nap_merit_awarded Battlefield_merit_awarded:_+{reg1}_(Total_Merit:_{reg2}).
+str_nap_depot_wrong_faction Quartermaster:_You_must_hold_a_commission_in_this_nation's_army_to_draw_from_this_Military_Depot.
+str_nap_depot_rank_too_low Quartermaster:_Your_current_rank_is_insufficient._Minimum_Rank_{reg1}_required.
+str_nap_depot_no_gold Quartermaster:_Insufficient_funds._This_regulation_kit_requires_{reg1}_Francs.
+str_nap_depot_issued Quartermaster:_Regulation_uniform_and_arms_issued_to_your_baggage.

@@ -2667,3 +2667,15 @@ dlga_mayor_wealth_comparison_4:mayor_wealth_comparison_5|就 城 镇 的 商 旅
 dlga_mayor_wealth_comparison_5:mayor_pretalk|就 往 来 的 旅 人 和 客 商 受 到 攻 击 的 次 数 来 说， 最 危 险 的 城 镇 当 然 是 {s4}， 至 于 我 们 {s5}， 有 {reg4}个 城 镇 遭 受 的 匪 患 比 我 们 要 严 重， 而 遭 受 匪 患 侵 扰 轻 于 我 们 的 城 镇 则 有 {reg5}个。
 dlga_free:close_window|再 见。 
 dlga_free:close_window.1|[ 离 开 ]
+dlga_lord_talk:nap_rank_menu|我 想 谈 谈 我 的 军 衔 履 历 与 晋 升 事 宜。
+dlga_nap_rank_menu:nap_rank_options|档 案 记 载 你 目 前 的 军 衔 为 {s11}({s12})。 军 功:{reg11}， 声 望:{reg12}， 阵 营 关 系:{reg13}。 你 有 何 请 求?
+dlga_nap_rank_options:nap_rank_enlist_check|我 愿 加 入 {s14} 正 规 军 并 获 授 列 兵 军 衔 (需 50 军 功 与 20 声 望)。
+dlga_nap_rank_enlist_check:lord_pretalk|欢 迎 归 于 军 旗 下， 列 兵！ 你 的 名 字 已 登 记 入 团 籍， 现 在 可 在 主 城 军 火 库 领 取 1 阶 军 备。
+dlga_nap_rank_enlist_check:lord_pretalk.1|先 在 战 场 上 证 明 自 己 吧。 登 记 正 规 军 籍 至 少 需 要 50 战 功 积 分 与 20 声 望。
+dlga_nap_rank_options:nap_rank_merit_check|申 请 战 功 晋 升 为 {s15}(需 军 功 {reg14}、 声 望 {reg15}、 关 系 {reg16})。
+dlga_nap_rank_merit_check:lord_pretalk|战 功 卓 著！ 奉 统 帅 部 令， 现 晋 升 你 为 {s15}。 你 的 带 兵 上 限 与 军 火 库 权 限 均 已 提 升。
+dlga_nap_rank_merit_check:lord_pretalk.1|你 的 军 功、 声 望 或 阵 营 关 系 尚 不 足 以 晋 升 该 军 衔。
+dlga_nap_rank_options:nap_rank_buy_check|付 费 购 入 {s16} 军 官 委 任 状 (需 {reg17} 法 郎)。
+dlga_nap_rank_buy_check:lord_pretalk|军 务 部 已 签 收 款 项， 你 的 {s16} 委 任 状 正 式 生 效 --请 前 往 国 家 军 火 库 换 领 军 官 礼 服。
+dlga_nap_rank_buy_check:lord_pretalk.1|你 目 前 的 资 金 不 足 以 购 入 该 军 官 委 任 状。
+dlga_nap_rank_options:lord_pretalk|暂 且 不 提， 我 们 谈 点 别 的 事 吧。
