@@ -3304,5 +3304,8 @@ scene_props = [
   # === Added for BE castle interiors (scn_castle_26/27/35/38/39_interior) ===
   ("portrait3",0,"portrait1","0", []),
   ("piano",0,"grand_piano","bo_piano", []),
+  # === Procedural Vauban Star Forts (Resource/vauban_star_fort_1815.brf) ===
+  ("vauban_star_fort_pentagon",0,"vauban_star_fort_pentagon","bo_vauban_star_fort_pentagon", []),
+  ("vauban_star_fort_square",0,"vauban_star_fort_square","bo_vauban_star_fort_square", []),
 
 ]
