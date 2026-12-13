@@ -1,5 +1,5 @@
 scene_propsfile version 1
- 1161
+ 1163
 spr_invalid_object 0 0 question_mark 0 0
 
 
@@ -3581,5 +3581,11 @@ spr_portrait3 0 0 portrait1 0 0
 
 
 spr_piano 0 0 grand_piano bo_piano 0
+
+
+spr_vauban_star_fort_pentagon 0 0 vauban_star_fort_pentagon bo_vauban_star_fort_pentagon 0
+
+
+spr_vauban_star_fort_square 0 0 vauban_star_fort_square bo_vauban_star_fort_square 0
 
 

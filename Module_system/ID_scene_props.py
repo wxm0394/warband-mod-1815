@@ -1159,3 +1159,5 @@ spr_nwe_well = 1157
 spr_nwe_vendome_column = 1158
 spr_portrait3 = 1159
 spr_piano = 1160
+spr_vauban_star_fort_pentagon = 1161
+spr_vauban_star_fort_square = 1162
