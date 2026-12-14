@@ -219,9 +219,9 @@ def build_star_fort(
     z_parapet = wall_height + parapet_height
     z_sill = wall_height + 0.65
 
-    MAT_BRICK = "bricks2"
-    MAT_STONE = "new_cornerstones_a"
-    MAT_DECK = "tile_cobblestone"
+    MAT_BRICK = "vauban_brick_nobump"
+    MAT_STONE = "vauban_stone_nobump"
+    MAT_DECK = "vauban_cobble_nobump"
 
     vis = MeshCollector(uv_scale=4.0)
     col = MeshCollector(uv_scale=4.0)
@@ -533,7 +533,12 @@ def main() -> None:
     mesh_entries: List[bytes] = []
     body_entries: List[bytes] = []
 
-    mat_order = ["bricks2", "new_cornerstones_a", "tile_cobblestone"]
+    mat_defs = [
+        ("vauban_brick_nobump", "c_sumter_brick_brown"),
+        ("vauban_stone_nobump", "new_cornerstones_a"),
+        ("vauban_cobble_nobump", "tile_cobblestone"),
+    ]
+    mat_order = [m[0] for m in mat_defs]
 
     for base_name, sides, radius, reach, flank_w in specs:
         vis, col = build_star_fort(sides=sides, r_curtain=radius, bastion_reach=reach, flank_width=flank_w)
@@ -551,6 +556,18 @@ def main() -> None:
     brf = bytearray()
     brf += pstr("rfver ")
     brf += struct.pack("<I", 1)
+    brf += pstr("material")
+    brf += struct.pack("<I", len(mat_defs))
+    for mat_name, diff_tex in mat_defs:
+        brf += pstr(mat_name)
+        brf += struct.pack("<I", 0)  # flags
+        brf += pstr("standart_shader_nobump_nospec")
+        brf += pstr(diff_tex)
+        brf += pstr("none")  # diffuseB
+        brf += pstr("none")  # bump
+        brf += pstr("none")  # env
+        brf += pstr("none")  # spec
+        brf += struct.pack("<4f", 1.0, 0.0, 0.0, 0.0)
     brf += pstr("mesh")
     brf += struct.pack("<I", len(mesh_entries))
     for m in mesh_entries:
