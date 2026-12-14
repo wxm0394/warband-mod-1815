@@ -463,7 +463,7 @@ def pack_brf_mesh(mesh_name: str, mat_name: str, quads: List[Tuple[Vec3, Vec3, V
 
     buf = bytearray()
     buf += pstr(mesh_name)
-    buf += struct.pack("<I", 0)  # flags
+    buf += struct.pack("<I", 0x00020000)  # Warband rfver=1 static mesh flags
     buf += pstr(mat_name)
     buf += struct.pack("<I", len(positions))
     for px, py, pz in positions:
@@ -472,7 +472,7 @@ def pack_brf_mesh(mesh_name: str, mat_name: str, quads: List[Tuple[Vec3, Vec3, V
     buf += struct.pack("<I", 0)  # n_frames
     buf += struct.pack("<I", len(verts))
     for pos_idx, (nx, ny, nz), (u, v) in verts:
-        buf += struct.pack("<II3f2f2f", pos_idx, 0xFFFFFFFF, nx, ny, nz, u, v, u, v)
+        buf += struct.pack("<II3f2f", pos_idx, 0xFFFFFFFF, nx, ny, nz, u, v)
     buf += struct.pack("<I", len(faces))
     for i0, i1, i2 in faces:
         buf += struct.pack("<3I", i0, i1, i2)
