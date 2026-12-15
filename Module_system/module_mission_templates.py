@@ -1169,7 +1169,7 @@ tournament_triggers = [
        (modify_visitors_at_site, ":arena_scene"),
        (reset_visitors),
        (set_visitor, 35, "trp_veteran_fighter"),
-       (set_visitor, 36, "trp_hired_blade"),
+       (set_visitor, 36, "trp_champion_fighter"),
        (set_jump_entry, 50),
        (jump_to_scene, ":arena_scene"),
        ]),
