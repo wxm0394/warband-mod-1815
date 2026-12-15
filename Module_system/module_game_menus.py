@@ -37,7 +37,7 @@ from module_constants import *
 
 game_menus = [
   ("start_game_0",menu_text_color(0xFF000000)|mnf_disable_all_keys,
-    "Welcome, adventurer, to Mount and Blade: Warband. Before beginning the game you must create your character. Remember that in the traditional medieval society depicted in the game, war and politics are usually dominated by male members of the nobility. That does not however mean that you should not choose to play a female character, or one who is not of noble birth. Male nobles may have a somewhat easier start, but women and commoners can attain all of the same goals -- and in fact may have a much more interesting if more challenging early game.",
+    "Welcome to 1815: The Hundred Days. In the spring of 1815, Napoleon has returned from Elba and Europe once again stands on the brink of war. Before beginning your campaign, you must create your character.",
     "none",
     [],
     [
@@ -45,7 +45,7 @@ game_menus = [
        [(jump_to_menu, "mnu_start_game_1"),
         ]
        ),
-      ("finalize_new_game_fast",[],"Quick Start: Brussels (Freeman) - Skip All UI",
+      ("finalize_new_game_fast",[(eq, "$cheat_mode", 1)],"Quick Start: Brussels (Freeman) - Skip All UI",
        [
          (call_script, "script_finalize_new_game", "fac_commoners", "p_town_2"),
        ]),
