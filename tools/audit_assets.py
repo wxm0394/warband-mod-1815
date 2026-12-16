@@ -6,11 +6,13 @@ Standard library only. Run from the mod root directory:
 """
 
 import argparse
+import hashlib
 import json
 import os
 import re
 import struct
 import sys
+import xml.etree.ElementTree as ET
 from collections import defaultdict
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Set, Tuple
@@ -266,16 +268,16 @@ def _find_section_markers(data: bytes) -> List[Tuple[int, str, int]]:
     return markers
 
 
-def _parse_textures_exact(data: bytes, offset: int) -> Tuple[List[str], int]:
+def _parse_textures_exact(data: bytes, offset: int) -> Tuple[List[Dict[str, Any]], int]:
     r = BrfReader(data)
     r.pos = offset
     count = r.read_u32()
-    names: List[str] = []
+    items: List[Dict[str, Any]] = []
     for _ in range(count):
         name = r.read_str()
-        _flags = r.read_u32()
-        names.append(name)
-    return names, r.pos
+        flags = r.read_u32()
+        items.append({"name": name, "flags": flags})
+    return items, r.pos
 
 
 def _parse_materials_exact(data: bytes, offset: int, is_warband: bool) -> Tuple[List[Dict[str, Any]], int]:
@@ -294,7 +296,10 @@ def _parse_materials_exact(data: bytes, offset: int, is_warband: bool) -> Tuple[
             enviro = r.read_str()
             specular = r.read_str() if has_specular else "none"
             # Trailing floats: spec_r, spec_g, spec_b, coeff (4 floats = 16 bytes)
-            r.skip(16)
+            spec_r = round(r.read_f32(), 6)
+            spec_g = round(r.read_f32(), 6)
+            spec_b = round(r.read_f32(), 6)
+            coeff = round(r.read_f32(), 6)
             mats.append({
                 "name": name,
                 "flags": flags,
@@ -304,6 +309,10 @@ def _parse_materials_exact(data: bytes, offset: int, is_warband: bool) -> Tuple[
                 "bump": bump,
                 "enviro": enviro,
                 "specular": specular,
+                "spec_r": spec_r,
+                "spec_g": spec_g,
+                "spec_b": spec_b,
+                "coeff": coeff,
             })
         return mats, r.pos
 
@@ -317,23 +326,70 @@ def _parse_materials_exact(data: bytes, offset: int, is_warband: bool) -> Tuple[
     raise last_err or ValueError("material parse failed")
 
 
-def _parse_shaders_exact(data: bytes, offset: int) -> Tuple[List[str], int]:
-    r = BrfReader(data)
-    r.pos = offset
-    count = r.read_u32()
-    names: List[str] = []
-    for _ in range(count):
-        name = r.read_str()
-        _flags = r.read_u32()
-        _req = r.read_u32()
-        _tech = r.read_str()
-        _fallback = r.read_str()
-        num_acc = r.read_u32()
-        if num_acc > 64:
-            raise ValueError("Too many shader accesses")
-        r.skip(num_acc * 16)
-        names.append(name)
-    return names, r.pos
+def _parse_shaders_exact(data: bytes, offset: int) -> Tuple[List[Dict[str, Any]], int]:
+    """
+    Parse BRF shader section (OpenBRF BrfShader::Load layout):
+      name: str, flags: u32, requirements: u32, technique: str,
+      fallback_count: u32 -> fallback_count * str (or direct fallback: str in legacy format),
+      opt_count: u32 -> opt_count * 16 bytes (map:i32, colorOp:u32, alphaOp:u32, flags:u32).
+    Validates section boundary alignment after parsing all entries.
+    """
+    valid_next_tags = SECTION_TAGS | {b"end"}
+
+    def _is_aligned(pos: int) -> bool:
+        if pos == len(data):
+            return True
+        if pos + 4 > len(data):
+            return False
+        tlen = struct.unpack_from("<I", data, pos)[0]
+        if 3 <= tlen <= 16 and pos + 4 + tlen <= len(data):
+            return data[pos + 4:pos + 4 + tlen] in valid_next_tags
+        return False
+
+    def _try_variant(has_fallback_count: bool) -> Tuple[List[Dict[str, Any]], int]:
+        r = BrfReader(data)
+        r.pos = offset
+        count = r.read_u32()
+        shaders: List[Dict[str, Any]] = []
+        for _ in range(count):
+            name = r.read_str()
+            flags = r.read_u32()
+            req = r.read_u32()
+            tech = r.read_str()
+            if has_fallback_count:
+                fb_count = r.read_u32()
+                if fb_count > 16:
+                    raise ValueError(f"Invalid shader fallback count {fb_count} at {r.pos - 4}")
+                fallbacks = [r.read_str() for _ in range(fb_count)]
+                fallback = fallbacks[0] if fallbacks else ""
+            else:
+                fb = r.read_str()
+                fallbacks = [fb] if fb else []
+                fallback = fb
+            num_acc = r.read_u32()
+            if num_acc > 64 or r.pos + num_acc * 16 > r.n:
+                raise ValueError(f"Too many shader accesses ({num_acc}) at {r.pos - 4}")
+            r.skip(num_acc * 16)
+            shaders.append({
+                "name": name,
+                "flags": flags,
+                "requires": req,
+                "technique": tech,
+                "fallback": fallback,
+                "fallbacks": fallbacks,
+                "num_accesses": num_acc,
+            })
+        if not _is_aligned(r.pos):
+            raise ValueError(f"Shader section end misaligned at {r.pos}")
+        return shaders, r.pos
+
+    last_err: Optional[Exception] = None
+    for has_fb_cnt in (True, False):
+        try:
+            return _try_variant(has_fb_cnt)
+        except Exception as exc:
+            last_err = exc
+    raise last_err or ValueError("shader parse failed")
 
 
 def _parse_meshes_exact(data: bytes, offset: int, is_warband: bool) -> Tuple[List[str], int]:
@@ -440,15 +496,20 @@ def _extract_names_from_mesh_section(data: bytes, start: int, end: int) -> Tuple
         mesh_materials.append(first[1])
         pos = first[2]
 
-    # Scan forward for remaining mesh headers in the section
-    while pos < end - 16 and len(mesh_names) < expected_count:
-        hit = try_read_mesh_header(pos)
+    # Scan forward for remaining mesh headers in the section using C-level regex
+    cand_re = re.compile(rb"[\x01-\x78]\x00\x00\x00[A-Za-z0-9_.\- /+#]")
+    cur_pos = pos
+    for m in cand_re.finditer(data, pos, end):
+        if len(mesh_names) >= expected_count:
+            break
+        p = m.start()
+        if p < cur_pos or p >= end - 16:
+            continue
+        hit = try_read_mesh_header(p)
         if hit:
             mesh_names.append(hit[0])
             mesh_materials.append(hit[1])
-            pos = hit[2]
-        else:
-            pos += 1
+            cur_pos = hit[2]
 
     return mesh_names, mesh_materials
 
@@ -464,8 +525,14 @@ def _extract_names_from_body_section(data: bytes, start: int, end: int) -> List[
     ident_re = re.compile(rb"^[A-Za-z0-9_.\-]{1,120}$")
     body_tags = {b"composite", b"manifold", b"capsule", b"sphere", b"face"}
     names: List[str] = []
-    pos = start + 4
-    while pos < end - 12 and len(names) < expected_count:
+    cand_re = re.compile(rb"[\x01-\x78]\x00\x00\x00[A-Za-z0-9_.\-]")
+    cur_pos = start + 4
+    for m in cand_re.finditer(data, cur_pos, end):
+        if len(names) >= expected_count:
+            break
+        pos = m.start()
+        if pos < cur_pos or pos >= end - 12:
+            continue
         nlen = struct.unpack_from("<I", data, pos)[0]
         if 1 <= nlen <= 120 and pos + 4 + nlen + 8 <= end:
             raw = data[pos + 4:pos + 4 + nlen]
@@ -476,9 +543,7 @@ def _extract_names_from_body_section(data: bytes, start: int, end: int) -> List[
                     tag = data[p2 + 4:p2 + 4 + tlen]
                     if tag in body_tags:
                         names.append(raw.decode("latin-1"))
-                        pos = p2 + 4 + tlen
-                        continue
-        pos += 1
+                        cur_pos = p2 + 4 + tlen
     return names
 
 
@@ -522,9 +587,12 @@ def parse_brf_file(brf_path: Path) -> Dict[str, Any]:
         "size_bytes": len(data),
         "meshes": [],
         "mesh_materials": [],
+        "mesh_material_counts": {},
         "materials": [],
         "textures": [],
+        "textures_detail": [],
         "shaders": [],
+        "shaders_detail": [],
         "bodies": [],
         "skeletons": [],
         "skeleton_anims": [],
@@ -562,8 +630,9 @@ def parse_brf_file(brf_path: Path) -> Dict[str, Any]:
 
         if sec_name == "texture":
             try:
-                tex_names, new_pos = _parse_textures_exact(data, data_start)
-                info["textures"].extend(tex_names)
+                tex_items, new_pos = _parse_textures_exact(data, data_start)
+                info["textures_detail"].extend(tex_items)
+                info["textures"].extend(t["name"] for t in tex_items)
                 min_offset = new_pos
                 continue
             except Exception as exc:
@@ -578,8 +647,9 @@ def parse_brf_file(brf_path: Path) -> Dict[str, Any]:
                 info["parse_notes"].append(f"material_fallback:{exc}")
         elif sec_name == "shader":
             try:
-                sh_names, new_pos = _parse_shaders_exact(data, data_start)
-                info["shaders"].extend(sh_names)
+                sh_items, new_pos = _parse_shaders_exact(data, data_start)
+                info["shaders_detail"].extend(sh_items)
+                info["shaders"].extend(s["name"] for s in sh_items)
                 min_offset = new_pos
                 continue
             except Exception as exc:
@@ -589,6 +659,9 @@ def parse_brf_file(brf_path: Path) -> Dict[str, Any]:
             m_names, m_mats = _extract_names_from_mesh_section(data, data_start, sec_end)
             info["meshes"].extend(m_names)
             info["mesh_materials"].extend(m_mats)
+            for mm in m_mats:
+                mm_l = mm.lower()
+                info["mesh_material_counts"][mm_l] = info["mesh_material_counts"].get(mm_l, 0) + 1
             if len(m_names) != declared_count:
                 info["parse_notes"].append(
                     f"mesh_heuristic_count_diff:extracted={len(m_names)},declared={declared_count}"
@@ -818,7 +891,7 @@ def collect_sco_references(
     if not scene_obj_dir.is_dir():
         return refs, sco_count
 
-    ident_re = re.compile(rb"^[A-Za-z][A-Za-z0-9_.\-]{1,80}$")
+    sco_cand_re = re.compile(rb"[\x02-\x50]\x00\x00\x00([A-Za-z][A-Za-z0-9_.\-]{1,79})")
 
     for entry in sorted(scene_obj_dir.iterdir(), key=lambda p: p.name.lower()):
         if not entry.is_file() or not entry.name.lower().endswith(".sco"):
@@ -829,20 +902,13 @@ def collect_sco_references(
         except OSError:
             continue
 
-        # Parse length-prefixed ASCII strings inside .sco
-        n = len(data)
-        pos = 0
+        # Parse length-prefixed ASCII strings inside .sco using C-level regex
         found_names: Set[str] = set()
-        while pos < n - 6:
-            slen = struct.unpack_from("<I", data, pos)[0]
-            if 2 <= slen <= 80 and pos + 4 + slen <= n:
-                raw = data[pos + 4:pos + 4 + slen]
-                if ident_re.match(raw):
-                    s = raw.decode("ascii")
-                    found_names.add(s)
-                    pos += 4 + slen
-                    continue
-            pos += 1
+        for m in sco_cand_re.finditer(data):
+            slen = m.group(0)[0]
+            cand = m.group(1)
+            if len(cand) >= slen:
+                found_names.add(cand[:slen].decode("ascii"))
 
         for name in found_names:
             if name in prop_to_mesh:
@@ -910,10 +976,277 @@ def audit_sounds(sounds_txt: Path, sounds_dir: Path) -> Dict[str, Any]:
 
 
 # ---------------------------------------------------------------------------
+# 6. Extended Cross-Audit Helpers (P1 Recon)
+# ---------------------------------------------------------------------------
+
+MATERIAL_COMPARE_FIELDS = (
+    "flags",
+    "shader",
+    "diffuseA",
+    "diffuseB",
+    "bump",
+    "enviro",
+    "specular",
+    "spec_r",
+    "spec_g",
+    "spec_b",
+    "coeff",
+)
+
+SHADER_COMPARE_FIELDS = ("flags", "requires", "technique", "fallback")
+
+
+def _index_dds_dir(d: Path) -> Tuple[Set[str], Dict[str, str], Dict[str, List[str]], Dict[str, List[str]]]:
+    exact_names: Set[str] = set()
+    exact_stems: Dict[str, str] = {}
+    lower_names: Dict[str, List[str]] = defaultdict(list)
+    lower_stems: Dict[str, List[str]] = defaultdict(list)
+    if not d.is_dir():
+        return exact_names, exact_stems, lower_names, lower_stems
+    for entry in sorted(d.iterdir(), key=lambda p: p.name.lower()):
+        if not entry.is_file() or not entry.name.lower().endswith(".dds"):
+            continue
+        fn = entry.name
+        stem = Path(fn).stem
+        exact_names.add(fn)
+        exact_stems[stem] = fn
+        lower_names[fn.lower()].append(fn)
+        lower_stems[stem.lower()].append(fn)
+    return exact_names, exact_stems, lower_names, lower_stems
+
+
+def _parse_brf_material_textures_only(brf_path: Path) -> Set[str]:
+    """Fast scan of material texture slots in a BRF (skips mesh/body/skeleton heuristics)."""
+    out: Set[str] = set()
+    if not brf_path.is_file():
+        return out
+    try:
+        data = brf_path.read_bytes()
+    except OSError:
+        return out
+    if len(data) < 8:
+        return out
+    needle = b"\x08\x00\x00\x00material"
+    idx = data.find(needle)
+    if idx == -1:
+        return out
+    is_warband = data[:10] == b"\x06\x00\x00\x00rfver "
+    while idx != -1:
+        data_start = idx + len(needle)
+        if data_start + 4 <= len(data):
+            cnt = struct.unpack_from("<I", data, data_start)[0]
+            if 0 <= cnt <= 50000:
+                try:
+                    mats, new_pos = _parse_materials_exact(data, data_start, is_warband)
+                    for m in mats:
+                        for slot in ("diffuseA", "diffuseB", "bump", "enviro", "specular"):
+                            tv = m.get(slot, "")
+                            if tv and tv.lower() not in ("none", "0"):
+                                tl = tv.lower()
+                                out.add(tl)
+                                if tl.endswith(".dds"):
+                                    out.add(tl[:-4])
+                                else:
+                                    out.add(f"{tl}.dds")
+                    idx = data.find(needle, new_pos)
+                    continue
+                except Exception:
+                    pass
+        idx = data.find(needle, idx + 1)
+    return out
+
+
+def _collect_font_data_textures(font_xml: Path) -> Set[str]:
+    refs: Set[str] = set()
+    if not font_xml.is_file():
+        return refs
+    refs.add("font.dds")
+    refs.add("font")
+    try:
+        txt = font_xml.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return refs
+    for m in re.finditer(r"([A-Za-z0-9_.\-]+\.dds)", txt, re.IGNORECASE):
+        fn = m.group(1).lower()
+        refs.add(fn)
+        refs.add(fn[:-4])
+    for m in re.finditer(r'page\s*=\s*"(\d+)"', txt):
+        pg = m.group(1)
+        refs.add(f"font_{pg}.dds")
+        refs.add(f"font_{pg}")
+    return refs
+
+
+def _parse_gl_techniques(techniques_xml: Path) -> Tuple[Set[str], Dict[str, str]]:
+    exact: Set[str] = set()
+    lower_map: Dict[str, str] = {}
+    if not techniques_xml.is_file():
+        return exact, lower_map
+    try:
+        tree = ET.parse(techniques_xml)
+        for elem in tree.getroot().iter("technique"):
+            name = elem.attrib.get("name", "").strip()
+            if name:
+                exact.add(name)
+                lower_map[name.lower()] = name
+    except Exception:
+        txt = techniques_xml.read_text(encoding="utf-8", errors="replace")
+        for m in re.finditer(r'<technique\s+name="([^"]+)"', txt):
+            name = m.group(1).strip()
+            if name:
+                exact.add(name)
+                lower_map[name.lower()] = name
+    return exact, lower_map
+
+
+def _suggest_shader_mapping(
+    shader_name: str,
+    mmz_entry: Optional[Dict[str, Any]],
+    core_shaders_lower: Set[str],
+    gl_tech_lower: Dict[str, str],
+) -> str:
+    known_map = {
+        "iron_shader": "specular_shader",
+        "iron_shader_skin": "specular_shader_skin",
+        "bump_static": "bumpmap_interior",
+        "earthenvmap": "envmap_shader",
+    }
+    sl = shader_name.lower()
+    if sl in known_map:
+        return known_map[sl]
+    if mmz_entry:
+        tech = mmz_entry.get("technique", "")
+        if tech and tech.lower() in gl_tech_lower:
+            return f"technique_exists_in_GLShaders:{gl_tech_lower[tech.lower()]}"
+        fb = mmz_entry.get("fallback", "")
+        if fb and (fb.lower() in core_shaders_lower or fb.lower() in gl_tech_lower):
+            return fb
+    has_skin = "skin" in sl and "noskin" not in sl
+    has_bump = "bump" in sl and "nobump" not in sl
+    has_specmap = "specmap" in sl or ("spec" in sl and "nospec" not in sl)
+    if "particle" in sl or "smoke" in sl:
+        return "soft_particle_add" if "add" in sl else "soft_particle_modulate"
+    if "flora" in sl or "tree" in sl or "leaf" in sl:
+        return "flora_shader"
+    if "grass" in sl:
+        return "grass_shader"
+    if "water" in sl:
+        return "water_shader"
+    if "hair" in sl:
+        return "hair_shader"
+    if "face" in sl:
+        return "faceshader_high_specular"
+    if "env" in sl or "metal" in sl or "iron" in sl:
+        return "specular_shader_skin" if has_skin else "envmap_shader"
+    if has_skin:
+        if has_bump:
+            return "standart_skin_bump_specmap_high" if has_specmap else "standart_skin_bump_nospec"
+        return "standart_skin_nobump_specmap" if has_specmap else "standart_skin_nobump_nospec"
+    if has_bump:
+        return "standart_noskin_bump_specmap_high" if has_specmap else "standart_noskin_bump_nospec"
+    return "standart_noskin_nobump_specmap" if has_specmap else "standart_noskin_nobump_nospec"
+
+
+def _is_ui_or_skybox_dds(filename: str) -> bool:
+    low = filename.lower()
+    return (
+        low.startswith("skybox_")
+        or low.startswith("font")
+        or low.startswith("ui")
+        or low.startswith("cursor")
+        or low.startswith("loadscreen")
+    )
+
+
+def _file_sha256(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for chunk in iter(lambda: f.read(65536), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def _compare_brf_pair(mod_parsed: Dict[str, Any], target_parsed: Dict[str, Any], target_label: str) -> Dict[str, Any]:
+    mod_meshes_l = {m.lower(): m for m in mod_parsed["meshes"]}
+    tgt_meshes_l = {m.lower(): m for m in target_parsed["meshes"]}
+
+    mod_mats_l = {m["name"].lower(): m for m in mod_parsed["materials"]}
+    tgt_mats_l = {m["name"].lower(): m for m in target_parsed["materials"]}
+
+    mod_tex_l = {t["name"].lower(): t for t in mod_parsed["textures_detail"]}
+    tgt_tex_l = {t["name"].lower(): t for t in target_parsed["textures_detail"]}
+
+    mod_sh_l = {s["name"].lower(): s for s in mod_parsed["shaders_detail"]}
+    tgt_sh_l = {s["name"].lower(): s for s in target_parsed["shaders_detail"]}
+
+    only_in_mod = {
+        "meshes": sorted(mod_meshes_l[k] for k in mod_meshes_l if k not in tgt_meshes_l),
+        "materials": sorted(mod_mats_l[k]["name"] for k in mod_mats_l if k not in tgt_mats_l),
+        "textures": sorted(mod_tex_l[k]["name"] for k in mod_tex_l if k not in tgt_tex_l),
+        "shaders": sorted(mod_sh_l[k]["name"] for k in mod_sh_l if k not in tgt_sh_l),
+    }
+    only_in_target_count = {
+        "meshes": sum(1 for k in tgt_meshes_l if k not in mod_meshes_l),
+        "materials": sum(1 for k in tgt_mats_l if k not in mod_mats_l),
+        "textures": sum(1 for k in tgt_tex_l if k not in mod_tex_l),
+        "shaders": sum(1 for k in tgt_sh_l if k not in mod_sh_l),
+    }
+
+    param_diffs: List[Dict[str, Any]] = []
+    for k in sorted(set(mod_mats_l.keys()) & set(tgt_mats_l.keys())):
+        mm = mod_mats_l[k]
+        tm = tgt_mats_l[k]
+        diffs = [f for f in MATERIAL_COMPARE_FIELDS if mm.get(f) != tm.get(f)]
+        if diffs:
+            param_diffs.append({
+                "kind": "material",
+                "compared_against": target_label,
+                "name": mm["name"],
+                "diff_fields": diffs,
+                "mod": mm,
+                "target": tm,
+            })
+    for k in sorted(set(mod_tex_l.keys()) & set(tgt_tex_l.keys())):
+        mt = mod_tex_l[k]
+        tt = tgt_tex_l[k]
+        if mt.get("flags") != tt.get("flags"):
+            param_diffs.append({
+                "kind": "texture",
+                "compared_against": target_label,
+                "name": mt["name"],
+                "diff_fields": ["flags"],
+                "mod": mt,
+                "target": tt,
+            })
+    for k in sorted(set(mod_sh_l.keys()) & set(tgt_sh_l.keys())):
+        ms = mod_sh_l[k]
+        ts = tgt_sh_l[k]
+        diffs = [f for f in SHADER_COMPARE_FIELDS if ms.get(f) != ts.get(f)]
+        if diffs:
+            param_diffs.append({
+                "kind": "shader",
+                "compared_against": target_label,
+                "name": ms["name"],
+                "diff_fields": diffs,
+                "mod": ms,
+                "target": ts,
+            })
+
+    return {
+        "target": target_label,
+        "only_in_mod": only_in_mod,
+        "only_in_target_count": only_in_target_count,
+        "param_diffs": param_diffs,
+    }
+
+
+# ---------------------------------------------------------------------------
 # Main Audit Orchestrator
 # ---------------------------------------------------------------------------
 
-def run_audit(root: Path) -> Dict[str, Any]:
+def run_audit(root: Path, game_root: Optional[Path] = None) -> Dict[str, Any]:
+    if game_root is None:
+        game_root = root.parent.parent
     textures_dir = root / "Textures"
     resource_dir = root / "Resource"
     scene_obj_dir = root / "SceneObj"
@@ -1182,9 +1515,379 @@ def run_audit(root: Path) -> Dict[str, Any]:
         ),
     }
 
+    # -----------------------------------------------------------------------
+    # 7. P1 Cross-Audit Extensions (C1, C2, C3, Shader Audit, True Orphans)
+    # -----------------------------------------------------------------------
+
+    # 7a. true_missing_textures & space_or_case_texture_issues (full, untruncated)
+    nat_exact_names, nat_exact_stems, nat_lower_names, nat_lower_stems = _index_dds_dir(game_root / "Textures")
+    nathd_exact_names, nathd_exact_stems, nathd_lower_names, nathd_lower_stems = _index_dds_dir(game_root / "TexturesHD")
+
+    mat_lower_to_mesh_count: Dict[str, int] = defaultdict(int)
+    for b in loaded_brfs:
+        for mm_l, cnt in b.get("mesh_material_counts", {}).items():
+            mat_lower_to_mesh_count[mm_l] += cnt
+
+    mat_tex_matnames: Dict[str, Set[str]] = defaultdict(set)
+    mat_tex_brfs: Dict[str, Set[str]] = defaultdict(set)
+    actual_dds_lower_to_refs: Dict[str, Set[str]] = defaultdict(set)
+    for b in loaded_brfs:
+        for mat in b["materials"]:
+            for slot in ("diffuseA", "diffuseB", "bump", "enviro", "specular"):
+                tval = mat.get(slot, "")
+                if not tval or tval.lower() in ("none", "0"):
+                    continue
+                mat_tex_matnames[tval].add(mat["name"])
+                mat_tex_brfs[tval].add(b["file"])
+
+    true_missing_textures: List[Dict[str, Any]] = []
+    space_or_case_texture_issues: List[Dict[str, Any]] = []
+
+    for tname in sorted(mat_tex_refs.keys()):
+        has_ext = tname.lower().endswith(".dds")
+        stem = Path(tname).stem if has_ext else tname
+        expected_fn = tname if has_ext else f"{tname}.dds"
+
+        mod_exact = (expected_fn in actual_tex_exact_names) or (stem in actual_tex_exact_stems)
+        mod_ci_hits = actual_tex_lower_map.get(expected_fn.lower(), []) or actual_tex_lower_stem_map.get(stem.lower(), [])
+        for h in mod_ci_hits:
+            actual_dds_lower_to_refs[h.lower()].update(mat_tex_refs[tname])
+
+        nat_ci_hits = sorted(set(
+            nat_lower_names.get(expected_fn.lower(), [])
+            + nat_lower_stems.get(stem.lower(), [])
+            + nathd_lower_names.get(expected_fn.lower(), [])
+            + nathd_lower_stems.get(stem.lower(), [])
+        ))
+
+        if not mod_ci_hits and not nat_ci_hits:
+            ref_mats = sorted(mat_tex_matnames[tname])
+            true_missing_textures.append({
+                "texture_ref": tname,
+                "referenced_by": sorted(mat_tex_refs[tname]),
+                "referenced_materials": ref_mats,
+                "used_by_loaded_meshes_count": sum(mat_lower_to_mesh_count.get(m.lower(), 0) for m in ref_mats),
+            })
+
+        has_space = (" " in tname) or any(" " in h for h in mod_ci_hits) or any(" " in h for h in nat_ci_hits)
+        if (mod_ci_hits and not mod_exact) or has_space:
+            matched_files = [f"mod:{h}" for h in mod_ci_hits] + [f"native:{h}" for h in nat_ci_hits]
+            space_or_case_texture_issues.append({
+                "texture_ref": tname,
+                "has_mod_file_exact": mod_exact,
+                "has_mod_file_ci": len(mod_ci_hits) > 0,
+                "has_native_file_ci": len(nat_ci_hits) > 0,
+                "matched_files": matched_files,
+                "has_space": has_space,
+                "affected_brfs": sorted(mat_tex_brfs[tname]),
+                "referenced_by": sorted(mat_tex_refs[tname]),
+            })
+
+    # 7b. duplicate_materials (cross-BRF in module.ini load order)
+    load_order_map: Dict[str, int] = {}
+    for idx, res_name in enumerate(load_mod_list):
+        load_order_map[res_name.lower()] = idx
+
+    loaded_brfs_ordered = sorted(
+        loaded_brfs,
+        key=lambda b: load_order_map.get(b["stem"].lower(), 999999),
+    )
+    mat_defs_by_lower: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
+    for b in loaded_brfs_ordered:
+        lo = load_order_map.get(b["stem"].lower(), -1)
+        for m in b["materials"]:
+            entry = dict(m)
+            entry["brf"] = b["file"]
+            entry["load_order"] = lo
+            mat_defs_by_lower[m["name"].lower()].append(entry)
+
+    dup_identical: List[Dict[str, Any]] = []
+    dup_conflicts: List[Dict[str, Any]] = []
+    for _mk in sorted(mat_defs_by_lower.keys()):
+        defs = mat_defs_by_lower[_mk]
+        distinct_brfs = {d["brf"] for d in defs}
+        if len(distinct_brfs) <= 1:
+            continue
+        diff_fields = [f for f in MATERIAL_COMPARE_FIELDS if len({d.get(f) for d in defs}) > 1]
+        if not diff_fields:
+            dup_identical.append({
+                "material_name": defs[-1]["name"],
+                "brfs": [d["brf"] for d in defs],
+                "count": len(defs),
+            })
+        else:
+            dup_conflicts.append({
+                "material_name": defs[-1]["name"],
+                "winner_brf": defs[-1]["brf"],
+                "diff_fields": diff_fields,
+                "definitions": defs,
+            })
+
+    duplicate_materials = {
+        "total_duplicate_names": len(dup_identical) + len(dup_conflicts),
+        "identical_count": len(dup_identical),
+        "conflict_count": len(dup_conflicts),
+        "identical": dup_identical,
+        "conflicts": dup_conflicts,
+    }
+
+    # 7c. shader_audit
+    gl_techniques, gl_techniques_lower = _parse_gl_techniques(game_root / "GLShaders" / "techniques.xml")
+    core_shaders_brf = game_root / "CommonRes" / "core_shaders.brf"
+    core_shader_names: Set[str] = set()
+    core_shader_names_lower: Set[str] = set()
+    if core_shaders_brf.is_file():
+        cs_parsed = parse_brf_file(core_shaders_brf)
+        for s in cs_parsed["shaders_detail"]:
+            core_shader_names.add(s["name"])
+            core_shader_names_lower.add(s["name"].lower())
+
+    mmz_shaders_defined: List[Dict[str, Any]] = []
+    mmz_by_lower: Dict[str, Dict[str, Any]] = {}
+    for b in brf_records:
+        if b["file"].lower() == "mmz_shaders.brf":
+            for s in b["shaders_detail"]:
+                tech = s.get("technique", "")
+                rec = dict(s)
+                rec["technique_in_glshaders"] = tech in gl_techniques
+                rec["technique_in_glshaders_ci"] = tech.lower() in gl_techniques_lower
+                mmz_shaders_defined.append(rec)
+                mmz_by_lower[s["name"].lower()] = rec
+            break
+
+    shader_mat_usage: Dict[str, Dict[str, Any]] = {}
+    all_loaded_mat_shaders_lower: Set[str] = set()
+    for b in loaded_brfs:
+        for m in b["materials"]:
+            sh = m.get("shader", "")
+            if not sh:
+                continue
+            sh_l = sh.lower()
+            all_loaded_mat_shaders_lower.add(sh_l)
+            if sh_l in core_shader_names_lower or sh_l in gl_techniques_lower:
+                continue
+            if sh not in shader_mat_usage:
+                mmz_e = mmz_by_lower.get(sh_l)
+                shader_mat_usage[sh] = {
+                    "shader": sh,
+                    "defined_in_mmz_shaders": mmz_e is not None,
+                    "mmz_technique": mmz_e.get("technique") if mmz_e else None,
+                    "mmz_technique_in_glshaders": mmz_e.get("technique_in_glshaders", False) if mmz_e else False,
+                    "mmz_fallback": mmz_e.get("fallback") if mmz_e else None,
+                    "material_count": 0,
+                    "affected_brfs": set(),
+                    "sample_materials": [],
+                    "suggested_mapping": _suggest_shader_mapping(sh, mmz_e, core_shader_names_lower, gl_techniques_lower),
+                }
+            entry = shader_mat_usage[sh]
+            entry["material_count"] += 1
+            entry["affected_brfs"].add(b["file"])
+            if len(entry["sample_materials"]) < 10:
+                entry["sample_materials"].append(f"{b['file']}:{m['name']}")
+
+    non_native_material_shaders = []
+    for sh_key in sorted(shader_mat_usage.keys(), key=lambda k: (-shader_mat_usage[k]["material_count"], k.lower())):
+        e = shader_mat_usage[sh_key]
+        e["affected_brfs"] = sorted(e["affected_brfs"])
+        non_native_material_shaders.append(e)
+
+    shader_audit = {
+        "gl_techniques_count": len(gl_techniques),
+        "core_shaders_count": len(core_shader_names),
+        "mmz_shaders_defined_count": len(mmz_shaders_defined),
+        "mmz_shaders_missing_in_glshaders_count": sum(1 for x in mmz_shaders_defined if not x["technique_in_glshaders"]),
+        "mmz_shaders_defined": mmz_shaders_defined,
+        "non_native_material_shaders_count": len(non_native_material_shaders),
+        "non_native_material_shaders": non_native_material_shaders,
+    }
+
+    # 7d. unloaded_core_env_flora_diff
+    target_six_brfs = [
+        "core_materials.brf",
+        "core_pictures.brf",
+        "core_textures.brf",
+        "core_ui_meshes.brf",
+        "env_materials.brf",
+        "flora_materials.brf",
+    ]
+    brf_by_lower = {b["file"].lower(): b for b in brf_records}
+    merged_refs_lower = {k.lower(): sorted(v)[:5] for k, v in merged_refs.items()}
+    merged_refs_base_lower = {mesh_base_name(k).lower(): sorted(v)[:5] for k, v in merged_refs.items()}
+    mat_tex_refs_lower = {Path(k).stem.lower(): sorted(v)[:5] for k, v in mat_tex_refs.items()}
+
+    unloaded_core_env_flora_diff: List[Dict[str, Any]] = []
+    for fname in target_six_brfs:
+        mod_path = resource_dir / fname
+        if not mod_path.is_file():
+            unloaded_core_env_flora_diff.append({"file": fname, "exists_in_mod": False})
+            continue
+        mod_parsed = brf_by_lower.get(fname.lower()) or parse_brf_file(mod_path)
+        mod_sha = _file_sha256(mod_path)
+
+        targets: List[Tuple[str, Path, bool]] = []
+        p_common = game_root / "CommonRes" / fname
+        if p_common.is_file():
+            targets.append((f"CommonRes/{fname}", p_common, True))
+        p_gres = game_root / "Resource" / fname
+        if p_gres.is_file():
+            targets.append((f"game/Resource/{fname}", p_gres, True))
+        if fname == "flora_materials.brf":
+            p_flora1815 = resource_dir / "flora_1815_materials.brf"
+            if p_flora1815.is_file():
+                targets.append(("mod/Resource/flora_1815_materials.brf", p_flora1815, False))
+
+        sha_equal_native = False
+        compared_against: List[str] = []
+        per_target: List[Dict[str, Any]] = []
+        all_param_diffs: List[Dict[str, Any]] = []
+
+        # Track items present in ANY target so only_in_mod reflects truly unique items
+        seen_in_any_target: Dict[str, Set[str]] = {
+            "meshes": set(),
+            "materials": set(),
+            "textures": set(),
+            "shaders": set(),
+        }
+
+        for tlabel, tpath, is_native in targets:
+            compared_against.append(tlabel)
+            t_sha = _file_sha256(tpath)
+            if is_native and t_sha == mod_sha:
+                sha_equal_native = True
+            t_parsed = brf_by_lower.get(tpath.name.lower()) if tpath.parent == resource_dir else parse_brf_file(tpath)
+            seen_in_any_target["meshes"].update(m.lower() for m in t_parsed["meshes"])
+            seen_in_any_target["materials"].update(m["name"].lower() for m in t_parsed["materials"])
+            seen_in_any_target["textures"].update(t["name"].lower() for t in t_parsed["textures_detail"])
+            seen_in_any_target["shaders"].update(s["name"].lower() for s in t_parsed["shaders_detail"])
+
+            cmp_res = _compare_brf_pair(mod_parsed, t_parsed, tlabel)
+            cmp_res["sha256_equal"] = (t_sha == mod_sha)
+            per_target.append(cmp_res)
+            all_param_diffs.extend(cmp_res["param_diffs"])
+
+        only_in_mod = {
+            "meshes": sorted(m for m in mod_parsed["meshes"] if m.lower() not in seen_in_any_target["meshes"]),
+            "materials": sorted(m["name"] for m in mod_parsed["materials"] if m["name"].lower() not in seen_in_any_target["materials"]),
+            "textures": sorted(t["name"] for t in mod_parsed["textures_detail"] if t["name"].lower() not in seen_in_any_target["textures"]),
+            "shaders": sorted(s["name"] for s in mod_parsed["shaders_detail"] if s["name"].lower() not in seen_in_any_target["shaders"]),
+        }
+
+        # Check whether only_in_mod items are referenced by loaded BRFs or txt
+        ref_hits: Dict[str, List[Dict[str, Any]]] = {
+            "meshes": [],
+            "materials": [],
+            "textures": [],
+            "shaders": [],
+        }
+        for m in only_in_mod["meshes"]:
+            ml = m.lower()
+            mbl = mesh_base_name(m).lower()
+            src = merged_refs_lower.get(ml) or merged_refs_base_lower.get(mbl)
+            if src:
+                ref_hits["meshes"].append({"name": m, "sources_sample": src})
+        for mat_name in only_in_mod["materials"]:
+            if mat_name.lower() in loaded_mesh_mats_lower:
+                ref_hits["materials"].append({"name": mat_name, "used_by_loaded_mesh_count": mat_lower_to_mesh_count.get(mat_name.lower(), 0)})
+        for tex_name in only_in_mod["textures"]:
+            tl = Path(tex_name).stem.lower()
+            if tl in mat_tex_refs_lower:
+                ref_hits["textures"].append({"name": tex_name, "sources_sample": mat_tex_refs_lower[tl]})
+        for sh_name in only_in_mod["shaders"]:
+            if sh_name.lower() in all_loaded_mat_shaders_lower:
+                ref_hits["shaders"].append({"name": sh_name})
+
+        primary_only_in_target_count = per_target[0]["only_in_target_count"] if per_target else {"meshes": 0, "materials": 0, "textures": 0, "shaders": 0}
+        unloaded_core_env_flora_diff.append({
+            "file": fname,
+            "mod_size_bytes": mod_parsed["size_bytes"],
+            "sha256_equal_to_native": sha_equal_native,
+            "compared_against": compared_against,
+            "only_in_mod": only_in_mod,
+            "only_in_target_count": primary_only_in_target_count,
+            "param_diffs": all_param_diffs,
+            "referenced_by_mod_loaded": ref_hits,
+            "per_target_summary": [
+                {
+                    "target": pt["target"],
+                    "sha256_equal": pt["sha256_equal"],
+                    "only_in_mod_counts": {k: len(v) for k, v in pt["only_in_mod"].items()},
+                    "only_in_target_count": pt["only_in_target_count"],
+                    "param_diff_count": len(pt["param_diffs"]),
+                }
+                for pt in per_target
+            ],
+        })
+
+    # 7e. true_orphans_and_dds_fix_targets
+    native_all_dds_lower = set(nat_lower_names.keys()) | set(nathd_lower_names.keys())
+    font_tex_lower = _collect_font_data_textures(root / "Data" / "font_data.xml")
+
+    # Collect texture refs from CommonRes/*.brf loaded via module.ini load_resource
+    commonres_dir = game_root / "CommonRes"
+    commonres_file_map: Dict[str, Path] = {}
+    if commonres_dir.is_dir():
+        for entry in commonres_dir.iterdir():
+            if entry.is_file() and entry.name.lower().endswith(".brf"):
+                commonres_file_map[entry.stem.lower()] = entry
+    commonres_mat_tex_lower: Set[str] = set()
+    for res_name in load_native_list:
+        p = commonres_file_map.get(res_name.lower())
+        if p:
+            commonres_mat_tex_lower.update(_parse_brf_material_textures_only(p))
+
+    true_orphans: List[Dict[str, Any]] = []
+    excluded_native_override_count = 0
+    excluded_font_count = 0
+    excluded_commonres_ref_count = 0
+    for item in orphan_textures:
+        fn_low = item["file"].lower()
+        stem_low = Path(fn_low).stem
+        if fn_low in native_all_dds_lower:
+            excluded_native_override_count += 1
+            continue
+        if fn_low in font_tex_lower or stem_low in font_tex_lower:
+            excluded_font_count += 1
+            continue
+        if fn_low in commonres_mat_tex_lower or stem_low in commonres_mat_tex_lower:
+            excluded_commonres_ref_count += 1
+            continue
+        true_orphans.append(item)
+
+    referenced_no_mipmaps: List[Dict[str, Any]] = []
+    for rec in dds_report["no_mipmaps"]:
+        fn_low = rec["file"].lower()
+        if fn_low in actual_dds_lower_to_refs and not _is_ui_or_skybox_dds(rec["file"]):
+            out_rec = dict(rec)
+            out_rec["referenced_by"] = sorted(actual_dds_lower_to_refs[fn_low])
+            referenced_no_mipmaps.append(out_rec)
+
+    referenced_non_power_of_two: List[Dict[str, Any]] = []
+    for rec in dds_report["non_power_of_two"]:
+        fn_low = rec["file"].lower()
+        if fn_low in actual_dds_lower_to_refs and not _is_ui_or_skybox_dds(rec["file"]):
+            out_rec = dict(rec)
+            out_rec["referenced_by"] = sorted(actual_dds_lower_to_refs[fn_low])
+            referenced_non_power_of_two.append(out_rec)
+
+    true_orphans_and_dds_fix_targets = {
+        "true_orphan_textures": {
+            "true_orphan_count": len(true_orphans),
+            "true_orphan_total_bytes": sum(x["size_bytes"] for x in true_orphans),
+            "excluded_native_override_count": excluded_native_override_count,
+            "excluded_font_count": excluded_font_count,
+            "excluded_commonres_ref_count": excluded_commonres_ref_count,
+            "top_30_by_size": true_orphans[:30],
+        },
+        "referenced_no_mipmaps_count": len(referenced_no_mipmaps),
+        "referenced_no_mipmaps": referenced_no_mipmaps,
+        "referenced_non_power_of_two_count": len(referenced_non_power_of_two),
+        "referenced_non_power_of_two": referenced_non_power_of_two,
+    }
+
     # Assemble final JSON report
     report = {
         "mod_root": str(root.resolve()),
+        "game_root": str(game_root.resolve()),
         "dds_audit": dds_report,
         "brf_audit": {
             "parser_precision_note": (
@@ -1205,8 +1908,10 @@ def run_audit(root: Path) -> Dict[str, Any]:
                     "section_counts": b["section_counts"],
                     "meshes": b["meshes"],
                     "materials": [m["name"] for m in b["materials"]],
+                    "materials_detail": b["materials"],
                     "textures": b["textures"],
                     "shaders": b["shaders"],
+                    "shaders_detail": b["shaders_detail"],
                     "bodies": b["bodies"],
                     "skeletons": b["skeletons"],
                     "skeleton_anims": b["skeleton_anims"],
@@ -1251,6 +1956,12 @@ def run_audit(root: Path) -> Dict[str, Any]:
         },
         "sounds_audit": sounds_report,
         "disk_usage": disk_usage,
+        "true_missing_textures": true_missing_textures,
+        "space_or_case_texture_issues": space_or_case_texture_issues,
+        "duplicate_materials": duplicate_materials,
+        "unloaded_core_env_flora_diff": unloaded_core_env_flora_diff,
+        "shader_audit": shader_audit,
+        "true_orphans_and_dds_fix_targets": true_orphans_and_dds_fix_targets,
     }
     return report
 
@@ -1329,19 +2040,34 @@ def print_summary(report: Dict[str, Any]) -> None:
         f"unloaded_brf={fmt_bytes(du['unloaded_brfs']['size_bytes'])} ({du['unloaded_brfs']['files']}) | "
         f"orphan_tex={fmt_bytes(du['orphan_textures']['size_bytes'])} ({du['orphan_textures']['files']})"
     )
+    tmt = report.get("true_missing_textures", [])
+    dm = report.get("duplicate_materials", {})
+    sa = report.get("shader_audit", {})
+    tod = report.get("true_orphans_and_dds_fix_targets", {})
+    tot = tod.get("true_orphan_textures", {})
+    print(
+        f"[7. P1 Cross] true_missing_tex={len(tmt)} | space_or_case={len(report.get('space_or_case_texture_issues', []))} | "
+        f"dup_mats={dm.get('total_duplicate_names', 0)} (identical={dm.get('identical_count', 0)}, conflict={dm.get('conflict_count', 0)}) | "
+        f"mmz_shaders={sa.get('mmz_shaders_defined_count', 0)} (missing_gl={sa.get('mmz_shaders_missing_in_glshaders_count', 0)}) | "
+        f"non_native_mat_shaders={sa.get('non_native_material_shaders_count', 0)} | "
+        f"true_orphans={tot.get('true_orphan_count', 0)} ({fmt_bytes(tot.get('true_orphan_total_bytes', 0))}) | "
+        f"ref_no_mip={tod.get('referenced_no_mipmaps_count', 0)} | ref_npot={tod.get('referenced_non_power_of_two_count', 0)}"
+    )
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Audit Warband mod assets.")
     parser.add_argument("--out", required=True, help="Output JSON file path")
     parser.add_argument("--root", default=".", help="Mod root directory (default: current directory)")
+    parser.add_argument("--game-root", default=None, help="Warband game root directory (default: mod_root/../..)")
     args = parser.parse_args()
 
     root = Path(args.root).resolve()
+    game_root = Path(args.game_root).resolve() if args.game_root else root.parent.parent
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
-    report = run_audit(root)
+    report = run_audit(root, game_root=game_root)
     with out_path.open("w", encoding="utf-8") as f:
         json.dump(report, f, indent=2, ensure_ascii=False)
 
