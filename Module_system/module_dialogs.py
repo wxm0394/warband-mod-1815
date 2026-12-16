@@ -2899,11 +2899,11 @@ dialogs = [
 			(troop_add_item, "$g_talk_troop", "itm_saddle_horse", 0),
 			(troop_add_item, "$g_talk_troop", "itm_courser", 0),
 			(troop_add_item, "$g_talk_troop", "itm_courtly_outfit",0),
-			(troop_add_item, "$g_talk_troop", "itm_heraldic_mail_with_tabard",0),
-			(troop_add_item, "$g_talk_troop", "itm_red_gambeson",0),
-			(troop_add_item, "$g_talk_troop", "itm_sword_medieval_c",0),
-			(troop_add_item, "$g_talk_troop", "itm_tab_shield_kite_cav_b",0),
-			(troop_add_item, "$g_talk_troop", "itm_light_lance",0),
+			(troop_add_item, "$g_talk_troop", "itm_wellington_coat",0),
+			(troop_add_item, "$g_talk_troop", "itm_streetwalker_6",0),
+			(troop_add_item, "$g_talk_troop", "itm_french_officier_cavarly_sabre",0),
+			(troop_add_item, "$g_talk_troop", "itm_french_officer_pistol",0),
+			(troop_add_item, "$g_talk_troop", "itm_cavarly_cartridges",0),
 		(try_end),
 		(troop_equip_items, "$g_talk_troop"),
 
@@ -10514,7 +10514,7 @@ dialogs = [
 	 (lt, "$player_right_to_rule", 10),
 	 
     ], "{playername}, you are a {lord/lady} without a master, holding lands in your name, with only the barest scrap of a claim to legitimacy.\
- No king in Calradia would accept a lasting peace with you.", "lord_pretalk",[]],
+ No king in Europe would accept a lasting peace with you.", "lord_pretalk",[]],
  
   [anyone,"lord_ask_pardon",
    [
@@ -20311,10 +20311,10 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
   [anyone|plyr,"ransom_broker_info_talk",[(eq, "$ransom_broker_prices_told",0)], "What can I get for a prisoner?", "ransom_broker_prices",[]],
   [anyone, "ransom_broker_prices", [], "It varies. I fancy that I have a fine eye for assessing a ransom.\
  There are a dozen little things about a man that will tell you whether he goes to bed hungry, or dines each night on soft dumplings and goose.\
- The real money of course is in the gentry, and if you ever want to do my job you'll want to learn about every landowning family in Calradia,\
+ The real money of course is in the gentry, and if you ever want to do my job you'll want to learn about every landowning family in Europe,\
  their estates, their heraldry, their offspring both lawful and bastard, and, of course, their credit with the merchants.", "ransom_broker_info_talk",[(assign, "$ransom_broker_prices_told",1)]],
   [anyone|plyr,"ransom_broker_info_talk",[(eq, "$ransom_broker_ransom_me_told",0)], "Would you be able to ransom me if I were taken?", "ransom_broker_ransom_me",[]],
-  [anyone, "ransom_broker_ransom_me", [], "Of course. I'm welcome in every court in Calradia.\
+  [anyone, "ransom_broker_ransom_me", [], "Of course. I'm welcome in every court in Europe.\
  There's not many who can say that! So always be sure to keep a pot of denars buried somewhere,\
  and a loyal servant who can find it in a hurry.", "ransom_broker_info_talk",[(assign, "$ransom_broker_ransom_me_told",1)]],
   [anyone|plyr,"ransom_broker_info_talk",[], "That's all I need to know. Thank you.", "ransom_broker_pretalk",[]],
@@ -20420,7 +20420,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
                      (eq,"$g_talk_troop_met",0),
                      ],
    "Greetings, friend. You look like the kind of {man/person} who'd do well to know me.\
- I travel a lot all across Calradia and keep an open ear.\
+ I travel a lot all across Europe and keep an open ear.\
  I can provide you information that you might find useful. For a meager price of course.", "tavern_traveler_talk", [(assign, "$traveler_land_asked", 0)]],
 
   [anyone, "start",
@@ -20448,7 +20448,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
   [anyone, "tavern_traveler_pretalk", [], "Yes?", "tavern_traveler_talk", []],
 
   [anyone|plyr, "tavern_traveler_talk", [(eq, "$traveler_land_asked", 0)], "What can you tell me about this land?", "tavern_traveler_tell_kingdoms", [(assign, "$traveler_land_asked", 1)]],
-  [anyone, "tavern_traveler_tell_kingdoms", [], "Calradia is divided into rival kingdoms, which can neither manage to live in peace with their neighbours,\
+  [anyone, "tavern_traveler_tell_kingdoms", [], "Europe is divided into rival kingdoms, which can neither manage to live in peace with their neighbours,\
  nor completely eliminate them.\
  As a result, there's seldom a break to the bitter wars which plague this land and drain its life blood.\
  Well, at least this must be a good place to be for an adventurer such as yourself.\
@@ -20473,7 +20473,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
    
    
   [anyone, "tavern_traveler_tell_kingdoms_4", [], "It might be easier for an adventurer like yourself to pledge support to an existing king's rival.\
-  There are many such pretenders in Calradia -- those who are born to the right family, who go around and stir up trouble saying they have a better claim to the throne than the current king.\
+  There are many such pretenders in Europe -- those who are born to the right family, who go around and stir up trouble saying they have a better claim to the throne than the current king.\
  If those claim holders could find supporters, they could easily start civil wars and perhaps even replace the king one day.",
    "tavern_traveler_tell_kingdoms_5", []],
 
@@ -22768,7 +22768,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
 								(try_end),
 								(val_max, "$g_mayor_given_political_dialog", 1),
 								
-  ], "Well, to answer your question generally, each monarch claims to be the rightful heir to the old Calradic emperors. Some of these claims are based on forgotten dynastic marriages and others are based on obscure promises, while {s22} Germans invoke the empire's unwritten constitution. So in theory, any one realm has the right to declare war on any other realm at any time.", "mayor_war_description_2",[]],
+  ], "Well, to answer your question generally, each monarch claims to be the rightful heir to the old imperial dynasties. Some of these claims are based on forgotten dynastic marriages and others are based on obscure promises, while {s22} Germans invoke the empire's unwritten constitution. So in theory, any one realm has the right to declare war on any other realm at any time.", "mayor_war_description_2",[]],
   
   [anyone,"mayor_war_description_2",[ (faction_get_slot, ":faction_leader","$g_encountered_party_faction",slot_faction_leader),
 								(str_store_troop_name, s10, ":faction_leader"),
