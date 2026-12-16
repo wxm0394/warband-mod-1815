@@ -18,3 +18,11 @@ __pycache__/
 
 # Morghs editor backups
 *_2014_*.txt
+
+# P1 audit & Task C artifacts/backups
+.mcp-trash/
+tools/p1_recon_detail.json
+tools/task_c_report.json
+backups/task_c_pre/
+backups/archived_unloaded_brfs/
+
