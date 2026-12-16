@@ -1,4 +1,4 @@
-qstr_Next_Page|下 一 页 
+qstr_Next_Page|下 一 页
 qstr_Game_Rules:^|游 戏 规 则: ^
 qstr_0|0
 qstr_Show_game_rules|显 示 游 戏 规 则 
@@ -460,7 +460,6 @@ qstr_{s6}_Our_{reg4?town:|{s6}我 们 {reg4?镇 :村 }及 周 围 的 土 地 �
 qstr_{s6}_Our_{reg4?town:v|{s6}我 们 {reg4?镇 :村 }及 周 围 的 土 地 属 于 {s8}的 {s7}。 
 qstr_{s3}_and_{s5}|{s3}和 {s5}
 qstr_{reg20?We_mostly_pro|{reg20?我 们 这 里 主 要 是 出 产 {s5}:这 些 天 我 们 这 里 几 乎 什 么 都 没 有 出 产}。 如 果 你 想 了 解 更 多 的 情 况， 你 可 以 去 问 我 们 的 {reg4?镇 长:村 长}。 他 就 在 附 近， 看， 就 在 那 边。 
-qstr_Next_Page|下 一 页
 qstr_Lv._{reg0}|等 级 {reg0}
 qstr_Freeman|自 由 民
 qstr_Added_money_for_your|已 折 算 你 旧 战 马 的 价 值
@@ -486,3 +485,38 @@ qstr_+{reg12}_Relation|+{reg12} 好 感
 qstr_{reg12}_Relation|{reg12} 好 感
 qstr_Active__1,200_2,000_|已 激 活 (每 周 1200-2000 法 郎)
 qstr_None__Unmarried_|无 (未 婚)
+qstr_{reg0}_town{reg1?s:},|{reg0}座 城 镇 {reg1?:}， {s0}
+qstr_[1815_Tactics]_Front|[1815战 术 ] 前 排 跪 姿 齐 射 ： 关 闭 （ 全 体 立 姿 射 击 ） 。
+qstr_[1815_Tactics]_Front_|[1815战 术 ] 前 排 跪 姿 齐 射 ： 开 启 （ 线 列 阵 中 前 排 跪 姿 射 击 ） 。
+qstr_[1815_Tactics]_Line_|[1815战 术 ] 线 列 阵 （ 2-3排 横 队 ， 前 排 准 备 跪 姿 齐 射 ） 。
+qstr_[1815_Tactics]_Assau|[1815战 术 ] 突 击 纵 队 （ 快 速 机 动 与 正 面 突 破 ） 。
+qstr_[1815_Tactics]_Hollo|[1815战 术 ] 反 骑 兵 空 心 方 阵 （ 刺 刀 一 致 向 外 架 枪 ！ ） 。
+qstr_[1815_Tactics]_Forma|[1815战 术 ] 解 除 阵 型 （ 自 由 机 动 ） 。
+qstr_[1815_Artillery]_No_|[1815炮 兵 ] 我 方 未 部 署 野 战 6磅 火 炮 （ 需 至 少 18名 步 兵 ） 。
+qstr_[1815_Artillery]_Amm|[1815炮 兵 ] 弹 药 模 式 ： 自 动 （ 大 于 70米 用 实 心 弹 ， 70米 以 内 用 霰 弹 ） 。
+qstr_[1815_Artillery]_Ammo|[1815炮 兵 ] 弹 药 模 式 ： 实 心 弹 （ 贯 穿 杀 伤 与 地 面 跳 弹 ） 。
+qstr_[1815_Artillery]_Ammo_|[1815炮 兵 ] 弹 药 模 式 ： 霰 弹 （ 近 距 离 扇 形 破 片 杀 伤 ） 。
+qstr_As_a_child,_your_fam|幼 年 时 ， 你 全 家 仅 靠 父 亲 替 当 地 领 主 当 卫 兵 的 微 薄 薪 饷 勉 强 糊 口 。 日 子 过 得 十 分 清 苦 ， 你 无 力 接 受 多 少 教 育 ， 主 要 是 在 街 头 巷 尾 学 会 了 如 何 赤 手 空 拳 或 操 起 家 伙 保 护 自 己 。
+qstr_On_loan,|外 借 中 ，
+qstr_However,_since_you_a|然 而 ， 由 于 你 并 非 {s9}麾 下 宣 誓 效 忠 的 {部 下/追 随 者}， 他 绝 不 会 承 认 你 为 这 座 {reg8?城 镇:要 塞}的 {领 主/女 领 主}。
+qstr_As_you_approach,_you|当 你 走 近 时 ， 要 塞 守 卫 认 出 了 你 ， 热 情 相 迎 并 为 他 们 的 {国 王/女 王}敞 开 大 门 。
+qstr_As_you_approach,_you_|当 你 走 近 时 ， 要 塞 守 卫 认 出 了 你 ， 热 情 相 迎 并 为 他 们 的 {领 主/女 领 主}敞 开 大 门 。
+qstr_Try_as_you_might,_yo|尽 管 你 竭 尽 全 力 ， 仍 未 能 击 退 这 伙 匪 徒 。 恼 羞 成 怒 的 歹 徒 将 村 庄 付 之 一 炬 以 惩 罚 村 民 ， 随 后 丢 下 满 目 疮 痍 的 焦 土 ， 扬 长 而 去 寻 找 下 一 处 可 掠 夺 的 目 标 。
+qstr_Moreover,_you_earn_{|此 外 ， 你 因 精 明 地 下 注 押 自 己 获 胜 ， 还 额 外 赢 得 了 {reg8}法 郎 ……
+qstr_However,_{reg3?You_a|然 而 ， {reg3?你:{s1}}未 能 找 到 任 何 有 利 可 图 的 商 品 。
+qstr_Lucky_for_you,_you_c|算 你 走 运 ， 今 天 我 心 情 不 错 。 把 身 上 的 钱 全 都 交 出 来 ， 我 或 许 还 能 饶 你 一 命 。
+qstr_This_a_robbery,_eh?_|这 是 打 劫 ， 听 明 白 了 吗 ？ 我 就 给 你 一 次 机 会 把 身 上 所 有 值 钱 的 东 西 交 出 来 ， 不 然 我 和 弟 兄 们 就 把 你 宰 了 。 懂 了 吗 ？
+qstr_{playername},_when_w|{playername}， 当 我 们 踏 上 这 条 漫 长 征 途 之 初 ， 鲜 有 人 敢 于 支 持 我 ， 更 少 有 人 愿 为 我 的 事 业 赌 上 性 命 。 但 你 毫 不 犹 豫 地 替 我 迎 战 强 敌 。 我 们 一 路 风 雨 同 舟 ， 我 也 曾 几 度 濒 临 绝 望 ， 但 在 上 天 庇 佑 下 ， 我 们 终 获 胜 利 。 如 今 我 该 暂 别 你 的 队 伍 ， 去 接 管 本 应 属 于 我 的 大 位 了 。 自 今 日 起 ， 我 将 肩 负 起 治 理 {s3}的 重 任 。 前 路 依 然 挑 战 重 重 ， 我 仍 需 仰 仗 你 的 鼎 力 相 助 。 当 然 ， 你 永 远 是 我 最 信 赖 的 首 席 重 臣 。
+qstr_I_am_{s4},_the_ruler|我 是 {s4}， {s6}的 统 治 者
+qstr_I_am_{s4},_a_vassal_|我 是 {s4}， {s6}的 麾 下 将 领
+qstr_Very_well,_I_will_ac|很 好 ， 只 要 你 愿 意 再 度 立 下 庄 严 誓 言 ， 我 便 重 新 接 纳 你 归 入 我 的 麾 下 。
+qstr_Our_marshal,_{s1}|我 军 元 帅 ， {s1}
+qstr_Then_take_it,_with_m|那 就 请 收 下 吧 ， 并 接 受 我 永 恒 的 谢 意 。 你 真 是 一 位 高 尚 的 {绅 士/淑 女}， 我 永 远 不 会 忘 记 你 在 我 危 难 之 际 伸 出 的 援 手 。
+qstr_Forgive_me,_{playern|请 原 谅 ， {playername}， 但 我 必 须 坚 持 请 你 收 下 。 这 些 钱 对 我 而 言 微 不 足 道 ， 而 我 欠 你 的 实 在 太 多 。 来 ， 收 下 它 ， 此 事 不 必 再 提 。
+qstr_{playername},_what_a|{playername}， 你 真 是 一 位 仁 厚 的 {绅 士/淑 女}， 但 我 绝 不 容 你 推 辞 。 我 欠 你 的 情 谊 难 以 言 表 ， 而 且 我 相 信 这 笔 钱 在 你 手 中 定 能 发 挥 比 在 我 这 里 大 得 多 的 用 处 。
+qstr_You_chose_well,_{sir|你 选 对 了 人 ， {先 生/夫 人}。 我 的 弟 兄 们 一 向 信 守 承 诺 ， 绝 不 白 拿 军 饷 。
+qstr_Well_done,_{sir/mada|干 得 好 ， {先 生/夫 人}。 只 要 军 饷 和 美 酒 不 断 ， 全 欧 洲 便 没 有 你 惧 怕 的 敌 人 。
+qstr_Why,_it_be_another_t|哟 ， 路 上 又 撞 见 一 位 旅 人 ！ 我 可 得 提 醒 你 ， 这 片 地 界 对 像 你 这 样 的 好 {先 生/女 士}来 说 可 不 大 太 平 。 不 过 只 要 破 费 一 点 小 钱 ， 我 和 弟 兄 们 保 准 护 送 你 平 安 到 达 目 的 地 ， 怎 么 样 ？
+qstr_Well_well,_look_at_t|哟 呵 ， 瞧 瞧 这 是 谁 ！ 朋 友 ， 你 最 好 乖 乖 掏 出 点 银 子 ， 不 然 我 和 弟 兄 们 可 就 要 动 手 收 拾 你 了 。
+qstr_A_{s5}?_Well..._Yes,|{s5}？ 唔 ……是 的 ， 我 想 确 实 如 此 。 问 这 种 问 题 可 真 奇 怪 。
+qstr_Eh?_No,_it_most_cert|嗯 ？ 不 ， 那 绝 对 不 是 {s5}。 要 我 说 ， 你 真 该 好 好 检 查 一 下 自 己 的 眼 神 了 。

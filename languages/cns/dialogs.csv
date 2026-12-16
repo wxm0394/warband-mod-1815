@@ -2214,7 +2214,7 @@ dlga_mayor_info_talk:mayor_pretalk|我 明 白 了。 谢 谢。
 dlga_mayor_political_talk:mayor_political_questions|政 治? 我 的 天 啊， 我 们 和 政 治 毫 无 交 集， 我 们 都 是 {s10}忠 诚 的 仆 人。 我 们 仅 仅 做 我 们 该 做 的， 或 者 将 市 民 们 的 意 愿 上 呈 给 我 们 尊 贵 的 主 人， 并 不 时 警 告 市 民 们 远 离 邪 恶 的 诱 惑 而 已。 你 最 好 问 点 别 的， 明 白 吗? 
 dlga_mayor_prepolitics:mayor_political_questions|我 没 有 说 起 我 们 都 是 {s9}吗? 也 许 是 我 强 调 的 还 不 够? 你 还 有 什 么 问 题? 
 dlga_mayor_political_questions:mayor_war_description_1|我 想 知 道 欧 洲 上 的 战 火 都 是 如 何 燃 起 的? 
-dlga_mayor_war_description_1:mayor_war_description_2|总 的 来 说， 每 一 个 国 家 的 统 治 者 都 宣 称 自 己 才 是 古 卡 拉 德 帝 国 的 正 统 继 承 人。 有 的 声 称 自 己 的 继 承 权 来 自 被 遗 忘 的 政 治 联 姻， 还 有 些 人 的 主 张 则 建 立 在 他 们 含 糊 不 明 的 契 约 上， 比 如 德 意 志 的 {s22}。 所 以 在 理 论 上， 大 陆 上 的 任 何 一 个 国 家 都 有 权 在 任 何 时 候 向 其 他 国 家 宣 战。 
+dlga_mayor_war_description_1:mayor_war_description_2|总 的 来 说 ， 每 一 个 国 家 的 统 治 者 都 宣 称 自 己 才 是 古 帝 国 的 正 统 继 承 人 。 有 的 声 称 自 己 的 继 承 权 来 自 被 遗 忘 的 政 治 联 姻 ， 还 有 些 人 的 主 张 则 建 立 在 他 们 含 糊 不 明 的 契 约 上 ， 比 如 德 意 志 的 {s22}。 所 以 在 理 论 上 ， 大 陆 上 的 任 何 一 个 国 家 都 有 权 在 任 何 时 候 向 其 他 国 家 宣 战 。
 dlga_mayor_war_description_2:mayor_war_description_3|实 际 上， 战 争 是 一 件 劳 民 伤 财 的 事， 你 可 以 把 敌 人 的 田 地 化 为 灰 烬， 但 农 作 物 还 是 会 重 新 生 长， 如 果 要 夺 取 敌 人 的 一 座 城 堡 就 更 为 艰 难 了。 所 以 欧 洲 上 的 国 王 间 仅 仅 发 生 小 规 模 的 冲 突， 然 后 就 缔 结 停 战 协 定， 不 久 后 再 发 动 一 次 小 小 的 冲 突， 就 这 样 不 断 继 续 下 去。 当 别 国 进 行 骚 扰 和 挑 拨 时， 迫 于 国 内 那 些 渴 望 在 战 争 中 通 过 勒 索 赎 金 和 抢 劫 而 致 富 的 领 主 们 要 求 报 复 的 呼 声， 国 王 常 常 会 亲 自 出 征。 说 到 底， 战 争 对 国 库 造 成 的 损 失 在 避 免 战 争 给 国 王 的 威 信 和 权 威 造 成 的 损 害 面 前 简 直 不 值 一 提…… 我 绝 对 不 是 在 谈 论 {s10}， 你 明 白 的， 过 去， 现 在 以 及 将 来 都 没 有 人 可 以 质 疑 {reg4?她 :他 }的 权 威。 
 dlga_mayor_war_description_3:mayor_war_description_4|我 必 须 再 次 强 调 我 们 的 指 导 绝 对 和 政 治 无 关， 但 是 如 果 {s10}向 我 询 问 关 于 这 一 方 面 的 建 议， 作 为 一 个 忠 诚 的 人， 我 会 向 {reg4?她 :他 }指 出， {reg4?她 :他 }所 宣 称 的 对 欧 洲 的 一 切 权 利 都 是 正 确 无 误 的。 但 是， 即 使 是 最 为 正 统 的 继 承 人 也 需 要 军 队 和 士 兵 来 保 障 权 益 和 领 土， 而 全 副 武 装， 训 练 有 素 的 军 队 需 要 大 量 的 金 钱 供 养， 金 钱 又 来 源 于 繁 荣 的 贸 易， 可 是 为 了 权 力 和 欧 洲 统 治 权 而 发 动 的 战 争 却 会 在 一 眨 眼 的 功 夫 毁 掉 所 有 的 贸 易。 所 以， 我 认 为 有 时 追 逐 权 力 顶 峰 的 最 好 方 法 就 是 不 去 追 逐 它， 你 明 白 我 的 意 思 吗…… 
 dlga_mayor_war_description_4:mayor_prepolitics|如 果 你 有 幸 见 到 {s10}的 话， 别 在 {reg4?她 :他 }面 前 提 到 我 的 名 字， 只 要 说 是 {s4}的 人 民 这 样 告 诉 你 的 就 可 以 了， 在 我 们 看 来， 这 样 确 实 对 {s10}最 有 利， 但 即 使 如 此， 我 们 中 也 没 有 一 个 人 想 过 质 疑 一 位 帝 王 追 求 霸 业 的 权 利。 
@@ -2679,3 +2679,11 @@ dlga_nap_rank_options:nap_rank_buy_check|付 费 购 入 {s16} 军 官 委 任 �
 dlga_nap_rank_buy_check:lord_pretalk|军 务 部 已 签 收 款 项， 你 的 {s16} 委 任 状 正 式 生 效 --请 前 往 国 家 军 火 库 换 领 军 官 礼 服。
 dlga_nap_rank_buy_check:lord_pretalk.1|你 目 前 的 资 金 不 足 以 购 入 该 军 官 委 任 状。
 dlga_nap_rank_options:lord_pretalk|暂 且 不 提， 我 们 谈 点 别 的 事 吧。
+dlga_minister_talk:offer_gift_quest_complete|我 已 备 齐 送 给 {s4}的 礼 物 材 料 。
+dlga_minister_diplomatic_kingdoms_select:minister_pretalk|算 了 ， 当 我 没 说 。
+dlga_lord_join_rebellion_suggest_cheat:close_window|作 弊 ： 好 吧 ， 我 同 意 。
+dlga_spouse_talk:offer_gift_quest_complete|我 已 备 齐 送 给 {s4}的 礼 物 材 料 。
+dlga_sell_prisoner_outlaws:close_window|我 想 差 不 多 就 这 样 吧 。
+dlga_start:close_window.41|日 安 ， {先 生/夫 人}。 您 莅 临 {s10}， 令 此 地 倍 感 荣 幸 。
+dlga_start:close_window.42|在 城 内 请 安 分 守 己 ， 大 家 便 相 安 无 事 。
+dlga_start:close_window.43|我 们 在 执 勤 期 间 不 准 闲 谈 ， {先 生/夫 人}。
