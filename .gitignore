@@ -23,6 +23,8 @@ __pycache__/
 .mcp-trash/
 tools/p1_recon_detail.json
 tools/task_c_report.json
+tools/task_b_report.json
 backups/task_c_pre/
+backups/task_b_pre/
 backups/archived_unloaded_brfs/
 
