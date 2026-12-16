@@ -24,7 +24,10 @@ __pycache__/
 tools/p1_recon_detail.json
 tools/task_c_report.json
 tools/task_b_report.json
+tools/task_a_report.json
 backups/task_c_pre/
 backups/task_b_pre/
 backups/archived_unloaded_brfs/
+backups/archived_task_a/
+backups/task_a_dds_pre/
 
