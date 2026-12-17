@@ -159,7 +159,7 @@ scenes = [
   ("training_ground_ranged_melee_5",sf_generate,"none", "none", (0,0),(120,120),-100,"0x00000001324a9cba0005194a000041ef00005ae800003c55",
     [],[], "outer_terrain_plain"),
 
-  ("zendar_center",sf_generate,"none", "none", (0,0),(100,100),-100,"0x300bc5430001e0780000448a0000049f00007932",
+  ("zendar_center",sf_generate,"none", "none", (0,0),(100,100),-100,"0x00000000300bc543000300c20000448a0000049f00007932",
     ["the_happy_boar","","zendar_merchant"],[], "outer_terrain_plain_1"),
 #  ("zendar_center",0,"sargoth_square", "bo_sargoth_square", (-24,-22),(21,13),-100,"0",
 #    ["the_happy_boar","","zendar_merchant"],[]),
@@ -255,7 +255,7 @@ scenes = [
     ["exit"],["town_8_seneschal"]),
   ("town_9_castle",sf_indoors, "interior_castle_g", "bo_interior_castle_g", (-100,-100),(100,100),-100,"0",
     ["exit"],["town_9_seneschal"]),
-  ("town_10_castle",sf_generate, "none", "none", (-100,-100),(100,100),-100,"0x00000007300005000002308c00004a840000624700004fda",
+  ("town_10_castle",sf_generate, "none", "none", (-100,-100),(100,100),-100,"0x00000005300005000001e07800004a840000624700004fda",
     ["exit"],["town_10_seneschal"]),
   ("town_11_castle",sf_indoors, "interior_castle_i", "bo_interior_castle_i", (-100,-100),(100,100),-100,"0",
     ["exit"],["town_11_seneschal"]),
@@ -271,7 +271,7 @@ scenes = [
     ["exit"],["town_16_seneschal"]),
   ("town_17_castle",sf_indoors, "interior_castle_g_square_keep", "bo_interior_castle_g_square_keep", (-100,-100),(100,100),-100,"0",
     ["exit"],["town_17_seneschal"]),
-  ("town_18_castle",sf_generate, "none", "none", (-100,-100),(100,100),-100,"0x00000007300005000002308c00004a840000624700004fda",
+  ("town_18_castle",sf_generate, "none", "none", (-100,-100),(100,100),-100,"0x00000005300005000001e07800004a840000624700004fda",
     ["exit"],["town_18_seneschal"]),
   ("town_19_castle",sf_indoors, "arabian_interior_keep_a", "bo_arabian_interior_keep_a", (-100,-100),(100,100),-100,"0",
     ["exit"],["town_19_seneschal"]),
@@ -398,7 +398,7 @@ scenes = [
     [],[],"outer_terrain_town_thir_1"),
   ("town_13_arena",sf_generate,"none", "none", (0,0),(100,100),-100,"0xa0001d9300031ccb0000156f000048ba0000361c",
     [],[]),
-  ("town_14_arena",sf_generate,"none", "none", (0,0),(100,100),-100,"0x00000002200005000005f57b00005885000046bd00006d9c",
+  ("town_14_arena",sf_generate,"none", "none", (0,0),(100,100),-100,"0x00000002200005000006319400005885000046bd00006d9c",
     [],[],"outer_terrain_steppe"),
   ("town_15_arena",sf_generate,"none", "none", (0,0),(100,100),-100,"0xa0001d9300031ccb0000156f000048ba0000361c",
     [],[],"outer_terrain_plain"),
@@ -410,7 +410,7 @@ scenes = [
     [],[],"outer_terrain_steppe"),
   ("town_19_arena",sf_generate,"none", "none", (0,0),(100,100),-100,"0x00000002200005000005f57b00005885000046bd00006d9c",
     [],[],"outer_terrain_desert"),
-  ("town_20_arena",sf_generate,"none", "none", (0,0),(100,100),-100,"0x00000002200005000005f57b00005885000046bd00006d9c",
+  ("town_20_arena",sf_generate,"none", "none", (0,0),(100,100),-100,"0x00000002200005000006319400005885000046bd00006d9c",
     [],[],"outer_terrain_desert"),
   ("town_21_arena",sf_generate,"none", "none", (0,0),(100,100),-100,"0x00000002200005000005f57b00005885000046bd00006d9c",
     [],[],"outer_terrain_desert"),
@@ -557,7 +557,7 @@ scenes = [
 #Castles:
 
 #       1 Steppe
-  ("castle_1_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_1_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_1_interior",sf_indoors, "interior_palacio_h", "bo_interior_palacio_h", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_1_seneschal"]),
@@ -571,14 +571,14 @@ scenes = [
   ("castle_2_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_3_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_3_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_3_interior",sf_indoors, "interior_palacio_h", "bo_interior_palacio_h", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_3_seneschal"]),
   ("castle_3_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_4_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_4_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_4_interior",sf_indoors, "interior_palacio_h", "bo_interior_palacio_h", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_4_seneschal"]),
@@ -599,7 +599,7 @@ scenes = [
   ("castle_6_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_7_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_7_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_7_interior",sf_indoors, "interior_palacio_h", "bo_interior_palacio_h", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_7_seneschal"]),
@@ -613,7 +613,7 @@ scenes = [
   ("castle_8_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_9_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_9_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_9_interior",sf_indoors, "eu_interior4", "bo_eu_interior4", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_9_seneschal"]),
@@ -627,7 +627,7 @@ scenes = [
   ("castle_10_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_11_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_11_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_11_interior",sf_indoors, "eu_interior4", "bo_eu_interior4", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_11_seneschal"]),
@@ -641,7 +641,7 @@ scenes = [
   ("castle_12_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_13_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_13_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_13_interior",sf_indoors, "interior_palacio_h", "bo_interior_palacio_h", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_13_seneschal"]),
@@ -655,7 +655,7 @@ scenes = [
   ("castle_14_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_15_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_15_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_15_interior",sf_indoors, "interior_palacio_h", "bo_interior_palacio_h", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_15_seneschal"]),
@@ -669,7 +669,7 @@ scenes = [
   ("castle_16_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_17_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_17_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_17_interior",sf_indoors, "eu_interior4", "bo_eu_interior4", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_17_seneschal"]),
@@ -683,7 +683,7 @@ scenes = [
   ("castle_18_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_19_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_19_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_19_interior",sf_indoors, "eu_interior4", "bo_eu_interior4", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_19_seneschal"]),
@@ -697,7 +697,7 @@ scenes = [
   ("castle_20_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_21_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_21_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_21_interior",sf_indoors, "interior_palacio_h", "bo_interior_palacio_h", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_21_seneschal"]),
@@ -711,7 +711,7 @@ scenes = [
   ("castle_22_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_23_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_23_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_23_interior",sf_indoors, "eu_interior4", "bo_eu_interior4", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_23_seneschal"]),
@@ -725,7 +725,7 @@ scenes = [
   ("castle_24_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_25_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_25_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_25_interior",sf_indoors, "eu_interior4", "bo_eu_interior4", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_25_seneschal"]),
@@ -739,7 +739,7 @@ scenes = [
   ("castle_26_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_27_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_27_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_27_interior",sf_indoors, "eu_interior4", "bo_eu_interior4", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_27_seneschal"]),
@@ -753,7 +753,7 @@ scenes = [
   ("castle_28_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_29_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_29_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_29_interior",sf_indoors, "interior_palacio_h", "bo_interior_palacio_h", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_29_seneschal"]),
@@ -767,7 +767,7 @@ scenes = [
   ("castle_30_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_31_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_31_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_31_interior",sf_indoors, "eu_interior4", "bo_eu_interior4", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_31_seneschal"]),
@@ -781,7 +781,7 @@ scenes = [
   ("castle_32_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_33_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_33_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_33_interior",sf_indoors, "eu_interior4", "bo_eu_interior4", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_33_seneschal"]),
@@ -795,7 +795,7 @@ scenes = [
   ("castle_34_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_35_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_35_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_35_interior",sf_indoors, "eu_interior4", "bo_eu_interior4", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_35_seneschal"]),
@@ -809,7 +809,7 @@ scenes = [
   ("castle_36_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_37_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_37_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_37_interior",sf_indoors, "eu_interior4", "bo_eu_interior4", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_37_seneschal"]),
@@ -823,7 +823,7 @@ scenes = [
   ("castle_38_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_39_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_39_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_39_interior",sf_indoors, "eu_interior4", "bo_eu_interior4", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_39_seneschal"]),
@@ -837,7 +837,7 @@ scenes = [
   ("castle_40_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_41_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_41_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_41_interior",sf_indoors, "eu_interior4", "bo_eu_interior4", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_41_seneschal"]),
@@ -851,7 +851,7 @@ scenes = [
   ("castle_42_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_43_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_43_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_43_interior",sf_indoors, "interior_palacio_h", "bo_interior_palacio_h", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_43_seneschal"]),
@@ -865,7 +865,7 @@ scenes = [
   ("castle_44_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_45_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_45_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_45_interior",sf_indoors, "interior_palacio_h", "bo_interior_palacio_h", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_45_seneschal"]),
@@ -879,7 +879,7 @@ scenes = [
   ("castle_46_prison",sf_indoors,"interior_barraca3", "bo_interior_barraca3", (-100,-100),(100,100),-100,"0",
     [],[]),
 
-  ("castle_47_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030044e900003dd02000077b20000400100005697",
+  ("castle_47_exterior",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230044e9000037348000077b20000400100005697",
     [],[],"outer_terrain_plain"),
   ("castle_47_interior",sf_indoors, "interior_palacio_h", "bo_interior_palacio_h", (-100,-100),(100,100),-100,"0",
     ["exit"],["castle_47_seneschal"]),
@@ -898,9 +898,9 @@ scenes = [
     [],[],"outer_terrain_plain"),
   ("village_2",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000003007a21c0003ecfe000001f0000073b100000fd2",
     [],[],"outer_terrain_plain"),
-  ("village_3",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000023003dc4e0006118b000029f8000034670000105f",
+  ("village_3",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000013003dc4e00084e13000029f8000034670000105f",
     [],[],"outer_terrain_plain"),
-  ("village_4",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000230079732000651a00000044c0000177200000234",
+  ("village_4",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000013007973200084e130000044c0000177200000234",
     [],[],"outer_terrain_plain"),
   ("village_5",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000003001ce100006097d0000134c000016d8000042a2",
     [],[],"outer_terrain_plain"),
@@ -916,7 +916,7 @@ scenes = [
     [],[],"outer_terrain_plain"),
   ("village_11",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000220029c4400077de100002dcc00002edf00003925",
     [],[],"outer_terrain_steppe"),
-  ("village_12",sf_generate,"none", "none", (0,0),(100,100),-100,"0x00000002200213e300077ddf000019d3000034520000626e",
+  ("village_12",sf_generate,"none", "none", (0,0),(100,100),-100,"0x00000001200213e30009da76000019d3000034520000626e",
     [],[],"outer_terrain_steppe"),
   ("village_13",sf_generate,"none", "none", (0,0),(100,100),-100,"0x00000000300265e3400691a400005e4d80006dfa00003bc8",
     [],[], "outer_terrain_plain"),
@@ -1160,7 +1160,7 @@ scenes = [
     [],[],"outer_terrain_plain"),
 
 # multiplayer
-  ("multi_scene_1",sf_generate,"none", "none", (0,0),(100,100),-100,"0x00000001300389800003a4ea000058340000637a0000399b",
+  ("multi_scene_1",sf_generate,"none", "none", (0,0),(100,100),-100,"0x00000001300389800004b12c000058340000637a0000399b",
     [],[],"outer_terrain_plain"),
   ("multi_scene_2",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000012002a0b20004992700006e54000007fe00001fd2",
     [],[],"outer_terrain_steppe"),
@@ -1172,7 +1172,7 @@ scenes = [
     [],[],"outer_terrain_plain"),
   ("multi_scene_6",sf_generate,"none", "none", (0,0),(100,100),-100,"0x00000002300494b200048524000059e80000453300001d32",
     [],[],"outer_terrain_plain"),
-  ("multi_scene_7",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000130010e0e0005fd84000011c60000285b00005cbe",
+  ("multi_scene_7",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000130010e0e000751d4000011c60000285b00005cbe",
     [],[],"outer_terrain_plain"),
   ("multi_scene_8",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000020004db18004611400005c918000397b00004c2e",
     [],[],"outer_terrain_plain"),
@@ -1232,9 +1232,9 @@ scenes = [
 
   ("quick_battle_scene_1",sf_generate,"none", "none", (0,0),(120,120),-100,"0x000000023002dee300045d1d000001bf0000299a0000638f", 
     [],[], "outer_terrain_plain"),
-  ("quick_battle_scene_2",sf_generate,"none", "none", (0,0),(120,120),-100,"0x0000000250001d630005114300006228000053bf00004eb9", 
+  ("quick_battle_scene_2",sf_generate,"none", "none", (0,0),(120,120),-100,"0x0000000050001d630005114200006228000053bf00004eb9", 
     [],[], "outer_terrain_desert_b"),
-  ("quick_battle_scene_3",sf_generate,"none", "none", (0,0),(120,120),-100,"0x000000023002b76300046d2400000190000076300000692a", 
+  ("quick_battle_scene_3",sf_generate,"none", "none", (0,0),(120,120),-100,"0x000000003002b7630005896200000190000076300000692a", 
     [],[], "outer_terrain_plain"),
   ("quick_battle_scene_4",sf_generate,"none", "none", (0,0),(120,120),-100,"0x000000025a00f23700057d5f00006d6a000050ba000036df", 
     [],[], "outer_terrain_desert_b"),
