@@ -2681,7 +2681,7 @@ dlga_nap_rank_buy_check:lord_pretalk.1|你 目 前 的 资 金 不 足 以 购 �
 dlga_nap_rank_options:lord_pretalk|暂 且 不 提， 我 们 谈 点 别 的 事 吧。
 dlga_minister_talk:offer_gift_quest_complete|我 已 备 齐 送 给 {s4}的 礼 物 材 料 。
 dlga_minister_diplomatic_kingdoms_select:minister_pretalk|算 了 ， 当 我 没 说 。
-dlga_lord_join_rebellion_suggest_cheat:close_window|作 弊 ： 好 吧 ， 我 同 意 。
+dlga_lord_join_rebellion_suggest_cheat:close_window|作 弊 : 好 吧 ， 我 同 意 。
 dlga_spouse_talk:offer_gift_quest_complete|我 已 备 齐 送 给 {s4}的 礼 物 材 料 。
 dlga_sell_prisoner_outlaws:close_window|我 想 差 不 多 就 这 样 吧 。
 dlga_start:close_window.41|日 安 ， {先 生/夫 人}。 您 莅 临 {s10}， 令 此 地 倍 感 荣 幸 。

@@ -2837,8 +2837,8 @@ str_nap_credit_borrowed|大 商 人 行 会: 已 签 署 期 票 借 入 +{reg1}
 str_nap_credit_limit_hit|大 商 人 行 会: 授 信 被 拒， 你 当 前 的 军 官 装 束 与 军 衔 最 高 仅 可 授 信 {reg1} 法 郎。
 str_nap_credit_no_debt|大 商 人 行 会: 你 的 账 目 已 全 部 结 清， 当 前 无 未 偿 债 务。
 str_nap_credit_repaid|大 商 人 行 会: 已 偿 还 {reg1} 法 郎 (剩 余 欠 款 {reg2} 法 郎)。
-str_npc2_kingsupport_3|如 果 你 愿 意 ， 队 长 ， 我 可 以 花 上 几 周 时 间 ， 去 拜 访 我 有 交 情 的 各 大 商 会 与 商 馆 ， 向 他 们 阐 明 ： 在 你 治 下 ， 他 们 将 迎 来 一 位 能 够 制 约 贪 婪 贵 族 的 {国 王/统 治 者}——那 些 贵 族 为 了 筹 措 战 争 与 宴 饮 的 区 区 几 个 法 郎 ， 不 惜 靠 苛 捐 杂 税 扼 杀 商 业 。 你 意 下 如 何 ， 队 长 ？
-str_npc5_turn_against|{playername}阁 下 ！ 我 曾 吃 过 你 的 军 粮 ， 也 得 到 过 丰 厚 回 报 ！ 但 我 要 提 醒 你 一 句 古 老 的 真 理 ——不 列 颠 人 可 以 成 为 狂 热 的 追 随 者 和 忠 实 的 朋 友 ， 却 绝 不 会 做 你 的 奴 仆 ……无 论 如 何 ， 今 天 我 拔 剑 与 你 相 向 ， 但 愿 有 朝 一 日 我 们 还 能 把 酒 言 欢 ， 重 续 旧 谊 。
+str_npc2_kingsupport_3|如 果 你 愿 意 ， 队 长 ， 我 可 以 花 上 几 周 时 间 ， 去 拜 访 我 有 交 情 的 各 大 商 会 与 商 馆 ， 向 他 们 阐 明 : 在 你 治 下 ， 他 们 将 迎 来 一 位 能 够 制 约 贪 婪 贵 族 的 {国 王/统 治 者}--那 些 贵 族 为 了 筹 措 战 争 与 宴 饮 的 区 区 几 个 法 郎 ， 不 惜 靠 苛 捐 杂 税 扼 杀 商 业 。 你 意 下 如 何 ， 队 长 ?
+str_npc5_turn_against|{playername}阁 下 ！ 我 曾 吃 过 你 的 军 粮 ， 也 得 到 过 丰 厚 回 报 ！ 但 我 要 提 醒 你 一 句 古 老 的 真 理 --不 列 颠 人 可 以 成 为 狂 热 的 追 随 者 和 忠 实 的 朋 友 ， 却 绝 不 会 做 你 的 奴 仆 ……无 论 如 何 ， 今 天 我 拔 剑 与 你 相 向 ， 但 愿 有 朝 一 日 我 们 还 能 把 酒 言 欢 ， 重 续 旧 谊 。
 str_rebellion_refuse_pitiless|不 ， 我 不 会 加 入 你 的 叛 乱 。 在 我 看 来 ， 这 不 过 是 个 孩 子 没 拿 到 {reg3?她:他}自 以 为 该 归 {reg3?她:他}所 有 的 玩 物 而 大 发 脾 气 罢 了 。 我 会 继 续 追 随 {s46}， 其 统 治 手 腕 早 已 久 经 考 验 。
 str_rebellion_refuse_cunning|抱 歉 ， 你 未 能 让 我 相 信 你 能 取 胜 。 这 场 争 斗 势 必 死 伤 惨 重 ， 我 可 不 想 成 为 其 中 一 员 。 我 会 继 续 支 持 {s46}。
 str_rebellion_refuse_sadistic|不 ， 我 可 不 陪 你 玩 这 种 小 把 戏 。 你 妄 图 染 指 王 冠 ， 但 我 看 你 反 倒 会 迅 速 走 上 断 头 台 ， 届 时 我 定 会 站 在 {s46}身 旁 ， 亲 眼 看 着 刽 子 手 的 利 刃 落 下 。
@@ -2856,7 +2856,7 @@ str_warning_max_players_count_text2|此 模 式 建 议 玩 家 人 数 为 16�
 str_reason_high_price|这 太 昂 贵 了 ！
 str_return_later|我 稍 后 再 来 。
 str_recruit_first|或 许 先 招 募 一 些 士 兵 会 是 个 好 主 意 。
-str_squad_size|小 队 规 模 ：
+str_squad_size|小 队 规 模 :
 str_squad_size_small|小 型 小 队
 str_squad_size_normal|标 准 小 队
 str_squad_size_big|大 型 小 队
@@ -2869,30 +2869,30 @@ str_pernach_taken_fight_for_getman|嗯 ， 看 起 来 只 是 一 柄 普 通 �
 str_pernach_army_bonus|部 队 人 数 上 限 +50
 str_ms_order_for_horse|你 可 以 在 这 里 买 到 一 匹 良 驹 。
 str_multi_disable_granades|禁 用 手 雷
-str_squad_size_s0|小 队 规 模 ： {s0}
+str_squad_size_s0|小 队 规 模 : {s0}
 str_granades_are_disallowed|已 禁 用 手 雷 。
 str_granades_are_allowed|已 允 许 使 用 手 雷 。
-str_oim_training_1_caption|近 战 进 攻 ：
-str_oim_training_1_text|前 面 的 栅 栏 挡 住 了 去 路 ， 把 它 劈 倒 ！ 你 可 以 从 4个 方 向 发 动 攻 击 ： 按 下 鼠 标 左 键 的 同 时 向 上 、 下 、 左 或 右 移 动 鼠 标 ， 即 可 施 展 对 应 方 向 的 攻 击 。
-str_oim_training_2_caption|基 础 操 作 ：
+str_oim_training_1_caption|近 战 进 攻 :
+str_oim_training_1_text|前 面 的 栅 栏 挡 住 了 去 路 ， 把 它 劈 倒 ！ 你 可 以 从 4个 方 向 发 动 攻 击 : 按 下 鼠 标 左 键 的 同 时 向 上 、 下 、 左 或 右 移 动 鼠 标 ， 即 可 施 展 对 应 方 向 的 攻 击 。
+str_oim_training_2_caption|基 础 操 作 :
 str_oim_training_2_text|移 动 鼠 标 环 顾 四 周 ， 使 用 W、 A、 S、 D键 移 动 。
-str_oim_training_3_caption|远 程 武 器 ：
-str_oim_training_3_text|太 好 了 ！ 你 拿 到 了 一 件 新 家 伙 。 按 R键 可 切 换 至 第 一 人 称 视 角 ——这 会 让 燧 发 手 枪 瞄 准 更 加 容 易 。 按 住 [Shift]键 可 进 一 步 拉 近 视 角 。 最 后 ， 按 住 鼠 标 左 键 瞄 准 ， 待 准 星 缩 至 最 小 时 再 开 火 ……击 碎 挂 锁 即 可 继 续 。
-str_oim_training_4_text|找 一 匹 马 ， 与 你 的 新 伙 伴 们 一 同 骑 马 离 开 。 靠 近 马 匹 直 到 出 现 “上 马 ”提 示 ， 按 F键 即 可 翻 身 上 马 。
+str_oim_training_3_caption|远 程 武 器 :
+str_oim_training_3_text|太 好 了 ！ 你 拿 到 了 一 件 新 家 伙 。 按 R键 可 切 换 至 第 一 人 称 视 角 --这 会 让 燧 发 手 枪 瞄 准 更 加 容 易 。 按 住 [Shift]键 可 进 一 步 拉 近 视 角 。 最 后 ， 按 住 鼠 标 左 键 瞄 准 ， 待 准 星 缩 至 最 小 时 再 开 火 ……击 碎 挂 锁 即 可 继 续 。
+str_oim_training_4_text|找 一 匹 马 ， 与 你 的 新 伙 伴 们 一 同 骑 马 离 开 。 靠 近 马 匹 直 到 出 现 "上 马 "提 示 ， 按 F键 即 可 翻 身 上 马 。
 str_oim_training_5_text|是 时 候 给 这 群 混 蛋 点 颜 色 看 看 了 ！
 str_oim_training_6_text|你 的 旅 途 带 你 来 到 荒 野 边 缘 的 一 座 哥 萨 克 小 村 。 正 当 你 踱 步 经 过 时 ， 枪 声 骤 然 打 破 了 宁 静 。
 str_oim_training_7_text|所 幸 盟 友 的 部 队 及 时 赶 到 ， 将 你 从 死 神 手 中 救 了 出 来 。
-str_oim_training_8_text|很 好 ， 你 已 跨 上 马 鞍 。 战 马 可 是 桀 骜 不 驯 的 生 灵 。 使 用 W、 A、 S、 D键 控 制 坐 骑 ： 按 W键 催 马 前 行 ， 按 S键 勒 马 减 速 ， 按 A与 D键 控 制 左 右 转 向 ……骑 术 需 要 练 习 ， 别 忘 了 放 慢 速 度 时 更 容 易 急 转 弯 。
+str_oim_training_8_text|很 好 ， 你 已 跨 上 马 鞍 。 战 马 可 是 桀 骜 不 驯 的 生 灵 。 使 用 W、 A、 S、 D键 控 制 坐 骑 : 按 W键 催 马 前 行 ， 按 S键 勒 马 减 速 ， 按 A与 D键 控 制 左 右 转 向 ……骑 术 需 要 练 习 ， 别 忘 了 放 慢 速 度 时 更 容 易 急 转 弯 。
 str_oim_training_9_text|看 ！ 地 平 线 上 又 出 现 了 更 多 敌 人 ！ 该 让 你 的 军 刀 与 燧 发 手 枪 派 上 用 场 了 。 向 上 滚 动 鼠 标 滚 轮 即 可 切 换 武 器 。 现 在 奋 勇 杀 出 一 条 血 路 吧 ！
-str_oim_training_10_caption|近 战 防 御 ：
+str_oim_training_10_caption|近 战 防 御 :
 str_oim_training_10_text|不 错 ！ 现 在 练 习 防 御 ……防 御 由 鼠 标 右 键 控 制 。 若 要 有 效 格 挡 ， 请 等 待 对 手 起 手 进 攻 后 再 按 住 鼠 标 右 键 ……只 要 时 机 恰 当 ， 你 便 会 自 动 朝 正 确 方 向 格 挡 。
-str_oim_training_11_caption|进 阶 战 斗 操 作 ：
-str_oim_training_11_text|太 好 了 ！ 你 拿 到 了 一 件 新 家 伙 。 按 R键 可 切 换 至 第 一 人 称 视 角 ——这 会 让 燧 发 手 枪 瞄 准 更 加 容 易 。 按 住 [Shift]键 可 进 一 步 拉 近 视 角 。 最 后 ， 按 住 鼠 标 左 键 瞄 准 ， 待 准 星 缩 至 最 小 时 再 开 火 ……击 碎 挂 锁 即 可 继 续 。
-str_oim_training_12_caption|大 地 图 与 日 志 操 作 ：
+str_oim_training_11_caption|进 阶 战 斗 操 作 :
+str_oim_training_11_text|太 好 了 ！ 你 拿 到 了 一 件 新 家 伙 。 按 R键 可 切 换 至 第 一 人 称 视 角 --这 会 让 燧 发 手 枪 瞄 准 更 加 容 易 。 按 住 [Shift]键 可 进 一 步 拉 近 视 角 。 最 后 ， 按 住 鼠 标 左 键 瞄 准 ， 待 准 星 缩 至 最 小 时 再 开 火 ……击 碎 挂 锁 即 可 继 续 。
+str_oim_training_12_caption|大 地 图 与 日 志 操 作 :
 str_oim_training_12_text|使 用 W、 A、 S、 D键 在 大 地 图 上 移 动 视 角 。^左 键 点 击 可 选 择 地 图 上 的 任 意 目 标 。^按 住 鼠 标 右 键 旋 转 镜 头 。^使 用 鼠 标 滚 轮 缩 放 视 角 。^将 鼠 标 悬 停 在 任 意 元 素 上 即 可 查 看 其 信 息 。^按 Q键 打 开 游 戏 日 志 ， 其 中 记 录 了 当 前 任 务 、 重 要 人 物 、 人 物 位 置 、 村 庄 、 要 塞 与 城 镇 。^若 需 寻 找 人 物 或 地 点 ， 请 务 必 查 阅 日 志 。
 str_oim_training_13_text|击 败 最 后 的 敌 人 后 ， 你 返 回 与 新 结 识 的 盟 友 交 谈 。
 str_oim_training_14_text|保 持 警 惕 ！ 这 些 歹 徒 随 时 可 能 从 任 何 方 向 冒 出 来 。
-str_oim_training_16_text|欢 迎 来 到 1815战 火 教 学 。 这 段 简 短 的 训 练 将 引 导 你 掌 握 基 础 操 作 。 先 从 移 动 开 始 ： 移 动 鼠 标 环 顾 四 周 ， 用 W、 A、 S、 D键 行 走 ， 前 往 前 方 的 栅 栏 处 以 继 续 。
+str_oim_training_16_text|欢 迎 来 到 1815战 火 教 学 。 这 段 简 短 的 训 练 将 引 导 你 掌 握 基 础 操 作 。 先 从 移 动 开 始 : 移 动 鼠 标 环 顾 四 周 ， 用 W、 A、 S、 D键 行 走 ， 前 往 前 方 的 栅 栏 处 以 继 续 。
 str_oim_training_17_text|干 得 好 ！ 看 来 还 有 仗 要 打 ， 前 面 那 伙 武 装 分 子 似 乎 正 等 着 找 麻 烦 呢 ！
 str_oim_training_18_text|别 忘 了 给 火 枪 装 弹 ， 点 击 鼠 标 左 键 即 可 装 填 。 击 碎 挂 锁 。
 str_oim_training_21_text|前 面 那 家 伙 看 起 来 不 怀 好 意 ， 你 最 好 用 刚 学 会 的 本 事 给 他 点 教 训 。
@@ -2933,70 +2933,70 @@ str_loose|疏 散 队 列
 str_very_loose|极 散 队 列
 str_form_1_row|排 成 1列 横 队
 str_form_reg0_rows|排 成 {reg0}列 横 队
-str_percent_5_tax_is_paid|已 缴 纳 {reg2}法 郎 税 款 （ 占 总 利 润 的 5%） 。 取 得 贸 易 特 许 状 可 免 征 此 税 。
-str_percent_10_tax_is_paid|已 缴 纳 {reg2}法 郎 税 款 （ 占 总 利 润 的 10%） 。 取 得 贸 易 特 许 状 可 免 征 此 税 。
+str_percent_5_tax_is_paid|已 缴 纳 {reg2}法 郎 税 款 ( 占 总 利 润 的 5%) 。 取 得 贸 易 特 许 状 可 免 征 此 税 。
+str_percent_10_tax_is_paid|已 缴 纳 {reg2}法 郎 税 款 ( 占 总 利 润 的 10%) 。 取 得 贸 易 特 许 状 可 免 征 此 税 。
 str_you_are_weak_take_these_men_with_you|你 的 队 伍 看 起 来 有 些 单 薄 ， 带 上 这 两 名 志 愿 兵 吧 。
 str_meeting_with_thieves|当 你 进 入 村 庄 时 ， 撞 见 一 伙 匪 徒 正 在 偷 盗 村 民 的 牲 畜 。 你 的 出 现 打 断 了 他 们 的 勾 当 ， 他 们 朝 你 逼 近 过 来 。
 str_oim_hunt_down_thieves_explanation|{s3}村 的 村 长 请 求 你 在 午 夜 追 剿 窃 贼 。
 str_oim_get_feast_supplies_explanation|{s3}村 的 村 长 请 你 为 他 送 去 5桶 麦 酒 、 5份 葡 萄 、 1桶 葡 萄 酒 、 1桶 烈 酒 和 1份 烟 丝 。
 str_mp_add_troop|同 伴
 str_mp_squad|小 队
-str_mp_squad_req_size_reg0|申 请 人 数 ： {reg0}
-str_mp_squad_active_size_reg0|当 前 人 数 ： {reg0}
-str_squad_cost_reg0|小 队 费 用 ： {reg0}
-str_item_cost_reg0|装 备 费 用 ： {reg0}
+str_mp_squad_req_size_reg0|申 请 人 数 : {reg0}
+str_mp_squad_active_size_reg0|当 前 人 数 : {reg0}
+str_squad_cost_reg0|小 队 费 用 : {reg0}
+str_item_cost_reg0|装 备 费 用 : {reg0}
 str_next_wave_in_reg0_mins|下 一 波 敌 人 将 在 {reg0}分 钟 后 到 来 ……
 str_wave_info|波 次 信 息
 str_wave_no_reg1|第 {reg1}波
-str_veteran_wave_no_reg1|老 兵 波 次 ： 第 {reg1}波
-str_elite_wave_no_reg1|精 锐 波 次 ： 第 {reg1}波
-str_time_left_reg2_mins_reg1_secs|剩 余 时 间 ： {reg2}分 {reg1}秒
-str_time_left_reg1_secs|剩 余 时 间 ： {reg1}秒
-str_enemies_reg1_total_reg2_arriving|敌 军 ： 存 活 {reg1}人 ， 增 援 {reg2}人
-str_ccoop_enemy_info|{reg4}名 {s0}（ {reg3}人 增 援 中 ）
+str_veteran_wave_no_reg1|老 兵 波 次 : 第 {reg1}波
+str_elite_wave_no_reg1|精 锐 波 次 : 第 {reg1}波
+str_time_left_reg2_mins_reg1_secs|剩 余 时 间 : {reg2}分 {reg1}秒
+str_time_left_reg1_secs|剩 余 时 间 : {reg1}秒
+str_enemies_reg1_total_reg2_arriving|敌 军 : 存 活 {reg1}人 ， 增 援 {reg2}人
+str_ccoop_enemy_info|{reg4}名 {s0}( {reg3}人 增 援 中 )
 str_oim_black_hetman_failed|你 已 失 去 首 都 的 控 制 权 ， 再 无 取 胜 希 望 。 大 势 已 去 ！
-str_squad_size_for_captains|指 挥 官 小 队 规 模 ：
-str_captain_merc_ratio|指 挥 官 /雇 佣 兵 比 例 ：
+str_squad_size_for_captains|指 挥 官 小 队 规 模 :
+str_captain_merc_ratio|指 挥 官 /雇 佣 兵 比 例 :
 str_1_div|1 /
 str_accompany|随 行
 str_reg2_s1_s2_s2|{reg2?{s1}， {s2}:{s2}}
 str_reg2_s1_and_s2_s2|{reg2?{s1}与 {s2}:{s2}}
 str_give_the_money_you_took_from_s9_to_s10|将 你 从 {s9}处 收 取 的 款 项 交 给 {s10}。
 str_men|人
-str_you_have_taken_all_infantry|哈 哈 ！ {先 生/夫 人}， 你 已 经 把 我 手 头 的 步 兵 全 都 带 走 了 。 还 需 要 点 别 的 吗 ？
-str_you_have_taken_all_musketeer|哈 哈 ！ {先 生/夫 人}， 你 已 经 把 我 手 头 的 火 枪 手 全 都 带 走 了 。 还 需 要 点 别 的 吗 ？
-str_you_have_taken_all_cavalry|哈 哈 ！ {先 生/夫 人}， 你 已 经 把 我 手 头 的 骑 兵 全 都 带 走 了 。 还 需 要 点 别 的 吗 ？
-str_price_there_known|{s1}（ {s2}在 当 地 售 价 为 {reg1}法 郎 ）
+str_you_have_taken_all_infantry|哈 哈 ！ {先 生/夫 人}， 你 已 经 把 我 手 头 的 步 兵 全 都 带 走 了 。 还 需 要 点 别 的 吗 ?
+str_you_have_taken_all_musketeer|哈 哈 ！ {先 生/夫 人}， 你 已 经 把 我 手 头 的 火 枪 手 全 都 带 走 了 。 还 需 要 点 别 的 吗 ?
+str_you_have_taken_all_cavalry|哈 哈 ！ {先 生/夫 人}， 你 已 经 把 我 手 头 的 骑 兵 全 都 带 走 了 。 还 需 要 点 别 的 吗 ?
+str_price_there_known|{s1}( {s2}在 当 地 售 价 为 {reg1}法 郎 )
 str_your_troops_are_dying_because_of_illness|你 的 士 兵 正 因 疫 病 相 继 倒 下 ！
 str_has_died_because_of_illness|死 于 {s4}。
 str_have_died_because_of_illness|死 于 {s4}。
 str_ccoop_wave_reg1_is_coming_in_reg0_seconds|第 {reg1}波 敌 军 将 在 {reg0}秒 后 抵 达
 str_ccoop_veteran_wave_reg1_is_coming_in_reg0_seconds|第 {reg1}波 老 兵 敌 军 将 在 {reg0}秒 后 抵 达
-str_ccoop_elite_wave_reg1_is_coming_in_reg0_seconds|第 {reg1}波 精 锐 敌 军 （ {reg2}阶 ） 将 在 {reg0}秒 后 抵 达
+str_ccoop_elite_wave_reg1_is_coming_in_reg0_seconds|第 {reg1}波 精 锐 敌 军 ( {reg2}阶 ) 将 在 {reg0}秒 后 抵 达
 str_prison_cart_hint|摧 毁 囚 车 或 通 过 本 回 合 以 解 救 倒 下 的 战 友 。
 str_wave_reg1|第 {reg1}波
-str_veteran_wave_hint|小 心 ： 老 兵 波 次 人 数 与 生 命 值 更 高 ， 伤 害 提 升 %30！
-str_elite_wave_hint|小 心 ： 精 锐 波 次 生 命 值 更 高 ， 伤 害 更 强 ！
+str_veteran_wave_hint|小 心 : 老 兵 波 次 人 数 与 生 命 值 更 高 ， 伤 害 提 升 %30！
+str_elite_wave_hint|小 心 : 精 锐 波 次 生 命 值 更 高 ， 伤 害 更 强 ！
 str_ask_for_help_to_respawn_hint|一 旦 战 友 摧 毁 囚 车 或 通 过 当 前 回 合 ， 你 将 重 新 上 阵 。
 str_wait_for_next_turn_to_respawn_hint|你 将 在 下 一 回 合 重 新 上 阵 。
 str_mp_cbf_squad_auto_ratio|自 动 平 衡 指 挥 官 小 队 比 例
 str_default|默 认
 str_coop_open_chest|打 开 补 给 箱
 str_coop_already_opened|已 开 启 ！
-str_ccoop_difficulty|难 度 ：
+str_ccoop_difficulty|难 度 :
 str_ccoop_easy|简 单
 str_ccoop_normal|普 通
 str_ccoop_endless|无 尽
-str_ccoop_difficulty_s0|难 度 ： {s0}
+str_ccoop_difficulty_s0|难 度 : {s0}
 str_ccoop_victory|胜 利 ！
-str_ccoop_s0_enemy_defeated_s1|{s0}{reg1?已:已}被 击 败 （ {s1}）
+str_ccoop_s0_enemy_defeated_s1|{s0}{reg1?已:已}被 击 败 ( {s1})
 str_ccoop_s0_enemy_defeated_endless_reg0|{s0}{reg1?已:已}暂 时 被 击 退 ……^准 备 迎 接 第 {reg0}阶 精 锐 波 次
 str_ccoop_lord_s0_wave_hint|{s0}的 大 军 正 在 逼 近 ！
-str_ccoop_king_s0_wave_hint|{s0}的 近 卫 军 正 在 逼 近 ！ （ 最 终 波 ）
-str_ccoop_assign_drop|分 配 掉 落 装 备 ：
-str_ccoop_select_companion|选 择 并 装 备 你 的 同 伴 ：
-str_ccoop_select_companion_class|装 备 你 的 同 伴 ：
-str_ccoop_choose_an_item_to_replace|要 替 换 哪 件 装 备 ？
+str_ccoop_king_s0_wave_hint|{s0}的 近 卫 军 正 在 逼 近 ！ ( 最 终 波 )
+str_ccoop_assign_drop|分 配 掉 落 装 备 :
+str_ccoop_select_companion|选 择 并 装 备 你 的 同 伴 :
+str_ccoop_select_companion_class|装 备 你 的 同 伴 :
+str_ccoop_choose_an_item_to_replace|要 替 换 哪 件 装 备 ?
 str_ccoop_cancel|取 消
 str_ccoop_lvl_reg0|等 级 {reg0}
 str_ccoop_dropping_item_on_ground|你 的 武 器 栏 位 已 满 ， 该 装 备 掉 落 在 地 上 。
