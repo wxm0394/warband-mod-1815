@@ -722,15 +722,15 @@ itemsfile version 3
  0
 0
 
- itm_hungarian_hussar_boots Hungarian_Hussar_Boots Hungarian_Hussar_Boots 1 p2b_m_aust_boots_hussar 0 536940302 0 120 100663296 1.000000 100 0 0 16 0 0 0 0 0 0 0 0 
+ itm_hungarian_hussar_boots Hungarian_Hussar_Boots Hungarian_Hussar_Boots 1  p2b_m_aust_boots_hussar 0  536940302 0 120 100663296 1.000000 100 0 0 16 0 0 0 0 0 0 0 0
  0
 0
 
- itm_polish_uhlan_boots Polish_Uhlan_Boots Polish_Uhlan_Boots 1 p2b_m_aust_trousers_uhlan 0 536940302 0 120 117440512 1.000000 100 0 0 16 0 0 0 0 0 0 0 0 
+ itm_polish_uhlan_boots Polish_Uhlan_Boots Polish_Uhlan_Boots 1  p2b_m_aust_trousers_uhlan 0  536940302 0 120 117440512 1.000000 100 0 0 16 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_infantry_pants_boots Austrian_infantry_pants Austrian_infantry_pants 1 p2b_m_aust_boots_lineofficer 0 536940302 0 120 123731968 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_austrian_infantry_pants_boots Austrian_infantry_pants Austrian_infantry_pants 1  p2b_m_aust_boots_lineofficer 0  536940302 0 120 123731968 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
@@ -1358,11 +1358,11 @@ itemsfile version 3
  0
 0
 
- itm_prussian_cuirassier_helmet_trumpeter Prussian_Cuirassier_helmet_trumpeter Prussian_Cuirassier_helmet_trumpeter 1 p2b_m_prussian_bicorne_cuirassier 0 16842764 0 100 704643072 1.750000 100 24 0 0 7 0 0 0 0 0 0 0 
+ itm_prussian_cuirassier_helmet_trumpeter Prussian_Cuirassier_helmet_trumpeter Prussian_Cuirassier_helmet_trumpeter 1  p2b_m_prussian_bicorne_cuirassier 0  16842764 0 100 704643072 1.750000 100 24 0 0 7 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_cuirassier_helmet Prussian_Cuirassier_helmet Prussian_Cuirassier_helmet 1 p2b_m_prussian_bicorne_cuirassier 0 1090584588 0 100 704643072 2.000000 100 24 0 0 7 0 0 0 0 0 0 0 
+ itm_prussian_cuirassier_helmet Prussian_Cuirassier_helmet Prussian_Cuirassier_helmet 1  p2b_m_prussian_bicorne_cuirassier 0  1090584588 0 100 704643072 2.000000 100 24 0 0 7 0 0 0 0 0 0 0
  0
 0
 
@@ -2263,7 +2263,7 @@ itemsfile version 3
  0
 0
 
- itm_flintlock_pistol Flintlock_Pistol Flintlock_Pistol 1 p2a_pistol_anix 0 4259856 483721150464 230 0 1.500000 100 0 0 60 0 0 61 160 0 1 323 0 
+ itm_flintlock_pistol Flintlock_Pistol Flintlock_Pistol 1  p2a_pistol_anix 0  4259856 483721150464 230 0 1.500000 100 0 0 60 0 0 61 160 0 1 323 0
  0
 1
 -51.000000  7 600 1 1152921504606847102 720 2 1 27 721 2 1 36 1969 3 1008806316530991137 1 15 720 2 1 1 721 2 1 37 1969 3 1008806316530991143 1 15 
@@ -2398,19 +2398,19 @@ itemsfile version 3
  0
 0
 
- itm_french_45e_body_ranker French_45e_ranker French_45e_ranker 1 p2b_m_frenchcoat 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_french_45e_body_ranker French_45e_ranker French_45e_ranker 1  p2b_m_frenchcoat 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_84e_body_ranker French_84e_ranker French_84e_ranker 1 p2b_m_frenchcoatgren 0 16842765 0 100 704643236 3.000000 100 0 15 10 0 0 0 0 0 0 0 0 
+ itm_french_84e_body_ranker French_84e_ranker French_84e_ranker 1  p2b_m_frenchcoatgren 0  16842765 0 100 704643236 3.000000 100 0 15 10 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_winter_uniform French_Uniform French_Uniform 1 p2b_m_french_greatcoat_line 0 16842765 0 100 704643236 3.000000 100 0 11 6 0 0 0 0 0 0 0 0 
+ itm_french_winter_uniform French_Uniform French_Uniform 1  p2b_m_french_greatcoat_line 0  16842765 0 100 704643236 3.000000 100 0 11 6 0 0 0 0 0 0 0 0
  0
 0
 
- itm_fr_unif_caval French_Uniforme_4 French_Uniforme_4 1 p2b_m_french_coat_chasseurcheval 0 16842765 0 0 704643236 3.000000 100 0 18 17 0 0 0 0 0 0 0 0 
+ itm_fr_unif_caval French_Uniforme_4 French_Uniforme_4 1  p2b_m_french_coat_chasseurcheval 0  16842765 0 0 704643236 3.000000 100 0 18 17 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2418,17 +2418,17 @@ itemsfile version 3
  0
 0
 
- itm_short_land_pattern_musket Short_Land_Pattern_Musket Short_Land_Pattern_Musket 1 p2a_musket_brownbess 0 5308433 555930353664 725 0 11.000000 100 0 0 77 0 0 44 250 0 1 356 0 
+ itm_short_land_pattern_musket Short_Land_Pattern_Musket Short_Land_Pattern_Musket 1  p2a_musket_brownbess 0  5308433 555930353664 725 0 11.000000 100 0 0 77 0 0 44 250 0 1 356 0
  0
 1
 -51.000000  28 600 1 1152921504606847102 720 2 1 27 721 2 1 110 2105 2 144115188075857085 2 4 0 2147483678 2 144115188075857085 90 1969 3 1008806316530991139 1 15 5 0 2147483678 2 144115188075857085 150 1969 3 1008806316530991139 1 6 5 0 1969 3 1008806316530991139 1 2 3 0 720 2 1 -40 721 2 1 -100 1969 3 1008806316530991177 1 15 720 2 1 25 721 2 1 120 1969 3 1008806316530991143 1 15 720 2 1 27 721 2 1 130 1969 3 1008806316530991142 1 15 720 2 1 -50 721 2 1 -240 1969 3 1008806316530991145 1 15 720 2 1 6 721 2 1 122 1969 3 1008806316530991145 1 15 
 
- itm_carabine_short Short_Hussar_Carbine Short_Hussar_Carbine 2 p2a_anixcarbine 0 p2a_anixcarbine 3458764513820540928 4259857 552172257280 725 0 11.000000 100 0 0 70 0 0 59 250 0 1 351 0 
+ itm_carabine_short Short_Hussar_Carbine Short_Hussar_Carbine 2  p2a_anixcarbine 0  p2a_anixcarbine 3458764513820540928  4259857 552172257280 725 0 11.000000 100 0 0 70 0 0 59 250 0 1 351 0
  0
 1
 -51.000000  28 600 1 1152921504606847102 720 2 1 27 721 2 1 110 2105 2 144115188075857085 2 4 0 2147483678 2 144115188075857085 90 1969 3 1008806316530991139 1 15 5 0 2147483678 2 144115188075857085 150 1969 3 1008806316530991139 1 6 5 0 1969 3 1008806316530991139 1 2 3 0 720 2 1 -40 721 2 1 -100 1969 3 1008806316530991177 1 15 720 2 1 25 721 2 1 120 1969 3 1008806316530991143 1 15 720 2 1 27 721 2 1 130 1969 3 1008806316530991142 1 15 720 2 1 -50 721 2 1 -240 1969 3 1008806316530991145 1 15 720 2 1 6 721 2 1 122 1969 3 1008806316530991145 1 15 
 
- itm_hussar_carbine Hussar_Carbine Hussar_Carbine 2 p2a_anixcarbine 0 p2a_anixcarbine 3458764513820540928 4259857 552172257280 141 0 1.500000 100 0 0 72 0 0 56 160 0 1 356 0 
+ itm_hussar_carbine Hussar_Carbine Hussar_Carbine 2  p2a_anixcarbine 0  p2a_anixcarbine 3458764513820540928  4259857 552172257280 141 0 1.500000 100 0 0 72 0 0 56 160 0 1 356 0
  0
 1
 -51.000000  28 600 1 1152921504606847102 720 2 1 27 721 2 1 110 2105 2 144115188075857085 2 4 0 2147483678 2 144115188075857085 90 1969 3 1008806316530991139 1 15 5 0 2147483678 2 144115188075857085 150 1969 3 1008806316530991139 1 6 5 0 1969 3 1008806316530991139 1 2 3 0 720 2 1 -40 721 2 1 -100 1969 3 1008806316530991177 1 15 720 2 1 25 721 2 1 120 1969 3 1008806316530991143 1 15 720 2 1 27 721 2 1 130 1969 3 1008806316530991142 1 15 720 2 1 -50 721 2 1 -240 1969 3 1008806316530991145 1 15 720 2 1 6 721 2 1 122 1969 3 1008806316530991145 1 15 
@@ -2438,24 +2438,24 @@ itemsfile version 3
 1
 -52.000000  1 1969 3 1008806316530991177 1 5 
 
- itm_hussar_sabre_hungarian Hussar_Sabre Hussar_Sabre 2 p2a_sabre_anix 0 p2a_sabre_anixscab 3458764513820540928 4259842 9223388564182532111 100 0 1.500000 100 0 0 0 0 13312 103 0 115 0 291 77 
+ itm_hussar_sabre_hungarian Hussar_Sabre Hussar_Sabre 2  p2a_sabre_anix 0  p2a_sabre_anixscab 3458764513820540928  4259842 9223388564182532111 100 0 1.500000 100 0 0 0 0 13312 103 0 115 0 291 77
  0
 0
 
- itm_hungarian_sabre Sabre Sabre 2 p2a_sabre_anix 0 p2a_sabre_anixscab 3458764513820540928 4259842 9223388564182532111 100 0 1.500000 100 0 0 0 0 13312 103 0 100 0 291 77 
+ itm_hungarian_sabre Sabre Sabre 2  p2a_sabre_anix 0  p2a_sabre_anixscab 3458764513820540928  4259842 9223388564182532111 100 0 1.500000 100 0 0 0 0 13312 103 0 100 0 291 77
  0
 0
 
- itm_fr_shako Shako_French Shako_French 1 p2b_m_french_shako_line 0 65548 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_fr_shako Shako_French Shako_French 1  p2b_m_french_shako_line 0  65548 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_flintlock_pistol_2 Flintlock_Pistol Flintlock_Pistol 1 p2a_pistol_newlandpattern 0 4259856 483721150464 370 0 1.500000 100 0 0 65 0 0 62 160 0 1 336 0 
+ itm_flintlock_pistol_2 Flintlock_Pistol Flintlock_Pistol 1  p2a_pistol_newlandpattern 0  4259856 483721150464 370 0 1.500000 100 0 0 65 0 0 62 160 0 1 336 0
  0
 1
 -51.000000  7 600 1 1152921504606847102 720 2 1 27 721 2 1 36 1969 3 1008806316530991137 1 15 720 2 1 1 721 2 1 37 1969 3 1008806316530991143 1 15 
 
- itm_french_inf_shako_45_ranker French_infantry_shako_45_ranker French_infantry_shako_45_ranker 1 p2b_m_french_shako_line 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_french_inf_shako_45_ranker French_infantry_shako_45_ranker French_infantry_shako_45_ranker 1  p2b_m_french_shako_line 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2463,43 +2463,43 @@ itemsfile version 3
  0
 0
 
- itm_french_inf_shako_84_colours French_infantry_shako_84 French_infantry_shako_84 1 p2b_m_french_shako_line2 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_french_inf_shako_84_colours French_infantry_shako_84 French_infantry_shako_84 1  p2b_m_french_shako_line2 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_voltigeur_shako_captain French_Voltigeur_shako French_Voltigeur_shako 1 p2b_m_french_shako_voltigeur_elite 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_french_voltigeur_shako_captain French_Voltigeur_shako French_Voltigeur_shako 1  p2b_m_french_shako_voltigeur_elite 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_drummer_shako french_drummer_shako french_drummer_shako 1 p2b_m_french_shako_musician 0 68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_french_drummer_shako french_drummer_shako french_drummer_shako 1  p2b_m_french_shako_musician 0  68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_tollas_french_inf_shako_84_officer French_infantry_shako_84_officer French_infantry_shako_84_officer 1 p2b_m_french_shako_officer 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_tollas_french_inf_shako_84_officer French_infantry_shako_84_officer French_infantry_shako_84_officer 1  p2b_m_french_shako_officer 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_charleville_melee charleville_melee charleville_melee 1 p2a_musket_m1777 0 34638921731 9227594167679451376 202 0 1.000000 100 0 0 0 0 22528 89 0 105 0 312 22 
+ itm_charleville_melee charleville_melee charleville_melee 1  p2a_musket_m1777 0  34638921731 9227594167679451376 202 0 1.000000 100 0 0 0 0 22528 89 0 105 0 312 22
  0
 0
 
- itm_french_voltigeur_shako_ranker French_Voltigeur_shako_ranker French_Voltigeur_shako_ranker 1 p2b_m_french_shako_light_volt 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_french_voltigeur_shako_ranker French_Voltigeur_shako_ranker French_Voltigeur_shako_ranker 1  p2b_m_french_shako_light_volt 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_greytoll_cuirassier_helmet_officer French_Cuirassier_Helmet_officer French_Cuirassier_Helmet_officer 1 p2b_m_french_casque_cuirassier_officer 0 16846604 0 100 117440512 1.000000 100 30 0 0 0 0 0 0 0 0 0 0 
+ itm_greytoll_cuirassier_helmet_officer French_Cuirassier_Helmet_officer French_Cuirassier_Helmet_officer 1  p2b_m_french_casque_cuirassier_officer 0  16846604 0 100 117440512 1.000000 100 30 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_redtoll_cuirassier_helmet_ranker French_Cuirassier_Helmet_ranker French_Cuirassier_Helmet_ranker 1 p2b_m_cuirassier_casque 0 16846604 0 100 123731968 1.000000 100 30 0 0 0 0 0 0 0 0 0 0 
+ itm_redtoll_cuirassier_helmet_ranker French_Cuirassier_Helmet_ranker French_Cuirassier_Helmet_ranker 1  p2b_m_cuirassier_casque 0  16846604 0 100 123731968 1.000000 100 30 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_bicorne_hat bicorne_hat bicorne_hat 1 p2b_m_bicorne_french_general 0 69256413196 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_bicorne_hat bicorne_hat bicorne_hat 1  p2b_m_bicorne_french_general 0  69256413196 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_voltigeur_officer French_Voltigeur_Officer French_Voltigeur_Officer 1 p2b_m_french_coat_voltigeurofficer 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_french_voltigeur_officer French_Voltigeur_Officer French_Voltigeur_Officer 1  p2b_m_french_coat_voltigeurofficer 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2507,27 +2507,27 @@ itemsfile version 3
  0
 0
 
- itm_redtollas_french_inf_shako_84_ranker French_infantry_shako_84_ranker French_infantry_shako_84_ranker 1 p2b_m_french_shako_grenadier 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_redtollas_french_inf_shako_84_ranker French_infantry_shako_84_ranker French_infantry_shako_84_ranker 1  p2b_m_french_shako_grenadier 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_bayonet_fighting_charleville bayonet_fighting_charleville bayonet_fighting_charleville 1 p2a_musket_m1777_bayonet 0 34638987268 9227594161530601712 202 0 1.000000 100 0 0 0 0 31744 89 0 105 0 311 31 
+ itm_bayonet_fighting_charleville bayonet_fighting_charleville bayonet_fighting_charleville 1  p2a_musket_m1777_bayonet 0  34638987268 9227594161530601712 202 0 1.000000 100 0 0 0 0 31744 89 0 105 0 311 31
  0
 0
 
- itm_bayonet_fighting_brown_bess bayonet_fighting_brown_bess bayonet_fighting_brown_bess 1 p2a_musket_brownbessbayo 0 34634727428 9227594161530601712 202 0 1.000000 100 0 0 0 0 22528 89 0 105 0 316 22 
+ itm_bayonet_fighting_brown_bess bayonet_fighting_brown_bess bayonet_fighting_brown_bess 1  p2a_musket_brownbessbayo 0  34634727428 9227594161530601712 202 0 1.000000 100 0 0 0 0 22528 89 0 105 0 316 22
  0
 0
 
- itm_french_hussard_nco_sotet French_Hussard_Dolmany French_Hussard_Dolmany 1 p2b_m_french_coat_hussar_serg 0 16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0 
+ itm_french_hussard_nco_sotet French_Hussard_Dolmany French_Hussard_Dolmany 1  p2b_m_french_coat_hussar_serg 0  16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_hussards_officer French_Hussard_Officier French_Hussard_Officier 1 p2b_m_french_coat_hussarofficer 0 16842765 0 100 704643236 3.000000 100 0 20 5 0 0 0 0 0 0 0 0 
+ itm_french_hussards_officer French_Hussard_Officier French_Hussard_Officier 1  p2b_m_french_coat_hussarofficer 0  16842765 0 100 704643236 3.000000 100 0 20 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_colpack colpack colpack 1 p2b_m_frenchcolpack 0 65548 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_colpack colpack colpack 1  p2b_m_frenchcolpack 0  65548 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2543,7 +2543,7 @@ itemsfile version 3
  0
 0
 
- itm_british_highland_kilt Highlander_Kilt Highlander_Kilt 1 p2b_m_british_kilt 0 536940302 0 280 704643238 1.000000 100 0 0 20 0 0 0 0 0 0 0 0 
+ itm_british_highland_kilt Highlander_Kilt Highlander_Kilt 1  p2b_m_british_kilt 0  536940302 0 280 704643238 1.000000 100 0 0 20 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2555,19 +2555,19 @@ itemsfile version 3
  0
 0
 
- itm_fr_cuirassier_body_ranker French_Cuirassier_ranker French_Cuirassier_ranker 1 p2b_m_french_cuirassier 0 16842765 0 100 704643236 3.000000 100 0 44 5 0 0 0 0 0 0 0 0 
+ itm_fr_cuirassier_body_ranker French_Cuirassier_ranker French_Cuirassier_ranker 1  p2b_m_french_cuirassier 0  16842765 0 100 704643236 3.000000 100 0 44 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_cuirassier_officer French_Cuirassier_Officer French_Cuirassier_Officer 1 p2b_m_french_cuirass_officer 0 16842765 0 100 704643236 3.000000 100 0 44 5 0 0 0 0 0 0 0 0 
+ itm_french_cuirassier_officer French_Cuirassier_Officer French_Cuirassier_Officer 1  p2b_m_french_cuirass_officer 0  16842765 0 100 704643236 3.000000 100 0 44 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_cuirassier_trumpeter French_heavy_cavarly_trumpeter French_heavy_cavarly_trumpeter 1 p2b_m_french_cuirassier_serg 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_french_cuirassier_trumpeter French_heavy_cavarly_trumpeter French_heavy_cavarly_trumpeter 1  p2b_m_french_cuirassier_serg 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_cuirassier_sword Cuirassier_Sword Cuirassier_Sword 2 p2a_sabre_anxiheavy 0 p2a_sabre_british_1796heavyscab 3458764513820540928 4259842 9223388564182532111 100 0 1.500000 100 0 0 0 0 11264 103 0 100 0 312 75 
+ itm_cuirassier_sword Cuirassier_Sword Cuirassier_Sword 2  p2a_sabre_anxiheavy 0  p2a_sabre_british_1796heavyscab 3458764513820540928  4259842 9223388564182532111 100 0 1.500000 100 0 0 0 0 11264 103 0 100 0 312 75
  0
 0
 
@@ -2583,23 +2583,23 @@ itemsfile version 3
  0
 0
 
- itm_french_guard_body_ranker French_Guard_ranker French_Guard_ranker 1 p2b_m_frenchcoatgrog 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_french_guard_body_ranker French_Guard_ranker French_Guard_ranker 1  p2b_m_frenchcoatgrog 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_voltigeur French_Voltigeur_ranker French_Voltigeur_ranker 1 p2b_m_french_coat_voltigeur 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_french_voltigeur French_Voltigeur_ranker French_Voltigeur_ranker 1  p2b_m_french_coat_voltigeur 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_landwehr_fifer Prussian_Landwehr Prussian_Landwehr 1 p2b_m_nwe_pruss_landwehr_elbe_fifer 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_prussian_landwehr_fifer Prussian_Landwehr Prussian_Landwehr 1  p2b_m_nwe_pruss_landwehr_elbe_fifer 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_lancer prussian_lancer prussian_lancer 1 p2b_m_prussian_coat_dragoon 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_prussian_lancer prussian_lancer prussian_lancer 1  p2b_m_prussian_coat_dragoon 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_23_infantry_nco Prussian_23_infantry Prussian_23_infantry 1 p2b_m_prussian_coat_line2 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_prussian_23_infantry_nco Prussian_23_infantry Prussian_23_infantry 1  p2b_m_prussian_coat_line2 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2611,23 +2611,23 @@ itemsfile version 3
  0
 0
 
- itm_prussian_hussar_ranker Prussian_Hussar_ranker Prussian_Hussar_ranker 1 p2b_m_prussian_coat_leibhussar 0 16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0 
+ itm_prussian_hussar_ranker Prussian_Hussar_ranker Prussian_Hussar_ranker 1  p2b_m_prussian_coat_leibhussar 0  16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_cap prussian_cap prussian_cap 1 p2b_m_nwe_pruss_landwehr_elbe_hat 0 65548 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_prussian_cap prussian_cap prussian_cap 1  p2b_m_nwe_pruss_landwehr_elbe_hat 0  65548 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_czapka prussian_czapka prussian_czapka 1 p2b_m_prussian_shako_fusilier 0 65548 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_prussian_czapka prussian_czapka prussian_czapka 1  p2b_m_prussian_shako_fusilier 0  65548 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_sima_fekete_prussian_shako Prussian_Shako Prussian_Shako 1 p2b_m_prussian_shako_covered 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_sima_fekete_prussian_shako Prussian_Shako Prussian_Shako 1  p2b_m_prussian_shako_covered 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_ironcross_prussian_hussar_shako Prussian_Hussar_Shako Prussian_Hussar_Shako 1 p2b_m_prussian_shako_hussar 0 16842764 0 1000 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_ironcross_prussian_hussar_shako Prussian_Hussar_Shako Prussian_Hussar_Shako 1  p2b_m_prussian_shako_hussar 0  16842764 0 1000 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2639,15 +2639,15 @@ itemsfile version 3
  0
 0
 
- itm_dutch_infantry dutch_infantry dutch_infantry 1 p2b_d_dutch_line_inf_body_ranker 0 16842765 0 850 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_dutch_infantry dutch_infantry dutch_infantry 1  p2b_d_dutch_line_inf_body_ranker 0  16842765 0 850 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_dutch_shako dutch_shako dutch_shako 1 p2b_d_dutch_inf_shako_ranker 0 68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_dutch_shako dutch_shako dutch_shako 1  p2b_d_dutch_inf_shako_ranker 0  68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_dutch_british_officer_shako British_Footguards_officer_shako British_Footguards_officer_shako 1 p2b_m_british_shako_grenadier 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_dutch_british_officer_shako British_Footguards_officer_shako British_Footguards_officer_shako 1  p2b_m_british_shako_grenadier 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2655,27 +2655,27 @@ itemsfile version 3
  0
 0
 
- itm_dutch_officer dutch_officer dutch_officer 1 p2b_d_dutch_officer_uniform 0 16842765 0 1000 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_dutch_officer dutch_officer dutch_officer 1  p2b_d_dutch_officer_uniform 0  16842765 0 1000 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_dutch_carabineer dutch_carabineer dutch_carabineer 1 p2b_d_dutch_carabineer_uniform 0 16842765 0 1000 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_dutch_carabineer dutch_carabineer dutch_carabineer 1  p2b_d_dutch_carabineer_uniform 0  16842765 0 1000 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_dutch_carabineer_helmet dutch_carabineer_helmet dutch_carabineer_helmet 1 p2b_d_dutch_chevauxlegers_helmet 0 65548 0 100 123731968 1.000000 100 24 0 0 0 0 0 0 0 0 0 0 
+ itm_dutch_carabineer_helmet dutch_carabineer_helmet dutch_carabineer_helmet 1  p2b_d_dutch_chevauxlegers_helmet 0  65548 0 100 123731968 1.000000 100 24 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_guard_ranker British_Guard_ranker British_Guard_ranker 1 p2b_m_british_coat_guard 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_british_guard_ranker British_Guard_ranker British_Guard_ranker 1  p2b_m_british_coat_guard 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_officer_uniform British_kgl_Officer_uniform British_kgl_Officer_uniform 1 p2b_m_british_coat_officer 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_british_officer_uniform British_kgl_Officer_uniform British_kgl_Officer_uniform 1  p2b_m_british_coat_officer 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_guard_officer British_Guard_Officer British_Guard_Officer 1 p2b_m_british_coat_officer 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_british_guard_officer British_Guard_Officer British_Guard_Officer 1  p2b_m_british_coat_officer 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2683,27 +2683,27 @@ itemsfile version 3
  0
 0
 
- itm_british_footguards_drummer British_Footguards_drummer British_Footguards_drummer 1 p2b_m_british_coat_drummerline 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_british_footguards_drummer British_Footguards_drummer British_Footguards_drummer 1  p2b_m_british_coat_drummerline 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_95th_rifles_officer 95th_Rifles_Officer 95th_Rifles_Officer 1 p2b_m_british_coat_rifleoff 0 16842765 0 1000 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_95th_rifles_officer 95th_Rifles_Officer 95th_Rifles_Officer 1  p2b_m_british_coat_rifleoff 0  16842765 0 1000 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_rifle_ranker 95th_Rifles_ranker 95th_Rifles_ranker 1 p2b_m_british_coat_rifle 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_british_rifle_ranker 95th_Rifles_ranker 95th_Rifles_ranker 1  p2b_m_british_coat_rifle 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_rifle_sarge 95th_Rifles_Chosen_Man 95th_Rifles_Chosen_Man 1 p2b_m_british_coat_rifleserg 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_british_rifle_sarge 95th_Rifles_Chosen_Man 95th_Rifles_Chosen_Man 1  p2b_m_british_coat_rifleserg 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_95th_private_shako 95th_Shako_ranker 95th_Shako_ranker 1 p2b_m_british_shako_rifle 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_95th_private_shako 95th_Shako_ranker 95th_Shako_ranker 1  p2b_m_british_shako_rifle 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_95th_officer_shako 95th_Officer_Shako 95th_Officer_Shako 1 p2b_m_british_shako_rifleoff 0 16842764 0 200 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_95th_officer_shako 95th_Officer_Shako 95th_Officer_Shako 1  p2b_m_british_shako_rifleoff 0  16842764 0 200 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2712,15 +2712,15 @@ itemsfile version 3
 1
 -51.000000  28 600 1 1152921504606847102 720 2 1 27 721 2 1 110 2105 2 144115188075857085 2 4 0 2147483678 2 144115188075857085 90 1969 3 1008806316530991139 1 15 5 0 2147483678 2 144115188075857085 150 1969 3 1008806316530991139 1 6 5 0 1969 3 1008806316530991139 1 2 3 0 720 2 1 -40 721 2 1 -100 1969 3 1008806316530991177 1 15 720 2 1 25 721 2 1 120 1969 3 1008806316530991143 1 15 720 2 1 27 721 2 1 130 1969 3 1008806316530991142 1 15 720 2 1 -50 721 2 1 -240 1969 3 1008806316530991145 1 15 720 2 1 6 721 2 1 122 1969 3 1008806316530991145 1 15 
 
- itm_british_33_stovepipe British_Shako British_Shako 1 p2b_m_stovepipe 0 68736319500 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_british_33_stovepipe British_Shako British_Shako 1  p2b_m_stovepipe 0  68736319500 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_lifeguards_helmet Lifeguards_Helmet Lifeguards_Helmet 1 p2b_m_british_bicorne_dragoon 0 16842764 0 100 123731968 1.000000 100 18 0 0 0 0 0 0 0 0 0 0 
+ itm_lifeguards_helmet Lifeguards_Helmet Lifeguards_Helmet 1  p2b_m_british_bicorne_dragoon 0  16842764 0 100 123731968 1.000000 100 18 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_lifeguards british_lifeguards british_lifeguards 1 p2b_m_british_coat_dragoonguard 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_british_lifeguards british_lifeguards british_lifeguards 1  p2b_m_british_coat_dragoonguard 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2732,15 +2732,15 @@ itemsfile version 3
  0
 0
 
- itm_british_highland_ranker Highlander_ranker Highlander_ranker 1 p2b_m_british_coat_highlander 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_british_highland_ranker Highlander_ranker Highlander_ranker 1  p2b_m_british_coat_highlander 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_highland_bonnet Highland_Bonnet Highland_Bonnet 1 p2b_m_bonnet_kilmarnock 0 16842764 0 100 123731968 1.000000 100 10 0 0 0 0 0 0 0 0 0 0 
+ itm_highland_bonnet Highland_Bonnet Highland_Bonnet 1  p2b_m_bonnet_kilmarnock 0  16842764 0 100 123731968 1.000000 100 10 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_busby busby busby 1 p2b_m_british_colpack_hussar 0 68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_busby busby busby 1  p2b_m_british_colpack_hussar 0  68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2748,7 +2748,7 @@ itemsfile version 3
  0
 0
 
- itm_british_15th_hussar british_15th_hussar british_15th_hussar 1 p2b_m_british_coat_hussar 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_british_15th_hussar british_15th_hussar british_15th_hussar 1  p2b_m_british_coat_hussar 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2756,11 +2756,11 @@ itemsfile version 3
  0
 0
 
- itm_general_de_brigade general_de_brigade general_de_brigade 1 p2b_m_french_coat_general 0 16842765 0 1000 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_general_de_brigade general_de_brigade general_de_brigade 1  p2b_m_french_coat_general 0  16842765 0 1000 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_general_de_brigade_bicorne general_de_brigade_bicorne general_de_brigade_bicorne 1 p2b_m_bicorne_french_generalfancy 0 69256413196 0 1000 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_general_de_brigade_bicorne general_de_brigade_bicorne general_de_brigade_bicorne 1  p2b_m_bicorne_french_generalfancy 0  69256413196 0 1000 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2772,7 +2772,7 @@ itemsfile version 3
  0
 0
 
- itm_french_officer_colpack french_officer_colpack french_officer_colpack 1 p2b_m_french_colpack_chasoff 0 68719542284 0 1000 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_french_officer_colpack french_officer_colpack french_officer_colpack 1  p2b_m_french_colpack_chasoff 0  68719542284 0 1000 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2840,7 +2840,7 @@ itemsfile version 3
  0
 0
 
- itm_prussian_staff_officer prussian_staff_officer prussian_staff_officer 1 p2b_m_prussian_coat_lineofficer 0 16842765 0 1000 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_prussian_staff_officer prussian_staff_officer prussian_staff_officer 1  p2b_m_prussian_coat_lineofficer 0  16842765 0 1000 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2850,11 +2850,11 @@ itemsfile version 3
 -51.000000  5 600 1 1152921504606847155 720 2 1 27 721 2 1 110 1969 3 1008806316530991139 1 25 1969 3 1008806316530991143 1 20 
 -52.000000  2 2071 1 1224979098644774912 1 4 936748722493063814 1224979098644774912 7 110 
 
- itm_prussian_feldmarschal prussian_feldmarschal prussian_feldmarschal 1 p2b_m_prussian_coat_general 0 16842765 0 1000 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_prussian_feldmarschal prussian_feldmarschal prussian_feldmarschal 1  p2b_m_prussian_coat_general 0  16842765 0 1000 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_blucher_cap Blucher_Cap Blucher_Cap 1 p2b_m_nwe_pruss_landwehr_elbe_hat 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_blucher_cap Blucher_Cap Blucher_Cap 1  p2b_m_nwe_pruss_landwehr_elbe_hat 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2870,15 +2870,15 @@ itemsfile version 3
  0
 0
 
- itm_brunswick_hussar brunswick_hussar brunswick_hussar 1 p2b_g_brunswick_coat_hussarofficer 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_brunswick_hussar brunswick_hussar brunswick_hussar 1  p2b_g_brunswick_coat_hussarofficer 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_brunswicker_lancer Brunswicker_Lancer Brunswicker_Lancer 1 p2b_g_nwe_pruss_brun_lancer_ranker 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_brunswicker_lancer Brunswicker_Lancer Brunswicker_Lancer 1  p2b_g_nwe_pruss_brun_lancer_ranker 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_brunswicker_czapka brunswicker_czapka brunswicker_czapka 1 p2b_g_nwe_pruss_brun_lancer_czapka_ranker 0 65548 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_brunswicker_czapka brunswicker_czapka brunswicker_czapka 1  p2b_g_nwe_pruss_brun_lancer_czapka_ranker 0  65548 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2886,11 +2886,11 @@ itemsfile version 3
  0
 0
 
- itm_brunswicker_cap Brunswicker_Cap Brunswicker_Cap 1 p2b_g_brunswick_corsehut 0 65548 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_brunswicker_cap Brunswicker_Cap Brunswicker_Cap 1  p2b_g_brunswick_corsehut 0  65548 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_brunswicker_shako Brunswicker_Shako Brunswicker_Shako 1 p2b_g_brunswick_shako 0 65548 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_brunswicker_shako Brunswicker_Shako Brunswicker_Shako 1  p2b_g_brunswick_shako 0  65548 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2898,7 +2898,7 @@ itemsfile version 3
  0
 0
 
- itm_brunswicker_leib_battalion brunswicker_leib_battalion brunswicker_leib_battalion 1 p2b_g_brunswick_coat_line 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_brunswicker_leib_battalion brunswicker_leib_battalion brunswicker_leib_battalion 1  p2b_g_brunswick_coat_line 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2906,35 +2906,35 @@ itemsfile version 3
  0
 0
 
- itm_brunswicker_officer brunswicker_officer brunswicker_officer 1 p2b_g_brunswick_coat_officer 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_brunswicker_officer brunswicker_officer brunswicker_officer 1  p2b_g_brunswick_coat_officer 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_oilskin_covered_belgic Belgic_Shako Belgic_Shako 1 p2b_m_british_shako_fusilier 0 68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_oilskin_covered_belgic Belgic_Shako Belgic_Shako 1  p2b_m_british_shako_fusilier 0  68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_hungarian_hussar_ostor Hungarian_Hussar_Dolmany Hungarian_Hussar_Dolmany 1 p2b_m_aust_coat_hussar 0 16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0 
+ itm_hungarian_hussar_ostor Hungarian_Hussar_Dolmany Hungarian_Hussar_Dolmany 1  p2b_m_aust_coat_hussar 0  16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_hungarian_hussar_officer Hungarian_Officer_Dolmany Hungarian_Officer_Dolmany 1 p2b_m_nwe_aust_hussar12_officer 0 16842765 0 200 771751936 3.000000 100 0 20 5 0 0 0 0 0 0 0 0 
+ itm_hungarian_hussar_officer Hungarian_Officer_Dolmany Hungarian_Officer_Dolmany 1  p2b_m_nwe_aust_hussar12_officer 0  16842765 0 200 771751936 3.000000 100 0 20 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_hungarian_hussar_sima Hungarian_Hussar_Dolmany Hungarian_Hussar_Dolmany 1 p2b_m_nwe_aust_hussar12 0 16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0 
+ itm_hungarian_hussar_sima Hungarian_Hussar_Dolmany Hungarian_Hussar_Dolmany 1  p2b_m_nwe_aust_hussar12 0  16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_polish_uhlan_ostor Polish_Uhlan_Uniform Polish_Uhlan_Uniform 1 p2b_m_aust_coat_uhlan 0 16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0 
+ itm_polish_uhlan_ostor Polish_Uhlan_Uniform Polish_Uhlan_Uniform 1  p2b_m_aust_coat_uhlan 0  16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_polish_uhlan_sima Polish_Uhlan_Uniform Polish_Uhlan_Uniform 1 p2b_m_aust_coat_uhlan 0 16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0 
+ itm_polish_uhlan_sima Polish_Uhlan_Uniform Polish_Uhlan_Uniform 1  p2b_m_aust_coat_uhlan 0  16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_polish_uhlan_officer Polish_Uhlan_Officer Polish_Uhlan_Officer 1 p2b_m_aust_coat_uhlan 0 16842765 0 200 771751936 3.000000 100 0 20 5 0 0 0 0 0 0 0 0 
+ itm_polish_uhlan_officer Polish_Uhlan_Officer Polish_Uhlan_Officer 1  p2b_m_aust_coat_uhlan 0  16842765 0 200 771751936 3.000000 100 0 20 5 0 0 0 0 0 0 0 0
  0
 0
 
@@ -2952,163 +2952,163 @@ itemsfile version 3
  0
 0
 
- itm_hung_hussar_shako_sima Hungarian_Hussar_Shako Hungarian_Hussar_Shako 1 p2b_m_aust_shako_hussar 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_hung_hussar_shako_sima Hungarian_Hussar_Shako Hungarian_Hussar_Shako 1  p2b_m_aust_shako_hussar 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_hung_hussar_shako_redtoll_aranysav Hungarian_Hussar_Shako Hungarian_Hussar_Shako 1 p2b_m_aust_shako_hussar_oak 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_hung_hussar_shako_redtoll_aranysav Hungarian_Hussar_Shako Hungarian_Hussar_Shako 1  p2b_m_aust_shako_hussar_oak 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_hung_hussar_shako_duplasav Hungarian_Hussar_Shako Hungarian_Hussar_Shako 1 p2b_m_nwe_aust_hussar12_shako_ranker 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_hung_hussar_shako_duplasav Hungarian_Hussar_Shako Hungarian_Hussar_Shako 1  p2b_m_nwe_aust_hussar12_shako_ranker 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_hung_officier_shako_hussar Hungarian_Officier_Shako Hungarian_Officier_Shako 1 p2b_m_nwe_aust_hussar12_shako_officer 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_hung_officier_shako_hussar Hungarian_Officier_Shako Hungarian_Officier_Shako 1  p2b_m_nwe_aust_hussar12_shako_officer 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_polish_uhlan_redtoll_czapka Polish_Uhlan_Czapka Polish_Uhlan_Czapka 1 p2b_m_aust_czapka_uhlan 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_polish_uhlan_redtoll_czapka Polish_Uhlan_Czapka Polish_Uhlan_Czapka 1  p2b_m_aust_czapka_uhlan 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_polish_uhlan_czapka_sima Polish_Uhlan_Czapka Polish_Uhlan_Czapka 1 p2b_m_aust_czapka_uhlan 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_polish_uhlan_czapka_sima Polish_Uhlan_Czapka Polish_Uhlan_Czapka 1  p2b_m_aust_czapka_uhlan 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_polish_uhlan_czapka_officier Polish_Officier_Czapka Polish_Officier_Czapka 1 p2b_m_aust_czapka_uhlan 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_polish_uhlan_czapka_officier Polish_Officier_Czapka Polish_Officier_Czapka 1  p2b_m_aust_czapka_uhlan 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_grenadier_sima Austrian_Grenadier Austrian_Grenadier 1 p2b_m_aust_coat_gren 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_grenadier_sima Austrian_Grenadier Austrian_Grenadier 1  p2b_m_aust_coat_gren 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_grenadier_bearskin Austrian_grenadier_bearskin Austrian_grenadier_bearskin 1 p2b_m_aust_bearskin_grenadier 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_austrian_grenadier_bearskin Austrian_grenadier_bearskin Austrian_grenadier_bearskin 1  p2b_m_aust_bearskin_grenadier 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_cavalry_boots Austrian_cavalry_boots Austrian_cavalry_boots 1 p2b_m_aust_trousers_cavalry 0 536940302 0 120 100663296 1.000000 100 0 0 16 0 0 0 0 0 0 0 0 
+ itm_austrian_cavalry_boots Austrian_cavalry_boots Austrian_cavalry_boots 1  p2b_m_aust_trousers_cavalry 0  536940302 0 120 100663296 1.000000 100 0 0 16 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_cuirassier_ranker Austrian_cuirassier_ranker Austrian_cuirassier_ranker 1 p2b_m_aust_coat_cuirassier 0 16842765 0 100 704643072 3.000000 100 0 44 5 0 0 0 0 0 0 0 0 
+ itm_austrian_cuirassier_ranker Austrian_cuirassier_ranker Austrian_cuirassier_ranker 1  p2b_m_aust_coat_cuirassier 0  16842765 0 100 704643072 3.000000 100 0 44 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_cuirassier_officer Austrian_cuirassier_officer Austrian_cuirassier_officer 1 p2b_m_aust_coat_cuirofficer 0 16842765 0 100 704643072 3.000000 100 0 44 5 0 0 0 0 0 0 0 0 
+ itm_austrian_cuirassier_officer Austrian_cuirassier_officer Austrian_cuirassier_officer 1  p2b_m_aust_coat_cuirofficer 0  16842765 0 100 704643072 3.000000 100 0 44 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_dragoon Austrian_dragoon Austrian_dragoon 1 p2b_m_aust_coat_dragoon 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_dragoon Austrian_dragoon Austrian_dragoon 1  p2b_m_aust_coat_dragoon 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_dragoon_trumpeter Austrian_dragoon Austrian_dragoon 1 p2b_m_aust_coat_dragoon 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_dragoon_trumpeter Austrian_dragoon Austrian_dragoon 1  p2b_m_aust_coat_dragoon 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_grenadier_officer Austrian_grenadier_officer Austrian_grenadier_officer 1 p2b_m_aust_coat_fieldofficer 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_grenadier_officer Austrian_grenadier_officer Austrian_grenadier_officer 1  p2b_m_aust_coat_fieldofficer 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_honved_hungarian Hungarian_grenzer Hungarian_grenzer 1 p2b_m_aust_coat_grenzer 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_honved_hungarian Hungarian_grenzer Hungarian_grenzer 1  p2b_m_aust_coat_grenzer 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_hungarian_nco_honved Hungarian_grenzer_uniform Hungarian_grenzer_uniform 1 p2b_m_aust_coat_grenzer 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_hungarian_nco_honved Hungarian_grenzer_uniform Hungarian_grenzer_uniform 1  p2b_m_aust_coat_grenzer 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_honved_officer_hungarian Hungarian_Grenzer_Officier Hungarian_Grenzer_Officier 1 p2b_m_aust_coat_lineofficer 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_honved_officer_hungarian Hungarian_Grenzer_Officier Hungarian_Grenzer_Officier 1  p2b_m_aust_coat_lineofficer 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_hungarian_pants Hungarian_pants Hungarian_pants 1 p2b_m_aust_trousers_hung 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_austrian_hungarian_pants Hungarian_pants Hungarian_pants 1  p2b_m_aust_trousers_hung 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_hungarian_officer_boots Hungarian_officer_boots Hungarian_officer_boots 1 p2b_m_aust_boots_lineofficer 0 536940302 0 120 100663296 1.000000 100 0 0 16 0 0 0 0 0 0 0 0 
+ itm_austrian_hungarian_officer_boots Hungarian_officer_boots Hungarian_officer_boots 1  p2b_m_aust_boots_lineofficer 0  536940302 0 120 100663296 1.000000 100 0 0 16 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_infantry Austrian_Infantry Austrian_Infantry 1 p2b_m_aust_coat_line 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_infantry Austrian_Infantry Austrian_Infantry 1  p2b_m_aust_coat_line 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_infantry_nco Austrian_infantry_nco Austrian_infantry_nco 1 p2b_m_aust_coat_line2 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_infantry_nco Austrian_infantry_nco Austrian_infantry_nco 1  p2b_m_aust_coat_line2 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_infantry_officer Austrian_infantry_officer Austrian_infantry_officer 1 p2b_m_aust_coat_lineofficer 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_infantry_officer Austrian_infantry_officer Austrian_infantry_officer 1  p2b_m_aust_coat_lineofficer 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_jaeger Austrian_jaeger Austrian_jaeger 1 p2b_m_aust_coat_jager 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_jaeger Austrian_jaeger Austrian_jaeger 1  p2b_m_aust_coat_jager 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_jaeger_officer Austrian_jaeger_officer Austrian_jaeger_officer 1 p2b_m_aust_coat_jagerofficer 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_jaeger_officer Austrian_jaeger_officer Austrian_jaeger_officer 1  p2b_m_aust_coat_jagerofficer 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_jaeger_nco Austrian_jaeger_nco Austrian_jaeger_nco 1 p2b_m_aust_coat_jager 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_jaeger_nco Austrian_jaeger_nco Austrian_jaeger_nco 1  p2b_m_aust_coat_jager 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_jaeger_officer_boots Austrian_jaeger_officer_boots Austrian_jaeger_officer_boots 1 p2b_m_aust_gaiters_jager 0 536940302 0 120 100663296 1.000000 100 0 0 16 0 0 0 0 0 0 0 0 
+ itm_austrian_jaeger_officer_boots Austrian_jaeger_officer_boots Austrian_jaeger_officer_boots 1  p2b_m_aust_gaiters_jager 0  536940302 0 120 100663296 1.000000 100 0 0 16 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_jaeger_pants Austrian_jaeger_pants Austrian_jaeger_pants 1 p2b_m_aust_gaiters_jager 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_austrian_jaeger_pants Austrian_jaeger_pants Austrian_jaeger_pants 1  p2b_m_aust_gaiters_jager 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_aus_arty_bicorn Austrian_bicorne Austrian_bicorne 1 p2b_m_aust_bicorne_officer 0 553713676 0 1000 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_aus_arty_bicorn Austrian_bicorne Austrian_bicorne 1  p2b_m_aust_bicorne_officer 0  553713676 0 1000 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_aus_arty_cap_bicorn Austrian_bicorne Austrian_bicorne 1 p2b_m_aust_bicorne_officer 0 553713676 0 1000 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_aus_arty_cap_bicorn Austrian_bicorne Austrian_bicorne 1  p2b_m_aust_bicorne_officer 0  553713676 0 1000 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_jaeger_hat_austrian Jaeger_Hat Jaeger_Hat 1 p2b_m_aust_hat_landwehr 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_jaeger_hat_austrian Jaeger_Hat Jaeger_Hat 1  p2b_m_aust_hat_landwehr 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_cavalry_helmet_ranker Austrian_cavalry_helmet_ranker Austrian_cavalry_helmet_ranker 1 p2b_m_helmet_aust_cavalry 0 16842764 0 100 123731968 1.000000 100 30 0 0 0 0 0 0 0 0 0 0 
+ itm_austrian_cavalry_helmet_ranker Austrian_cavalry_helmet_ranker Austrian_cavalry_helmet_ranker 1  p2b_m_helmet_aust_cavalry 0  16842764 0 100 123731968 1.000000 100 30 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_aus_cavalry_helmet_officer Austrian_cavalry_helmet_officer Austrian_cavalry_helmet_officer 1 p2b_m_aust_helm_cavofficer 0 16842764 0 100 123731968 1.000000 100 30 0 0 0 0 0 0 0 0 0 0 
+ itm_aus_cavalry_helmet_officer Austrian_cavalry_helmet_officer Austrian_cavalry_helmet_officer 1  p2b_m_aust_helm_cavofficer 0  16842764 0 100 123731968 1.000000 100 30 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_hungarian_officier_honved_hat Hungarian_officier_honved_hat Hungarian_officier_honved_hat 1 p2b_m_aust_shako_hung 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_hungarian_officier_honved_hat Hungarian_officier_honved_hat Hungarian_officier_honved_hat 1  p2b_m_aust_shako_hung 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_hungarian_grenzer_ranker_hat Hungarian_grenzer_ranker_hat Hungarian_grenzer_ranker_hat 1 p2b_m_aust_shako_grenzer 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_hungarian_grenzer_ranker_hat Hungarian_grenzer_ranker_hat Hungarian_grenzer_ranker_hat 1  p2b_m_aust_shako_grenzer 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_aus_infantry_ranker_hat Austrian_infantry_ranker_hat Austrian_infantry_ranker_hat 1 p2b_m_helmet_aust_line 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_aus_infantry_ranker_hat Austrian_infantry_ranker_hat Austrian_infantry_ranker_hat 1  p2b_m_helmet_aust_line 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_aus_infantry_nco_duplasavos Austrian_infantry_nco_hat Austrian_infantry_nco_hat 1 p2b_m_aust_shako_hung 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_aus_infantry_nco_duplasavos Austrian_infantry_nco_hat Austrian_infantry_nco_hat 1  p2b_m_aust_shako_hung 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_aus_infantry_officer Austrian_infantry_officer_hat Austrian_infantry_officer_hat 1 p2b_m_aust_bicorne_officer 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_aus_infantry_officer Austrian_infantry_officer_hat Austrian_infantry_officer_hat 1  p2b_m_aust_bicorne_officer 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_aus_tyrol_hat Austian_Jaeger_hat Austian_Jaeger_hat 1 p2b_m_tyrol_hat_fedora 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_aus_tyrol_hat Austian_Jaeger_hat Austian_Jaeger_hat 1  p2b_m_tyrol_hat_fedora 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_aus_tyrol_hat_officer Austrian_Jaeger_hat_officier Austrian_Jaeger_hat_officier 1 p2b_m_tyrol_hat_fedora 0 553713676 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_aus_tyrol_hat_officer Austrian_Jaeger_hat_officier Austrian_Jaeger_hat_officier 1  p2b_m_tyrol_hat_fedora 0  553713676 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -3214,248 +3214,248 @@ itemsfile version 3
  0
 0
 
- itm_french_hussards_ranker French_Hussards_ranker French_Hussards_ranker 1 p2b_m_french_coat_hussar 0 16842765 0 100 704643236 3.000000 100 0 12 5 0 0 0 0 0 0 0 0 
+ itm_french_hussards_ranker French_Hussards_ranker French_Hussards_ranker 1  p2b_m_french_coat_hussar 0  16842765 0 100 704643236 3.000000 100 0 12 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_hussards_officer_pants French_Hussards_officer_pants French_Hussards_officer_pants 1 p2b_m_french_boots_hussarofficer 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_french_hussards_officer_pants French_Hussards_officer_pants French_Hussards_officer_pants 1  p2b_m_french_boots_hussarofficer 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_hussards_ranker_pants French_Hussards_ranker_pants French_Hussards_ranker_pants 1 p2b_m_french_overalls_lightcavalry 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_french_hussards_ranker_pants French_Hussards_ranker_pants French_Hussards_ranker_pants 1  p2b_m_french_overalls_lightcavalry 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_brown_french_hussards_trumpeter_pants_ French_Hussards_trumpeter_pants French_Hussards_trumpeter_pants 1 p2b_m_french_overalls_lightcavalry 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_brown_french_hussards_trumpeter_pants_ French_Hussards_trumpeter_pants French_Hussards_trumpeter_pants 1  p2b_m_french_overalls_lightcavalry 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_hussards_trumpeter French_Hussards_Dolmany French_Hussards_Dolmany 1 p2b_m_french_coat_hussarkinski 0 16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0 
+ itm_french_hussards_trumpeter French_Hussards_Dolmany French_Hussards_Dolmany 1  p2b_m_french_coat_hussarkinski 0  16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_voltigeur_pants French_Voltigeur_pants French_Voltigeur_pants 1 p2b_m_french_gaiters_voltigeur 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_french_voltigeur_pants French_Voltigeur_pants French_Voltigeur_pants 1  p2b_m_french_gaiters_voltigeur 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_voltigeur_officer_pants French_Voltigeur_Officer_pants French_Voltigeur_Officer_pants 1 p2b_m_french_boots_lineofficer 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_french_voltigeur_officer_pants French_Voltigeur_Officer_pants French_Voltigeur_Officer_pants 1  p2b_m_french_boots_lineofficer 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_guard_bearskin_officier French_Guard_Bearskin_Officier French_Guard_Bearskin_Officier 1 p2b_m_bearskin_guardofficer 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_french_guard_bearskin_officier French_Guard_Bearskin_Officier French_Guard_Bearskin_Officier 1  p2b_m_bearskin_guardofficer 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_guard_bearskin_ranker French_Guard_Bearskin French_Guard_Bearskin 1 p2b_m_bearskin_guard 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_french_guard_bearskin_ranker French_Guard_Bearskin French_Guard_Bearskin 1  p2b_m_bearskin_guard 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_carabineer_officer_helmet French_Carabineer_Officer_Helmet French_Carabineer_Officer_Helmet 1 p2b_m_bearskin_carabinier 0 16842764 0 100 123731968 1.000000 100 24 0 0 0 0 0 0 0 0 0 0 
+ itm_french_carabineer_officer_helmet French_Carabineer_Officer_Helmet French_Carabineer_Officer_Helmet 1  p2b_m_bearskin_carabinier 0  16842764 0 100 123731968 1.000000 100 24 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_carabineer_ranker French_Carabineer_ranker_helmet French_Carabineer_ranker_helmet 1 p2b_m_bearskin_carab 0 16842764 0 100 123731968 1.000000 100 24 0 0 0 0 0 0 0 0 0 0 
+ itm_french_carabineer_ranker French_Carabineer_ranker_helmet French_Carabineer_ranker_helmet 1  p2b_m_bearskin_carab 0  16842764 0 100 123731968 1.000000 100 24 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_carabineer_trumpeter French_Carabineer_trumpeter_helmet French_Carabineer_trumpeter_helmet 1 p2b_m_bearskin_carab 0 16842764 0 100 123731968 1.000000 100 24 0 0 0 0 0 0 0 0 0 0 
+ itm_french_carabineer_trumpeter French_Carabineer_trumpeter_helmet French_Carabineer_trumpeter_helmet 1  p2b_m_bearskin_carab 0  16842764 0 100 123731968 1.000000 100 24 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_whiteloszor_cuirassier_helmet_trumpeter French_Cuirassier_Helmet_trumpeter French_Cuirassier_Helmet_trumpeter 1 p2b_m_cuirassier_casque 0 16846604 0 100 123731968 1.000000 100 30 0 0 0 0 0 0 0 0 0 0 
+ itm_whiteloszor_cuirassier_helmet_trumpeter French_Cuirassier_Helmet_trumpeter French_Cuirassier_Helmet_trumpeter 1  p2b_m_cuirassier_casque 0  16846604 0 100 123731968 1.000000 100 30 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_hussard_bearskin_officer French_Hussard_Bearskin_officer French_Hussard_Bearskin_officer 1 p2b_m_french_colpack_hussar 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_french_hussard_bearskin_officer French_Hussard_Bearskin_officer French_Hussard_Bearskin_officer 1  p2b_m_french_colpack_hussar 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_sima_french_hussard_shako French_Hussard_Shako French_Hussard_Shako 1 p2b_m_french_shako_hussar 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_sima_french_hussard_shako French_Hussard_Shako French_Hussard_Shako 1  p2b_m_french_shako_hussar 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_tollas_french_hussard_shako_ranker French_Hussard_Shako_ranker French_Hussard_Shako_ranker 1 p2b_m_french_shako_hussar 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_tollas_french_hussard_shako_ranker French_Hussard_Shako_ranker French_Hussard_Shako_ranker 1  p2b_m_french_shako_hussar 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_blue_french_hussard_shako_trumpeter French_Hussard_Shako_trumpeter French_Hussard_Shako_trumpeter 1 p2b_m_french_shako_hussar 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_blue_french_hussard_shako_trumpeter French_Hussard_Shako_trumpeter French_Hussard_Shako_trumpeter 1  p2b_m_french_shako_hussar 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_carabineer_officer French_Carabineer_officer French_Carabineer_officer 1 p2b_m_french_coat_carabinier_serg 0 16842765 0 100 704643236 3.000000 100 0 55 5 0 0 0 0 0 0 0 0 
+ itm_french_carabineer_officer French_Carabineer_officer French_Carabineer_officer 1  p2b_m_french_coat_carabinier_serg 0  16842765 0 100 704643236 3.000000 100 0 55 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_fr_carabineer_porte_aigle French_Carabineer_armor French_Carabineer_armor 1 p2b_m_french_coat_carabinier_serg 0 16842765 0 100 704643236 3.000000 100 0 55 5 0 0 0 0 0 0 0 0 
+ itm_fr_carabineer_porte_aigle French_Carabineer_armor French_Carabineer_armor 1  p2b_m_french_coat_carabinier_serg 0  16842765 0 100 704643236 3.000000 100 0 55 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_fr_carabineer_ranker French_Carabineer_ranker French_Carabineer_ranker 1 p2b_m_french_coat_carab 0 16842765 0 100 704643236 3.000000 100 0 55 5 0 0 0 0 0 0 0 0 
+ itm_fr_carabineer_ranker French_Carabineer_ranker French_Carabineer_ranker 1  p2b_m_french_coat_carab 0  16842765 0 100 704643236 3.000000 100 0 55 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_guard_officier French_Guard_Officier French_Guard_Officier 1 p2b_m_french_coat_grogofficer 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_french_guard_officier French_Guard_Officier French_Guard_Officier 1  p2b_m_french_coat_grogofficer 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_grap_pants French_Guard_pants French_Guard_pants 1 p2b_m_french_trousers_grog 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_french_grap_pants French_Guard_pants French_Guard_pants 1  p2b_m_french_trousers_grog 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_basic_infantry_pants French_basic_infantry_pants French_basic_infantry_pants 1 p2b_m_french_gaiters 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_french_basic_infantry_pants French_basic_infantry_pants French_basic_infantry_pants 1  p2b_m_french_gaiters 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_russian_hussar_pants Russian_hussar_pants Russian_hussar_pants 1 p2b_m_russian_boots_guardhussar 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_russian_hussar_pants Russian_hussar_pants Russian_hussar_pants 1  p2b_m_russian_boots_guardhussar 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_russian_hussar_officier_pants Russian_hussar_officier_pants Russian_hussar_officier_pants 1 p2b_m_russian_boots_guardhussar 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_russian_hussar_officier_pants Russian_hussar_officier_pants Russian_hussar_officier_pants 1  p2b_m_russian_boots_guardhussar 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_russian_hussar_officier Russian_hussar_officier Russian_hussar_officier 1 p2b_m_russian_coat_guardhussar 0 16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0 
+ itm_russian_hussar_officier Russian_hussar_officier Russian_hussar_officier 1  p2b_m_russian_coat_guardhussar 0  16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_russian_hussar_ranker Russian_hussar_ranker Russian_hussar_ranker 1 p2b_m_russian_coat_hussar 0 16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0 
+ itm_russian_hussar_ranker Russian_hussar_ranker Russian_hussar_ranker 1  p2b_m_russian_coat_hussar 0  16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_russian_hussar_veteran Russian_Hussar_veteran Russian_Hussar_veteran 1 p2b_m_russian_coat_hussar 0 16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0 
+ itm_russian_hussar_veteran Russian_Hussar_veteran Russian_Hussar_veteran 1  p2b_m_russian_coat_hussar 0  16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_russian_hussar_shako_officier Russian_Officier_Hussar_Shako Russian_Officier_Hussar_Shako 1 p2b_m_russian_shako_hussar 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_russian_hussar_shako_officier Russian_Officier_Hussar_Shako Russian_Officier_Hussar_Shako 1  p2b_m_russian_shako_hussar 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_russian_hussar_shako_veteran Russian_Hussar_Shako_veteran Russian_Hussar_Shako_veteran 1 p2b_m_russian_shako_hussar 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_russian_hussar_shako_veteran Russian_Hussar_Shako_veteran Russian_Hussar_Shako_veteran 1  p2b_m_russian_shako_hussar 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_rus_hussard_ranker_shako Russian_Hussar_Shako_ranker Russian_Hussar_Shako_ranker 1 p2b_m_russian_shako_hussar 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_rus_hussard_ranker_shako Russian_Hussar_Shako_ranker Russian_Hussar_Shako_ranker 1  p2b_m_russian_shako_hussar 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_white_prussian_23_infantry_ranker Prussian_23_infatry_ranker Prussian_23_infatry_ranker 1 p2b_m_prussian_coat_line 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_white_prussian_23_infantry_ranker Prussian_23_infatry_ranker Prussian_23_infatry_ranker 1  p2b_m_prussian_coat_line 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_hussar_carabineer Prussian_Hussar_veteran Prussian_Hussar_veteran 1 p2b_m_prussian_coat_leibhussar 0 16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0 
+ itm_prussian_hussar_carabineer Prussian_Hussar_veteran Prussian_Hussar_veteran 1  p2b_m_prussian_coat_leibhussar 0  16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_hussar_officer Prussian_Hussar_officer Prussian_Hussar_officer 1 p2b_m_prussian_coat_leibhussar_officer 0 16842765 0 100 704643236 3.000000 100 0 20 5 0 0 0 0 0 0 0 0 
+ itm_prussian_hussar_officer Prussian_Hussar_officer Prussian_Hussar_officer 1  p2b_m_prussian_coat_leibhussar_officer 0  16842765 0 100 704643236 3.000000 100 0 20 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_sima_prussian_hussar_officer Prussian_hussar_officer Prussian_hussar_officer 1 p2b_m_prussian_coat_leibhussar_officer 0 16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0 
+ itm_sima_prussian_hussar_officer Prussian_hussar_officer Prussian_hussar_officer 1  p2b_m_prussian_coat_leibhussar_officer 0  16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_hussar_officer_pants Prussian_Hussar_pants Prussian_Hussar_pants 1 p2b_m_prussian_boots_leibhusar_officer 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_prussian_hussar_officer_pants Prussian_Hussar_pants Prussian_Hussar_pants 1  p2b_m_prussian_boots_leibhusar_officer 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_black_officer Prussian_lutzov_Officier Prussian_lutzov_Officier 1 p2b_m_nwe_pruss_freiw_body_officer 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_prussian_black_officer Prussian_lutzov_Officier Prussian_lutzov_Officier 1  p2b_m_nwe_pruss_freiw_body_officer 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_lutzov_ranker Prussian_Lutzov_ranker Prussian_Lutzov_ranker 1 p2b_m_nwe_pruss_freiw_body_ranker 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_prussian_lutzov_ranker Prussian_Lutzov_ranker Prussian_Lutzov_ranker 1  p2b_m_nwe_pruss_freiw_body_ranker 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_lutzov_pants Prussian_lutzov_pants Prussian_lutzov_pants 1 p2b_m_nwe_pruss_freiw_pants 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_prussian_lutzov_pants Prussian_lutzov_pants Prussian_lutzov_pants 1  p2b_m_nwe_pruss_freiw_pants 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_ironcross_prussian_hussar_veteran_shako Prussian_Officier_Shako Prussian_Officier_Shako 1 p2b_m_prussian_shako_musketeer 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_ironcross_prussian_hussar_veteran_shako Prussian_Officier_Shako Prussian_Officier_Shako 1  p2b_m_prussian_shako_musketeer 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_hussar_officer_shako Prussian_Hussar_Officer_Shako Prussian_Hussar_Officer_Shako 1 p2b_m_prussian_shako_leibofficer 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_prussian_hussar_officer_shako Prussian_Hussar_Officer_Shako Prussian_Hussar_Officer_Shako 1  p2b_m_prussian_shako_leibofficer 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_deadhussars_shako Prussian_Deadhussars_Shako Prussian_Deadhussars_Shako 1 p2b_m_prussian_shako_leibhussar 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_prussian_deadhussars_shako Prussian_Deadhussars_Shako Prussian_Deadhussars_Shako 1  p2b_m_prussian_shako_leibhussar 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_shako_dragoon_ranker Prussian_Shako_veteran Prussian_Shako_veteran 1 p2b_m_prussian_shako_dragoon 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_prussian_shako_dragoon_ranker Prussian_Shako_veteran Prussian_Shako_veteran 1  p2b_m_prussian_shako_dragoon 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_landwehr_leather_hat_ironcross Prussian_Cap Prussian_Cap 1 p2b_m_nwe_pruss_landwehr_elbe_hat_2 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_landwehr_leather_hat_ironcross Prussian_Cap Prussian_Cap 1  p2b_m_nwe_pruss_landwehr_elbe_hat_2 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_black_prussian_cap Prussian_Cap Prussian_Cap 1 p2b_m_nwe_pruss_friew_hats 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_black_prussian_cap Prussian_Cap Prussian_Cap 1  p2b_m_nwe_pruss_friew_hats 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_long_land_pattern_musket_musket_w_bayonet Long_Land_Pattern_with_Bayonet Long_Land_Pattern_with_Bayonet 1 p2a_musket_brownbessbayo 0 809566225 555930353664 800 0 11.000000 100 0 0 85 0 0 50 250 0 1 366 0 
+ itm_long_land_pattern_musket_musket_w_bayonet Long_Land_Pattern_with_Bayonet Long_Land_Pattern_with_Bayonet 1  p2a_musket_brownbessbayo 0  809566225 555930353664 800 0 11.000000 100 0 0 85 0 0 50 250 0 1 366 0
  0
 1
 -51.000000  28 600 1 1152921504606847102 720 2 1 27 721 2 1 110 2105 2 144115188075857085 2 4 0 2147483678 2 144115188075857085 90 1969 3 1008806316530991139 1 15 5 0 2147483678 2 144115188075857085 150 1969 3 1008806316530991139 1 6 5 0 1969 3 1008806316530991139 1 2 3 0 720 2 1 -40 721 2 1 -100 1969 3 1008806316530991177 1 15 720 2 1 25 721 2 1 120 1969 3 1008806316530991143 1 15 720 2 1 27 721 2 1 130 1969 3 1008806316530991142 1 15 720 2 1 -50 721 2 1 -240 1969 3 1008806316530991145 1 15 720 2 1 6 721 2 1 122 1969 3 1008806316530991145 1 15 
 
- itm_long_land_pattern_melee Long_Land_Pattern_melee Long_Land_Pattern_melee 1 p2a_musket_brownbessbayo 0 35171598340 9227594167704617200 202 0 1.000000 100 0 0 0 0 22528 89 0 105 0 312 22 
+ itm_long_land_pattern_melee Long_Land_Pattern_melee Long_Land_Pattern_melee 1  p2a_musket_brownbessbayo 0  35171598340 9227594167704617200 202 0 1.000000 100 0 0 0 0 22528 89 0 105 0 312 22
  0
 0
 
- itm_french_45e_officer French_45e_officer French_45e_officer 1 p2b_m_french_coat_linecaptain 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_french_45e_officer French_45e_officer French_45e_officer 1  p2b_m_french_coat_linecaptain 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_brit_hussar_bearskin_ranker British_Hussar_Bearskin British_Hussar_Bearskin 1 p2b_m_british_colpack_hussar 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_brit_hussar_bearskin_ranker British_Hussar_Bearskin British_Hussar_Bearskin 1  p2b_m_british_colpack_hussar 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_brit_hussar_bearskin_trumpeteer British_Hussar_Bearskin British_Hussar_Bearskin 1 p2b_m_british_colpack_hussar 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_brit_hussar_bearskin_trumpeteer British_Hussar_Bearskin British_Hussar_Bearskin 1  p2b_m_british_colpack_hussar 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_kgl_hussar_officer_bearskin British_Hussar_Officer_Bearskin British_Hussar_Officer_Bearskin 1 p2b_m_british_colpack_hussarofficer 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_kgl_hussar_officer_bearskin British_Hussar_Officer_Bearskin British_Hussar_Officer_Bearskin 1  p2b_m_british_colpack_hussarofficer 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_kgl_hussar_officer British_Hussar_officer British_Hussar_officer 1 p2b_m_british_coat_hussar_officer 0 16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0 
+ itm_kgl_hussar_officer British_Hussar_officer British_Hussar_officer 1  p2b_m_british_coat_hussar_officer 0  16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_kgl_hussar_trumpeter British_Hussar_Trumpeter British_Hussar_Trumpeter 1 p2b_m_british_coat_hussar_serg 0 16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0 
+ itm_kgl_hussar_trumpeter British_Hussar_Trumpeter British_Hussar_Trumpeter 1  p2b_m_british_coat_hussar_serg 0  16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_kgl_hussar_ranker British_Hussar_ranker British_Hussar_ranker 1 p2b_m_british_coat_hussar 0 16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0 
+ itm_kgl_hussar_ranker British_Hussar_ranker British_Hussar_ranker 1  p2b_m_british_coat_hussar 0  16842765 0 100 704643236 3.000000 100 0 15 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_kgl_hussar_pants British_Hussar_pants British_Hussar_pants 1 p2b_m_british_overalls_hussar 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_kgl_hussar_pants British_Hussar_pants British_Hussar_pants 1  p2b_m_british_overalls_hussar 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_infantry_ranker British_Infantry_ranker British_Infantry_ranker 1 p2b_m_british_coat_line 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_british_infantry_ranker British_Infantry_ranker British_Infantry_ranker 1  p2b_m_british_coat_line 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_kgl_ranker British_kgl_ranker British_kgl_ranker 1 p2b_m_nwe_brit_infantry14_ranker 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_british_kgl_ranker British_kgl_ranker British_kgl_ranker 1  p2b_m_nwe_brit_infantry14_ranker 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_light_ranker British_Light_ranker British_Light_ranker 1 p2b_m_british_coat_light 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_british_light_ranker British_Light_ranker British_Light_ranker 1  p2b_m_british_coat_light 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_95_rifle_captain_pants British_95_rifle_captain_pants British_95_rifle_captain_pants 1 p2b_m_british_boots_rifleoff 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_british_95_rifle_captain_pants British_95_rifle_captain_pants British_95_rifle_captain_pants 1  p2b_m_british_boots_rifleoff 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_rifle_pants_green British_95_rifle_pants British_95_rifle_pants 1 p2b_m_british_gaiters_rifleman 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_british_rifle_pants_green British_95_rifle_pants British_95_rifle_pants 1  p2b_m_british_gaiters_rifleman 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_rifle_pants_grey British_95_Rifle_pants British_95_Rifle_pants 1 p2b_m_rifleman_trousers 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_british_rifle_pants_grey British_95_Rifle_pants British_95_Rifle_pants 1  p2b_m_rifleman_trousers 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
@@ -3467,11 +3467,11 @@ itemsfile version 3
  0
 0
 
- itm_wellington_coat Wellington_Coat Wellington_Coat 1 p2b_m_british_coat_general 0 16842765 0 1000 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_wellington_coat Wellington_Coat Wellington_Coat 1  p2b_m_british_coat_general 0  16842765 0 1000 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_basic_pants British_Infantry_pants British_Infantry_pants 1 p2b_m_british_trousers_kent 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_british_basic_pants British_Infantry_pants British_Infantry_pants 1  p2b_m_british_trousers_kent 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
@@ -3479,43 +3479,43 @@ itemsfile version 3
  0
 0
 
- itm_austrian_cuirassier_trumpeter Austrian_dragoon Austrian_dragoon 1 p2b_m_nwe_aust_cuirassier5_ranker 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_cuirassier_trumpeter Austrian_dragoon Austrian_dragoon 1  p2b_m_nwe_aust_cuirassier5_ranker 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_infantry_drummer Austrian_infantry_drummer Austrian_infantry_drummer 1 p2b_m_aust_coat_linedrummer 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_infantry_drummer Austrian_infantry_drummer Austrian_infantry_drummer 1  p2b_m_aust_coat_linedrummer 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_grenadier_nco Austrian_grenadier_nco Austrian_grenadier_nco 1 p2b_m_aust_coat_gren_1 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_grenadier_nco Austrian_grenadier_nco Austrian_grenadier_nco 1  p2b_m_aust_coat_gren_1 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_hungarian_honved_drummer Hungarian_Honved_drummer Hungarian_Honved_drummer 1 p2b_m_aust_coat_hungdrummer 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_hungarian_honved_drummer Hungarian_Honved_drummer Hungarian_Honved_drummer 1  p2b_m_aust_coat_hungdrummer 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_hungarian_hussar_flag_bearer Hungarian_Hussar_flag_bearer Hungarian_Hussar_flag_bearer 1 p2b_m_nwe_aust_hussar12_officer 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_hungarian_hussar_flag_bearer Hungarian_Hussar_flag_bearer Hungarian_Hussar_flag_bearer 1  p2b_m_nwe_aust_hussar12_officer 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_infantry_zold_nyak Austrian_infantry Austrian_infantry 1 p2b_m_aust_coat_hungarian 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_infantry_zold_nyak Austrian_infantry Austrian_infantry 1  p2b_m_aust_coat_hungarian 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_infantry_zold_nco Austrian_infantry_nco Austrian_infantry_nco 1 p2b_m_aust_coat_line_4 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_infantry_zold_nco Austrian_infantry_nco Austrian_infantry_nco 1  p2b_m_aust_coat_line_4 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_lightcav Austrian_light_cavalry_ranker Austrian_light_cavalry_ranker 1 p2b_m_aust_coat_chevaux 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_lightcav Austrian_light_cavalry_ranker Austrian_light_cavalry_ranker 1  p2b_m_aust_coat_chevaux 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_lightcav_trumpeter Austrian_light_cavalry_trumpeter Austrian_light_cavalry_trumpeter 1 p2b_m_aust_coat_chevaux 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_lightcav_trumpeter Austrian_light_cavalry_trumpeter Austrian_light_cavalry_trumpeter 1  p2b_m_aust_coat_chevaux 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_cuirassier_flag_bearer Austrian_cuirassier_flag_bearer Austrian_cuirassier_flag_bearer 1 p2b_m_nwe_aust_cuirassier5_officer 0 16842765 0 100 704643236 3.000000 100 0 44 5 0 0 0 0 0 0 0 0 
+ itm_austrian_cuirassier_flag_bearer Austrian_cuirassier_flag_bearer Austrian_cuirassier_flag_bearer 1  p2b_m_nwe_aust_cuirassier5_officer 0  16842765 0 100 704643236 3.000000 100 0 44 5 0 0 0 0 0 0 0 0
  0
 0
 
@@ -3543,59 +3543,59 @@ itemsfile version 3
  0
 0
 
- itm_british_infantry_drum British_infantry_drum British_infantry_drum 1 p2b_m_british_coat_drummerline 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_british_infantry_drum British_infantry_drum British_infantry_drum 1  p2b_m_british_coat_drummerline 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_kgl_drum British_kgl_drum British_kgl_drum 1 p2b_m_british_coat_drummerlight 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_british_kgl_drum British_kgl_drum British_kgl_drum 1  p2b_m_british_coat_drummerlight 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_infantry_flag British_infantry_flagcarrier British_infantry_flagcarrier 1 p2b_m_british_coat_guardserg 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_british_infantry_flag British_infantry_flagcarrier British_infantry_flagcarrier 1  p2b_m_british_coat_guardserg 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_84e_body_flagcarrier french_84e_body_flagcarrier french_84e_body_flagcarrier 1 p2b_m_french_coat_gren_serg 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_french_84e_body_flagcarrier french_84e_body_flagcarrier french_84e_body_flagcarrier 1  p2b_m_french_coat_gren_serg 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_light_dragoon British_Light_Dragoon British_Light_Dragoon 1 p2b_m_british_coat_lightdragoon 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_british_light_dragoon British_Light_Dragoon British_Light_Dragoon 1  p2b_m_british_coat_lightdragoon 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_lancer_body_ranker Polish_Lancer_ranker Polish_Lancer_ranker 1 p2b_m_french_coat_polish 0 16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0 
+ itm_french_lancer_body_ranker Polish_Lancer_ranker Polish_Lancer_ranker 1  p2b_m_french_coat_polish 0  16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_lancer_veteran Polish_Lancer Polish_Lancer 1 p2b_m_polish_coat_uhlan 0 16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0 
+ itm_french_lancer_veteran Polish_Lancer Polish_Lancer 1  p2b_m_polish_coat_uhlan 0  16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_lancer_officer_body Polish_lancer_officer Polish_lancer_officer 1 p2b_m_polish_coat_infantryofficer 0 16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0 
+ itm_french_lancer_officer_body Polish_lancer_officer Polish_lancer_officer 1  p2b_m_polish_coat_infantryofficer 0  16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_lancer_trumpeter Polish_Lancer Polish_Lancer 1 p2b_m_french_coat_polish 0 16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0 
+ itm_french_lancer_trumpeter Polish_Lancer Polish_Lancer 1  p2b_m_french_coat_polish 0  16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_officer_czapka Polish_Lancer_Czapka_officier Polish_Lancer_Czapka_officier 1 p2b_m_french_czapka_polish_officer 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_french_officer_czapka Polish_Lancer_Czapka_officier Polish_Lancer_Czapka_officier 1  p2b_m_french_czapka_polish_officer 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_ranker_czapka Polish_Lancer_Czapka_ranker Polish_Lancer_Czapka_ranker 1 p2b_m_french_czapka_polish 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_french_ranker_czapka Polish_Lancer_Czapka_ranker Polish_Lancer_Czapka_ranker 1  p2b_m_french_czapka_polish 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_trumpeter_czapka Polish_Lancer_Czapka Polish_Lancer_Czapka 1 p2b_m_french_czapka_polish 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_french_trumpeter_czapka Polish_Lancer_Czapka Polish_Lancer_Czapka 1  p2b_m_french_czapka_polish 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_polish_lancer_pants Polish_lancer_pants Polish_lancer_pants 1 p2b_m_polish_trousers_uhlan 0 536940302 0 120 117440512 1.000000 100 0 0 16 0 0 0 0 0 0 0 0 
+ itm_polish_lancer_pants Polish_lancer_pants Polish_lancer_pants 1  p2b_m_polish_trousers_uhlan 0  536940302 0 120 117440512 1.000000 100 0 0 16 0 0 0 0 0 0 0 0
  0
 0
 
- itm_polish_lancer_officer_pants Polish_lancer_officer_pants Polish_lancer_officer_pants 1 p2b_m_polish_trousers_uhlan 0 536940302 0 120 117440512 1.000000 100 0 0 16 0 0 0 0 0 0 0 0 
+ itm_polish_lancer_officer_pants Polish_lancer_officer_pants Polish_lancer_officer_pants 1  p2b_m_polish_trousers_uhlan 0  536940302 0 120 117440512 1.000000 100 0 0 16 0 0 0 0 0 0 0 0
  0
 0
 
@@ -3603,39 +3603,39 @@ itemsfile version 3
  0
 0
 
- itm_bavarian_helmet_sima Bavarian_Helmet Bavarian_Helmet 1 p2b_g_bv_grenader_raupenhelm 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_bavarian_helmet_sima Bavarian_Helmet Bavarian_Helmet 1  p2b_g_bv_grenader_raupenhelm 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_bavarian_helmet_officer Bavarian_helmet_officer Bavarian_helmet_officer 1 p2b_g_bv_oficer_raupenhelm 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_bavarian_helmet_officer Bavarian_helmet_officer Bavarian_helmet_officer 1  p2b_g_bv_oficer_raupenhelm 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_bavarian_helmet_ranker Bavarian_Helmet_ranker Bavarian_Helmet_ranker 1 p2b_g_bv_fusilier_raupenhelm 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_bavarian_helmet_ranker Bavarian_Helmet_ranker Bavarian_Helmet_ranker 1  p2b_g_bv_fusilier_raupenhelm 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_elore_bicorn French_Bicorne French_Bicorne 1 p2b_m_french_bicorne_guardoff 0 553713676 0 1000 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_french_elore_bicorn French_Bicorne French_Bicorne 1  p2b_m_french_bicorne_guardoff 0  553713676 0 1000 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_nappy_hat French_Nappy_hat French_Nappy_hat 1 p2b_m_french_hat_boney 0 553713676 0 1000 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_french_nappy_hat French_Nappy_hat French_Nappy_hat 1  p2b_m_french_hat_boney 0  553713676 0 1000 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_general_body_boney French_general_body_Boney French_general_body_Boney 1 p2b_m_french_coat_napoleon 0 16842765 0 1000 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_french_general_body_boney French_general_body_Boney French_general_body_Boney 1  p2b_m_french_coat_napoleon 0  16842765 0 1000 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_schwarzenberg Schwarzenberg Schwarzenberg 1 p2b_m_aust_coat_general 0 16842765 0 1000 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_schwarzenberg Schwarzenberg Schwarzenberg 1  p2b_m_aust_coat_general 0  16842765 0 1000 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_bavarian_infantry_ranker Bavarian_infantry_ranker Bavarian_infantry_ranker 1 p2b_g_bv_infantry_privat 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_bavarian_infantry_ranker Bavarian_infantry_ranker Bavarian_infantry_ranker 1  p2b_g_bv_infantry_privat 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_45e_drummer French_45e_drummer French_45e_drummer 1 p2b_m_french_coat_musician 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_french_45e_drummer French_45e_drummer French_45e_drummer 1  p2b_m_french_coat_musician 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
@@ -3655,23 +3655,23 @@ itemsfile version 3
  0
 0
 
- itm_prussian_guard_officer_shako Prussian_guard_officer_shako Prussian_guard_officer_shako 1 p2b_m_prussian_shako_guardofficer 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_prussian_guard_officer_shako Prussian_guard_officer_shako Prussian_guard_officer_shako 1  p2b_m_prussian_shako_guardofficer 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_cuirassier_ranker Prussian_Cuirassier_ranker Prussian_Cuirassier_ranker 1 p2b_m_prussian_coat_cuirassier 0 16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0 
+ itm_prussian_cuirassier_ranker Prussian_Cuirassier_ranker Prussian_Cuirassier_ranker 1  p2b_m_prussian_coat_cuirassier 0  16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_cuirassier_trumpeter Prussian_Cuirassier_trumpeter Prussian_Cuirassier_trumpeter 1 p2b_m_prussian_coat_gardeducorps 0 16842765 0 100 771751936 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_prussian_cuirassier_trumpeter Prussian_Cuirassier_trumpeter Prussian_Cuirassier_trumpeter 1  p2b_m_prussian_coat_gardeducorps 0  16842765 0 100 771751936 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_lutzov_drummer Prussian_lutzov_drummer Prussian_lutzov_drummer 1 p2b_m_nwe_pruss_landwehr_elbe_drummer 0 16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0 
+ itm_prussian_lutzov_drummer Prussian_lutzov_drummer Prussian_lutzov_drummer 1  p2b_m_nwe_pruss_landwehr_elbe_drummer 0  16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_asutrian_briquet Hungarian_Briquet Hungarian_Briquet 2 p2a_sabre_austriangrenadier 0 p2a_sabre_austriangrenadierscab 3458764513820540928 4259842 9223388564182532111 100 0 1.500000 100 0 0 0 0 40960 103 0 70 0 286 40 
+ itm_asutrian_briquet Hungarian_Briquet Hungarian_Briquet 2  p2a_sabre_austriangrenadier 0  p2a_sabre_austriangrenadierscab 3458764513820540928  4259842 9223388564182532111 100 0 1.500000 100 0 0 0 0 40960 103 0 70 0 286 40
  0
 0
 
@@ -3679,27 +3679,27 @@ itemsfile version 3
  0
 0
 
- itm_prussian_cavalry_pants Prussian_cavalry_pants Prussian_cavalry_pants 1 p2b_m_prussian_overalls_cavalry 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_prussian_cavalry_pants Prussian_cavalry_pants Prussian_cavalry_pants 1  p2b_m_prussian_overalls_cavalry 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_hungarian_heavy_hussar_sabre Hungarian_Heavy_Hussar_Sabre Hungarian_Heavy_Hussar_Sabre 2 p2a_sabre_frenchlightofficer 0 p2a_sabre_frenchlightofficerscab 3458764513820540928 4259842 9223388564182532111 100 0 1.500000 100 0 0 0 0 13312 103 0 115 0 291 77 
+ itm_hungarian_heavy_hussar_sabre Hungarian_Heavy_Hussar_Sabre Hungarian_Heavy_Hussar_Sabre 2  p2a_sabre_frenchlightofficer 0  p2a_sabre_frenchlightofficerscab 3458764513820540928  4259842 9223388564182532111 100 0 1.500000 100 0 0 0 0 13312 103 0 115 0 291 77
  0
 0
 
- itm_british_infantry_sword British_Infantry_Sword British_Infantry_Sword 2 p2a_sabre_1803flankofficer 0 p2a_sabre_1803flankofficerscab 3458764513820540928 4259842 9223388564182532111 100 0 1.500000 100 0 0 0 0 30720 103 0 88 0 295 30 
+ itm_british_infantry_sword British_Infantry_Sword British_Infantry_Sword 2  p2a_sabre_1803flankofficer 0  p2a_sabre_1803flankofficerscab 3458764513820540928  4259842 9223388564182532111 100 0 1.500000 100 0 0 0 0 30720 103 0 88 0 295 30
  0
 0
 
- itm_epee_du_soldat Epee_du_soldat Epee_du_soldat 2 p2a_epee_frenchofficer 0 p2a_epee_frenchofficerscab 3458764513820540928 4259842 9223388564719403023 100 0 1.500000 100 0 0 0 0 30720 103 0 92 0 295 30 
+ itm_epee_du_soldat Epee_du_soldat Epee_du_soldat 2  p2a_epee_frenchofficer 0  p2a_epee_frenchofficerscab 3458764513820540928  4259842 9223388564719403023 100 0 1.500000 100 0 0 0 0 30720 103 0 92 0 295 30
  0
 0
 
- itm_german_dragoon_sword German_Dragoon_Sword German_Dragoon_Sword 2 p2a_sabre_russiandegen 0 p2a_sabre_russiandegenscab 3458764513820540928 4259842 9223388564182532111 100 0 1.500000 100 0 0 0 0 11264 103 0 100 0 312 75 
+ itm_german_dragoon_sword German_Dragoon_Sword German_Dragoon_Sword 2  p2a_sabre_russiandegen 0  p2a_sabre_russiandegenscab 3458764513820540928  4259842 9223388564182532111 100 0 1.500000 100 0 0 0 0 11264 103 0 100 0 312 75
  0
 0
 
- itm_infantry_sword Infantry_sword Infantry_sword 2 p2a_sabre_briquet 0 p2a_sabre_briquetscab 3458764513820540928 4259842 9223388564182532111 100 0 1.500000 100 0 0 0 0 30720 103 0 92 0 295 30 
+ itm_infantry_sword Infantry_sword Infantry_sword 2  p2a_sabre_briquet 0  p2a_sabre_briquetscab 3458764513820540928  4259842 9223388564182532111 100 0 1.500000 100 0 0 0 0 30720 103 0 92 0 295 30
  0
 0
 
@@ -3707,97 +3707,97 @@ itemsfile version 3
  0
 0
 
- itm_spanish_dragoon_sword Spanish_dragoon_sword Spanish_dragoon_sword 2 p2a_sabre_russiandegen 0 p2a_sabre_russiandegenscab 3458764513820540928 4259842 9223388564182532111 100 0 1.500000 100 0 0 0 0 11264 103 0 100 0 312 75 
+ itm_spanish_dragoon_sword Spanish_dragoon_sword Spanish_dragoon_sword 2  p2a_sabre_russiandegen 0  p2a_sabre_russiandegenscab 3458764513820540928  4259842 9223388564182532111 100 0 1.500000 100 0 0 0 0 11264 103 0 100 0 312 75
  0
 0
 
- itm_aus_shwarzenberg_bicorn Austrian_General_Bicorne Austrian_General_Bicorne 1 p2b_m_aust_bicorne_general 0 553713676 0 1000 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_aus_shwarzenberg_bicorn Austrian_General_Bicorne Austrian_General_Bicorne 1  p2b_m_aust_bicorne_general 0  553713676 0 1000 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_sappeur_pants British_sappeur_pants British_sappeur_pants 1 p2b_m_british_trousers_officer 0 536874766 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_british_sappeur_pants British_sappeur_pants British_sappeur_pants 1  p2b_m_british_trousers_officer 0  536874766 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_sappeur french_sappeur french_sappeur 1 p2b_m_frenchcoatgrog 0 16777229 0 100 771751936 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_french_sappeur french_sappeur french_sappeur 1  p2b_m_frenchcoatgrog 0  16777229 0 100 771751936 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_sappeur_bearskin French_sapper_bearskin French_sapper_bearskin 1 p2b_m_bearskin_guardsappeur 0 65548 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_french_sappeur_bearskin French_sapper_bearskin French_sapper_bearskin 1  p2b_m_bearskin_guardsappeur 0  65548 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_pioneer Prussian_pioneer Prussian_pioneer 1 p2b_m_prussian_coat_artillery 0 16777229 0 100 771751936 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_prussian_pioneer Prussian_pioneer Prussian_pioneer 1  p2b_m_prussian_coat_artillery 0  16777229 0 100 771751936 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_pioneer Austrian_pioneer Austrian_pioneer 1 p2b_m_aust_coat_landwehr 0 16777229 0 100 771751936 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_austrian_pioneer Austrian_pioneer Austrian_pioneer 1  p2b_m_aust_coat_landwehr 0  16777229 0 100 771751936 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_scots_gey_helm Scots_Grey_helm Scots_Grey_helm 1 p2b_m_bearskin_guard 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_scots_gey_helm Scots_Grey_helm Scots_Grey_helm 1  p2b_m_bearskin_guard 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_iniskilling_ranker Scots_Grey_ranker Scots_Grey_ranker 1 p2b_m_greys 0 16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0 
+ itm_british_iniskilling_ranker Scots_Grey_ranker Scots_Grey_ranker 1  p2b_m_greys 0  16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_blue_ranker_horseguard British_Horseguard_ranker British_Horseguard_ranker 1 p2b_m_british_coat_dragoon 0 16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0 
+ itm_british_blue_ranker_horseguard British_Horseguard_ranker British_Horseguard_ranker 1  p2b_m_british_coat_dragoon 0  16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_footguard_shako_ranker British_Footguard_Shako_ranker British_Footguard_Shako_ranker 1 p2b_m_british_shako_grenadier 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_british_footguard_shako_ranker British_Footguard_Shako_ranker British_Footguard_Shako_ranker 1  p2b_m_british_shako_grenadier 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_highland_bonnet_drummer British_Highland_bonnet_drummer British_Highland_bonnet_drummer 1 p2b_m_bonnet_kilmarnockofficer 0 16842764 0 100 123731968 1.000000 100 10 0 0 0 0 0 0 0 0 0 0 
+ itm_british_highland_bonnet_drummer British_Highland_bonnet_drummer British_Highland_bonnet_drummer 1  p2b_m_bonnet_kilmarnockofficer 0  16842764 0 100 123731968 1.000000 100 10 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_kgl_shako_ranker British_kgl_shako_ranker British_kgl_shako_ranker 1 p2b_m_nwe_brit_infantry14_stovepipe 0 16842764 0 100 123731968 1.000000 100 10 0 0 0 0 0 0 0 0 0 0 
+ itm_british_kgl_shako_ranker British_kgl_shako_ranker British_kgl_shako_ranker 1  p2b_m_nwe_brit_infantry14_stovepipe 0  16842764 0 100 123731968 1.000000 100 10 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_lifeguard_helmet_officer British_Lifeguard_Helmet_officer British_Lifeguard_Helmet_officer 1 p2b_m_british_bicorne_dragguard_officer 0 16842764 0 100 123731968 1.000000 100 18 0 0 0 0 0 0 0 0 0 0 
+ itm_british_lifeguard_helmet_officer British_Lifeguard_Helmet_officer British_Lifeguard_Helmet_officer 1  p2b_m_british_bicorne_dragguard_officer 0  16842764 0 100 123731968 1.000000 100 18 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_light_shako_ranker British_light_shako_ranker British_light_shako_ranker 1 p2b_m_british_shako_light 0 16842764 0 100 123731968 1.000000 100 10 0 0 0 0 0 0 0 0 0 0 
+ itm_british_light_shako_ranker British_light_shako_ranker British_light_shako_ranker 1  p2b_m_british_shako_light 0  16842764 0 100 123731968 1.000000 100 10 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_rifle_beret British_95_rifle_beret British_95_rifle_beret 1 p2b_m_british_cap_rifleman 0 16842764 0 100 123731968 1.000000 100 10 0 0 0 0 0 0 0 0 0 0 
+ itm_british_rifle_beret British_95_rifle_beret British_95_rifle_beret 1  p2b_m_british_cap_rifleman 0  16842764 0 100 123731968 1.000000 100 10 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_rifle_beret_2 British_95_rifle_beret British_95_rifle_beret 1 p2b_m_british_fatiguecap_rifle 0 16842764 0 100 123731968 1.000000 100 10 0 0 0 0 0 0 0 0 0 0 
+ itm_british_rifle_beret_2 British_95_rifle_beret British_95_rifle_beret 1  p2b_m_british_fatiguecap_rifle 0  16842764 0 100 123731968 1.000000 100 10 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_wellington_bicorne British_Bicorne British_Bicorne 1 p2b_m_british_bicorne_officer 0 553713676 0 1000 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_british_wellington_bicorne British_Bicorne British_Bicorne 1  p2b_m_british_bicorne_officer 0  553713676 0 1000 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_austrian_musket_bayonet Austrian_Musket_bayonet Austrian_Musket_bayonet 1 p2a_musket_m1777_bayonet 0 809566225 555930353664 725 0 11.000000 100 0 0 81 0 0 50 250 0 1 366 0 
+ itm_austrian_musket_bayonet Austrian_Musket_bayonet Austrian_Musket_bayonet 1  p2a_musket_m1777_bayonet 0  809566225 555930353664 725 0 11.000000 100 0 0 81 0 0 50 250 0 1 366 0
  0
 1
 -51.000000  28 600 1 1152921504606847102 720 2 1 27 721 2 1 110 2105 2 144115188075857085 2 4 0 2147483678 2 144115188075857085 90 1969 3 1008806316530991139 1 15 5 0 2147483678 2 144115188075857085 150 1969 3 1008806316530991139 1 6 5 0 1969 3 1008806316530991139 1 2 3 0 720 2 1 -40 721 2 1 -100 1969 3 1008806316530991177 1 15 720 2 1 25 721 2 1 120 1969 3 1008806316530991143 1 15 720 2 1 27 721 2 1 130 1969 3 1008806316530991142 1 15 720 2 1 -50 721 2 1 -240 1969 3 1008806316530991145 1 15 720 2 1 6 721 2 1 122 1969 3 1008806316530991145 1 15 
 
- itm_austrian_musket_bayonet_melee austrian_musket_bayonet austrian_musket_bayonet 1 p2a_musket_m1777_bayonet 0 34634727428 9227594167679451376 202 0 1.000000 100 0 0 0 0 22528 89 0 105 0 312 22 
+ itm_austrian_musket_bayonet_melee austrian_musket_bayonet austrian_musket_bayonet 1  p2a_musket_m1777_bayonet 0  34634727428 9227594167679451376 202 0 1.000000 100 0 0 0 0 22528 89 0 105 0 312 22
  0
 0
 
- itm_austrian_musket Austrian_Musket Austrian_Musket 1 p2a_musket_m1777 0 542179345 555930353664 725 0 11.000000 100 0 0 81 0 0 54 250 0 1 366 0 
+ itm_austrian_musket Austrian_Musket Austrian_Musket 1  p2a_musket_m1777 0  542179345 555930353664 725 0 11.000000 100 0 0 81 0 0 54 250 0 1 366 0
  0
 1
 -51.000000  28 600 1 1152921504606847102 720 2 1 27 721 2 1 110 2105 2 144115188075857085 2 4 0 2147483678 2 144115188075857085 90 1969 3 1008806316530991139 1 15 5 0 2147483678 2 144115188075857085 150 1969 3 1008806316530991139 1 6 5 0 1969 3 1008806316530991139 1 2 3 0 720 2 1 -40 721 2 1 -100 1969 3 1008806316530991177 1 15 720 2 1 25 721 2 1 120 1969 3 1008806316530991143 1 15 720 2 1 27 721 2 1 130 1969 3 1008806316530991142 1 15 720 2 1 -50 721 2 1 -240 1969 3 1008806316530991145 1 15 720 2 1 6 721 2 1 122 1969 3 1008806316530991145 1 15 
 
- itm_austrian_musket_2 austrian_musket_melee austrian_musket_melee 1 p2a_musket_m1777 0 34634727428 9227594167679451376 202 0 1.000000 100 0 0 0 0 63488 89 0 105 0 532 574 
+ itm_austrian_musket_2 austrian_musket_melee austrian_musket_melee 1  p2a_musket_m1777 0  34634727428 9227594167679451376 202 0 1.000000 100 0 0 0 0 63488 89 0 105 0 532 574
  0
 0
 
- itm_charleville_carbine Charleville_Carbine Charleville_Carbine 2 p2a_anixcarbine 0 p2a_anixcarbine 3458764513820540928 4259857 552172257280 141 0 1.500000 100 0 0 72 0 0 56 160 0 1 356 0 
+ itm_charleville_carbine Charleville_Carbine Charleville_Carbine 2  p2a_anixcarbine 0  p2a_anixcarbine 3458764513820540928  4259857 552172257280 141 0 1.500000 100 0 0 72 0 0 56 160 0 1 356 0
  0
 1
 -51.000000  28 600 1 1152921504606847102 720 2 1 27 721 2 1 110 2105 2 144115188075857085 2 4 0 2147483678 2 144115188075857085 90 1969 3 1008806316530991139 1 15 5 0 2147483678 2 144115188075857085 150 1969 3 1008806316530991139 1 6 5 0 1969 3 1008806316530991139 1 2 3 0 720 2 1 -40 721 2 1 -100 1969 3 1008806316530991177 1 15 720 2 1 25 721 2 1 120 1969 3 1008806316530991143 1 15 720 2 1 27 721 2 1 130 1969 3 1008806316530991142 1 15 720 2 1 -50 721 2 1 -240 1969 3 1008806316530991145 1 15 720 2 1 6 721 2 1 122 1969 3 1008806316530991145 1 15 
@@ -3812,34 +3812,34 @@ itemsfile version 3
 1
 -51.000000  28 600 1 1152921504606847102 720 2 1 27 721 2 1 110 2105 2 144115188075857085 2 4 0 2147483678 2 144115188075857085 90 1969 3 1008806316530991139 1 15 5 0 2147483678 2 144115188075857085 150 1969 3 1008806316530991139 1 6 5 0 1969 3 1008806316530991139 1 2 3 0 720 2 1 -40 721 2 1 -100 1969 3 1008806316530991177 1 15 720 2 1 25 721 2 1 120 1969 3 1008806316530991143 1 15 720 2 1 27 721 2 1 130 1969 3 1008806316530991142 1 15 720 2 1 -50 721 2 1 -240 1969 3 1008806316530991145 1 15 720 2 1 6 721 2 1 122 1969 3 1008806316530991145 1 15 
 
- itm_long_land_pattern_musket Long_Land_Pattern_Musket Long_Land_Pattern_Musket 1 p2a_musket_brownbess 0 541130769 555930353664 800 0 11.000000 100 0 0 85 0 0 54 250 0 1 366 0 
+ itm_long_land_pattern_musket Long_Land_Pattern_Musket Long_Land_Pattern_Musket 1  p2a_musket_brownbess 0  541130769 555930353664 800 0 11.000000 100 0 0 85 0 0 54 250 0 1 366 0
  0
 1
 -51.000000  28 600 1 1152921504606847102 720 2 1 27 721 2 1 110 2105 2 144115188075857085 2 4 0 2147483678 2 144115188075857085 90 1969 3 1008806316530991139 1 15 5 0 2147483678 2 144115188075857085 150 1969 3 1008806316530991139 1 6 5 0 1969 3 1008806316530991139 1 2 3 0 720 2 1 -40 721 2 1 -100 1969 3 1008806316530991177 1 15 720 2 1 25 721 2 1 120 1969 3 1008806316530991143 1 15 720 2 1 27 721 2 1 130 1969 3 1008806316530991142 1 15 720 2 1 -50 721 2 1 -240 1969 3 1008806316530991145 1 15 720 2 1 6 721 2 1 122 1969 3 1008806316530991145 1 15 
 
- itm_long_land_pattern_melee_2 long_land_pattern long_land_pattern 1 p2a_musket_brownbess 0 34634727428 9227594167704617200 202 0 1.000000 100 0 0 0 0 63488 89 0 105 0 532 574 
+ itm_long_land_pattern_melee_2 long_land_pattern long_land_pattern 1  p2a_musket_brownbess 0  34634727428 9227594167704617200 202 0 1.000000 100 0 0 0 0 63488 89 0 105 0 532 574
  0
 0
 
- itm_prussian_musket Prussian_Musket Prussian_Musket 1 p2a_musket_prussian1801 0 542179345 555930353664 800 0 11.000000 100 0 0 85 0 0 51 250 0 1 376 0 
+ itm_prussian_musket Prussian_Musket Prussian_Musket 1  p2a_musket_prussian1801 0  542179345 555930353664 800 0 11.000000 100 0 0 85 0 0 51 250 0 1 376 0
  0
 1
 -51.000000  28 600 1 1152921504606847102 720 2 1 27 721 2 1 110 2105 2 144115188075857085 2 4 0 2147483678 2 144115188075857085 90 1969 3 1008806316530991139 1 15 5 0 2147483678 2 144115188075857085 150 1969 3 1008806316530991139 1 6 5 0 1969 3 1008806316530991139 1 2 3 0 720 2 1 -40 721 2 1 -100 1969 3 1008806316530991177 1 15 720 2 1 25 721 2 1 120 1969 3 1008806316530991143 1 15 720 2 1 27 721 2 1 130 1969 3 1008806316530991142 1 15 720 2 1 -50 721 2 1 -240 1969 3 1008806316530991145 1 15 720 2 1 6 721 2 1 122 1969 3 1008806316530991145 1 15 
 
- itm_prussian_musket_melee prussian_musket prussian_musket 1 p2a_musket_prussian1801 0 34634727428 9227594167704617200 202 0 1.000000 100 0 0 0 0 63488 89 0 105 0 532 574 
+ itm_prussian_musket_melee prussian_musket prussian_musket 1  p2a_musket_prussian1801 0  34634727428 9227594167704617200 202 0 1.000000 100 0 0 0 0 63488 89 0 105 0 532 574
  0
 0
 
- itm_prussian_musket_bayonet Prussian_Musket_Bayonet Prussian_Musket_Bayonet 1 p2a_musket_m1777_bayonet 0 809566225 555930353664 800 0 11.000000 100 0 0 84 0 0 50 250 0 1 376 0 
+ itm_prussian_musket_bayonet Prussian_Musket_Bayonet Prussian_Musket_Bayonet 1  p2a_musket_m1777_bayonet 0  809566225 555930353664 800 0 11.000000 100 0 0 84 0 0 50 250 0 1 376 0
  0
 1
 -51.000000  28 600 1 1152921504606847102 720 2 1 27 721 2 1 110 2105 2 144115188075857085 2 4 0 2147483678 2 144115188075857085 90 1969 3 1008806316530991139 1 15 5 0 2147483678 2 144115188075857085 150 1969 3 1008806316530991139 1 6 5 0 1969 3 1008806316530991139 1 2 3 0 720 2 1 -40 721 2 1 -100 1969 3 1008806316530991177 1 15 720 2 1 25 721 2 1 120 1969 3 1008806316530991143 1 15 720 2 1 27 721 2 1 130 1969 3 1008806316530991142 1 15 720 2 1 -50 721 2 1 -240 1969 3 1008806316530991145 1 15 720 2 1 6 721 2 1 122 1969 3 1008806316530991145 1 15 
 
- itm_prussian_musket_bayonet_melee prussian_musket_bayonet prussian_musket_bayonet 1 p2a_musket_m1777_bayonet 0 34634727428 9227594167704617200 202 0 1.000000 100 0 0 0 0 22528 89 0 105 0 312 22 
+ itm_prussian_musket_bayonet_melee prussian_musket_bayonet prussian_musket_bayonet 1  p2a_musket_m1777_bayonet 0  34634727428 9227594167704617200 202 0 1.000000 100 0 0 0 0 22528 89 0 105 0 312 22
  0
 0
 
- itm_english_dragoon_pistol Flintlock_Pistol Flintlock_Pistol 1 p2a_pistol_seaservice 0 4259856 483721150464 430 0 1.500000 100 0 0 66 0 0 62 160 0 1 336 0 
+ itm_english_dragoon_pistol Flintlock_Pistol Flintlock_Pistol 1  p2a_pistol_seaservice 0  4259856 483721150464 430 0 1.500000 100 0 0 66 0 0 62 160 0 1 336 0
  0
 1
 -51.000000  7 600 1 1152921504606847102 720 2 1 27 721 2 1 36 1969 3 1008806316530991137 1 15 720 2 1 1 721 2 1 37 1969 3 1008806316530991143 1 15 
@@ -3869,23 +3869,23 @@ itemsfile version 3
 1
 -51.000000  7 600 1 1152921504606847102 720 2 1 27 721 2 1 36 1969 3 1008806316530991137 1 15 720 2 1 1 721 2 1 37 1969 3 1008806316530991143 1 15 
 
- itm_scots_grey_helmet2 Scots_Grey_Helm Scots_Grey_Helm 1 p2b_m_bearskin_guardofficer 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_scots_grey_helmet2 Scots_Grey_Helm Scots_Grey_Helm 1  p2b_m_bearskin_guardofficer 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_dragons_helmet_ranker French_Dragoon_Helmet French_Dragoon_Helmet 1 p2b_m_dragoon_casque 0 16846604 0 100 123731968 1.000000 100 30 0 0 0 0 0 0 0 0 0 0 
+ itm_french_dragons_helmet_ranker French_Dragoon_Helmet French_Dragoon_Helmet 1  p2b_m_dragoon_casque 0  16846604 0 100 123731968 1.000000 100 30 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_brunswick_sima_skull_shako Shako Shako 1 p2b_g_nwe_pruss_brun_shako_ranker 0 65548 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_brunswick_sima_skull_shako Shako Shako 1  p2b_g_nwe_pruss_brun_shako_ranker 0  65548 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_brunskwicker_prussian_shako Shako Shako 1 p2b_g_nwe_pruss_brun_shako_officer 0 65548 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_brunskwicker_prussian_shako Shako Shako 1  p2b_g_nwe_pruss_brun_shako_officer 0  65548 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_8_infantry_officer Prussian_8th_Infantry_Officer Prussian_8th_Infantry_Officer 1 p2b_m_prussian_coat_lineofficer 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_prussian_8_infantry_officer Prussian_8th_Infantry_Officer Prussian_8th_Infantry_Officer 1  p2b_m_prussian_coat_lineofficer 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
@@ -3901,51 +3901,51 @@ itemsfile version 3
  0
 0
 
- itm_french_dragoon_body_officer French_Dragoon_Officer French_Dragoon_Officer 1 p2b_m_french_coat_dragoff 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_french_dragoon_body_officer French_Dragoon_Officer French_Dragoon_Officer 1  p2b_m_french_coat_dragoff 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_dragoon_body_ranker French_Dragoon_Ranker French_Dragoon_Ranker 1 p2b_m_frenchdrag 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_french_dragoon_body_ranker French_Dragoon_Ranker French_Dragoon_Ranker 1  p2b_m_frenchdrag 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_basic_cavalry_boots Cavalry_Boots Cavalry_Boots 1 p2b_m_frenchcavboots 0 536940302 0 120 100663296 1.000000 100 0 0 16 0 0 0 0 0 0 0 0 
+ itm_basic_cavalry_boots Cavalry_Boots Cavalry_Boots 1  p2b_m_frenchcavboots 0  536940302 0 120 100663296 1.000000 100 0 0 16 0 0 0 0 0 0 0 0
  0
 0
 
- itm_grenadier_a_cheval_officer_french Grenadier_a_Cheval_Officer Grenadier_a_Cheval_Officer 1 p2b_m_french_coat_grogcavofficer 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_grenadier_a_cheval_officer_french Grenadier_a_Cheval_Officer Grenadier_a_Cheval_Officer 1  p2b_m_french_coat_grogcavofficer 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_grenadiers_a_cheval_ranker Grenadier_a_Chavel_ranker Grenadier_a_Chavel_ranker 1 p2b_m_french_coat_grogcav 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_french_grenadiers_a_cheval_ranker Grenadier_a_Chavel_ranker Grenadier_a_Chavel_ranker 1  p2b_m_french_coat_grogcav 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_guard_flagman French_Guard_Flagman French_Guard_Flagman 1 p2b_m_french_coat_grogserg 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_french_guard_flagman French_Guard_Flagman French_Guard_Flagman 1  p2b_m_french_coat_grogserg 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_elite_guard French_Guard_Uniform French_Guard_Uniform 1 p2b_m_french_coat_grogcolonel 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_french_elite_guard French_Guard_Uniform French_Guard_Uniform 1  p2b_m_french_coat_grogcolonel 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_grenadier_a_cheval_trumpeter Grenadier_a_Cheval_Trumpeter Grenadier_a_Cheval_Trumpeter 1 p2b_m_french_coat_grogcav_serg 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_french_grenadier_a_cheval_trumpeter Grenadier_a_Cheval_Trumpeter Grenadier_a_Cheval_Trumpeter 1  p2b_m_french_coat_grogcav_serg 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_grenadier_a_cheval_helmet Grenadier_a_Cheval_bearskin Grenadier_a_Cheval_bearskin 1 p2b_m_bearskin_guardcavchords 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_french_grenadier_a_cheval_helmet Grenadier_a_Cheval_bearskin Grenadier_a_Cheval_bearskin 1  p2b_m_bearskin_guardcavchords 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_grach_bearskin_ranker Grenadier_a_Cheval_bearskin_ranker Grenadier_a_Cheval_bearskin_ranker 1 p2b_m_bearskin_guardcav 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_grach_bearskin_ranker Grenadier_a_Cheval_bearskin_ranker Grenadier_a_Cheval_bearskin_ranker 1  p2b_m_bearskin_guardcav 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_vistula_shako_ranker Polish_Vistula_Shako Polish_Vistula_Shako 1 p2b_m_polish_czapka_infantry 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_french_vistula_shako_ranker Polish_Vistula_Shako Polish_Vistula_Shako 1  p2b_m_polish_czapka_infantry 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_vistula_shako_feather Polsih_Vistula_Shako Polsih_Vistula_Shako 1 p2b_m_polish_czapka_infantry 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_french_vistula_shako_feather Polsih_Vistula_Shako Polsih_Vistula_Shako 1  p2b_m_polish_czapka_infantry 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -3961,15 +3961,15 @@ itemsfile version 3
  0
 0
 
- itm_french_vistula_body_officer Polish_Vistula_Officier Polish_Vistula_Officier 1 p2b_m_polish_coat_infantryofficer 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_french_vistula_body_officer Polish_Vistula_Officier Polish_Vistula_Officier 1  p2b_m_polish_coat_infantryofficer 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_vistula_body_ranker Polish_Vistula_Legion_ranker Polish_Vistula_Legion_ranker 1 p2b_m_polish_coat_infantry 0 16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_french_vistula_body_ranker Polish_Vistula_Legion_ranker Polish_Vistula_Legion_ranker 1  p2b_m_polish_coat_infantry 0  16842765 0 150 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_french_vistula_pants Polish_Vistula_Pants Polish_Vistula_Pants 1 p2b_m_french_gaiters 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_french_vistula_pants Polish_Vistula_Pants Polish_Vistula_Pants 1  p2b_m_french_gaiters 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
@@ -4039,83 +4039,83 @@ itemsfile version 3
  0
 0
 
- itm_bicorne_netural Bicorne Bicorne 1 p2b_m_bicorne_french_davout 0 553713676 0 1000 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_bicorne_netural Bicorne Bicorne 1  p2b_m_bicorne_french_davout 0  553713676 0 1000 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_light_dragoon_shako British_Light_Dragoon_Shako British_Light_Dragoon_Shako 1 p2b_m_tarleton_lightdragoon 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_british_light_dragoon_shako British_Light_Dragoon_Shako British_Light_Dragoon_Shako 1  p2b_m_tarleton_lightdragoon 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_light_dragoon_shako_officer British_Light_Dragoon_Officier_Shako British_Light_Dragoon_Officier_Shako 1 p2b_m_tarleton_lightdragoon 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_british_light_dragoon_shako_officer British_Light_Dragoon_Officier_Shako British_Light_Dragoon_Officier_Shako 1  p2b_m_tarleton_lightdragoon 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_light_dragoon_officer British_Light_Dragoon_Officer British_Light_Dragoon_Officer 1 p2b_m_british_coat_lightdragoonofficer 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_british_light_dragoon_officer British_Light_Dragoon_Officer British_Light_Dragoon_Officer 1  p2b_m_british_coat_lightdragoonofficer 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_british_light_dragoon_pants British_Light_Dragoon_Pants British_Light_Dragoon_Pants 1 p2b_m_british_boots_hussar 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_british_light_dragoon_pants British_Light_Dragoon_Pants British_Light_Dragoon_Pants 1  p2b_m_british_boots_hussar 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_guard_ranker_shako Prussian_Guard_Ranker_Shako Prussian_Guard_Ranker_Shako 1 p2b_m_prussian_shako_footguard 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_prussian_guard_ranker_shako Prussian_Guard_Ranker_Shako Prussian_Guard_Ranker_Shako 1  p2b_m_prussian_shako_footguard 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_blucher_coat Blucher_Coat Blucher_Coat 1 p2b_m_prussian_coat_general 0 16842765 0 1000 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_blucher_coat Blucher_Coat Blucher_Coat 1  p2b_m_prussian_coat_general 0  16842765 0 1000 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_blucher_pants Blucher_pants Blucher_pants 1 p2b_m_prussian_boots_footguardwinter 0 536940302 0 280 704643238 1.000000 100 0 0 20 0 0 0 0 0 0 0 0 
+ itm_blucher_pants Blucher_pants Blucher_pants 1  p2b_m_prussian_boots_footguardwinter 0  536940302 0 280 704643238 1.000000 100 0 0 20 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_guard_ranker Prussian_Guard_ranker Prussian_Guard_ranker 1 p2b_m_prussian_coat_footguard 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_prussian_guard_ranker Prussian_Guard_ranker Prussian_Guard_ranker 1  p2b_m_prussian_coat_footguard 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_gzf_vallap_ranker Prussian_Guard Prussian_Guard 1 p2b_m_prussian_coat_footguard2 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_prussian_gzf_vallap_ranker Prussian_Guard Prussian_Guard 1  p2b_m_prussian_coat_footguard2 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_guard_officer Prussian_Guard_Officier Prussian_Guard_Officier 1 p2b_m_prussian_coat_guardgrenofficer 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_prussian_guard_officer Prussian_Guard_Officier Prussian_Guard_Officier 1  p2b_m_prussian_coat_guardgrenofficer 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_basic_infantry_pants Prussian_Infantry_Pants Prussian_Infantry_Pants 1 p2b_m_prussian_gaiters_winter 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_prussian_basic_infantry_pants Prussian_Infantry_Pants Prussian_Infantry_Pants 1  p2b_m_prussian_gaiters_winter 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_sima_keke_landwehr_cap Landwehr_Cap Landwehr_Cap 1 p2b_m_nwe_pruss_landwehr_elbe_hat 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_sima_keke_landwehr_cap Landwehr_Cap Landwehr_Cap 1  p2b_m_nwe_pruss_landwehr_elbe_hat 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussial_landwehr_hat_ironcross Landwehr_Cap Landwehr_Cap 1 p2b_m_nwe_pruss_landwehr_elbe_hat_2 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_prussial_landwehr_hat_ironcross Landwehr_Cap Landwehr_Cap 1  p2b_m_nwe_pruss_landwehr_elbe_hat_2 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_landwehr_drummer Prussian_landwehr_drummer Prussian_landwehr_drummer 1 p2b_m_nwe_pruss_landwehr_elbe_drummer 0 16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0 
+ itm_prussian_landwehr_drummer Prussian_landwehr_drummer Prussian_landwehr_drummer 1  p2b_m_nwe_pruss_landwehr_elbe_drummer 0  16842765 0 100 771751936 3.000000 100 0 18 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_landwehr_vallkotes Prussian_landwehr Prussian_landwehr 1 p2b_m_nwe_pruss_landwehr_elbe_nco 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_prussian_landwehr_vallkotes Prussian_landwehr Prussian_landwehr 1  p2b_m_nwe_pruss_landwehr_elbe_nco 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_landwehr_officer Prussian_landwehr_officer Prussian_landwehr_officer 1 p2b_m_nwe_pruss_landwehr_elbe_officer 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_prussian_landwehr_officer Prussian_landwehr_officer Prussian_landwehr_officer 1  p2b_m_nwe_pruss_landwehr_elbe_officer 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_landwehr_pants Prussian_landwehr_pants Prussian_landwehr_pants 1 p2b_m_nwe_pruss_infantry26_pants 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_prussian_landwehr_pants Prussian_landwehr_pants Prussian_landwehr_pants 1  p2b_m_nwe_pruss_infantry26_pants 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_prussian_landwehr_ranker Prussian_landwehr_ranker Prussian_landwehr_ranker 1 p2b_m_nwe_pruss_landwehr_elbe_ranker 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_prussian_landwehr_ranker Prussian_landwehr_ranker Prussian_landwehr_ranker 1  p2b_m_nwe_pruss_landwehr_elbe_ranker 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_red_hungarian_hussar_shako Hungarian_Hussar_Shako Hungarian_Hussar_Shako 1 p2b_m_aust_shako_hussar 0 16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_red_hungarian_hussar_shako Hungarian_Hussar_Shako Hungarian_Hussar_Shako 1  p2b_m_aust_shako_hussar 0  16842764 0 100 117440512 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
@@ -4680,390 +4680,391 @@ itemsfile version 3
  0
 0
 
- itm_p2a_civ_rich_dress Regency_Silk_Gown Regency_Silk_Gown 1 p2a_woman_rich_dress 0 553648141 0 95 123731968 1.500000 100 0 7 3 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_rich_dress Regency_Silk_Gown Regency_Silk_Gown 1  p2a_woman_rich_dress 0  553648141 0 95 123731968 1.500000 100 0 7 3 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_dress_a Empire_Town_Dress_A Empire_Town_Dress_A 1 p2a_city_dress_a 0 553648141 0 95 123731968 1.500000 100 0 7 3 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_dress_a Empire_Town_Dress_A Empire_Town_Dress_A 1  p2a_city_dress_a 0  553648141 0 95 123731968 1.500000 100 0 7 3 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_dress_b Empire_Town_Dress_B Empire_Town_Dress_B 1 p2a_city_dress_b 0 553648141 0 95 123731968 1.500000 100 0 7 3 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_dress_b Empire_Town_Dress_B Empire_Town_Dress_B 1  p2a_city_dress_b 0  553648141 0 95 123731968 1.500000 100 0 7 3 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_dress_c Empire_Town_Dress_C Empire_Town_Dress_C 1 p2a_city_dress_c 0 553648141 0 95 123731968 1.500000 100 0 7 3 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_dress_c Empire_Town_Dress_C Empire_Town_Dress_C 1  p2a_city_dress_c 0  553648141 0 95 123731968 1.500000 100 0 7 3 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_dress_d Empire_Town_Dress_D Empire_Town_Dress_D 1 p2a_city_dress_d 0 553648141 0 95 123731968 1.500000 100 0 7 3 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_dress_d Empire_Town_Dress_D Empire_Town_Dress_D 1  p2a_city_dress_d 0  553648141 0 95 123731968 1.500000 100 0 7 3 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_dress_e Empire_Town_Dress_E Empire_Town_Dress_E 1 p2a_city_dress_e 0 553648141 0 95 123731968 1.500000 100 0 7 3 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_dress_e Empire_Town_Dress_E Empire_Town_Dress_E 1  p2a_city_dress_e 0  553648141 0 95 123731968 1.500000 100 0 7 3 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_dress_f Empire_Town_Dress_F Empire_Town_Dress_F 1 p2a_city_dress_f 0 553648141 0 95 123731968 1.500000 100 0 7 3 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_dress_f Empire_Town_Dress_F Empire_Town_Dress_F 1  p2a_city_dress_f 0  553648141 0 95 123731968 1.500000 100 0 7 3 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_frak_a Tailcoat_A Tailcoat_A 1 p2a_tsivilian_frak_a 0 553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_frak_a Tailcoat_A Tailcoat_A 1  p2a_tsivilian_frak_a 0  553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_frak_b Tailcoat_B Tailcoat_B 1 p2a_tsivilian_frak_b 0 553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_frak_b Tailcoat_B Tailcoat_B 1  p2a_tsivilian_frak_b 0  553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_frak_c Tailcoat_C Tailcoat_C 1 p2a_tsivilian_frak_c 0 553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_frak_c Tailcoat_C Tailcoat_C 1  p2a_tsivilian_frak_c 0  553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_frak_c_blk Black_Tailcoat_C Black_Tailcoat_C 1 p2a_tsivilian_frak_c_black 0 553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_frak_c_blk Black_Tailcoat_C Black_Tailcoat_C 1  p2a_tsivilian_frak_c_black 0  553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_frak_d Tailcoat_D Tailcoat_D 1 p2a_tsivilian_frak_d 0 553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_frak_d Tailcoat_D Tailcoat_D 1  p2a_tsivilian_frak_d 0  553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_frak_d_blk Black_Tailcoat_D Black_Tailcoat_D 1 p2a_tsivilian_frak_d_black 0 553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_frak_d_blk Black_Tailcoat_D Black_Tailcoat_D 1  p2a_tsivilian_frak_d_black 0  553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_tavern_a Tavernkeeper_Apron_Coat_A Tavernkeeper_Apron_Coat_A 1 p2a_tavern_frak_a 0 553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_tavern_a Tavernkeeper_Apron_Coat_A Tavernkeeper_Apron_Coat_A 1  p2a_tavern_frak_a 0  553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_tavern_b Tavernkeeper_Apron_Coat_B Tavernkeeper_Apron_Coat_B 1 p2a_tavern_frak_b 0 553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_tavern_b Tavernkeeper_Apron_Coat_B Tavernkeeper_Apron_Coat_B 1  p2a_tavern_frak_b 0  553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_merchant_blue Merchant_Overcoat_Blue Merchant_Overcoat_Blue 1 p2a_rus_merchant_kaftan_blue 0 553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_merchant_blue Merchant_Overcoat_Blue Merchant_Overcoat_Blue 1  p2a_rus_merchant_kaftan_blue 0  553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_merchant_brown Merchant_Overcoat_Brown Merchant_Overcoat_Brown 1 p2a_rus_merchant_kaftan_broun 0 553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_merchant_brown Merchant_Overcoat_Brown Merchant_Overcoat_Brown 1  p2a_rus_merchant_kaftan_broun 0  553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_merchant_green Merchant_Overcoat_Green Merchant_Overcoat_Green 1 p2a_rus_merchant_kaftan_green 0 553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_merchant_green Merchant_Overcoat_Green Merchant_Overcoat_Green 1  p2a_rus_merchant_kaftan_green 0  553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_merchant_grey Merchant_Overcoat_Grey Merchant_Overcoat_Grey 1 p2a_rus_merchant_kaftan_grey 0 553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_merchant_grey Merchant_Overcoat_Grey Merchant_Overcoat_Grey 1  p2a_rus_merchant_kaftan_grey 0  553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_urban_1 Urban_Frock_Coat_A Urban_Frock_Coat_A 1 p2a_clothes_urban_male1 0 553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_urban_1 Urban_Frock_Coat_A Urban_Frock_Coat_A 1  p2a_clothes_urban_male1 0  553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_urban_2 Urban_Frock_Coat_B Urban_Frock_Coat_B 1 p2a_clothes_urban_male2 0 553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_urban_2 Urban_Frock_Coat_B Urban_Frock_Coat_B 1  p2a_clothes_urban_male2 0  553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_urban_3 Urban_Frock_Coat_C Urban_Frock_Coat_C 1 p2a_clothes_urban_male3 0 553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_urban_3 Urban_Frock_Coat_C Urban_Frock_Coat_C 1  p2a_clothes_urban_male3 0  553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_rural_1 Rural_Work_Coat_A Rural_Work_Coat_A 1 p2a_clothes_rural_male1 0 553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_rural_1 Rural_Work_Coat_A Rural_Work_Coat_A 1  p2a_clothes_rural_male1 0  553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_rural_2 Rural_Work_Coat_B Rural_Work_Coat_B 1 p2a_clothes_rural_male2 0 553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_rural_2 Rural_Work_Coat_B Rural_Work_Coat_B 1  p2a_clothes_rural_male2 0  553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_gala_1 Gentleman_Gala_Coat Gentleman_Gala_Coat 1 p2a_clothes_gala_male1 0 553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_gala_1 Gentleman_Gala_Coat Gentleman_Gala_Coat 1  p2a_clothes_gala_male1 0  553648141 0 120 704643236 2.500000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_hat_a Civilian_Top_Hat_A Civilian_Top_Hat_A 1 p2a_civilian_hat 0 68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_hat_a Civilian_Top_Hat_A Civilian_Top_Hat_A 1  p2a_civilian_hat 0  68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_hat_b Civilian_Top_Hat_B Civilian_Top_Hat_B 1 p2a_civilian_hat_b 0 68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_hat_b Civilian_Top_Hat_B Civilian_Top_Hat_B 1  p2a_civilian_hat_b 0  68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_hat_c Civilian_Bicorne_Hat Civilian_Bicorne_Hat 1 p2a_civilian_hat_c 0 68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_hat_c Civilian_Bicorne_Hat Civilian_Bicorne_Hat 1  p2a_civilian_hat_c 0  68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_hat_v1 Gentleman_Hat_A Gentleman_Hat_A 1 p2a_civilian_hat1 0 68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_hat_v1 Gentleman_Hat_A Gentleman_Hat_A 1  p2a_civilian_hat1 0  68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_hat_v2 Gentleman_Hat_B Gentleman_Hat_B 1 p2a_civilian_hat2 0 68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_hat_v2 Gentleman_Hat_B Gentleman_Hat_B 1  p2a_civilian_hat2 0  68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_hat_v3 Gentleman_Hat_C Gentleman_Hat_C 1 p2a_civilian_hat3 0 68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_hat_v3 Gentleman_Hat_C Gentleman_Hat_C 1  p2a_civilian_hat3 0  68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_hat_v4 Gentleman_Hat_D Gentleman_Hat_D 1 p2a_civilian_hat4 0 68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_hat_v4 Gentleman_Hat_D Gentleman_Hat_D 1  p2a_civilian_hat4 0  68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_woman_hat_a Ladies_Bonnet_A Ladies_Bonnet_A 1 p2a_women_hat_a 0 68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_woman_hat_a Ladies_Bonnet_A Ladies_Bonnet_A 1  p2a_women_hat_a 0  68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_woman_hat_b Ladies_Bonnet_B Ladies_Bonnet_B 1 p2a_women_hat_b 0 68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_woman_hat_b Ladies_Bonnet_B Ladies_Bonnet_B 1  p2a_women_hat_b 0  68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_woman_hat_c Ladies_Bonnet_C Ladies_Bonnet_C 1 p2a_women_hat_c 0 68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_woman_hat_c Ladies_Bonnet_C Ladies_Bonnet_C 1  p2a_women_hat_c 0  68719542284 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_trousers_a Civilian_Trousers_A Civilian_Trousers_A 1 p2a_civilian_trouses_a 0 536874766 0 45 123731968 1.000000 100 0 0 6 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_trousers_a Civilian_Trousers_A Civilian_Trousers_A 1  p2a_civilian_trouses_a 0  536874766 0 45 123731968 1.000000 100 0 0 6 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_trousers_b Civilian_Trousers_B Civilian_Trousers_B 1 p2a_civilian_trouses_b 0 536874766 0 45 123731968 1.000000 100 0 0 6 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_trousers_b Civilian_Trousers_B Civilian_Trousers_B 1  p2a_civilian_trouses_b 0  536874766 0 45 123731968 1.000000 100 0 0 6 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_trousers_c Civilian_Trousers_C Civilian_Trousers_C 1 p2a_civilian_trouses_c 0 536874766 0 45 123731968 1.000000 100 0 0 6 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_trousers_c Civilian_Trousers_C Civilian_Trousers_C 1  p2a_civilian_trouses_c 0  536874766 0 45 123731968 1.000000 100 0 0 6 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_urban_trousers_1 Urban_Trousers_A Urban_Trousers_A 1 p2a_clothes_urban_male_trousers1 0 536874766 0 45 123731968 1.000000 100 0 0 6 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_urban_trousers_1 Urban_Trousers_A Urban_Trousers_A 1  p2a_clothes_urban_male_trousers1 0  536874766 0 45 123731968 1.000000 100 0 0 6 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_urban_trousers_2 Urban_Trousers_B Urban_Trousers_B 1 p2a_clothes_urban_male_trousers2 0 536874766 0 45 123731968 1.000000 100 0 0 6 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_urban_trousers_2 Urban_Trousers_B Urban_Trousers_B 1  p2a_clothes_urban_male_trousers2 0  536874766 0 45 123731968 1.000000 100 0 0 6 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2a_civ_urban_trousers_3 Urban_Trousers_C Urban_Trousers_C 1 p2a_clothes_urban_male_trousers3 0 536874766 0 45 123731968 1.000000 100 0 0 6 0 0 0 0 0 0 0 0 
+ itm_p2a_civ_urban_trousers_3 Urban_Trousers_C Urban_Trousers_C 1  p2a_clothes_urban_male_trousers3 0  536874766 0 45 123731968 1.000000 100 0 0 6 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_dutch_line_coat Dutch_Line_Infantry_Coat Dutch_Line_Infantry_Coat 1 p2b_d_dutch_coat_infantry 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_dutch_line_coat Dutch_Line_Infantry_Coat Dutch_Line_Infantry_Coat 1  p2b_d_dutch_coat_infantry 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_dutch_jager_coat Dutch_Jager_Coat Dutch_Jager_Coat 1 p2b_d_dutch_coat_jager 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_dutch_jager_coat Dutch_Jager_Coat Dutch_Jager_Coat 1  p2b_d_dutch_coat_jager 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_dutch_light_coat Dutch_Light_Infantry_Coat Dutch_Light_Infantry_Coat 1 p2b_d_dutch_coat_light 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_dutch_light_coat Dutch_Light_Infantry_Coat Dutch_Light_Infantry_Coat 1  p2b_d_dutch_coat_light 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_dutch_grenadier_coat Dutch_Grenadier_Coat Dutch_Grenadier_Coat 1 p2b_d_dutch_coat_grenadier 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_dutch_grenadier_coat Dutch_Grenadier_Coat Dutch_Grenadier_Coat 1  p2b_d_dutch_coat_grenadier 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_dutch_guard_coat Dutch_Royal_Guard_Coat Dutch_Royal_Guard_Coat 1 p2b_d_dutch_gen_guard 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_dutch_guard_coat Dutch_Royal_Guard_Coat Dutch_Royal_Guard_Coat 1  p2b_d_dutch_gen_guard 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_dutch_officer_coat Dutch_Officer_Uniform Dutch_Officer_Uniform 1 p2b_d_dutch_coat_infantryofficer 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_dutch_officer_coat Dutch_Officer_Uniform Dutch_Officer_Uniform 1  p2b_d_dutch_coat_infantryofficer 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_dutch_guard_off_coat Dutch_Guard_Officer_Coat Dutch_Guard_Officer_Coat 1 p2b_d_dutch_coat_guardofficer 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_dutch_guard_off_coat Dutch_Guard_Officer_Coat Dutch_Guard_Officer_Coat 1  p2b_d_dutch_coat_guardofficer 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_dutch_carabinier_coat Dutch_Carabinier_Cuirass Dutch_Carabinier_Cuirass 1 p2b_d_dutch_coat_cuirassier 0 16842765 0 100 704643236 3.000000 100 0 44 5 0 0 0 0 0 0 0 0 
+ itm_p2b_dutch_carabinier_coat Dutch_Carabinier_Cuirass Dutch_Carabinier_Cuirass 1  p2b_d_dutch_coat_cuirassier 0  16842765 0 100 704643236 3.000000 100 0 44 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_dutch_hussar_coat Dutch_Hussar_Dolman Dutch_Hussar_Dolman 1 p2b_d_dutch_hussar_uniform 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_dutch_hussar_coat Dutch_Hussar_Dolman Dutch_Hussar_Dolman 1  p2b_d_dutch_hussar_uniform 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_dutch_lightcav_coat Dutch_Light_Cavalry_Coat Dutch_Light_Cavalry_Coat 1 p2b_d_dutch_light_cavalryman 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_dutch_lightcav_coat Dutch_Light_Cavalry_Coat Dutch_Light_Cavalry_Coat 1  p2b_d_dutch_light_cavalryman 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_dutch_chevau_coat Dutch_Chevau_Leger_Coat Dutch_Chevau_Leger_Coat 1 p2b_d_dutch_chevauxlegers_uniform 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_dutch_chevau_coat Dutch_Chevau_Leger_Coat Dutch_Chevau_Leger_Coat 1  p2b_d_dutch_chevauxlegers_uniform 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_dutch_shako_line Dutch_Infantry_Shako Dutch_Infantry_Shako 1 p2b_d_dutch_shako_infantry 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2b_dutch_shako_line Dutch_Infantry_Shako Dutch_Infantry_Shako 1  p2b_d_dutch_shako_infantry 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_dutch_shako_light Dutch_Jager_Shako Dutch_Jager_Shako 1 p2b_d_dutch_shako_light 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2b_dutch_shako_light Dutch_Jager_Shako Dutch_Jager_Shako 1  p2b_d_dutch_shako_light 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_dutch_shako_gren Dutch_Grenadier_Shako Dutch_Grenadier_Shako 1 p2b_d_dutch_gren_shako 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2b_dutch_shako_gren Dutch_Grenadier_Shako Dutch_Grenadier_Shako 1  p2b_d_dutch_gren_shako 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_dutch_bearskin_gren Dutch_Grenadier_Bearskin Dutch_Grenadier_Bearskin 1 p2b_d_dutch_bearskin_grenadier 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2b_dutch_bearskin_gren Dutch_Grenadier_Bearskin Dutch_Grenadier_Bearskin 1  p2b_d_dutch_bearskin_grenadier 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_dutch_bearskin_guard Dutch_Guard_Bearskin Dutch_Guard_Bearskin 1 p2b_d_bearskin_guard_dutchofficerhicom 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2b_dutch_bearskin_guard Dutch_Guard_Bearskin Dutch_Guard_Bearskin 1  p2b_d_bearskin_guard_dutchofficerhicom 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_dutch_shako_hussar Dutch_Hussar_Shako Dutch_Hussar_Shako 1 p2b_d_dutch_hussar_shako 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2b_dutch_shako_hussar Dutch_Hussar_Shako Dutch_Hussar_Shako 1  p2b_d_dutch_hussar_shako 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_dutch_gaiters_inf Dutch_Infantry_Gaiters Dutch_Infantry_Gaiters 1 p2b_d_dutch_gaiters_infantry 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_p2b_dutch_gaiters_inf Dutch_Infantry_Gaiters Dutch_Infantry_Gaiters 1  p2b_d_dutch_gaiters_infantry 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_dutch_gaiters_light Dutch_Light_Gaiters Dutch_Light_Gaiters 1 p2b_d_dutch_gaiters_light 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_p2b_dutch_gaiters_light Dutch_Light_Gaiters Dutch_Light_Gaiters 1  p2b_d_dutch_gaiters_light 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_dutch_boots_hussar Dutch_Cavalry_Boots Dutch_Cavalry_Boots 1 p2b_d_dutch_boots_hussar 0 536940302 0 120 100663296 1.000000 100 0 0 16 0 0 0 0 0 0 0 0 
+ itm_p2b_dutch_boots_hussar Dutch_Cavalry_Boots Dutch_Cavalry_Boots 1  p2b_d_dutch_boots_hussar 0  536940302 0 120 100663296 1.000000 100 0 0 16 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_brun_line_coat Brunswick_Line_Coat Brunswick_Line_Coat 1 p2b_g_nwe_pruss_brun_body_ranker 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_brun_line_coat Brunswick_Line_Coat Brunswick_Line_Coat 1  p2b_g_nwe_pruss_brun_body_ranker 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_brun_sarge_coat Brunswick_Grenadier_Coat Brunswick_Grenadier_Coat 1 p2b_g_nwe_pruss_brun_body_sarge 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_brun_sarge_coat Brunswick_Grenadier_Coat Brunswick_Grenadier_Coat 1  p2b_g_nwe_pruss_brun_body_sarge 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_brun_jager_coat Brunswick_Avantgarde_Coat Brunswick_Avantgarde_Coat 1 p2b_g_brunswick_coat_jager 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_brun_jager_coat Brunswick_Avantgarde_Coat Brunswick_Avantgarde_Coat 1  p2b_g_brunswick_coat_jager 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_brun_off_coat Brunswick_Officer_Coat Brunswick_Officer_Coat 1 p2b_g_nwe_pruss_brun_body_officer 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_brun_off_coat Brunswick_Officer_Coat Brunswick_Officer_Coat 1  p2b_g_nwe_pruss_brun_body_officer 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_brun_pants Brunswick_Infantry_Trousers Brunswick_Infantry_Trousers 1 p2b_g_nwe_pruss_brun_pants_ranker 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_brun_pants Brunswick_Infantry_Trousers Brunswick_Infantry_Trousers 1  p2b_g_nwe_pruss_brun_pants_ranker 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_brun_off_pants Brunswick_Officer_Boots Brunswick_Officer_Boots 1 p2b_g_nwe_pruss_brun_pants_officer 0 536940302 0 120 100663296 1.000000 100 0 0 16 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_brun_off_pants Brunswick_Officer_Boots Brunswick_Officer_Boots 1  p2b_g_nwe_pruss_brun_pants_officer 0  536940302 0 120 100663296 1.000000 100 0 0 16 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_brun_lancer_pants Brunswick_Cavalry_Trousers Brunswick_Cavalry_Trousers 1 p2b_g_nwe_pruss_brun_lancer_pants 0 536940302 0 120 100663296 1.000000 100 0 0 16 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_brun_lancer_pants Brunswick_Cavalry_Trousers Brunswick_Cavalry_Trousers 1  p2b_g_nwe_pruss_brun_lancer_pants 0  536940302 0 120 100663296 1.000000 100 0 0 16 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_bav_gren_coat Bavarian_Grenadier_Coat Bavarian_Grenadier_Coat 1 p2b_g_bv_infantry_grenader 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_bav_gren_coat Bavarian_Grenadier_Coat Bavarian_Grenadier_Coat 1  p2b_g_bv_infantry_grenader 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_bav_jager_coat Bavarian_Jager_Coat Bavarian_Jager_Coat 1 p2b_g_bv_jager_privat 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_bav_jager_coat Bavarian_Jager_Coat Bavarian_Jager_Coat 1  p2b_g_bv_jager_privat 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_bav_off_coat Bavarian_Officer_Coat Bavarian_Officer_Coat 1 p2b_g_bv_prince_royal_grenader_oficer 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_bav_off_coat Bavarian_Officer_Coat Bavarian_Officer_Coat 1  p2b_g_bv_prince_royal_grenader_oficer 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_bav_chevau_coat Bavarian_Chevau_Leger_Coat Bavarian_Chevau_Leger_Coat 1 p2b_g_bv_chevau_leger_privat 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_bav_chevau_coat Bavarian_Chevau_Leger_Coat Bavarian_Chevau_Leger_Coat 1  p2b_g_bv_chevau_leger_privat 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_bav_raupen_jager Bavarian_Jager_Raupenhelm Bavarian_Jager_Raupenhelm 1 p2b_g_bv_jager_raupenhelm 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_bav_raupen_jager Bavarian_Jager_Raupenhelm Bavarian_Jager_Raupenhelm 1  p2b_g_bv_jager_raupenhelm 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_bav_raupen_cav Bavarian_Cavalry_Raupenhelm Bavarian_Cavalry_Raupenhelm 1 p2b_g_bv_chev_leger_raupenhelm 0 16846604 0 100 123731968 1.000000 100 30 0 0 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_bav_raupen_cav Bavarian_Cavalry_Raupenhelm Bavarian_Cavalry_Raupenhelm 1  p2b_g_bv_chev_leger_raupenhelm 0  16846604 0 100 123731968 1.000000 100 30 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_bav_gaiters Bavarian_Infantry_Gaiters Bavarian_Infantry_Gaiters 1 p2b_g_bavarian_gaiters_line 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_bav_gaiters Bavarian_Infantry_Gaiters Bavarian_Infantry_Gaiters 1  p2b_g_bavarian_gaiters_line 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_hesse_inf_coat Hessen_Light_Infantry_Coat Hessen_Light_Infantry_Coat 1 p2b_g_nwe_waldeck_infantry_body_ranker 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_hesse_inf_coat Hessen_Light_Infantry_Coat Hessen_Light_Infantry_Coat 1  p2b_g_nwe_waldeck_infantry_body_ranker 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_hesse_shako Hessen_Infantry_Shako Hessen_Infantry_Shako 1 p2b_g_hessen_infantry_shako_private_no_plume 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_hesse_shako Hessen_Infantry_Shako Hessen_Infantry_Shako 1  p2b_g_hessen_infantry_shako_private_no_plume 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_hesse_bicorne Hessen_Officer_Bicorne Hessen_Officer_Bicorne 1 p2b_g_hessen_infantry_officer_bicorn_no_plume 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_hesse_bicorne Hessen_Officer_Bicorne Hessen_Officer_Bicorne 1  p2b_g_hessen_infantry_officer_bicorn_no_plume 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_hesse_chevau_coat Hessen_Chevau_Leger_Coat Hessen_Chevau_Leger_Coat 1 p2b_g_hesse_coat_chevau 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_hesse_chevau_coat Hessen_Chevau_Leger_Coat Hessen_Chevau_Leger_Coat 1  p2b_g_hesse_coat_chevau 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_hesse_chevau_helm Hessen_Chevau_Leger_Helmet Hessen_Chevau_Leger_Helmet 1 p2b_g_hesse_helm_chevau 0 16846604 0 100 123731968 1.000000 100 30 0 0 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_hesse_chevau_helm Hessen_Chevau_Leger_Helmet Hessen_Chevau_Leger_Helmet 1  p2b_g_hesse_helm_chevau 0  16846604 0 100 123731968 1.000000 100 30 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_hesse_boots Hessen_Cavalry_Boots Hessen_Cavalry_Boots 1 p2b_g_hesse_boots_chevau 0 536940302 0 120 100663296 1.000000 100 0 0 16 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_hesse_boots Hessen_Cavalry_Boots Hessen_Cavalry_Boots 1  p2b_g_hesse_boots_chevau 0  536940302 0 120 100663296 1.000000 100 0 0 16 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_nassau_coat Nassau_Infantry_Coat Nassau_Infantry_Coat 1 p2b_g_nassau_coat_fus 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_nassau_coat Nassau_Infantry_Coat Nassau_Infantry_Coat 1  p2b_g_nassau_coat_fus 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_nassau_shako Nassau_Infantry_Shako Nassau_Infantry_Shako 1 p2b_g_nassau_shako_fus 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_nassau_shako Nassau_Infantry_Shako Nassau_Infantry_Shako 1  p2b_g_nassau_shako_fus 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_nassau_gaiters Nassau_Infantry_Gaiters Nassau_Infantry_Gaiters 1 p2b_g_nassau_gaiters 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_nassau_gaiters Nassau_Infantry_Gaiters Nassau_Infantry_Gaiters 1  p2b_g_nassau_gaiters 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_saxon_off_coat German_Alliance_Officer_Coat German_Alliance_Officer_Coat 1 p2b_g_nwe_saxon_infantry_body_officer 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_saxon_off_coat German_Alliance_Officer_Coat German_Alliance_Officer_Coat 1  p2b_g_nwe_saxon_infantry_body_officer 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_westph_hussar_coat German_Hussar_Dolman German_Hussar_Dolman 1 p2b_g_nwe_westphalian_hussar_ranker 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_westph_hussar_coat German_Hussar_Dolman German_Hussar_Dolman 1  p2b_g_nwe_westphalian_hussar_ranker 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_ger_westph_hussar_shako German_Hussar_Shako German_Hussar_Shako 1 p2b_g_nwe_westphalian_hussar_shako_ranker 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2b_ger_westph_hussar_shako German_Hussar_Shako German_Hussar_Shako 1  p2b_g_nwe_westphalian_hussar_shako_ranker 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_fr_artillery_coat French_Artillery_Uniform French_Artillery_Uniform 1 p2b_m_french_coat_artillery 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_fr_artillery_coat French_Artillery_Uniform French_Artillery_Uniform 1  p2b_m_french_coat_artillery 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_fr_artillery_bearskin French_Artillery_Bearskin French_Artillery_Bearskin 1 p2b_m_bearskin_artillery 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2b_fr_artillery_bearskin French_Artillery_Bearskin French_Artillery_Bearskin 1  p2b_m_bearskin_artillery 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_fr_marshal_coat French_Marshal_Uniform French_Marshal_Uniform 1 p2b_m_french_coat_marshall 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_fr_marshal_coat French_Marshal_Uniform French_Marshal_Uniform 1  p2b_m_french_coat_marshall 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_fr_chasseur_coat French_Chasseur_a_Cheval_Coat French_Chasseur_a_Cheval_Coat 1 p2b_m_french_coat_chasseurcheval 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_fr_chasseur_coat French_Chasseur_a_Cheval_Coat French_Chasseur_a_Cheval_Coat 1  p2b_m_french_coat_chasseurcheval 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_fr_chasseur_colpack French_Chasseur_Colpack French_Chasseur_Colpack 1 p2b_m_french_colpack_chasseur 0 16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0 
+ itm_p2b_fr_chasseur_colpack French_Chasseur_Colpack French_Chasseur_Colpack 1  p2b_m_french_colpack_chasseur 0  16842764 0 100 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_pruss_fusilier_coat Prussian_Fusilier_Coat Prussian_Fusilier_Coat 1 p2b_m_prussian_coat_fusilier 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_pruss_fusilier_coat Prussian_Fusilier_Coat Prussian_Fusilier_Coat 1  p2b_m_prussian_coat_fusilier 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_brit_highland_off_coat British_Highlander_Officer_Coat British_Highlander_Officer_Coat 1 p2b_m_british_coat_highlandofficer 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_brit_highland_off_coat British_Highlander_Officer_Coat British_Highlander_Officer_Coat 1  p2b_m_british_coat_highlandofficer 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_brit_highland_off_kilt British_Highlander_Officer_Kilt British_Highlander_Officer_Kilt 1 p2b_m_british_kilt_officer 0 536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0 
+ itm_p2b_brit_highland_off_kilt British_Highlander_Officer_Kilt British_Highlander_Officer_Kilt 1  p2b_m_british_kilt_officer 0  536940302 0 120 100663296 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_aust_landwehr_coat Austrian_Landwehr_Coat Austrian_Landwehr_Coat 1 p2b_m_aust_coat_landwehr 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_aust_landwehr_coat Austrian_Landwehr_Coat Austrian_Landwehr_Coat 1  p2b_m_aust_coat_landwehr 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
 
- itm_p2b_aust_hunggren_coat Hungarian_Grenadier_Coat Hungarian_Grenadier_Coat 1 p2b_m_aust_coat_hunggren 0 16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0 
+ itm_p2b_aust_hunggren_coat Hungarian_Grenadier_Coat Hungarian_Grenadier_Coat 1  p2b_m_aust_coat_hunggren 0  16842765 0 100 704643236 3.000000 100 0 10 5 0 0 0 0 0 0 0 0
  0
 0
+

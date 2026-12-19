@@ -3587,1910 +3587,2867 @@ spr_vauban_star_fort_pentagon 0 0 vauban_star_fort_pentagon bo_vauban_star_fort_
 
 
 spr_vauban_star_fort_square 0 0 vauban_star_fort_square bo_vauban_star_fort_square 0
+
+
 spr_ambience_sound_global_farmland 0 0 0 0 0
+
 
 spr_ambience_sound_local_river 0 0 0 0 0
 
+
 spr_flora_bush_greena 0 0 p3w_mm_bush 0 0
+
 
 spr_flora_bush_greenb 0 0 p3w_mm_bush2 0 0
 
+
 spr_flora_bush_greenc 0 0 p3w_mm_bush3 0 0
+
 
 spr_flora_bush_greend 0 0 p3w_mm_bush4 0 0
 
+
 spr_flora_bush_greene 0 0 p3w_mm_bush5 0 0
+
 
 spr_flora_bush_greenf 0 0 p3w_mm_bush6 0 0
 
+
 spr_flora_bush_greeng 0 0 p3w_mm_bush7 0 0
+
 
 spr_flora_roses 0 0 p3w_roses 0 0
 
+
 spr_mm_11_brick_housebuild 0 0 p3w_11_brick_housebuild p3w_bo_11housebuild 0
+
 
 spr_mm_9housebuild 0 0 p3w_9housebuild p3w_bo_9housebuild 0
 
+
 spr_mm_bedside_table 0 0 p3w_mm_bedside_table p3w_bo_mm_bedside_table 0
+
 
 spr_mm_box_a 0 0 p3w_mm_box_a p3w_bo_mm_box_a 0
 
+
 spr_mm_brit_barrel_explosive 0 0 p3w_barreltriangulated_brit p3w_barreltriangulated_collision 0
+
 
 spr_mm_build_church_bell 0 0 p3w_church_bell p3w_bo_church_bell 0
 
+
 spr_mm_build_church_bellmov 0 0 p3w_church_bellmov 0 0
+
 
 spr_mm_build_church_rope 0 0 p3w_church_rope p3w_bo_church_rope 0
 
+
 spr_mm_build_church_tower 0 0 p3w_church_tower p3w_bo_church_tower 0
+
 
 spr_mm_cannon_12pdr 0 0 p3w_cannon_12pdr 0 0
 
+
 spr_mm_cannon_mortar 0 0 p3w_cannon_mortar 0 0
+
 
 spr_mm_chair1 0 0 p3w_chair1 p3w_chair_collision 0
 
+
 spr_mm_crate1 0 0 p3w_crate1 p3w_bo_crate 0
+
 
 spr_mm_cupboard1 0 0 p3w_cupboard1 p3w_cupboard1_collision 0
 
+
 spr_mm_cupboard2 0 0 p3w_cupboard2 p3w_bo_cupboard2 0
+
 
 spr_mm_cupboardd1 0 0 p3w_mm_cupboard1 p3w_bo_mm_cupboard2 0
 
+
 spr_mm_dummy 0 0 p3w_mm_dummy p3w_bo_arena_archery_target_b 0
+
 
 spr_mm_earth_dig1 0 0 p3w_mm_shovel_earth p3w_bo_mm_shovel_earth 0
 
+
 spr_mm_fireplace1 0 0 p3w_camin p3w_camin_collision 0
+
 
 spr_mm_fireplace2 0 0 p3w_camin2 p3w_camin2_collision 0
 
+
 spr_mm_fountain1 0 0 p3w_brunnen p3w_brunnen_collision 0
+
 
 spr_mm_house_ornament2 0 0 p3w_2owall 0 0
 
+
 spr_mm_house_stair2 0 0 p3w_stair2 p3w_bo_stair2 0
+
 
 spr_mm_house_wall_1 0 0 p3w_1wall p3w_bo_1wall 0
 
+
 spr_mm_house_wall_11 0 0 p3w_11wall p3w_bo_11wall 0
+
 
 spr_mm_house_wall_7 0 0 p3w_7wall p3w_bo_7wall 0
 
+
 spr_mm_kitchentools1 0 0 p3w_mm_kitchentools1 0 0
+
 
 spr_mm_lantern 0 0 p3w_lantern 0 0
 
+
 spr_mm_new_wall_1_1 0 0 p3w_newall1 p3w_bo_newall1 0
+
 
 spr_mm_new_wall_1_10 0 0 p3w_newall10 p3w_bo_newall10 0
 
+
 spr_mm_new_wall_1_2 0 0 p3w_newall2 p3w_bo_newall1 0
+
 
 spr_mm_new_wall_1_2d 0 0 p3w_newall2d p3w_bo_newall1 0
 
+
 spr_mm_new_wall_1_2dd 0 0 p3w_newall2dd p3w_bo_newall2dd 0
+
 
 spr_mm_new_wall_1_2ddd 0 0 p3w_newall2ddd p3w_bo_newall2ddd 0
 
+
 spr_mm_new_wall_1_3 0 0 p3w_newall3 p3w_bo_newall1 0
+
 
 spr_mm_new_wall_1_4 0 0 p3w_newall4 p3w_bo_newall1 0
 
+
 spr_mm_new_wall_1_5 0 0 p3w_newall5 p3w_bo_newall5 0
+
 
 spr_mm_new_wall_1_5d 0 0 p3w_newall5d p3w_bo_newall5 0
 
+
 spr_mm_new_wall_1_5dd 0 0 p3w_newall5dd p3w_bo_newall5dd 0
+
 
 spr_mm_new_wall_1_6 0 0 p3w_newall6 p3w_bo_newall6 0
 
+
 spr_mm_new_wall_1_6d 0 0 p3w_newall6d p3w_bo_newall6 0
+
 
 spr_mm_new_wall_1_8 0 0 p3w_newall8 p3w_bo_newall8 0
 
+
 spr_mm_new_wall_2_10 0 0 p3w_ne1wall10 p3w_bo_newall10 0
+
 
 spr_mm_new_wall_2_5 0 0 p3w_ne1wall5 p3w_bo_newall5 0
 
+
 spr_mm_new_wall_2_6 0 0 p3w_ne1wall6 p3w_bo_newall6 0
+
 
 spr_mm_oim_fortwall1 0 0 p3w_euro_fort_wall_blasted p3w_bo_euro_fort_wall_blasted 0
 
+
 spr_mm_oim_fortwall5 0 0 p3w_euro_fort_tower p3w_bo_euro_fort_tower 0
+
 
 spr_mm_oim_fortwall6 0 0 p3w_euro_fort_tower_ugol p3w_bo_euro_fort_tower_ugol 0
 
+
 spr_mm_oim_fortwall7 0 0 p3w_euro_fort_wall_corner p3w_bo_euro_fort_wall_corner 0
+
 
 spr_mm_organ 0 0 p3w_organ p3w_bo_organ 0
 
+
 spr_mm_piano 0 0 p3w_piano p3w_bo_piano 0
+
 
 spr_mm_restroom 0 0 p3w_restroom p3w_restroom_collision 0
 
+
 spr_mm_restroom_door 0 0 p3w_mm_restroom_door p3w_bo_mm_restroom_door 0
+
 
 spr_mm_shrine4 0 0 p3w_mmshrine4 p3w_bo_shrine 0
 
+
 spr_mm_sign 0 0 p3w_sign p3w_sign_collision 0
+
 
 spr_mm_sofa 0 0 p3w_mm_sofa p3w_bo_mm_sofa2 0
 
+
 spr_mm_sp_poor_bridge1 0 0 p3w_sp_poor_village_bridge1 p3w_bo_sp_poor_village_bridge1 0
+
 
 spr_mm_spawn_with_cannon 0 0 0 0 0
 
+
 spr_mm_tablebig1 0 0 p3w_mm_tablebig1 p3w_bo_mm_tablebig2 0
+
 
 spr_mm_tablebig2 0 0 p3w_mm_tablebig2 p3w_bo_mm_tablebig2 0
 
+
 spr_mm_tablebig4 0 0 p3w_mm_tablebig4 p3w_bo_mm_tablebig3 0
+
 
 spr_mm_tree_vegetation11_1 0 0 p3w_mm_vegetation_tree111 p3w_bo_mm_vegetation_tree1 0
 
+
 spr_mm_tree_vegetation11_10 0 0 p3w_mm_vegetation_tree1110 p3w_bo_mm_vegetation_tree10 0
+
 
 spr_mm_tree_vegetation11_11 0 0 p3w_mm_vegetation_tree1111 p3w_bo_mm_vegetation_tree11 0
 
+
 spr_mm_tree_vegetation11_12 0 0 p3w_mm_vegetation_tree1112 p3w_bo_mm_vegetation_tree12 0
+
 
 spr_mm_tree_vegetation11_14 0 0 p3w_mm_vegetation_tree1114 p3w_bo_mm_vegetation_tree14 0
 
+
 spr_mm_tree_vegetation11_15 0 0 p3w_mm_vegetation_tree1115 p3w_bo_mm_vegetation_tree15 0
+
 
 spr_mm_tree_vegetation11_3 0 0 p3w_mm_vegetation_tree113 p3w_bo_mm_vegetation_tree3 0
 
+
 spr_mm_tree_vegetation11_4 0 0 p3w_mm_vegetation_tree114 p3w_bo_mm_vegetation_tree4 0
+
 
 spr_mm_tree_vegetation11_5 0 0 p3w_mm_vegetation_tree114 p3w_bo_mm_vegetation_tree4 0
 
+
 spr_mm_tree_vegetation11_6 0 0 p3w_mm_vegetation_tree116 p3w_bo_mm_vegetation_tree6 0
+
 
 spr_mm_trench_big_curve 0 0 p3w_mm_trench_big_curve p3w_bo_mm_trench_big_curve 0
 
+
 spr_mm_wall_destoyed 0 0 p3w_wall_destoyed p3w_wall_destoyed_collision 0
+
 
 spr_mm_wall_stones2 0 0 p3w_wall_stones2 0 0
 
+
 spr_mm_wall_stones4 0 0 p3w_wall_stones4 0 0
+
 
 spr_mm_wood_heap1 0 0 p3w_mm_wood_heap1 p3w_bo_mm_wood_heap1 0
 
+
 spr_mm_wood_heap3 0 0 p3w_mm_wood_heap3 p3w_bo_mm_wood_heap3 0
+
 
 spr_mm_woodenhouse 0 0 p3w_woodenhouse p3w_bo_woodenhouse 0
 
+
 spr_mm_woodenwall1 0 0 p3w_woodenwall1 p3w_bo_woodenwall1 0
+
 
 spr_mm_woodenwall2 0 0 p3w_woodenwall2 p3w_bo_woodenwall2 0
 
+
 spr_mm_woodenwall3 0 0 p3w_woodenwall3 p3w_bo_woodenwall3 0
+
 
 spr_mm_woodenwall3d 0 0 p3w_woodenwall3d p3w_bo_woodenwall3d 0
 
+
 spr_sandbags_construct 0 0 p3w_sandbags_destroy p3w_bo_sandbags_destroy 0
+
 
 spr_ambience_sound_global_farmland_empty 0 0 0 0 0
 
+
 spr_ambience_sound_local_flys 0 0 0 0 0
+
 
 spr_mm_8housebuild 0 0 p3w_8housebuild p3w_bo_8housebuild 0
 
+
 spr_mm_bank1 0 0 p3w_bank p3w_bank_collision 0
+
 
 spr_mm_disable_explosives 0 0 0 0 0
 
+
 spr_mm_grave2 0 0 p3w_grave2 0 0
+
 
 spr_mm_hugo1 0 0 p3w_hugo1 p3w_bo_hugo1 0
 
+
 spr_mm_hugo10 0 0 p3w_hugo10 p3w_bo_hugo10 0
+
 
 spr_mm_hugo11 0 0 p3w_hugo11 p3w_bo_hugo11 0
 
+
 spr_mm_hugo12 0 0 p3w_hugo12 p3w_bo_hugo12 0
+
 
 spr_mm_hugo13 0 0 p3w_hugo13 p3w_bo_hugo13 0
 
+
 spr_mm_hugo14 0 0 p3w_hugo14 p3w_bo_hugo14 0
+
 
 spr_mm_hugo2 0 0 p3w_hugo2 p3w_bo_hugo2 0
 
+
 spr_mm_hugo3 0 0 p3w_hugo3 p3w_bo_hugo3 0
+
 
 spr_mm_hugo4 0 0 p3w_hugo4 p3w_bo_hugo4 0
 
+
 spr_mm_hugo5 0 0 p3w_hugo5 p3w_bo_hugo5 0
+
 
 spr_mm_hugo6 0 0 p3w_hugo6 p3w_bo_hugo6 0
 
+
 spr_mm_hugo7 0 0 p3w_hugo7 p3w_bo_hugo7 0
+
 
 spr_mm_hugo8 0 0 p3w_hugo8 p3w_bo_hugo8 0
 
+
 spr_mm_hugo9 0 0 p3w_hugo9 p3w_bo_hugo9 0
+
 
 spr_mm_little_table 0 0 p3w_little_table p3w_little_table_collision 0
 
+
 spr_mm_oim_fortwall9 0 0 p3w_euro_fort_wall_in p3w_bo_euro_fort_wall_in 0
+
 
 spr_mm_spawn_restrictions 0 0 0 0 0
 
+
 spr_mm_tree_vegetation11_7 0 0 p3w_mm_vegetation_tree117 p3w_bo_mm_vegetation_tree7 0
+
 
 spr_mm_weather_time 0 0 0 0 0
 
+
 spr_mm_window1_poor 0 0 p3w_window1_poor p3w_bo_window1 0
+
 
 spr_ze_treasure 0 0 p3w_chest_b p3w_bo_ze_treasure 0
 
+
 spr_mm_la_haye1 0 0 p3w_la_haye_saint p3w_bo_la_haye_saint 0
+
 
 spr_mm_la_haye3 0 0 p3w_la_haye_saint2 p3w_bo_la_haye_saint2 0
 
+
 spr_mm_la_haye4 0 0 p3w_la_haye_saint3 p3w_bo_la_haye_saint3 0
+
 
 spr_mm_la_haye5 0 0 p3w_la_haye_saint4 p3w_bo_la_haye_saint4 0
 
+
 spr_mm_la_haye6 0 0 p3w_la_haye_saint5 p3w_bo_la_haye_saint5 0
+
 
 spr_mm_la_haye7 0 0 p3w_la_haye_saint6 p3w_bo_la_haye_saint6 0
 
+
 spr_mm_sofa2 0 0 p3w_mm_sofa2 p3w_bo_mm_sofa2 0
+
 
 spr_mm_window2_poor 0 0 p3w_window2_poor p3w_bo_window2 0
 
+
 spr_napo_awning_long 0 0 p3c_napo_awning_long p3c_bo_napo_awning_long 0
+
 
 spr_napo_awning_long2 0 0 p3c_napo_awning_long2 p3c_bo_napo_awning_long 0
 
+
 spr_napo_awning_short 0 0 p3c_napo_awning_short p3c_bo_napo_awning_short 0
+
 
 spr_napo_awning_short2 0 0 p3c_napo_awning_short2 p3c_bo_napo_awning_short 0
 
+
 spr_napo_chimney_brick 0 0 p3c_napo_chimney_brick p3c_bo_napo_chimney_brick 0
+
 
 spr_napo_chimney_thin 0 0 p3c_napo_chimney_thin p3c_birchcol 0
 
+
 spr_napo_chimney_wide 0 0 p3c_napo_chimney_wide p3c_birchcol 0
+
 
 spr_napo_city_cityhall 0 0 p3c_napo_city_cityhall p3c_bo_napo_city_cityhall 0
 
+
 spr_napo_city_cityhall2 0 0 p3c_napo_city_cityhall2 p3c_bo_napo_city_cityhall 0
+
 
 spr_napo_city_hotel 0 0 p3c_napo_city_hotel p3c_bo_napo_city_hotel 0
 
+
 spr_napo_city_hotel2 0 0 p3c_napo_city_hotel2 p3c_bo_napo_city_hotel 0
+
 
 spr_napo_cityhouse_euro 0 0 p3c_napo_cityhouse_euro p3c_cityhouse_col 0
 
+
 spr_napo_cityhouse_euro_poor2 0 0 p3c_napo_cityhouse_poor2 p3c_cityhouse_col 0
+
 
 spr_napo_eastern_cornerhouse2 0 0 p3c_napo_eastern_cornerhouse2 p3c_bo_napo_eastern_cornerhouse2 0
 
+
 spr_napo_eastern_house7 0 0 p3c_napo_eastern_house7 p3c_bo_napo_eastern_house2 0
+
 
 spr_napo_english_house 0 0 p3c_napo_english_house p3c_bo_napo_english_house 0
 
+
 spr_napo_english_shop 0 0 p3c_napo_english_shop p3c_bo_napo_english_shop 0
+
 
 spr_napo_english_shop5 0 0 p3c_napo_english_shop5 p3c_bo_napo_english_shop2 0
 
+
 spr_napo_english_shop6 0 0 p3c_napo_english_shop6 p3c_bo_napo_english_shop2 0
+
 
 spr_napo_english_shop7 0 0 p3c_napo_english_shop7 p3c_bo_napo_english_shop2 0
 
+
 spr_napo_medieval_flats 0 0 p3c_napo_medieval_flats p3c_bo_napo_medieval_flats 0
+
 
 spr_napo_medieval_flats2 0 0 p3c_napo_medieval_flats2 p3c_bo_napo_medieval_flats 0
 
+
 spr_napo_medieval_flats4 0 0 p3c_napo_medieval_flats4 p3c_bo_napo_medieval_flats 0
+
 
 spr_napo_medieval_flats5 0 0 p3c_napo_medieval_flats5 p3c_bo_napo_medieval_flats 0
 
+
 spr_napo_medieval_german 0 0 p3c_napo_medieval_german p3c_bo_napo_medieval_german 0
+
 
 spr_napo_medieval_german10 0 0 p3c_napo_medieval_german10 p3c_bo_napo_medieval_german3 0
 
+
 spr_napo_medieval_german11 0 0 p3c_napo_medieval_german11 p3c_bo_napo_medieval_german3 0
+
 
 spr_napo_medieval_german12 0 0 p3c_napo_medieval_german12 p3c_bo_napo_medieval_german3 0
 
+
 spr_napo_medieval_german3 0 0 p3c_napo_medieval_german3 p3c_bo_napo_medieval_german 0
+
 
 spr_napo_medieval_german4 0 0 p3c_napo_medieval_german4 p3c_bo_napo_medieval_german 0
 
+
 spr_napo_medieval_german5 0 0 p3c_napo_medieval_german5 p3c_bo_napo_medieval_german2 0
+
 
 spr_napo_medieval_german6 0 0 p3c_napo_medieval_german6 p3c_bo_napo_medieval_german2 0
 
+
 spr_napo_medieval_german8 0 0 p3c_napo_medieval_german8 p3c_bo_napo_medieval_german3 0
+
 
 spr_napo_medieval_house 0 0 p3c_napo_medieval_house p3c_bo_napo_medieval_house 0
 
+
 spr_napo_medieval_house10 0 0 p3c_napo_medieval_house10 p3c_bo_napo_medieval_house 0
+
 
 spr_napo_medieval_house2 0 0 p3c_napo_medieval_house2 p3c_bo_napo_medieval_house 0
 
+
 spr_napo_medieval_house3 0 0 p3c_napo_medieval_house3 p3c_bo_napo_medieval_house3 0
+
 
 spr_napo_medieval_house6 0 0 p3c_napo_medieval_house6 p3c_bo_napo_medieval_house5 0
 
+
 spr_napo_medieval_house7 0 0 p3c_napo_medieval_house7 p3c_bo_napo_medieval_house5 0
+
 
 spr_napo_medieval_house9 0 0 p3c_napo_medieval_house9 p3c_bo_napo_medieval_house5 0
 
+
 spr_napo_medieval_shop 0 0 p3c_napo_medieval_shop p3c_bo_napo_medieval_shop 0
+
 
 spr_napo_medieval_tower 0 0 p3c_napo_medieval_tower p3c_bo_napo_medieval_tower 0
 
+
 spr_napo_medieval_wall 0 0 p3c_napo_medieval_wall p3c_bo_napo_medieval_wall 0
+
 
 spr_napo_modern_cityhouse 0 0 p3c_napo_modern_cityhouse p3c_bo_napo_modern_cityhouse 0
 
+
 spr_napo_modern_cityhouse10 0 0 p3c_napo_modern_cityhouse10 p3c_bo_napo_modern_cityhouse2 0
+
 
 spr_napo_modern_cityhouse5 0 0 p3c_napo_modern_cityhouse5 p3c_bo_napo_modern_cityhouse2 0
 
+
 spr_napo_modern_cityhouse8 0 0 p3c_napo_modern_cityhouse8 p3c_bo_napo_modern_cityhouse2 0
+
 
 spr_napo_modern_cityhouse9 0 0 p3c_napo_modern_cityhouse9 p3c_bo_napo_modern_cityhouse2 0
 
+
 spr_napo_prop_goldchair 0 0 p3c_napo_prop_goldchair p3c_bo_napo_prop_goldchair 0
+
 
 spr_napo_prop_heavychest 0 0 p3c_prop_heavychest p3c_prop_heavychest_col 0
 
+
 spr_napo_prop_leathertrunk 0 0 p3c_prop_leathertrunk p3c_bo_prop_leathertrunk 0
+
 
 spr_napo_prop_outside_bench 0 0 p3c_napo_prop_outside_bench p3c_bo_napo_prop_tavern_bench 0
 
+
 spr_napo_prop_plainchair 0 0 p3c_prop_plainchair p3c_prop_plainchair_col 0
+
 
 spr_napo_prop_smallbarrel 0 0 p3c_prop_smallbarrel p3c_prop_smallbarrel_col 0
 
+
 spr_napo_prop_tavernsign_french 0 0 p3c_napo_prop_tavernsign_french p3c_bo_napo_prop_tavernsign 0
+
 
 spr_napo_sidewalk_corner 0 0 p3c_napo_sidewalk_corner p3c_bo_napo_sidewalk_corner 0
 
+
 spr_napo_sidewalk_long 0 0 p3c_napo_sidewalk_long p3c_bo_napo_sidewalk_long 0
+
 
 spr_napo_sidewalk_short 0 0 p3c_napo_sidewalk_short p3c_bo_napo_sidewalk_short 0
 
+
 spr_napo_sign_hotel2 0 0 p3c_napo_sign_hotel2 p3c_napo_sign_col 0
+
 
 spr_napo_smokestack 0 0 p3c_bullet 0 0
 
+
 spr_napo_stoneblock 0 0 p3c_napo_stoneblock p3c_bo_napo_stoneblock 0
+
 
 spr_napo_streetlantern 0 0 p3c_napo_streetlantern p3c_bo_napo_streetlantern 0
 
+
 spr_napo_tent_army 0 0 p3c_napo_tent_army p3c_bo_napo_tent_army 0
+
 
 spr_napo_tent_small 0 0 p3c_napo_smalltent p3c_bo_napo_smalltent 0
 
+
 spr_napo_village_bridge 0 0 p3c_napo_village_bridge p3c_bo_napo_village_bridge 0
+
 
 spr_napo_village_clothesline 0 0 p3c_napo_village_clothesline p3c_bo_napo_village_clothesline 0
 
+
 spr_napo_village_clothesline2 0 0 p3c_napo_village_clothesline2 p3c_bo_napo_village_clothesline 0
+
 
 spr_napo_village_clothesline3 0 0 p3c_napo_village_clothesline3 p3c_bo_napo_village_clothesline 0
 
+
 spr_napo_village_clothesline4 0 0 p3c_napo_village_clothesline4 p3c_bo_napo_village_clothesline 0
+
 
 spr_napo_village_fence2 0 0 p3c_napo_village_fence2 p3c_bo_napo_village_fence2 0
 
+
 spr_napo_village_fencepost 0 0 p3c_napo_village_fencepost p3c_bo_napo_village_fencepost 0
+
 
 spr_napo_village_fencesticks 0 0 p3c_napo_village_fencesticks p3c_bo_napo_village_fencesticks 0
 
+
 spr_napo_village_haypile 0 0 p3c_napo_village_haypile p3c_bo_napo_village_haypile 0
+
 
 spr_napo_village_trough 0 0 p3c_napo_village_trough p3c_bo_napo_village_trough 0
 
+
 spr_napo_woodplank 0 0 p3c_napo_woodplank p3c_bo_napo_woodplank 0
+
 
 spr_napo_cannon_french12 0 0 p3c_cannon_french12 p3c_cannon_french12_col 0
 
+
 spr_napo_arcdetriomphe 0 0 p3c_napo_arcdetriomphe p3c_napo_arcdetriomphe_col 0
+
 
 spr_napo_cityhouse_euro2 0 0 p3c_napo_cityhouse_euro2 p3c_cityhouse_col 0
 
+
 spr_napo_cityhouse_euro3 0 0 p3c_napo_cityhouse_euro3 p3c_cityhouse_col 0
+
 
 spr_napo_cityhouse_euro4 0 0 p3c_napo_cityhouse_euro4 p3c_cityhouse_col 0
 
+
 spr_napo_cityhouse_euro_poor 0 0 p3c_napo_cityhouse_poor p3c_cityhouse_col 0
+
 
 spr_napo_cityshop_euro 0 0 p3c_napo_cityshop_euro p3c_cityhouse_col 0
 
+
 spr_napo_cityshop_euro2 0 0 p3c_napo_cityshop_euro2 p3c_cityhouse_col 0
+
 
 spr_napo_decals_dirtpile 0 0 p3c_decals_dirtpile 0 0
 
+
 spr_napo_medieval_flats3 0 0 p3c_napo_medieval_flats3 p3c_bo_napo_medieval_flats 0
+
 
 spr_napo_medieval_house4 0 0 p3c_napo_medieval_house4 p3c_bo_napo_medieval_house3 0
 
+
 spr_napo_medieval_pub 0 0 p3c_napo_medieval_pub p3c_bo_napo_medieval_pub 0
+
 
 spr_napo_medieval_pub2 0 0 p3c_napo_medieval_pub2 p3c_bo_napo_medieval_pub 0
 
+
 spr_napo_medieval_shop2 0 0 p3c_napo_medieval_shop2 p3c_bo_napo_medieval_shop 0
+
 
 spr_napo_medieval_shop3 0 0 p3c_napo_medieval_shop3 p3c_bo_napo_medieval_shop 0
 
+
 spr_napo_modern_cityhouse2 0 0 p3c_napo_modern_cityhouse2 p3c_bo_napo_modern_cityhouse 0
+
 
 spr_napo_modern_cityhouse3 0 0 p3c_napo_modern_cityhouse3 p3c_bo_napo_modern_cityhouse 0
 
+
 spr_napo_modern_cityhouse6 0 0 p3c_napo_modern_cityhouse6 p3c_bo_napo_modern_cityhouse2 0
+
 
 spr_napo_prop_boot 0 0 p3c_napo_prop_boot p3c_bo_napo_prop_boot 0
 
+
 spr_napo_prop_bucket 0 0 p3c_prop_bucket p3c_prop_bucket_col 0
+
 
 spr_napo_prop_dishes_bottle 0 0 p3c_napo_prop_dishes_bottle p3c_bo_napo_prop_dishes_bottle 0
 
+
 spr_napo_prop_outside_table 0 0 p3c_napo_prop_outside_table p3c_bo_napo_prop_tavern_table 0
+
 
 spr_napo_prop_tavern_table 0 0 p3c_napo_prop_tavern_table p3c_bo_napo_prop_tavern_table 0
 
+
 spr_napo_streetbarrier 0 0 p3c_napo_streetbarrier p3c_bo_napo_streetbarrier 0
+
 
 spr_napo_tuileries_base 0 0 p3c_napo_tuileries p3c_napo_tuileries_col 0
 
+
 spr_napo_village_fence 0 0 p3c_napo_village_fence p3c_bo_napo_village_fence 0
+
 
 spr_napo_medieval_german2 0 0 p3c_napo_medieval_german2 p3c_bo_napo_medieval_german 0
 
+
 spr_napo_medieval_german7 0 0 p3c_napo_medieval_german7 p3c_bo_napo_medieval_german2 0
+
 
 spr_napo_medieval_german9 0 0 p3c_napo_medieval_german9 p3c_bo_napo_medieval_german3 0
 
+
 spr_napo_medieval_house5 0 0 p3c_napo_medieval_house5 p3c_bo_napo_medieval_house5 0
+
 
 spr_napo_persiancarpet2 0 0 p3c_napo_persiancarpet2 0 0
 
+
 spr_napo_prop_armchair_velvet 0 0 p3c_napo_prop_armchair_velvet p3c_napo_prop_armchair_velvet_col 0
+
 
 spr_napo_prop_bench_velvet 0 0 p3c_napo_prop_bench_velvet p3c_napo_prop_bench_velvet_col 0
 
+
 spr_napo_prop_bench_velvet_white 0 0 p3c_napo_prop_bench_velvet_white p3c_napo_prop_bench_velvet_col 0
+
 
 spr_napo_prop_candlestick 0 0 p3c_napo_prop_candlestick p3c_bo_napo_prop_candlestick 0
 
+
 spr_napo_prop_candlestick_brass 0 0 p3c_napo_prop_candlestick_brass p3c_bo_napo_prop_candlestick 0
+
 
 spr_napo_prop_dishes_cup 0 0 p3c_napo_prop_dishes_cup p3c_bo_napo_prop_dishes_cup 0
 
+
 spr_napo_prop_dishes_plate 0 0 p3c_napo_prop_dishes_plate p3c_bo_napo_prop_dishes_plate 0
+
 
 spr_napo_prop_dishes_plateporcelain 0 0 p3c_napo_prop_dishes_plateporcelain p3c_bo_napo_prop_dishes_plate 0
 
+
 spr_napo_prop_map_europe 0 0 p3c_napo_prop_map_europe 0 0
+
 
 spr_napo_prop_painting_miniature 0 0 p3c_napo_prop_painting_miniature p3c_napo_prop_painting_bo 0
 
+
 spr_napo_prop_painting_miniature2 0 0 p3c_napo_prop_painting_miniature2 p3c_napo_prop_painting_bo 0
+
 
 spr_napo_prop_painting_portrait 0 0 p3c_napo_prop_painting_portrait p3c_napo_prop_painting_bo 0
 
+
 spr_napo_prop_tavernsign_englishgerman 0 0 p3c_napo_prop_tavernsign_englishgerman p3c_bo_napo_prop_tavernsign 0
+
 
 spr_napo_stonewall 0 0 p3c_napo_stonewall p3c_bo_napo_stonewall 0
 
+
 spr_napo_woodstick 0 0 p3c_napo_woodstick p3c_bo_napo_woodstick 0
+
 
 spr_napo_drawingroom_euro 0 0 p3i_la_napo_drawingroom_euro p3i_la_napo_drawingroom_euro_bo 0
 
+
 spr_napo_persiancarpet 0 0 p3i_la_napo_persiancarpet 0 0
+
 
 spr_napo_piano 0 0 p3i_la_napo_piano p3i_la_napo_piano_bo 0
 
+
 spr_napo_prop_bookcase_open 0 0 p3i_la_prop_bookcase_open p3i_la_bo_prop_bookcase_open 0
+
 
 spr_napo_prop_candelabrum 0 0 p3i_la_napo_prop_candelabrum p3i_la_bo_napo_prop_candelabrum 0
 
+
 spr_napo_prop_chandelier_fancy 0 0 p3i_la_napo_prop_chandelier_fancy p3i_la_napo_prop_chandelier_fancy_col 0
+
 
 spr_napo_prop_clock_longcase 0 0 p3i_la_napo_prop_clock_longcase p3i_la_napo_prop_clock_longcase_col 0
 
+
 spr_napo_prop_desk_velvet 0 0 p3i_la_napo_prop_desk_velvet p3i_la_napo_prop_desk_velvet_col 0
+
 
 spr_napo_prop_fancymirror 0 0 p3i_la_napo_prop_fancymirror 0 0
 
+
 spr_napo_prop_lamp_brass 0 0 p3i_la_napo_prop_lamp_brass p3i_la_bo_napo_prop_candlestick 0
+
 
 spr_napo_prop_painting_abukir 0 0 p3i_la_napo_prop_painting_abukir p3i_la_napo_prop_painting_bo 0
 
+
 spr_napo_prop_painting_family 0 0 p3i_la_napo_prop_painting_family p3i_la_napo_prop_painting_bo 0
+
 
 spr_napo_prop_painting_greco 0 0 p3i_la_napo_prop_painting_greco p3i_la_napo_prop_painting_bo 0
 
+
 spr_napo_prop_painting_landscape2 0 0 p3i_la_napo_prop_painting_landscape2 p3i_la_napo_prop_painting_bo 0
+
 
 spr_napo_prop_painting_landscape4 0 0 p3i_la_napo_prop_painting_landscape4 p3i_la_napo_prop_painting_bo 0
 
+
 spr_napo_prop_painting_miniature3 0 0 p3i_la_napo_prop_painting_miniature3 p3i_la_napo_prop_painting_bo 0
+
 
 spr_napo_prop_painting_miniature4 0 0 p3i_la_napo_prop_painting_miniature4 p3i_la_napo_prop_painting_bo 0
 
+
 spr_napo_prop_painting_portrait2 0 0 p3i_la_napo_prop_painting_portrait2 p3i_la_napo_prop_painting_bo 0
+
 
 spr_napo_prop_painting_portrait3 0 0 p3i_la_napo_prop_painting_portrait3 p3i_la_napo_prop_painting_bo 0
 
+
 spr_napo_prop_painting_sonnen 0 0 p3i_la_napo_prop_painting_sonnen p3i_la_napo_prop_painting_bo 0
+
 
 spr_napo_prop_table_velvet 0 0 p3i_la_napo_prop_table_velvet p3i_la_napo_prop_table_velvet_col 0
 
+
 spr_chandelier_lambert 0 0 p3i_acw_chandelier_lambert p3i_acw_bo_chandelier_lambert 0
+
 
 spr_painting_adams 0 0 p3i_acw_painting_adams 0 0
 
+
 spr_painting_madison 0 0 p3i_acw_painting_madison 0 0
+
 
 spr_painting_taylor 0 0 p3i_acw_painting_taylor 0 0
 
+
 spr_vict_chair_deco 0 0 p3i_acw_vict_chair_deco p3i_acw_bo_vict_chair_deco 0
+
 
 spr_vict_lounge_sofa 0 0 p3i_acw_vict_lounge_sofa p3i_acw_bo_vict_lounge_sofa 0
 
+
 spr_vict_round_table 0 0 p3i_acw_vict_round_table p3i_acw_bo_vict_round_table 0
+
 
 spr_wall_light 0 0 p3i_acw_wall_light 0 0
 
+
 spr_napo_drawingroom_euro4 0 0 p3i_la_napo_drawingroom_euro4 p3i_la_napo_drawingroom_euro_bo 0
+
 
 spr_napo_prop_armchair_velvet_white 0 0 p3i_la_napo_prop_armchair_velvet_white p3i_la_napo_prop_armchair_velvet_col 0
 
+
 spr_napo_prop_bookcase 0 0 p3i_la_prop_bookcase p3i_la_bo_prop_bookcase 0
+
 
 spr_napo_prop_desk_velvet_white 0 0 p3i_la_napo_prop_desk_velvet_white p3i_la_napo_prop_desk_velvet_col 0
 
+
 spr_napo_prop_dishes_bottlebrown 0 0 p3i_la_napo_prop_dishes_bottlebrown p3i_la_bo_napo_prop_dishes_bottle 0
+
 
 spr_napo_prop_goldchair_white 0 0 p3i_la_napo_prop_goldchair_white p3i_la_bo_napo_prop_goldchair 0
 
+
 spr_napo_prop_painting_landscape3 0 0 p3i_la_napo_prop_painting_landscape3 p3i_la_napo_prop_painting_bo 0
+
 
 spr_napo_prop_table_velvet_white 0 0 p3i_la_napo_prop_table_velvet_white p3i_la_napo_prop_table_velvet_col 0
 
+
 spr_painting_davis 0 0 p3i_acw_painting_davis 0 0
+
 
 spr_painting_george 0 0 p3i_acw_painting_george 0 0
 
+
 spr_painting_jackson 0 0 p3i_acw_painting_jackson 0 0
+
 
 spr_painting_monroe 0 0 p3i_acw_painting_monroe 0 0
 
+
 spr_painting_thomas 0 0 p3i_acw_painting_thomas 0 0
+
 
 spr_napo_drawingroom_euro5 0 0 p3i_la_napo_drawingroom_euro5 p3i_la_napo_drawingroom_euro_bo_3 0
 
+
 spr_napo_prop_dishes_jar 0 0 p3i_la_napo_prop_dishes_jar p3i_la_bo_napo_prop_dishes_jar 0
+
 
 spr_napo_prop_mantle 0 0 p3i_la_napo_prop_mantle p3i_la_napo_prop_mantle_bo 0
 
+
 spr_napo_spanish_house 0 0 p3i_la_napo_spanish_house p3i_la_bo_napo_eastern_house2 0
+
 
 spr_napo_eastern_house11 0 0 p3i_la_napo_eastern_house11 p3i_la_bo_napo_eastern_house3 0
 
+
 spr_napo_eastern_house3 0 0 p3i_la_napo_eastern_house3 p3i_la_bo_napo_eastern_house 0
+
 
 spr_napo_eastern_house5 0 0 p3i_la_napo_eastern_house5 p3i_la_bo_napo_eastern_house2 0
 
+
 spr_napo_eastern_house6 0 0 p3i_la_napo_eastern_house6 p3i_la_bo_napo_eastern_house2 0
+
 
 spr_napo_prop_painting_landscape 0 0 p3i_la_napo_prop_painting_landscape p3i_la_napo_prop_painting_bo 0
 
+
 spr_cupboard1 0 0 p3i_acw_cupboard1 p3i_acw_bo_cupboard1 0
+
 
 spr_painting_van_buren 0 0 p3i_acw_painting_van_buren 0 0
 
+
 spr_vict_dining_table 0 0 p3i_acw_vict_dining_table p3i_acw_bo_vict_dining_table 0
+
 
 spr_napo_drawingroom_euro3 0 0 p3i_la_napo_drawingroom_euro3 p3i_la_napo_drawingroom_euro_bo_2 0
 
+
 spr_napo_medieval_pub3 0 0 p3i_la_napo_medieval_pub3 p3i_la_bo_napo_medieval_pub 0
+
 
 spr_bookcase 0 0 p3i_acw_bookcase p3i_acw_bo_bookcase 0
 
+
 spr_napo_drawingroom_euro8 0 0 p3i_la_napo_drawingroom_euro8 p3i_la_napo_drawingroom_euro_bo_3 0
+
 
 spr_napo_prop_lampwall_brass 0 0 p3i_la_napo_prop_lampwall_brass p3i_la_bo_napo_prop_candlestick 0
 
+
 spr_napo_prop_mantle_wood 0 0 p3i_la_napo_prop_mantle_wood p3i_la_napo_prop_mantle_bo 0
+
 
 spr_Rus_Barn_Extent_E 0 0 p3i_12_rus_barn_extent_e p3i_12_bo_rus_barn_extent_e 0
 
+
 spr_Rus_Barn_Extent_G 0 0 p3i_12_rus_barn_extent_g p3i_12_bo_rus_barn_extent_g 0
+
 
 spr_Rus_Barn_H 0 0 p3i_12_rus_barn_h p3i_12_bo_rus_barn_h 0
 
+
 spr_Rus_Burou_Book_B 0 0 p3i_12_rus_burou_book_b 0 0
+
 
 spr_Rus_Castle_Lord_Interier_1 0 0 p3i_12_rus_castle_lord_interier_1 p3i_12_bo_rus_castle_lord_interier_1 0
 
+
 spr_Rus_Church_Kolokolnya_A 0 0 p3i_12_rus_church_kolokolnya_a p3i_12_bo_rus_church_kolokolnya_a 0
+
 
 spr_Rus_Church_Pritvor_A 0 0 p3i_12_rus_church_pritvor_a p3i_12_bo_rus_church_pritvor_a 0
 
+
 spr_Rus_Destroy_Stick 0 0 p3i_12_rus_destroy_stick 0 0
+
 
 spr_Rus_Destroy_Stick_B 0 0 p3i_12_rus_destroy_stick_b 0 0
 
+
 spr_Rus_Destroy_Stick_C 0 0 p3i_12_rus_destroy_stick_c 0 0
+
 
 spr_Rus_Furn_Bufet_F 0 0 p3i_12_rus_furn_bufet_f p3i_12_bo_rus_furn_bufet_f 0
 
+
 spr_Rus_Furn_Ink_A 0 0 p3i_12_rus_furn_ink_a 0 0
+
 
 spr_Rus_Furniture_Chair_B 0 0 p3i_12_rus_furniture_chair_b p3i_12_bo_rus_furniture_chair_b 0
 
+
 spr_Rus_Furniture_Chair_D 0 0 p3i_12_rus_furniture_chair_d p3i_12_bo_rus_furniture_chair_d 0
+
 
 spr_Rus_Furniture_Table_B 0 0 p3i_12_rus_furniture_table_b p3i_12_bo_rus_furniture_table_b 0
 
+
 spr_Rus_Furniture_Table_E 0 0 p3i_12_rus_furniture_table_e p3i_12_bo_rus_furniture_table_e 0
+
 
 spr_Rus_Interier_2_Door_Close 0 0 p3i_12_rus_interier_2_door_close p3i_12_bo_rus_interier_2_door_close 0
 
+
 spr_Rus_Interier_Candelyabr_1 0 0 p3i_12_rus_interier_candelyabr_1 0 0
+
 
 spr_Rus_Interier_Candelyabr_Wall 0 0 p3i_12_rus_interier_candelyabr_wall 0 0
 
+
 spr_Rus_Interier_Pech_Corner 0 0 p3i_12_rus_interier_pech_corner p3i_12_bo_rus_interier_pech_corner 0
+
 
 spr_Rus_Interier_Vaza_E 0 0 p3i_12_rus_interier_vaza_e 0 0
 
+
 spr_Rus_Interior_Book_Shkaf 0 0 p3i_12_rus_interior_book_shkaf p3i_12_bo_rus_interior_book_shkaf 0
+
 
 spr_Rus_Interior_Podstavka_A 0 0 p3i_12_rus_interior_podstavka_a p3i_12_bo_rus_interior_podstavka_a 0
 
+
 spr_Rus_Interior_Tumba_A 0 0 p3i_12_rus_interior_tumba_a p3i_12_bo_rus_interior_tumba_a 0
+
 
 spr_Rus_Painting_Aleks_Draw 0 0 p3i_12_rus_painting_aleks_draw 0 0
 
+
 spr_Rus_Painting_Chesmen 0 0 p3i_12_rus_painting_chesmen 0 0
+
 
 spr_Rus_Painting_Map_Zaliv 0 0 p3i_12_rus_painting_map_zaliv 0 0
 
+
 spr_Rus_Stone_Zabor_G 0 0 p3i_12_rus_stone_zabor_g p3i_12_bo_rus_stone_zabor_g 0
+
 
 spr_Rus_Table_Group_A 0 0 p3i_12_rus_table_group_a 0 0
 
+
 spr_Rus_Table_Group_B 0 0 p3i_12_rus_table_group_b 0 0
+
 
 spr_Rus_Table_Group_G 0 0 p3i_12_rus_table_group_g 0 0
 
+
 spr_Rus_Village_Stog 0 0 p3i_12_rus_village_stog p3i_12_bo_rus_village_stog 0
+
 
 spr_Rus_Village_Stog_A 0 0 p3i_12_rus_village_stog_a p3i_12_bo_rus_village_stog_a 0
 
+
 spr_Rus_Wooden_1,5_Floor_6_Window_A 0 0 p3i_12_rus_wooden_1,5_floor_6_window_a p3i_12_bo_wooden_1,5_floor_6_window 0
+
 
 spr_Rus_Wooden_1_Floor_4_Window 0 0 p3i_12_rus_wooden_1_floor_4_window p3i_12_bo_wooden_1_floor_4_window 0
 
+
 spr_Rus_Wooden_Gate_C_Full 0 0 p3i_12_rus_wooden_gate_c_full p3i_12_bo_rus_wooden_gate_c_full 0
+
 
 spr_Rus_Wooden_Gate_D_Half 0 0 p3i_12_rus_wooden_gate_d_half p3i_12_bo_rus_wooden_gate_d_half 0
 
+
 spr_Rus_Zabor_2 0 0 p3i_12_rus_zabor_2 p3i_12_bo_rus_zabor_2 0
+
 
 spr_Rus_Zabor_2_A 0 0 p3i_12_rus_zabor_2_a p3i_12_bo_rus_zabor_2_a 0
 
+
 spr_Rus_Zabor_2_B 0 0 p3i_12_rus_zabor_2_b p3i_12_bo_rus_zabor_2_b 0
+
 
 spr_Rus_Zabor_3 0 0 p3i_12_rus_zabor_3 p3i_12_bo_rus_zabor_3 0
 
+
 spr_Rus_Zabor_3_A 0 0 p3i_12_rus_zabor_3_a p3i_12_bo_rus_zabor_3_a 0
+
 
 spr_Rus_Zabor_3_Stolb 0 0 p3i_12_rus_zabor_3_stolb p3i_12_bo_rus_zabor_3_stolb 0
 
+
 spr_WareHouse_Small 0 0 p3i_12_warehouse_small p3i_12_bo_warehouse_small 0
+
 
 spr_2_Floor_9_Window_A 0 0 p3i_12_2_floor_9_window_a p3i_12_bo_2_floor_9_window_a 0
 
+
 spr_Porch_Wide_A 0 0 p3i_12_porch_wide_a p3i_12_bo_porch_wide_a 0
+
 
 spr_Porch_Wide_C 0 0 p3i_12_porch_wide_c p3i_12_bo_porch_wide_c 0
 
+
 spr_Rus_Burou_Book 0 0 p3i_12_rus_burou_book 0 0
+
 
 spr_Rus_Cargo_Kadka 0 0 p3i_12_rus_cargo_kadka p3i_12_bo_rus_cargo_kadka 0
 
+
 spr_Rus_Cargo_Meshok 0 0 p3i_12_rus_cargo_meshok p3i_12_bo_rus_cargo_meshok 0
+
 
 spr_Rus_Castle_Lord_Interier_2 0 0 p3i_12_rus_castle_lord_interier_2 p3i_12_bo_rus_castle_lord_interier_2 0
 
+
 spr_Rus_Chastokol_Breik 0 0 p3i_12_rus_chastokol_breik p3i_12_bo_rus_chastokol_breik 0
+
 
 spr_Rus_Church_Kolokolnya_C 0 0 p3i_12_rus_church_kolokolnya_c p3i_12_bo_rus_church_kolokolnya_c 0
 
+
 spr_Rus_Church_Pritvor_B 0 0 p3i_12_rus_church_pritvor_b p3i_12_bo_rus_church_pritvor_b 0
+
 
 spr_Rus_Destroy_Bochka 0 0 p3i_12_rus_destroy_bochka 0 0
 
+
 spr_Rus_Destroy_Stick_A 0 0 p3i_12_rus_destroy_stick_a 0 0
+
 
 spr_Rus_Furniture_Table_A 0 0 p3i_12_rus_furniture_table_a p3i_12_bo_rus_furniture_table_a 0
 
+
 spr_Rus_Interier_Candelyabr_3 0 0 p3i_12_rus_interier_candelyabr_3 0 0
+
 
 spr_Rus_Interier_Candelyabr_Floor 0 0 p3i_12_rus_interier_candelyabr_floor 0 0
 
+
 spr_Rus_Interier_Divan 0 0 p3i_12_rus_interier_divan p3i_12_bo_rus_interier_divan 0
+
 
 spr_Rus_Interior_Tumba 0 0 p3i_12_rus_interior_tumba p3i_12_bo_rus_interior_tumba 0
 
+
 spr_Rus_Kazarma_Empty_Big_2_Floor 0 0 p3i_12_rus_kazarma_empty_big_2_floor p3i_12_bo_rus_kazarma_a 0
+
 
 spr_Rus_Kazarma_Empty_Small 0 0 p3i_12_rus_kazarma_empty_small p3i_12_bo_rus_kazarma_i 0
 
+
 spr_Rus_Kazarma_Gate_C 0 0 p3i_12_rus_kazarma_gate_c p3i_12_bo_rus_kazarma_gate_c 0
+
 
 spr_Rus_Kazarma_I 0 0 p3i_12_rus_kazarma_i p3i_12_bo_rus_kazarma_i 0
 
+
 spr_Rus_Painting_Allegory_Art 0 0 p3i_12_rus_painting_allegory_art 0 0
+
 
 spr_Rus_Painting_Ruins 0 0 p3i_12_rus_painting_ruins 0 0
 
+
 spr_Rus_Porch_B 0 0 p3i_12_rus_porch_b p3i_12_bo_rus_porch_b 0
+
 
 spr_Rus_Stone_Zabor 0 0 p3i_12_rus_stone_zabor p3i_12_bo_rus_stone_zabor 0
 
+
 spr_Rus_Stone_Zabor_G_Long 0 0 p3i_12_rus_stone_zabor_g_long p3i_12_bo_rus_stone_zabor_g_long 0
+
 
 spr_Rus_Stone_Zabor_Long 0 0 p3i_12_rus_stone_zabor_long p3i_12_bo_rus_stone_zabor_long 0
 
+
 spr_Rus_Table_Group_D 0 0 p3i_12_rus_table_group_d 0 0
+
 
 spr_Rus_Table_Group_E 0 0 p3i_12_rus_table_group_e 0 0
 
+
 spr_Rus_Table_Group_H 0 0 p3i_12_rus_table_group_h 0 0
+
 
 spr_Rus_Telega_Broken 0 0 p3i_12_rus_telega_broken p3i_12_bo_rus_telega_broken 0
 
+
 spr_Rus_Wooden_Porch_F 0 0 p3i_12_rus_wooden_porch_f p3i_12_bo_rus_wooden_porch_f 0
+
 
 spr_Rus_Zabor_1_E 0 0 p3i_12_rus_zabor_1_e p3i_12_bo_rus_zabor_1_e 0
 
+
 spr_Rus_Zabor_3_B 0 0 p3i_12_rus_zabor_3_b p3i_12_bo_rus_zabor_3_b 0
+
 
 spr_Stairs_B 0 0 p3i_12_stairs_b p3i_12_bo_stairs_b 0
 
+
 spr_Stairs_C 0 0 p3i_12_stairs_c p3i_12_bo_stairs_c 0
+
 
 spr_Rus_Burou_B 0 0 p3i_12_rus_burou_b p3i_12_bo_rus_burou_b 0
 
+
 spr_Rus_Castle_Lord_Interier_3 0 0 p3i_12_rus_castle_lord_interier_3 p3i_12_bo_rus_castle_lord_interier_3 0
+
 
 spr_Rus_Church_Altar_C 0 0 p3i_12_rus_church_altar_c p3i_12_bo_rus_church_altar_a 0
 
+
 spr_Rus_Church_Kolokolnya_B 0 0 p3i_12_rus_church_kolokolnya_b p3i_12_bo_rus_church_kolokolnya_b 0
+
 
 spr_Rus_Church_Pritvor_C 0 0 p3i_12_rus_church_pritvor_c p3i_12_bo_rus_church_pritvor_c 0
 
+
 spr_Rus_Furn_Bufet_D 0 0 p3i_12_rus_furn_bufet_d p3i_12_bo_rus_furn_bufet_d 0
+
 
 spr_Rus_Furn_Bufet_E 0 0 p3i_12_rus_furn_bufet_e p3i_12_bo_rus_furn_bufet_e 0
 
+
 spr_Rus_Furn_Ink_C 0 0 p3i_12_rus_furn_ink_c 0 0
+
 
 spr_Rus_Furniture_Table_D 0 0 p3i_12_rus_furniture_table_d p3i_12_bo_rus_furniture_table_d 0
 
+
 spr_Rus_Interier_Divan_A 0 0 p3i_12_rus_interier_divan_a p3i_12_bo_rus_interier_divan 0
+
 
 spr_Rus_Interier_Pech 0 0 p3i_12_rus_interier_pech p3i_12_bo_rus_interier_pech 0
 
+
 spr_Rus_Interier_Vaza_D 0 0 p3i_12_rus_interier_vaza_d 0 0
+
 
 spr_Rus_Interior_Podstavka 0 0 p3i_12_rus_interior_podstavka p3i_12_bo_rus_interior_podstavka 0
 
+
 spr_Rus_Military_Zabor 0 0 p3i_12_rus_military_zabor p3i_12_bo_rus_military_zabor 0
+
 
 spr_Rus_Military_Zabor_A 0 0 p3i_12_rus_military_zabor_a p3i_12_bo_rus_military_zabor_a 0
 
+
 spr_Rus_Military_Zabor_B 0 0 p3i_12_rus_military_zabor_b p3i_12_bo_rus_military_zabor_b 0
+
 
 spr_Rus_Stone_Reshetka_A 0 0 p3i_12_rus_stone_reshetka_a p3i_12_bo_rus_stone_reshetka 0
 
+
 spr_Rus_Stone_Zabor_B 0 0 p3i_12_rus_stone_zabor_b p3i_12_bo_rus_stone_zabor_b 0
+
 
 spr_Rus_Stone_Zabor_B_Long 0 0 p3i_12_rus_stone_zabor_b_long p3i_12_bo_rus_stone_zabor_b_long 0
 
+
 spr_Rus_Table_Group_F 0 0 p3i_12_rus_table_group_f 0 0
+
 
 spr_Stairs_A 0 0 p3i_12_stairs_a p3i_12_bo_stairs_a 0
 
+
 spr_Stairs_D 0 0 p3i_12_stairs_d p3i_12_bo_stairs_d 0
+
 
 spr_book_charisma 0 0 p3i_acw_book_charisma 0 0
 
+
 spr_book_persuasion 0 0 p3i_acw_book_persuasion 0 0
+
 
 spr_book_trade 0 0 p3i_acw_book_trade 0 0
 
+
 spr_desk 0 0 p3i_acw_desk p3i_acw_bo_desk 0
+
 
 spr_vict_two_seat 0 0 p3i_acw_vict_two_seat p3i_acw_bo_vict_two_seat 0
 
+
 spr_wood_chair 0 0 p3i_acw_wood_chair p3i_acw_bo_wood_chair 0
+
 
 spr_Rus_Budka_B 0 0 p3i_12_rus_budka_b p3i_12_bo_rus_budka_b 0
 
+
 spr_Rus_Cargo_Bochka 0 0 p3i_12_rus_cargo_bochka p3i_12_bo_rus_cargo_bochka 0
+
 
 spr_Rus_Cargo_Box_B 0 0 p3i_12_rus_cargo_box_b p3i_12_bo_rus_cargo_box_b 0
 
+
 spr_Rus_Cargo_Bricks 0 0 p3i_12_rus_cargo_bricks p3i_12_bo_rus_cargo_bricks 0
+
 
 spr_Rus_Cargo_Bricks_C 0 0 p3i_12_rus_cargo_bricks_c p3i_12_bo_rus_cargo_bricks_c 0
 
+
 spr_Rus_Castle_Lord_Interier_4 0 0 p3i_12_rus_castle_lord_interier_4 p3i_12_bo_rus_castle_lord_interier_4 0
+
 
 spr_Rus_Chastokol_Breik_A 0 0 p3i_12_rus_chastokol_breik_a p3i_12_bo_rus_chastokol_breik_a 0
 
+
 spr_Rus_Church_Altar_A 0 0 p3i_12_rus_church_altar_a p3i_12_bo_rus_church_altar_a 0
+
 
 spr_Rus_Church_Kupol_B 0 0 p3i_12_rus_church_kupol_b 0 0
 
+
 spr_Rus_Furn_Ink_B 0 0 p3i_12_rus_furn_ink_b 0 0
+
 
 spr_Rus_Furniture_Chair_C 0 0 p3i_12_rus_furniture_chair_c p3i_12_bo_rus_furniture_chair_c 0
 
+
 spr_Rus_Furniture_Table_C 0 0 p3i_12_rus_furniture_table_c p3i_12_bo_rus_furniture_table_c 0
+
 
 spr_Rus_Furniture_Table_F 0 0 p3i_12_rus_furniture_table_f p3i_12_bo_rus_furniture_table_f 0
 
+
 spr_Rus_Interier_2_Door_Close_B 0 0 p3i_12_rus_interier_2_door_close_b p3i_12_bo_rus_interier_2_door_close 0
+
 
 spr_Rus_Interier_Divan_B 0 0 p3i_12_rus_interier_divan_b p3i_12_bo_rus_interier_divan 0
 
+
 spr_Rus_Interier_Kamin 0 0 p3i_12_rus_interier_kamin p3i_12_bo_rus_interier_kamin 0
+
 
 spr_Rus_Interier_Vaza_C 0 0 p3i_12_rus_interier_vaza_c 0 0
 
+
 spr_Rus_Kazarma_B 0 0 p3i_12_rus_kazarma_b p3i_12_bo_rus_kazarma_b 0
+
 
 spr_Rus_Kazarma_C 0 0 p3i_12_rus_kazarma_c p3i_12_bo_rus_kazarma_c 0
 
+
 spr_Rus_Kazarma_Small 0 0 p3i_12_rus_kazarma_small p3i_12_bo_rus_kazarma_small 0
+
 
 spr_Rus_Painting_Camp 0 0 p3i_12_rus_painting_camp 0 0
 
+
 spr_Rus_Painting_Gorod 0 0 p3i_12_rus_painting_gorod 0 0
+
 
 spr_Rus_Painting_Moscow 0 0 p3i_12_rus_painting_moscow 0 0
 
+
 spr_Rus_River_Block_Small_D 0 0 p3i_12_rus_river_block_small_d p3i_12_bo_rus_river_block_small 0
+
 
 spr_Rus_Stone_Zabor_F_Long 0 0 p3i_12_rus_stone_zabor_f_long p3i_12_bo_rus_stone_zabor_f_long 0
 
+
 spr_Rus_Wooden_1_Floor_4_Window_A 0 0 p3i_12_rus_wooden_1_floor_4_window_a p3i_12_bo_wooden_1_floor_4_window 0
+
 
 spr_Rus_Wooden_Bridge_Medium 0 0 p3i_12_rus_wooden_bridge_medium p3i_12_bo_rus_wooden_bridge_medium 0
 
+
 spr_Rus_Wooden_Bridge_Small 0 0 p3i_12_rus_wooden_bridge_small p3i_12_bo_rus_wooden_bridge_small 0
+
 
 spr_Rus_Wooden_Portik_Medium 0 0 p3i_12_rus_wooden_portik_medium p3i_12_bo_rus_wooden_portik_medium 0
 
+
 spr_Rus_Zabor_1 0 0 p3i_12_rus_zabor_1 p3i_12_bo_rus_zabor_1 0
+
 
 spr_Rus_Zabor_1_D 0 0 p3i_12_rus_zabor_1_d p3i_12_bo_rus_zabor_1_d 0
 
+
 spr_Rus_Zabor_5 0 0 p3i_12_rus_zabor_5 p3i_12_bo_rus_zabor_5 0
+
 
 spr_Rus_Zabor_5_A 0 0 p3i_12_rus_zabor_5_a p3i_12_bo_rus_zabor_5_a 0
 
+
 spr_Rus_Zabor_5_B 0 0 p3i_12_rus_zabor_5_b p3i_12_bo_rus_zabor_5_b 0
+
 
 spr_Rus_Zabor_Stolb 0 0 p3i_12_rus_zabor_stolb p3i_12_bo_rus_zabor_stolb 0
 
+
 spr_Stairs_E 0 0 p3i_12_stairs_e p3i_12_bo_stairs_e 0
+
 
 spr_Rus_Barn_Extent_Big 0 0 p3i_12_rus_barn_extent_big p3i_12_bo_rus_barn_extent_big 0
 
+
 spr_Rus_Barn_Extent_Big_C 0 0 p3i_12_rus_barn_extent_big_c p3i_12_bo_rus_barn_extent_big_c 0
+
 
 spr_Rus_Burou_A 0 0 p3i_12_rus_burou_a p3i_12_bo_rus_burou_a 0
 
+
 spr_Rus_Burou_Book_A 0 0 p3i_12_rus_burou_book_a 0 0
+
 
 spr_Rus_Cargo_Box_A 0 0 p3i_12_rus_cargo_box_a p3i_12_bo_rus_cargo_box_a 0
 
+
 spr_Rus_Cargo_Wood_D 0 0 p3i_12_rus_cargo_wood_d p3i_12_bo_rus_cargo_wood_d 0
+
 
 spr_Rus_Castle_Lord_Interier_5 0 0 p3i_12_rus_castle_lord_interier_5 p3i_12_bo_rus_castle_lord_interier_5 0
 
+
 spr_Rus_Church_Midle_C 0 0 p3i_12_rus_church_midle_c p3i_12_bo_rus_church_midle_c 0
+
 
 spr_Rus_Church_Midle_C_Extent_B 0 0 p3i_12_rus_church_midle_c_extent_b 0 0
 
+
 spr_Rus_Furn_Bufet_B 0 0 p3i_12_rus_furn_bufet_b p3i_12_bo_rus_furn_bufet_b 0
+
 
 spr_Rus_Interior_Book_Shkaf_B 0 0 p3i_12_rus_interior_book_shkaf_b p3i_12_bo_rus_interior_book_shkaf_b 0
 
+
 spr_Rus_Kazarma_A 0 0 p3i_12_rus_kazarma_a p3i_12_bo_rus_kazarma_a 0
+
 
 spr_Rus_Kazarma_Empty_Big 0 0 p3i_12_rus_kazarma_empty_big p3i_12_bo_rus_kazarma_b 0
 
+
 spr_Rus_Kazarma_Empty_Medium 0 0 p3i_12_rus_kazarma_empty_medium p3i_12_bo_rus_kazarma_h 0
+
 
 spr_Rus_Kazarma_Gate_B 0 0 p3i_12_rus_kazarma_gate_b p3i_12_bo_rus_kazarma_gate_b 0
 
+
 spr_Rus_Kazarma_Gate_D 0 0 p3i_12_rus_kazarma_gate_d p3i_12_bo_rus_kazarma_gate_d 0
+
 
 spr_Rus_Painting_Blagoslav 0 0 p3i_12_rus_painting_blagoslav 0 0
 
+
 spr_Rus_Painting_Map_World 0 0 p3i_12_rus_painting_map_world 0 0
+
 
 spr_Rus_Stone_Zabor_A 0 0 p3i_12_rus_stone_zabor_a p3i_12_bo_rus_stone_zabor_a 0
 
+
 spr_Rus_Stone_Zabor_A_Long 0 0 p3i_12_rus_stone_zabor_a_long p3i_12_bo_rus_stone_zabor_a_long 0
+
 
 spr_Rus_Stone_Zabor_D 0 0 p3i_12_rus_stone_zabor_d p3i_12_bo_rus_stone_zabor_d 0
 
+
 spr_Rus_Stone_Zabor_F 0 0 p3i_12_rus_stone_zabor_f p3i_12_bo_rus_stone_zabor_f 0
+
 
 spr_Rus_Stone_Zabor_F_1 0 0 p3i_12_rus_stone_zabor_f_1 p3i_12_bo_rus_stone_zabor_f 0
 
+
 spr_Rus_Telega 0 0 p3i_12_rus_telega p3i_12_bo_rus_telega 0
+
 
 spr_Rus_Telega_Kolesa 0 0 p3i_12_rus_telega_kolesa p3i_12_bo_rus_telega_kolesa 0
 
+
 spr_Rus_Wooden_1_Floor_6_Window_C 0 0 p3i_12_rus_wooden_1_floor_6_window_c p3i_12_bo_wooden_1_floor_6_window 0
+
 
 spr_Rus_Wooden_Porch_1,5 0 0 p3i_12_rus_wooden_porch_1,5 p3i_12_bo_rus_wooden_porch_1,5 0
 
+
 spr_Rus_Zabor_1_A 0 0 p3i_12_rus_zabor_1_a p3i_12_bo_rus_zabor_1_a 0
+
 
 spr_Rus_Zabor_4 0 0 p3i_12_rus_zabor_4 p3i_12_bo_rus_zabor_4 0
 
+
 spr_Rus_Zabor_4_B 0 0 p3i_12_rus_zabor_4_b p3i_12_bo_rus_zabor_4_b 0
+
 
 spr_Rus_Zabor_4_C 0 0 p3i_12_rus_zabor_4_c p3i_12_bo_rus_zabor_4_c 0
 
+
 spr_1_Floor_7_Window_Empty 0 0 p3i_12_1_floor_7_window_empty p3i_12_bo_1_floor_7_window_a 0
+
 
 spr_Porch_Wide_B 0 0 p3i_12_porch_wide_b p3i_12_bo_porch_wide_b 0
 
+
 spr_Rus_Budka_A 0 0 p3i_12_rus_budka_a p3i_12_bo_rus_budka_a 0
+
 
 spr_Rus_Cargo_A 0 0 p3i_12_rus_cargo_a p3i_12_bo_rus_cargo_a 0
 
+
 spr_Rus_Cargo_Bochka_A 0 0 p3i_12_rus_cargo_bochka_a p3i_12_bo_rus_cargo_bochka_a 0
+
 
 spr_Rus_Cargo_Box 0 0 p3i_12_rus_cargo_box p3i_12_bo_rus_cargo_box 0
 
+
 spr_Rus_Cargo_C 0 0 p3i_12_rus_cargo_c p3i_12_bo_rus_cargo_c 0
+
 
 spr_Rus_Cargo_Meshok_Group 0 0 p3i_12_rus_cargo_meshok_group p3i_12_bo_rus_cargo_meshok_group 0
 
+
 spr_Rus_Cargo_Meshok_Group_A 0 0 p3i_12_rus_cargo_meshok_group_a p3i_12_bo_rus_cargo_meshok_group_a 0
+
 
 spr_Rus_Cargo_Wood_Single 0 0 p3i_12_rus_cargo_wood_single p3i_12_bo_rus_cargo_wood_single 0
 
+
 spr_Rus_Cargo_Wood_Single_A 0 0 p3i_12_rus_cargo_wood_single_a p3i_12_bo_rus_cargo_wood_single_a 0
+
 
 spr_Rus_Castle_Lord_Interier_6 0 0 p3i_12_rus_castle_lord_interier_6 p3i_12_bo_rus_castle_lord_interier_6 0
 
+
 spr_Rus_Chastokol 0 0 p3i_12_rus_chastokol p3i_12_bo_rus_chastokol 0
+
 
 spr_Rus_Chastokol_A 0 0 p3i_12_rus_chastokol_a p3i_12_bo_rus_chastokol_a 0
 
+
 spr_Rus_Church_Kupol_A 0 0 p3i_12_rus_church_kupol_a 0 0
+
 
 spr_Rus_Church_Pritvor_C_Extent_A 0 0 p3i_12_rus_church_pritvor_c_extent_a 0 0
 
+
 spr_Rus_Fashina_Ground_B 0 0 p3i_12_rus_fashina_ground_b p3i_12_bo_rus_fashina_ground_b 0
+
 
 spr_Rus_Furn_Ink_D 0 0 p3i_12_rus_furn_ink_d 0 0
 
+
 spr_Rus_Furniture_Chair_A 0 0 p3i_12_rus_furniture_chair_a p3i_12_bo_rus_furniture_chair_a 0
+
 
 spr_Rus_Interier_Tarelka_Big 0 0 p3i_12_rus_interier_tarelka_big 0 0
 
+
 spr_Rus_Interier_Tarelka_Group_4 0 0 p3i_12_rus_interier_tarelka_group_4 0 0
+
 
 spr_Rus_Interier_Tarelka_Hunt 0 0 p3i_12_rus_interier_tarelka_hunt 0 0
 
+
 spr_Rus_Interier_Tarelka_Hunt_A 0 0 p3i_12_rus_interier_tarelka_hunt_a 0 0
+
 
 spr_Rus_Interier_Vaza_G 0 0 p3i_12_rus_interier_vaza_g 0 0
 
+
 spr_Rus_Interior_Book_Shkaf_Small 0 0 p3i_12_rus_interior_book_shkaf_small p3i_12_bo_rus_interior_book_shkaf_small 0
+
 
 spr_Rus_Interior_Book_Shkaf_Small_B 0 0 p3i_12_rus_interior_book_shkaf_small_b p3i_12_bo_rus_interior_book_shkaf_small_b 0
 
+
 spr_Rus_Kazarma_F 0 0 p3i_12_rus_kazarma_f p3i_12_bo_rus_kazarma_f 0
+
 
 spr_Rus_Kazarma_Gate_A 0 0 p3i_12_rus_kazarma_gate_a p3i_12_bo_rus_kazarma_gate_a 0
 
+
 spr_Rus_Kazarma_H 0 0 p3i_12_rus_kazarma_h p3i_12_bo_rus_kazarma_h 0
+
 
 spr_Rus_Kazarma_Small_A 0 0 p3i_12_rus_kazarma_small_a p3i_12_bo_rus_kazarma_small_a 0
 
+
 spr_Rus_Painting_Poltava 0 0 p3i_12_rus_painting_poltava 0 0
+
 
 spr_Rus_Painting_Suvorov 0 0 p3i_12_rus_painting_suvorov 0 0
 
+
 spr_Rus_River_Block_Small_A 0 0 p3i_12_rus_river_block_small_a p3i_12_bo_rus_river_block_small_a 0
+
 
 spr_Rus_River_Block_Small_B 0 0 p3i_12_rus_river_block_small_b p3i_12_bo_rus_river_block_small_b 0
 
+
 spr_Rus_River_Block_Small_E 0 0 p3i_12_rus_river_block_small_e p3i_12_bo_rus_river_block_small_c 0
+
 
 spr_Rus_River_Block_Small_F 0 0 p3i_12_rus_river_block_small_f p3i_12_bo_rus_river_block_small_a 0
 
+
 spr_Rus_River_Block_Small_G 0 0 p3i_12_rus_river_block_small_g p3i_12_bo_rus_river_block_small_b 0
+
 
 spr_Rus_Shlagbaum_Breik_A 0 0 p3i_12_rus_shlagbaum_breik_a p3i_12_bo_rus_shlagbaum_breik_a 0
 
+
 spr_Rus_Stone_Zabor_C 0 0 p3i_12_rus_stone_zabor_c p3i_12_bo_rus_stone_zabor_c 0
+
 
 spr_Rus_Stone_Zabor_C_Long 0 0 p3i_12_rus_stone_zabor_c_long p3i_12_bo_rus_stone_zabor_c_long 0
 
+
 spr_WareHouse_Long_B 0 0 p3i_12_warehouse_long_b p3i_12_bo_warehouse_long_b 0
+
 
 spr_WareHouse_Stone_Big_A 0 0 p3i_12_warehouse_stone_big_a p3i_12_bo_warehouse_stone_big_a 0
 
+
 spr_Rus_Burou 0 0 p3i_12_rus_burou p3i_12_bo_rus_burou 0
+
 
 spr_Rus_Castle_Lord_Interier_7 0 0 p3i_12_rus_castle_lord_interier_7 p3i_12_bo_rus_castle_lord_interier_7 0
 
+
 spr_Rus_Furn_Bufet_C 0 0 p3i_12_rus_furn_bufet_c p3i_12_bo_rus_furn_bufet_c 0
+
 
 spr_Rus_Furn_Ink_E 0 0 p3i_12_rus_furn_ink_e 0 0
 
+
 spr_Rus_Interior_Podstavka_C 0 0 p3i_12_rus_interior_podstavka_c p3i_12_bo_rus_interior_podstavka_c 0
+
 
 spr_Rus_Painting_Portret_Kazak 0 0 p3i_12_rus_painting_portret_kazak 0 0
 
+
 spr_Rus_Wooden_1,5_Floor_6_Window 0 0 p3i_12_rus_wooden_1,5_floor_6_window p3i_12_bo_wooden_1,5_floor_6_window 0
+
 
 spr_Rus_Wooden_Portik_Small_A 0 0 p3i_12_rus_wooden_portik_small_a 0 0
 
+
 spr_Rus_Zabor_3_C 0 0 p3i_12_rus_zabor_3_c p3i_12_bo_rus_zabor_3_c 0
+
 
 spr_Rus_Zabor_6 0 0 p3i_12_rus_zabor_6 p3i_12_bo_rus_zabor_6 0
 
+
 spr_Rus_Zabor_6_B 0 0 p3i_12_rus_zabor_6_b p3i_12_bo_rus_zabor_6_b 0
+
 
 spr_Rus_Zabor_6_C 0 0 p3i_12_rus_zabor_6_c p3i_12_bo_rus_zabor_6_c 0
 
+
 spr_WareHouse_Big_C 0 0 p3i_12_warehouse_big_c p3i_12_bo_warehouse_big 0
+
 
 spr_1_Floor_4_Window_Empty_A 0 0 p3i_12_1_floor_4_window_empty_a p3i_12_bo_1_floor_4_window_a 0
 
+
 spr_2_Floor_5_Window_B 0 0 p3i_12_2_floor_5_window_b p3i_12_bo_2_floor_5_window_b 0
+
 
 spr_Rus_Barn_Extent_H 0 0 p3i_12_rus_barn_extent_h p3i_12_bo_rus_barn_extent_h 0
 
+
 spr_Rus_Castle_Lord_Interier_8 0 0 p3i_12_rus_castle_lord_interier_8 p3i_12_bo_rus_castle_lord_interier_1 0
+
 
 spr_Rus_Interier_Floor_Clock 0 0 p3i_12_rus_interier_floor_clock p3i_12_bo_rus_interier_floor_clock 0
 
+
 spr_Rus_Interier_Outer_2_Door 0 0 p3i_12_rus_interier_outer_2_door p3i_12_bo_rus_interier_2_door_close 0
+
 
 spr_Rus_Interior_Tumba_D 0 0 p3i_12_rus_interior_tumba_d p3i_12_bo_rus_interior_tumba_d 0
 
+
 spr_Rus_Kazarma_Empty_Big_A 0 0 p3i_12_rus_kazarma_empty_big_a p3i_12_bo_rus_kazarma_b 0
+
 
 spr_Rus_Painting_Moscow_B 0 0 p3i_12_rus_painting_moscow_b 0 0
 
+
 spr_Rus_Wooden_1_Floor_6_Window_Mezonin 0 0 p3i_12_rus_wooden_1_floor_6_window_mezonin p3i_12_bo_wooden_1_floor_6_window_mezonin 0
+
 
 spr_Rus_Wooden_Balkon_Big 0 0 p3i_12_rus_wooden_balkon_big p3i_12_bo_rus_wooden_balkon_big 0
 
+
 spr_Rus_Zabor_4_A 0 0 p3i_12_rus_zabor_4_a p3i_12_bo_rus_zabor_4_a 0
+
 
 spr_WareHouse_Stone_Small 0 0 p3i_12_warehouse_stone_small p3i_12_bo_warehouse_stone_small 0
 
+
 spr_Rus_Cargo_Meshok_B 0 0 p3i_12_rus_cargo_meshok_b p3i_12_bo_rus_cargo_meshok_b 0
+
 
 spr_Rus_Castle_Lord_Interier_9 0 0 p3i_12_rus_castle_lord_interier_9 p3i_12_bo_rus_castle_lord_interier_5 0
 
+
 spr_Rus_Church_Midle_A_Extent_B 0 0 p3i_12_rus_church_midle_a_extent_b 0 0
+
 
 spr_Rus_Church_Midle_B 0 0 p3i_12_rus_church_midle_b p3i_12_bo_rus_church_midle_b 0
 
+
 spr_Rus_Kazarma_D 0 0 p3i_12_rus_kazarma_d p3i_12_bo_rus_kazarma_d 0
+
 
 spr_Rus_Kazarma_Empty_Big_2_Floor_A 0 0 p3i_12_rus_kazarma_empty_big_2_floor_a p3i_12_bo_rus_kazarma_d 0
 
+
 spr_Rus_Wooden_1_Floor_6_Window 0 0 p3i_12_rus_wooden_1_floor_6_window p3i_12_bo_wooden_1_floor_6_window 0
+
 
 spr_Rus_Wooden_Bridge_Small_B 0 0 p3i_12_rus_wooden_bridge_small_b p3i_12_bo_rus_wooden_bridge_small_b 0
 
+
 spr_Rus_Wooden_Portik_Small 0 0 p3i_12_rus_wooden_portik_small 0 0
+
 
 spr_Rus_Barn_Extent_B 0 0 p3i_12_rus_barn_extent_b p3i_12_bo_rus_barn_extent_b 0
 
+
 spr_Rus_Cargo_Meshok_Group_B 0 0 p3i_12_rus_cargo_meshok_group_b p3i_12_bo_rus_cargo_meshok_group_b 0
+
 
 spr_Rus_Castle_Lord_Interier_10 0 0 p3i_12_rus_castle_lord_interier_10 p3i_12_bo_rus_castle_lord_interier_6 0
 
+
 spr_Rus_Fura 0 0 p3i_12_rus_fura p3i_12_bo_rus_fura 0
+
 
 spr_Rus_Interier_Vaza_A 0 0 p3i_12_rus_interier_vaza_a 0 0
 
+
 spr_Rus_Interior_Podstavka_B 0 0 p3i_12_rus_interior_podstavka_b p3i_12_bo_rus_interior_podstavka_b 0
+
 
 spr_Rus_Kazarma_Gate 0 0 p3i_12_rus_kazarma_gate p3i_12_bo_rus_kazarma_gate 0
 
+
 spr_Rus_Stone_Zabor_C_1 0 0 p3i_12_rus_stone_zabor_c_1 p3i_12_bo_rus_stone_zabor_c 0
+
 
 spr_Rus_Stone_Zabor_C_Long_1 0 0 p3i_12_rus_stone_zabor_c_long_1 p3i_12_bo_rus_stone_zabor_c_long 0
 
+
 spr_Rus_Stone_Zabor_D_Long 0 0 p3i_12_rus_stone_zabor_d_long p3i_12_bo_rus_stone_zabor_d_long 0
+
 
 spr_Rus_Table_Group_C 0 0 p3i_12_rus_table_group_c 0 0
 
+
 spr_Rus_Wooden_1_Floor_6_Window_B 0 0 p3i_12_rus_wooden_1_floor_6_window_b p3i_12_bo_wooden_1_floor_6_window 0
+
 
 spr_Rus_Wooden_1_Floor_6_Window_Extent 0 0 p3i_12_rus_wooden_1_floor_6_window_extent 0 0
 
+
 spr_WareHouse_Small_A 0 0 p3i_12_warehouse_small_a p3i_12_bo_warehouse_small_a 0
 
+
 spr_WareHouse_Stone_Big 0 0 p3i_12_warehouse_stone_big p3i_12_bo_warehouse_stone_big 0
+
+
 spr_ambience_sound_global_beach 0 0 0 0 0
+
 
 spr_ambience_sound_global_city_empty 0 0 0 0 0
 
+
 spr_ambience_sound_local_ocean 0 0 0 0 0
+
 
 spr_mm_19housebuild 0 0 p4f_19housebuild p4f_bo_19housebuild 0
 
+
 spr_mm_barrier_2m 0 0 p4f_barrier_2m p4f_bo_barrier_2m 0
+
 
 spr_mm_barrier_4m 0 0 p4f_barrier_4m p4f_bo_barrier_4m 0
 
+
 spr_mm_barrier_8m 0 0 p4f_barrier_8m p4f_bo_barrier_8m 0
+
 
 spr_mm_cannon_naval 0 0 p4f_cannon_naval 0 0
 
+
 spr_mm_cannon_swievel 0 0 p4f_cannon_swievel 0 0
+
 
 spr_mm_cupboardd2 0 0 p4f_mm_cupboard2 p4f_bo_mm_cupboard2 0
 
+
 spr_mm_cupboardd3 0 0 p4f_mm_cupboard3 p4f_bo_mm_cupboard3 0
+
 
 spr_mm_cupboardd4 0 0 p4f_mm_cupboard4 p4f_bo_mm_cupboard5 0
 
+
 spr_mm_frigate 0 0 p4f_frigate p4f_bo_frigate 0
+
 
 spr_mm_gabiondeploy 0 0 p4f_gabiondeploy p4f_bo_gabiondeploy 0
 
+
 spr_mm_house_ornament1 0 0 p4f_1owall 0 0
+
 
 spr_mm_house_wall_3 0 0 p4f_3wall p4f_bo_3wall 0
 
+
 spr_mm_house_wall_5 0 0 p4f_5wall p4f_bo_5wall 0
+
 
 spr_mm_new_wall_1_9 0 0 p4f_newall9 p4f_bo_newall7 0
 
+
 spr_mm_new_wall_2_8 0 0 p4f_ne1wall8 p4f_bo_newall8 0
+
 
 spr_mm_oim_fortwall4 0 0 p4f_euro_fort_gate_house p4f_bo_euro_fort_gate_house 0
 
+
 spr_mm_ship_longboat 0 0 p4f_longboat p4f_bo_longboat 0
+
 
 spr_mm_ship_longboat_1_mast 0 0 p4f_longboat_1_mast p4f_bo_longboat 0
 
+
 spr_mm_ship_longboat_2_mast 0 0 p4f_longboat_2_masts p4f_bo_longboat 0
+
 
 spr_mm_table1 0 0 p4f_table1 p4f_table1_collision 0
 
+
 spr_mm_wall1 0 0 p4f_wall1 p4f_bo_desertwall1 0
+
 
 spr_mm_wall82 0 0 p4f_wall82 p4f_wall82_collision 0
 
+
 spr_fortnew 0 0 p4f_fortnew p4f_bo_fortnew 0
+
 
 spr_fortnew_1 0 0 p4f_fortnew_1 p4f_bo_fortnew_1 0
 
+
 spr_fortnew_2 0 0 p4f_fortnew_2 p4f_bo_fortnew_2 0
+
 
 spr_fortnew_3 0 0 p4f_fortnew_3 p4f_bo_fortnew_3 0
 
+
 spr_mm_11housebuild 0 0 p4f_11housebuild p4f_bo_11housebuild 0
+
 
 spr_mm_15housebuild 0 0 p4f_15housebuild p4f_bo_15housebuild 0
 
+
 spr_mm_2housebuild 0 0 p4f_2housebuild p4f_bo_2housebuild 0
+
 
 spr_mm_4housebuild 0 0 p4f_4housebuild p4f_bo_4housebuild 0
 
+
 spr_mm_cannon_fort 0 0 p4f_cannon_fort 0 0
+
 
 spr_mm_cannon_howitzer 0 0 p4f_cannon_howitzer 0 0
 
+
 spr_mm_cannon_rocket 0 0 p4f_rocket_launcher 0 0
+
 
 spr_mm_coffin 0 0 p4f_coffin p4f_coffin_collision 0
 
+
 spr_mm_crate2 0 0 p4f_crate2 p4f_bo_crate 0
+
 
 spr_mm_house_stair3 0 0 p4f_stair3 p4f_bo_stair3 0
 
+
 spr_mm_little_table2 0 0 p4f_little_table2 p4f_little_table2_collision 0
+
 
 spr_mm_mill2 0 0 p4f_mmmill2 p4f_bo_sp_poor_village_houses9 0
 
+
 spr_mm_new_wall_2_2 0 0 p4f_ne1wall2 p4f_bo_newall1 0
+
 
 spr_mm_new_wall_2_3 0 0 p4f_ne1wall3 p4f_bo_newall1 0
 
+
 spr_mm_new_wall_2_4 0 0 p4f_ne1wall4 p4f_bo_newall1 0
+
 
 spr_mm_new_wall_2_9 0 0 p4f_ne1wall9 p4f_bo_newall7 0
 
+
 spr_mm_ship 0 0 p4f_mmboat1 p4f_bo_mmboat1 0
+
 
 spr_mm_sp_rich_bridge1 0 0 p4f_sp_rich_village_bridge1 p4f_bo_sp_rich_village_bridge1 0
 
+
 spr_mm_tree_bench 0 0 p4f_mm_tree_bench p4f_bo_mm_tree_bench 0
+
 
 spr_mm_tree_vegetation11_9 0 0 p4f_mm_vegetation_tree119 p4f_bo_mm_vegetation_tree9 0
 
+
 spr_mm_tree_vegetation2_1 0 0 p4f_mm_vegetation_tree21 p4f_bo_mm_vegetation_tree1 0
+
 
 spr_mm_tree_vegetation2_10 0 0 p4f_mm_vegetation_tree210 p4f_bo_mm_vegetation_tree10 0
 
+
 spr_mm_tree_vegetation2_11 0 0 p4f_mm_vegetation_tree211 p4f_bo_mm_vegetation_tree11 0
+
 
 spr_mm_tree_vegetation2_12 0 0 p4f_mm_vegetation_tree212 p4f_bo_mm_vegetation_tree12 0
 
+
 spr_mm_tree_vegetation2_15 0 0 p4f_mm_vegetation_tree215 p4f_bo_mm_vegetation_tree15 0
+
 
 spr_mm_tree_vegetation2_2 0 0 p4f_mm_vegetation_tree22 p4f_bo_mm_vegetation_tree2 0
 
+
 spr_mm_tree_vegetation2_3 0 0 p4f_mm_vegetation_tree23 p4f_bo_mm_vegetation_tree3 0
+
 
 spr_mm_tree_vegetation2_4 0 0 p4f_mm_vegetation_tree24 p4f_bo_mm_vegetation_tree4 0
 
+
 spr_mm_tree_vegetation2_5 0 0 p4f_mm_vegetation_tree25 p4f_bo_mm_vegetation_tree5 0
+
 
 spr_mm_tree_vegetation2_6 0 0 p4f_mm_vegetation_tree26 p4f_bo_mm_vegetation_tree6 0
 
+
 spr_mm_tree_vegetation2_7 0 0 p4f_mm_vegetation_tree27 p4f_bo_mm_vegetation_tree7 0
+
 
 spr_mm_tree_vegetation2_9 0 0 p4f_mm_vegetation_tree29 p4f_bo_mm_vegetation_tree9 0
 
+
 spr_mm_tree_vegetation8_1 0 0 p4f_mm_vegetation_tree81 p4f_bo_mm_vegetation_tree1 0
+
 
 spr_mm_tree_vegetation8_10 0 0 p4f_mm_vegetation_tree810 p4f_bo_mm_vegetation_tree10 0
 
+
 spr_mm_tree_vegetation8_12 0 0 p4f_mm_vegetation_tree812 p4f_bo_mm_vegetation_tree12 0
+
 
 spr_mm_tree_vegetation8_14 0 0 p4f_mm_vegetation_tree814 p4f_bo_mm_vegetation_tree14 0
 
+
 spr_mm_tree_vegetation8_15 0 0 p4f_mm_vegetation_tree815 p4f_bo_mm_vegetation_tree15 0
+
 
 spr_mm_tree_vegetation8_3 0 0 p4f_mm_vegetation_tree83 p4f_bo_mm_vegetation_tree3 0
 
+
 spr_mm_tree_vegetation8_6 0 0 p4f_mm_vegetation_tree86 p4f_bo_mm_vegetation_tree6 0
+
 
 spr_mm_tree_vegetation8_7 0 0 p4f_mm_vegetation_tree87 p4f_bo_mm_vegetation_tree7 0
 
+
 spr_mm_tree_vegetation8_8 0 0 p4f_mm_vegetation_tree88 p4f_bo_mm_vegetation_tree8 0
+
 
 spr_mm_weather_clouds 0 0 0 0 0
 
+
 spr_mm_weather_wind 0 0 0 0 0
+
 
 spr_mm_wood_heap2 0 0 p4f_mm_wood_heap2 p4f_bo_mm_wood_heap2 0
 
+
 spr_mm_10housebuild 0 0 p4f_10housebuild p4f_bo_10housebuild 0
+
 
 spr_mm_18housebuild 0 0 p4f_18housebuild p4f_bo_18housebuild 0
 
+
 spr_mm_3housebuild 0 0 p4f_3housebuild p4f_bo_3housebuild 0
+
 
 spr_mm_build_church1 0 0 p4f_church_building p4f_bo_church_building 0
 
+
 spr_mm_grave1 0 0 p4f_grave1 0 0
+
 
 spr_mm_new_wall_2_1 0 0 p4f_ne1wall1 p4f_bo_newall1 0
 
+
 spr_mm_oim_fortwall10 0 0 p4f_euro_fort_wall_in_half p4f_bo_euro_fort_wall_in_half 0
+
 
 spr_mm_oim_fortwall3 0 0 p4f_euro_fort_stairs p4f_bo_euro_fort_stairs 0
 
+
 spr_mm_palisade 0 0 p4f_mmpalisade p4f_bo_mmpalisade 0
+
 
 spr_mm_redoubt_modular_corner 0 0 p4f_mm_redoubt_modular_corner p4f_bo_mm_redoubt_modular_corner 0
 
+
 spr_mm_redoubt_modular_endpart 0 0 p4f_mm_redoubt_modular_endpart p4f_bo_mm_redoubt_modular_endpart 0
+
 
 spr_mm_redoubt_modular_straight 0 0 p4f_mm_redoubt_modular_straight p4f_bo_mm_redoubt_modular_straight 0
 
+
 spr_mm_redoubt_modular_straight_d 0 0 p4f_mm_redoubt_modular_straight_d p4f_bo_mm_redoubt_modular_straight_d 0
+
 
 spr_mm_shrine3 0 0 p4f_mmshrine3 p4f_bo_shrine 0
 
+
 spr_mm_sp_rich_street1 0 0 p4f_sp_rich_village_street1 p4f_bo_sp_rich_village_street1 0
+
 
 spr_mm_sp_rich_street2 0 0 p4f_sp_rich_village_street2 p4f_bo_sp_rich_village_street2 0
 
+
 spr_mm_sp_rich_street3 0 0 p4f_sp_rich_village_street3 p4f_bo_sp_rich_village_street3 0
+
 
 spr_mm_sp_rich_street4 0 0 p4f_sp_rich_village_street4 p4f_bo_sp_rich_village_street4 0
 
+
 spr_mm_tablebig3 0 0 p4f_mm_tablebig3 p4f_bo_mm_tablebig3 0
+
 
 spr_mm_tent1 0 0 p4f_mm_tent1 p4f_bo_mmtent1 0
 
+
 spr_flora_flowers2d 0 0 p4f_grass_bush_hmm 0 0
+
 
 spr_flora_flowers2e 0 0 p4f_grass_bush_imm 0 0
 
+
 spr_flora_flowers2f 0 0 p4f_grass_bush_jmm 0 0
+
 
 spr_flora_flowers2i 0 0 p4f_grass_bush_mmm 0 0
 
+
 spr_flora_mushrooms 0 0 p4f_mm_mushrooms2 0 0
+
 
 spr_flora_old_bush1a 0 0 p4f_mm_old_bush 0 0
 
+
 spr_mm_bird 0 0 p4f_birdmodel p4f_bo_birdmodel 0
+
 
 spr_mm_cupboard3 0 0 p4f_cupboard3 p4f_bo_cupboard3 0
 
+
 spr_mm_gabion 0 0 p4f_gabion p4f_gabion_collision 0
+
 
 spr_mm_gunrack 0 0 p4f_gunrack p4f_gunrack_collision 0
 
+
 spr_mm_house_basic1 0 0 p4f_formen p4f_bo_formen 0
+
 
 spr_mm_house_stair1 0 0 p4f_stair p4f_bo_stair 0
 
+
 spr_mm_house_wall_61 0 0 p4f_61wall p4f_bo_61wall 0
+
 
 spr_mm_house_wall_71 0 0 p4f_71wall p4f_bo_71wall 0
 
+
 spr_mm_new_wall_1_10ddd 0 0 p4f_newall10ddd p4f_bo_newall10ddd 0
+
 
 spr_mm_new_wall_1_7ddd 0 0 p4f_newall7ddd p4f_bo_newall7ddd 0
 
+
 spr_mm_new_wall_1_8ddd 0 0 p4f_newall8ddd p4f_bo_newall8ddd 0
+
 
 spr_mm_prus_barrel_explosive 0 0 p4f_barreltriangulated_brit p4f_barreltriangulated_collision 0
 
+
 spr_mm_sp_poor_house9 0 0 p4f_sp_poor_village_houses9 p4f_bo_sp_poor_village_houses9 0
+
 
 spr_mm_sp_rich_street5 0 0 p4f_sp_rich_village_street5 p4f_bo_sp_rich_village_street5 0
 
+
 spr_mm_stakes2_destructible 0 0 p4f_mmstackes 0 0
+
 
 spr_mm_tree_aspen1 0 0 p4f_mm_aspen1 p4f_bo_mm_aspen1 0
 
+
 spr_mm_tree_aspen10 0 0 p4f_mm_aspen10 p4f_bo_mm_aspen10 0
+
 
 spr_mm_tree_aspen3 0 0 p4f_mm_aspen3 p4f_bo_mm_aspen3 0
 
+
 spr_mm_tree_aspen5 0 0 p4f_mm_aspen5 p4f_bo_mm_aspen5 0
+
 
 spr_mm_tree_aspen7 0 0 p4f_mm_aspen7 p4f_bo_mm_aspen7 0
 
+
 spr_mm_tree_aspen8 0 0 p4f_mm_aspen8 p4f_bo_mm_aspen8 0
+
 
 spr_mm_tree_aspen9 0 0 p4f_mm_aspen9 p4f_bo_mm_aspen9 0
 
+
 spr_mm_tree_big3 0 0 p4f_big_tree_mm2 p4f_bo_big_tree_mm2 0
+
 
 spr_mm_tree_northern1 0 0 p4f_mm_northern_tree1 p4f_bo_mm_northern_tree1 0
 
+
 spr_mm_tree_northern3 0 0 p4f_mm_northern_tree3 p4f_bo_mm_northern_tree3 0
+
 
 spr_mm_tree_northern4 0 0 p4f_mm_northern_tree4 p4f_bo_mm_northern_tree4 0
 
+
 spr_mm_tree_pine2 0 0 p4f_mm_pine2 p4f_bo_mm_pine2 0
+
 
 spr_mm_tree_pine3 0 0 p4f_mm_pine3 p4f_bo_mm_pine3 0
 
+
 spr_mm_tree_pine5 0 0 p4f_mm_pine5 p4f_bo_mm_pine5 0
+
 
 spr_mm_tree_winter4 0 0 p4f_mm_winter_tree3 p4f_bo_mm_winter_tree3 0
 
+
 spr_mm_trench_cross 0 0 p4f_mm_trench_cross p4f_bo_mm_trench_cross 0
+
 
 spr_mm_wall_wood_planks1 0 0 p4f_splinters 0 0
 
+
 spr_mm_wallgate 0 0 p4f_wallgate p4f_wallgate_collision 0
+
 
 spr_spanish9 0 0 p4f_spanish9 p4f_bo_spanish9 0
 
+
 spr_crate_explosive 0 0 p4f_barreltriangulated p4f_barreltriangulated_collision 0
+
 
 spr_flora_bush_green_newg 0 0 p4f_bush_new_green7 0 0
 
+
 spr_flora_bush_winterc 0 0 p4f_mm_bush_winter3 0 0
+
 
 spr_flora_flowers1a 0 0 p4f_grass_bush_amm 0 0
 
+
 spr_flora_flowers1b 0 0 p4f_grass_bush_bmm 0 0
+
 
 spr_flora_flowers2c 0 0 p4f_grass_bush_gmm 0 0
 
+
 spr_flora_flowers2g 0 0 p4f_grass_bush_kmm 0 0
+
 
 spr_flora_flowers2h 0 0 p4f_grass_bush_lmm 0 0
 
+
 spr_flora_old_bush1b 0 0 p4f_mm_old_bush2 0 0
+
 
 spr_gabiondeploy_destructible 0 0 p4f_gabiondeploy 0 0
 
+
 spr_mm_6housebuild 0 0 p4f_6housebuild p4f_bo_6housebuild 0
+
 
 spr_mm_barrier_20m 0 0 p4f_barrier_20m p4f_bo_barrier_20m 0
 
+
 spr_mm_bookcase 0 0 p4f_bookcase p4f_bookcase_collision 0
+
 
 spr_mm_cannon_fort_barrel 0 0 p4f_cannon_fort_barrel 0 0
 
+
 spr_mm_cannon_fort_wheels 0 0 p4f_cannon_fort_movable2 p4f_bo_cannon_fort 0
+
 
 spr_mm_cannonball_12pd 0 0 p4f_cannonball_12pd p4f_cannonball_collision 0
 
+
 spr_mm_cupboardd5 0 0 p4f_mm_cupboard5 p4f_bo_mm_cupboard5 0
+
 
 spr_mm_stockade 0 0 p4f_stockade p4f_stockade_collision 0
 
+
 spr_mm_tree_pine1 0 0 p4f_mm_pine1 p4f_bo_mm_pine1 0
+
 
 spr_mm_tree_pine4 0 0 p4f_mm_pine4 p4f_bo_mm_pine4 0
 
+
 spr_mm_tree_pine6 0 0 p4f_mm_pine6 p4f_bo_mm_pine6 0
+
 
 spr_mm_tree_pine7 0 0 p4f_mm_pine7 p4f_bo_mm_pine7 0
 
+
 spr_mm_wallwood1 0 0 p4f_woodwall1 p4f_bo_woodwall1 0
+
 
 spr_mm_wallwood82 0 0 p4f_woodwall82 p4f_bo_woodwall82 0
 
+
 spr_mm_wallwoodgatewood 0 0 p4f_woodwallgatehouse p4f_bo_woodwallgatehouse 0
+
 
 spr_mm_woodenhouse2story2 0 0 p4f_woodenhouse2story2 p4f_bo_woodenhouse2story 0
 
+
 spr_ambience_sound_local_windmill 0 0 0 0 0
+
 
 spr_mm_ammobox_cannon 0 0 p4f_ammobox_cannon p4f_bo_ammobox 0
 
+
 spr_mm_cannon_12pdr_limber 0 0 p4f_cannon_12pdr_limber p4f_bo_cannon4_limber 0
+
 
 spr_mm_cannon_12pdr_limber_wheels 0 0 p4f_cannon_12pdr_limber_wheels 0 0
 
+
 spr_mm_cannon_howitzer_barrel 0 0 p4f_cannon_howitzer_barrel 0 0
+
 
 spr_mm_cannon_howitzer_wheels 0 0 p4f_cannon_12pdr_wheels 0 0
 
+
 spr_mm_cannon_howitzer_wood 0 0 p4f_cannon_howitzer_wood p4f_howitzerwood_barrel 0
+
 
 spr_mm_fence1 0 0 p4f_mmfence1 p4f_bo_mmfence1 0
 
+
 spr_mm_new_wall_1_11 0 0 p4f_newall11 p4f_bo_newall7 0
+
 
 spr_mm_new_wall_2_11 0 0 p4f_ne1wall11 p4f_bo_newall7 0
 
+
 spr_mm_tree_vegetation10_1 0 0 p4f_mm_vegetation_tree101 p4f_bo_mm_vegetation_tree1 0
+
 
 spr_mm_tree_vegetation10_10 0 0 p4f_mm_vegetation_tree1010 p4f_bo_mm_vegetation_tree10 0
 
+
 spr_mm_tree_vegetation10_12 0 0 p4f_mm_vegetation_tree1012 p4f_bo_mm_vegetation_tree12 0
+
 
 spr_mm_tree_vegetation10_14 0 0 p4f_mm_vegetation_tree1014 p4f_bo_mm_vegetation_tree14 0
 
+
 spr_mm_tree_vegetation10_15 0 0 p4f_mm_vegetation_tree1015 p4f_bo_mm_vegetation_tree15 0
+
 
 spr_mm_tree_vegetation10_2 0 0 p4f_mm_vegetation_tree102 p4f_bo_mm_vegetation_tree2 0
 
+
 spr_mm_tree_vegetation10_3 0 0 p4f_mm_vegetation_tree103 p4f_bo_mm_vegetation_tree3 0
+
 
 spr_mm_tree_vegetation10_4 0 0 p4f_mm_vegetation_tree104 p4f_bo_mm_vegetation_tree4 0
 
+
 spr_mm_tree_vegetation10_5 0 0 p4f_mm_vegetation_tree104 p4f_bo_mm_vegetation_tree4 0
+
 
 spr_mm_tree_vegetation10_6 0 0 p4f_mm_vegetation_tree106 p4f_bo_mm_vegetation_tree6 0
 
+
 spr_mm_tree_vegetation10_7 0 0 p4f_mm_vegetation_tree107 p4f_bo_mm_vegetation_tree7 0
+
 
 spr_mm_tree_vegetation10_8 0 0 p4f_mm_vegetation_tree108 p4f_bo_mm_vegetation_tree8 0
 
+
 spr_mm_tree_vegetation10_9 0 0 p4f_mm_vegetation_tree109 p4f_bo_mm_vegetation_tree9 0
+
 
 spr_mm_tree_vegetation2_14 0 0 p4f_mm_vegetation_tree214 p4f_bo_mm_vegetation_tree14 0
 
+
 spr_mm_tree_vegetation2_8 0 0 p4f_mm_vegetation_tree28 p4f_bo_mm_vegetation_tree8 0
+
 
 spr_mm_tree_vegetation7_1 0 0 p4f_mm_vegetation_tree71 p4f_bo_mm_vegetation_tree1 0
 
+
 spr_mm_tree_vegetation7_10 0 0 p4f_mm_vegetation_tree710 p4f_bo_mm_vegetation_tree10 0
+
 
 spr_mm_tree_vegetation7_12 0 0 p4f_mm_vegetation_tree712 p4f_bo_mm_vegetation_tree12 0
 
+
 spr_mm_tree_vegetation7_14 0 0 p4f_mm_vegetation_tree714 p4f_bo_mm_vegetation_tree14 0
+
 
 spr_mm_tree_vegetation7_15 0 0 p4f_mm_vegetation_tree715 p4f_bo_mm_vegetation_tree15 0
 
+
 spr_mm_tree_vegetation7_2 0 0 p4f_mm_vegetation_tree72 p4f_bo_mm_vegetation_tree2 0
+
 
 spr_mm_tree_vegetation7_3 0 0 p4f_mm_vegetation_tree73 p4f_bo_mm_vegetation_tree3 0
 
+
 spr_mm_tree_vegetation7_4 0 0 p4f_mm_vegetation_tree74 p4f_bo_mm_vegetation_tree4 0
+
 
 spr_mm_tree_vegetation7_5 0 0 p4f_mm_vegetation_tree75 p4f_bo_mm_vegetation_tree5 0
 
+
 spr_mm_tree_vegetation7_6 0 0 p4f_mm_vegetation_tree76 p4f_bo_mm_vegetation_tree6 0
+
 
 spr_mm_tree_vegetation7_8 0 0 p4f_mm_vegetation_tree78 p4f_bo_mm_vegetation_tree8 0
 
+
 spr_mm_trench_bastion 0 0 p4f_mm_trench_bastion p4f_bo_mm_trench_bastion 0
+
 
 spr_mm_weather_fog 0 0 0 0 0
 
+
 spr_mm_woodenwall1d 0 0 p4f_woodenwall1d p4f_bo_woodenwall1d 0
+
 
 spr_mm_woodenwall1dd 0 0 p4f_woodenwall1dd p4f_bo_woodenwall1dd 0
 
+
 spr_mm_woodenwall2d 0 0 p4f_woodenwall2d p4f_bo_woodenwall2d 0
+
 
 spr_mm_1housebuild 0 0 p4f_1housebuild p4f_bo_1housebuild 0
 
+
 spr_mm_7housebuild 0 0 p4f_7housebuild p4f_bo_7housebuild 0
+
 
 spr_mm_barrier_no_col_8m 0 0 p4f_barrier_8m 0 0
 
+
 spr_mm_house_wall_2 0 0 p4f_2wall p4f_bo_2wall 0
+
 
 spr_mm_redoubt_modular_straight_d1 0 0 p4f_mm_redoubt_modular_straight_d1 p4f_bo_mm_redoubt_modular_straight_d1 0
 
+
 spr_mm_stakes_destructible 0 0 p4f_stackes 0 0
+
 
 spr_mm_tree_vegetation11_2 0 0 p4f_mm_vegetation_tree112 p4f_bo_mm_vegetation_tree2 0
 
+
 spr_mm_trenches1 0 0 p4f_mmtrenches1 p4f_bo_mmtrenches1 0
+
 
 spr_mm_trenches2 0 0 p4f_mmtrenches2 p4f_bo_mmtrenches2 0
 
+
 spr_ambience_sound_local_birds 0 0 0 0 0
+
 
 spr_mm_earth_dig2 0 0 p4f_mm_shovel_earth1 p4f_bo_mm_shovel_earth1 0
 
+
 spr_mm_earthwork1 0 0 p4f_earthwork1 p4f_bo_earthwork1 0
+
 
 spr_mm_house_basic12 0 0 p4f_formen12 p4f_bo_formen12 0
 
+
 spr_mm_new_wall_3_4 0 0 p4f_ne2wall4 p4f_bo_newall1 0
+
 
 spr_mm_new_wall_3_5 0 0 p4f_ne2wall5 p4f_bo_newall5 0
 
+
 spr_mm_new_wall_3_6 0 0 p4f_ne2wall6 p4f_bo_newall6 0
+
 
 spr_mm_stockade_cannon 0 0 p4f_stockade_cannon p4f_stockade_cannon_collision 0
 
+
 spr_mm_wall4 0 0 p4f_wall4 p4f_wall4_collision 0
+
 
 spr_flora_flower_bushd 0 0 p4f_bush_flower4 0 0
 
+
 spr_flora_flower_bushe 0 0 p4f_bush_flower5 0 0
+
 
 spr_flora_flower_bushk 0 0 p4f_bush_flower11 0 0
 
+
 spr_flora_flower_bushl 0 0 p4f_bush_flower12 0 0
+
 
 spr_flora_flower_bushm 0 0 p4f_bush_flower13 0 0
 
+
 spr_flora_flower_bushn 0 0 p4f_bush_flower14 0 0
+
 
 spr_flora_flower_bushq 0 0 p4f_bush_flower17 0 0
 
+
 spr_flora_flower_bushs 0 0 p4f_bush_flower19 0 0
+
 
 spr_flora_flowersa 0 0 p4f_grass_bush_cmm 0 0
 
+
 spr_flora_flowersb 0 0 p4f_grass_bush_c2mm 0 0
+
 
 spr_flora_flowersc 0 0 p4f_grass_bush_c3mm 0 0
 
+
 spr_flora_flowersd 0 0 p4f_grass_bush_dmm 0 0
+
 
 spr_mm_barrier_16m 0 0 p4f_barrier_16m p4f_bo_barrier_16m 0
 
+
 spr_mm_barrier_no_col_20m 0 0 p4f_barrier_20m 0 0
+
 
 spr_mm_palisaded 0 0 p4f_mmpalisaded p4f_bo_mmpalisaded 0
 
+
 spr_mm_palisadedd 0 0 p4f_mmpalisadedd p4f_bo_mmpalisadedd 0
+
 
 spr_mm_shrine 0 0 p4f_mmshrine p4f_bo_shrine 0
 
+
 spr_mm_tree_vegetation10 0 0 p4f_mm_vegetation_tree10 p4f_bo_mm_vegetation_tree10 0
+
 
 spr_mm_tree_vegetation10_11 0 0 p4f_mm_vegetation_tree1011 p4f_bo_mm_vegetation_tree11 0
 
+
 spr_mm_trench_entrance2 0 0 p4f_mm_trench_entrance2 p4f_bo_mm_trench_entrance2 0
+
 
 spr_mm_tunnel_entrance 0 0 p4f_mmtunnel1 p4f_bo_mmtunnel1 0
 
+
 spr_plank_destructible 0 0 p4f_mm_plank1 0 0
+
 
 spr_ambience_sound_local_seagulls 0 0 0 0 0
 
+
 spr_flora_buddy_planta 0 0 p4f_buddy_plant 0 0
+
 
 spr_flora_bush_green_newa 0 0 p4f_bush_new_green1 0 0
 
+
 spr_flora_bush_green_newc 0 0 p4f_bush_new_green3 0 0
+
 
 spr_flora_bush_green_newd 0 0 p4f_bush_new_green4 0 0
 
+
 spr_flora_bush_green_newe 0 0 p4f_bush_new_green5 0 0
+
 
 spr_flora_bush_green_newf 0 0 p4f_bush_new_green6 0 0
 
+
 spr_flora_bush_winter2b 0 0 p4f_mm_bush_winter15 0 0
+
 
 spr_flora_bush_wintere 0 0 p4f_mm_bush_winter5 0 0
 
+
 spr_flora_bush_winterf 0 0 p4f_mm_bush_winter6 0 0
+
 
 spr_flora_bush_winteri 0 0 p4f_mm_bush_winter9 0 0
 
+
 spr_flora_flower_bushc 0 0 p4f_bush_flower3 0 0
+
 
 spr_flora_flowers2b 0 0 p4f_grass_bush_fmm 0 0
 
+
 spr_flora_giant_bushb 0 0 p4f_mm_giant_bush2 0 0
+
 
 spr_flora_giant_bushc 0 0 p4f_mm_giant_bush3 0 0
 
+
 spr_flora_giant_bushd 0 0 p4f_mm_giant_bush4 0 0
+
 
 spr_flora_giant_bushe 0 0 p4f_mm_giant_bush5 0 0
 
+
 spr_flora_giant_bushf 0 0 p4f_mm_giant_bush6 0 0
+
 
 spr_flora_old_bush1c 0 0 p4f_mm_old_bush3 0 0
 
+
 spr_flora_old_busha 0 0 p4f_mm_giant_bush_new 0 0
+
 
 spr_flora_old_bushb 0 0 p4f_mm_giant_bush_new2 0 0
 
+
 spr_flora_old_bushd 0 0 p4f_mm_giant_bush_new4 0 0
+
 
 spr_mm_13housebuild 0 0 p4f_13housebuild p4f_bo_13housebuild 0
 
+
 spr_mm_bed 0 0 p4f_bed p4f_bed_collision 0
+
 
 spr_mm_campaign_table 0 0 p4f_table_tavern p4f_botable_tavern 0
 
+
 spr_mm_cannon_fort_static 0 0 p4f_cannon_fort_static 0 0
+
 
 spr_mm_cannon_fort_wood 0 0 p4f_cannon_fort_movable 0 0
 
+
 spr_mm_cannon_naval_barrel 0 0 p4f_cannon_naval_barrel 0 0
+
 
 spr_mm_cannonball_36pd 0 0 p4f_cannonball_36pd p4f_cannonball_collision 0
 
+
 spr_mm_constr_watchtower 0 0 p4f_watchtower_construct p4f_bo_watchtower_construct 0
+
 
 spr_mm_crator_explosion 0 0 p4f_crator_explosion 0 0
 
+
 spr_mm_crator_medium 0 0 p4f_crator_medium 0 0
+
 
 spr_mm_crator_small 0 0 p4f_crator_small 0 0
 
+
 spr_mm_house_basic3 0 0 p4f_formen3 p4f_bo_formen3 0
+
 
 spr_mm_house_wall_4 0 0 p4f_4wall p4f_bo_4wall 0
 
+
 spr_mm_house_wall_6 0 0 p4f_6wall p4f_bo_6wall 0
+
 
 spr_mm_new_wall_1_7 0 0 p4f_newall7 p4f_bo_newall7 0
 
+
 spr_mm_pontoon_bridge1 0 0 p4f_pontoon p4f_bo_pontoon 0
+
 
 spr_mm_tree_big1 0 0 p4f_big_tree_mm p4f_bo_big_tree_mm 0
 
+
 spr_mm_tree_northern6 0 0 p4f_mm_pine_4 p4f_bo_mm_pine_4 0
+
 
 spr_mm_tree_vegetation1 0 0 p4f_mm_vegetation_tree1 p4f_bo_mm_vegetation_tree1 0
 
+
 spr_mm_tree_vegetation2 0 0 p4f_mm_vegetation_tree2 p4f_bo_mm_vegetation_tree2 0
+
 
 spr_mm_tree_vegetation4 0 0 p4f_mm_vegetation_tree4 p4f_bo_mm_vegetation_tree4 0
 
+
 spr_mm_tree_vegetation6 0 0 p4f_mm_vegetation_tree6 p4f_bo_mm_vegetation_tree6 0
+
 
 spr_mm_watchtower 0 0 p4f_deploy_watchtower p4f_bo_deploy_watchtower 0
 
+
 spr_mm_woodenhouse2story4 0 0 p4f_woodenhouse2story4 p4f_bo_woodenhouse2story 0
+
 
 spr_sandbags_destructible 0 0 p4f_sandbags 0 0
 
+
 spr_crate_explosive_brit 0 0 p4f_barreltriangulated_brit p4f_barreltriangulated_collision 0
+
 
 spr_flora_bush_orangeg 0 0 p4f_mm_bush_new7 0 0
 
+
 spr_mm_barrier_no_col_2m 0 0 p4f_barrier_2m 0 0
+
 
 spr_mm_bomb_button 0 0 p4f_mortar_bomb_stack p4f_bo_ammobox 0
 
+
 spr_mm_cannon_mortar_loaded_ammo 0 0 p4f_mortar_cartdridge 0 0
+
 
 spr_mm_crator_big 0 0 p4f_crator_big 0 0
 
+
 spr_mm_crator_big_medium 0 0 p4f_crator_big_medium 0 0
+
 
 spr_mm_crator_crator_medium_very_small 0 0 p4f_crator_medium_very_small 0 0
 
+
 spr_mm_french_barrel 0 0 p4f_barreltriangulated p4f_barreltriangulated_collision 0
+
 
 spr_mm_house_basic4 0 0 p4f_formen4 p4f_bo_formen4 0
 
+
 spr_mm_smallredoubt1 0 0 p4f_smallredoubts p4f_bo_smallredoubts 0
+
 
 spr_mm_smallredoubt3 0 0 p4f_smallredoubts2 p4f_bo_smallredoubts1 0
 
+
 spr_mm_smallredoubt4 0 0 p4f_smallredoubts3 p4f_bo_smallredoubts 0
+
 
 spr_mm_stockade_cannon_destroyed 0 0 p4f_stockade_cannon_destroyed p4f_stockade_cannon_destroyed_collision 0
 
+
 spr_mm_stockade_destroyed 0 0 p4f_stockade_destroyed p4f_stockade_destroyed_collision 0
+
 
 spr_mm_tree_aspen11 0 0 p4f_mm_aspen11 p4f_bo_mm_aspen11 0
 
+
 spr_mm_tree_aspen12 0 0 p4f_mm_aspen12 p4f_bo_mm_aspen12 0
+
 
 spr_mm_tree_aspen13 0 0 p4f_mm_aspen13 p4f_bo_mm_aspen13 0
 
+
 spr_mm_tree_aspen15 0 0 p4f_mm_aspen15 p4f_bo_mm_aspen15 0
+
 
 spr_mm_tree_aspen2 0 0 p4f_mm_aspen2 p4f_bo_mm_aspen2 0
 
+
 spr_mm_tree_aspen4 0 0 p4f_mm_aspen4 p4f_bo_mm_aspen4 0
+
 
 spr_mm_tree_aspen6 0 0 p4f_mm_aspen6 p4f_bo_mm_aspen6 0
 
+
 spr_mm_tree_autumn4 0 0 p4f_mm_autumn_tree3 p4f_bo_mm_autumn_tree3 0
+
 
 spr_mm_tree_winter14 0 0 p4f_mm_winter_tree13 p4f_bo_mm_winter_tree13 0
 
+
 spr_mm_tree_winter15 0 0 p4f_mm_winter_tree14 p4f_bo_mm_winter_tree14 0
+
 
 spr_mm_tree_winter16 0 0 p4f_mm_winter_tree15 p4f_bo_mm_winter_tree15 0
 
+
 spr_mm_tree_winter2 0 0 p4f_mm_winter_tree1 p4f_bo_mm_winter_tree1 0
+
 
 spr_mm_tree_winter3 0 0 p4f_mm_winter_tree2 p4f_bo_mm_winter_tree2 0
 
+
 spr_mm_tree_winter5 0 0 p4f_mm_winter_tree4 p4f_bo_mm_winter_tree4 0
+
 
 spr_mm_tree_winter6 0 0 p4f_mm_winter_tree5 p4f_bo_mm_winter_tree5 0
 
+
 spr_mm_trench_corner 0 0 p4f_mm_trench_corner p4f_bo_mm_trench_corner 0
+
 
 spr_mm_trench_cross2 0 0 p4f_mm_trench_cross2 p4f_bo_mm_trench_cross2 0
 
+
 spr_mm_trench_curve 0 0 p4f_mm_trench_curve p4f_bo_mm_trench_curve 0
+
 
 spr_mm_trench_entrance1 0 0 p4f_mm_trench_entrance1 p4f_bo_mm_trench_entrance1 0
 
+
 spr_mm_trench_straight 0 0 p4f_mm_trench_straight p4f_bo_mm_trench_straight 0
+
 
 spr_fortnew_4 0 0 p4f_fortnew_4 p4f_bo_fortnew_4 0
 
+
 spr_mm_ammobox_howitzer 0 0 p4f_ammobox_howitzer p4f_bo_ammobox 0
+
 
 spr_mm_ammunition_depot 0 0 p4f_ammunition_depot p4f_ammunition_depot_collision 0
 
+
 spr_mm_cannon_12pdr_barrel 0 0 p4f_cannon_12pdr_barrel 0 0
+
 
 spr_mm_cannon_12pdr_wheels 0 0 p4f_cannon_12pdr_wheels 0 0
 
+
 spr_mm_cannon_swievel_barrel 0 0 p4f_cannon_swievel_barrel 0 0
+
 
 spr_mm_ship_rudder 0 0 p4f_mmrudder 0 0
 
+
 spr_mm_stakes 0 0 p4f_stackes p4f_stackes_collision 0
+
 
 spr_mm_earth_dig4 0 0 p4f_mm_shovel_earth4 p4f_bo_mm_shovel_earth4 0
 
+
 spr_mm_sp_rich_bridge2 0 0 p4f_sp_rich_village_bridge11 p4f_bo_sp_rich_village_bridge11 0
+
 
 spr_mm_sp_rich_bridge3 0 0 p4f_sp_rich_village_bridge12 p4f_bo_sp_rich_village_bridge12 0
 
+
 spr_mm_tree_vegetation11_8 0 0 p4f_mm_vegetation_tree118 p4f_bo_mm_vegetation_tree8 0
+
 
 spr_mm_house_basic11 0 0 p4f_formen11 p4f_bo_formen11 0
 
+
 spr_mm_house_basic13 0 0 p4f_formen13 p4f_bo_formen13 0
+
 
 spr_mm_sp_crate_explosive 0 0 p4f_barreltriangulated p4f_barreltriangulated_collision 0
 
+
 spr_napo_city_cityhall3 0 0 p4c_napo_city_cityhall3 p4c_bo_napo_city_cityhall 0
+
 
 spr_napo_city_quay 0 0 p4c_napo_city_quay p4c_bo_napo_city_quay 0
 
+
 spr_napo_fence_city 0 0 p4c_napo_fence_city p4c_bo_napo_fence_city 0
+
 
 spr_napo_interior_pub 0 0 p4c_napo_interior_pub p4c_bo_napo_interior_pub 0
 
+
 spr_napo_medieval_house8 0 0 p4c_napo_medieval_house8 p4c_bo_napo_medieval_house5 0
+
 
 spr_napo_prop_tavern_bench 0 0 p4c_napo_prop_tavern_bench p4c_bo_napo_prop_tavern_bench 0
 
+
 spr_napo_streetlight 0 0 p4c_napo_streetlight p4c_bo_napo_streetlight 0
+
 
 spr_napo_eastern_cornerhouse 0 0 p4c_napo_eastern_cornerhouse p4c_bo_napo_eastern_cornerhouse 0
 
+
 spr_napo_eastern_house 0 0 p4c_napo_eastern_house p4c_bo_napo_eastern_house 0
+
 
 spr_napo_eastern_house10 0 0 p4c_napo_eastern_house10 p4c_bo_napo_eastern_house3 0
 
+
 spr_napo_eastern_house2 0 0 p4c_napo_eastern_house2 p4c_bo_napo_eastern_house 0
+
 
 spr_napo_eastern_house4 0 0 p4c_napo_eastern_house4 p4c_bo_napo_eastern_house 0
 
+
 spr_napo_eastern_house8 0 0 p4c_napo_eastern_house8 p4c_bo_napo_eastern_house2 0
+
 
 spr_napo_eastern_house9 0 0 p4c_napo_eastern_house9 p4c_bo_napo_eastern_house3 0
 
+
 spr_napo_english_number12 0 0 p4c_napo_english_number12 p4c_bo_napo_english_number12 0
+
 
 spr_napo_english_house2 0 0 p4c_napo_english_house2 p4c_bo_napo_english_house2 0
 
+
 spr_napo_english_house3 0 0 p4c_napo_english_house3 p4c_bo_napo_english_house2 0
+
 
 spr_napo_english_shop2 0 0 p4c_napo_english_shop2 p4c_bo_napo_english_shop 0
 
+
 spr_napo_english_shop3 0 0 p4c_napo_english_shop3 p4c_bo_napo_english_shop 0
+
 
 spr_napo_english_shop4 0 0 p4c_napo_english_shop4 p4c_bo_napo_english_shop 0
 
+
 spr_napo_prop_curtains 0 0 p4c_napo_prop_curtains 0 0
+
 
 spr_napo_sign_hotel 0 0 p4c_napo_sign_hotel p4c_napo_sign_col 0
 
+
 spr_napo_sign_shop 0 0 p4c_napo_sign_shop p4c_napo_sign_col 0
+
 
 spr_napo_village_eastern_house8 0 0 p4c_napo_village_eastern_house8 p4c_bo_napo_village_eastern_house 0
 
+
 spr_napo_village_eastern_inn 0 0 p4c_napo_village_eastern_inn p4c_bo_napo_village_eastern_inn 0
+
 
 spr_napo_village_fencesticks2 0 0 p4c_napo_village_fencesticks2 p4c_bo_napo_village_fencesticks2 0
 
+
 spr_napo_village_western_house 0 0 p4c_napo_village_western_house p4c_bo_napo_village_western_house 0
+
 
 spr_napo_village_western_shack 0 0 p4c_napo_village_western_shack p4c_bo_napo_village_western_shack 0
 
+
 spr_napo_village_western_shack2 0 0 p4c_napo_village_western_shack2 p4c_bo_napo_village_western_shack 0
+
 
 spr_napo_wall_blackbrick 0 0 p4c_napo_wall_blackbrick p4c_bo_napo_wall_blackbrick 0
 
+
 spr_napo_frigatehull 0 0 p4c_ship_frigate p4c_frigatehull_col 0
+
 
 spr_napo_prop_tavernsign_russian 0 0 p4c_napo_prop_tavernsign_russian p4c_bo_napo_prop_tavernsign 0
 
+
 spr_napo_siege_palisadewall 0 0 p4c_napo_siege_palisadewall p4c_bo_napo_siege_palisadewall 0
+
 
 spr_napo_village_eastern_house3 0 0 p4c_napo_village_eastern_house3 p4c_bo_napo_village_eastern_house 0
 
+
 spr_napo_english_banqueting 0 0 p4c_napo_english_banqueting p4c_bo_napo_english_banqueting 0
+
 
 spr_napo_english_horseguards 0 0 p4c_napo_english_horseguards p4c_bo_napo_english_horseguards 0
 
+
 spr_napo_english_number10 0 0 p4c_napo_english_number10 p4c_bo_napo_english_number10 0
+
 
 spr_napo_medieval_pub4 0 0 p4c_napo_medieval_pub4 p4c_bo_napo_medieval_pub 0
 
+
 spr_napo_modern_cityhouse4 0 0 p4c_napo_modern_cityhouse4 p4c_bo_napo_modern_cityhouse2 0
 
+
 spr_napo_village_western_house2 0 0 p4c_napo_village_western_house2 p4c_bo_napo_village_western_house2 0
+
 
