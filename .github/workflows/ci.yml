@@ -13,15 +13,15 @@ jobs:
       - name: Checkout code layer
         uses: actions/checkout@v4
         with:
+          # Cone mode (default) automatically includes all root-level files
+          # (module.ini, *.txt, .gitignore) plus the directories listed below,
+          # skipping heavy binary folders (Textures/, Resource/, SceneObj/, Music/, Sounds/).
           sparse-checkout: |
             .github
-            .gitignore
             Data
             Module_system
             languages
             tools
-            module.ini
-            *.txt
 
       - name: Set up Python 3.11
         uses: actions/setup-python@v5
