@@ -1,0 +1,47 @@
+name: Warband 1815 CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code layer
+        uses: actions/checkout@v4
+        with:
+          # Cone mode (default) automatically includes all root-level files
+          # (module.ini, *.txt, .gitignore) plus the directories listed below,
+          # skipping heavy binary folders (Textures/, Resource/, SceneObj/, Music/, Sounds/).
+          sparse-checkout: |
+            .github
+            Data
+            Module_system
+            languages
+            tools
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build Module System (CWD-independent + ID drift guard)
+        run: python3 tools/pipeline.py build --check-id-drift --report /tmp/build-report.json
+
+      - name: Verify Module_system/*.py and compiled *.txt are in sync
+        run: git diff --exit-code -- '*.txt' 'Module_system/ID_*.py'
+
+      - name: Run deterministic quality gates (map, scenes, game data, CNS localization)
+        run: python3 tools/pipeline.py validate --report /tmp/validate-report.json
+
+      - name: Upload CI reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pipeline-reports
+          path: |
+            /tmp/build-report.json
+            /tmp/validate-report.json
