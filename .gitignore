@@ -5,16 +5,20 @@
 *.tar.gz
 
 # Ignore backups and temp files
+*.bak
 *.backup
 *.backup*
 *másolata*
+backups/
+_backup_phase*/
+
+# Ignore build / packaging artifacts
+dist/
+artifacts/
 
 # Ignore python bytecode
 *.pyc
 __pycache__/
-
-# Usually don't ignore compiled txt files since it's a mod repo,
-# but we ignore editor temp files if any.
 
 # Morghs editor backups
 *_2014_*.txt
@@ -26,10 +30,3 @@ tools/task_c_report.json
 tools/task_b_report.json
 tools/task_a_report.json
 tools/cns_gap_report.json
-backups/task_c_pre/
-backups/task_b_pre/
-backups/archived_unloaded_brfs/
-backups/archived_task_a/
-backups/task_a_dds_pre/
-
-_backup_phase*/
