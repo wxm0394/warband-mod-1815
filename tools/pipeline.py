@@ -312,11 +312,38 @@ def check_localization() -> dict:
                     if ord(ch) >= 32 and ch not in font_chars:
                         missing_glyphs.add(ch)
 
+    # Cross-check real player-visible items in item_kinds1.txt against item_kinds.csv
+    missing_item_keys: list[str] = []
+    item_csv = cns_dir / "item_kinds.csv"
+    item_txt = REPO_ROOT / "item_kinds1.txt"
+    if item_csv.exists() and item_txt.exists():
+        cns_item_keys = {
+            line.split("|", 1)[0]
+            for line in item_csv.read_text(encoding="utf-8-sig", errors="replace").splitlines()
+            if "|" in line
+        }
+        for line in item_txt.read_text(encoding="utf-8", errors="replace").splitlines():
+            if line.startswith(" itm_"):
+                parts = line.split()
+                if len(parts) >= 2:
+                    key, disp = parts[0], parts[1]
+                    if key in ("itm_no_item", "itm_items_end") or disp.startswith("{!}") or "INVALID" in disp:
+                        continue
+                    if key not in cns_item_keys:
+                        missing_item_keys.append(key)
+                    if f"{key}_pl" not in cns_item_keys:
+                        missing_item_keys.append(f"{key}_pl")
+
     if dup_keys:
         errors.append(f"{len(dup_keys)} duplicate CNS keys: {', '.join(dup_keys[:5])}")
     if missing_glyphs:
         sample = "".join(sorted(missing_glyphs)[:12])
         errors.append(f"{len(missing_glyphs)} characters missing from Data/font_data.xml: {sample!r}")
+    if missing_item_keys:
+        errors.append(
+            f"{len(missing_item_keys)} real-item CNS keys missing in item_kinds.csv: "
+            f"{', '.join(missing_item_keys[:6])}"
+        )
 
     return {
         "name": "localization_cns",
@@ -326,6 +353,7 @@ def check_localization() -> dict:
             "entries": total_entries,
             "duplicate_keys": len(dup_keys),
             "missing_font_glyphs": len(missing_glyphs),
+            "missing_real_item_keys": len(missing_item_keys),
         },
         "errors": errors,
     }
