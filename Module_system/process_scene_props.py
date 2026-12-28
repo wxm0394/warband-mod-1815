@@ -17,11 +17,13 @@ def save_scene_props(variable_list,variable_uses,tag_uses,quick_strings):
   ofile.close()
 
 
+import re
+
 def save_python_header():
-  file = open("./ID_scene_props.py","w")
-  for i_scene_prop in range(len(scene_props)):
-    file.write("spr_%s = %d\n"%(scene_props[i_scene_prop][0],i_scene_prop))
-  file.close()
+  with open("./ID_scene_props.py", "w", encoding="utf-8") as file:
+    for i_scene_prop in range(len(scene_props)):
+      safe_id = re.sub(r"[^0-9A-Za-z_]", "_", scene_props[i_scene_prop][0])
+      file.write("spr_%s = %d\n" % (safe_id, i_scene_prop))
 
 print("Exporting scene props...")
 save_python_header()

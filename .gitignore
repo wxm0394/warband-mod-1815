@@ -30,3 +30,6 @@ tools/task_c_report.json
 tools/task_b_report.json
 tools/task_a_report.json
 tools/cns_gap_report.json
+
+# Pytest cache
+.pytest_cache/
