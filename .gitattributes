@@ -14,3 +14,37 @@
 *.ogg binary
 *.wav binary
 *.bmp binary
+
+# Generated Module_system root .txt artifacts (Plan B: suppress noisy diffs & prefer rebuild on merge)
+/actions.txt -diff merge=ours
+/conversation.txt -diff merge=ours
+/dialog_states.txt -diff merge=ours
+/factions.txt -diff merge=ours
+/info_pages.txt -diff merge=ours
+/item_kinds1.txt -diff merge=ours
+/map_icons.txt -diff merge=ours
+/menus.txt -diff merge=ours
+/meshes.txt -diff merge=ours
+/mission_templates.txt -diff merge=ours
+/music.txt -diff merge=ours
+/particle_systems.txt -diff merge=ours
+/parties.txt -diff merge=ours
+/party_templates.txt -diff merge=ours
+/postfx.txt -diff merge=ours
+/presentations.txt -diff merge=ours
+/quests.txt -diff merge=ours
+/quick_strings.txt -diff merge=ours
+/scene_props.txt -diff merge=ours
+/scenes.txt -diff merge=ours
+/scripts.txt -diff merge=ours
+/simple_triggers.txt -diff merge=ours
+/skills.txt -diff merge=ours
+/skins.txt -diff merge=ours
+/sounds.txt -diff merge=ours
+/strings.txt -diff merge=ours
+/tableau_materials.txt -diff merge=ours
+/tag_uses.txt -diff merge=ours
+/triggers.txt -diff merge=ours
+/troops.txt -diff merge=ours
+/variable_uses.txt -diff merge=ours
+/variables.txt -diff merge=ours
