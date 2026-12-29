@@ -1,0 +1,72 @@
+name: Release Warband 1815 Module
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag name (defaults to github.ref_name when triggered manually)"
+        required: false
+        default: ""
+      fetch_large_assets:
+        description: "Download & bundle Phase 1-4 assets from assets.lock.json (requires assets release to be published first)"
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  package-and-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout full repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install zstd (needed if bundling large assets)
+        if: ${{ inputs.fetch_large_assets == true }}
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y zstd
+
+      - name: Verify Module_system sync & compile module
+        run: |
+          python3 tools/check_sync.py
+          python3 tools/pipeline.py build --check-id-drift
+
+      - name: Validate assets.lock.json
+        run: python3 tools/fetch_assets.py --check --lock-only
+
+      - name: Optionally fetch Phase 1-4 large assets
+        if: ${{ inputs.fetch_large_assets == true }}
+        run: python3 tools/fetch_assets.py
+
+      - name: Package module runtime archive (with large assets)
+        if: ${{ inputs.fetch_large_assets == true }}
+        run: |
+          TAG_NAME="${{ inputs.tag || github.ref_name }}"
+          python3 tools/pipeline.py package --output "dist/warband-1815-full-${TAG_NAME}.zip"
+
+      - name: Package base module archive (code + tracked assets; pair with assets-v0.1.0)
+        if: ${{ inputs.fetch_large_assets != true }}
+        run: |
+          TAG_NAME="${{ inputs.tag || github.ref_name }}"
+          echo "INFO: Packaging base runtime without Phase 1-4 overlay (--skip-large-assets)."
+          python3 tools/pipeline.py package --skip-large-assets --output "dist/warband-1815-base-${TAG_NAME}.zip"
+
+      - name: Upload GitHub Release assets
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.tag || github.ref_name }}
+          generate_release_notes: true
+          files: |
+            dist/warband-1815-*.zip
+            dist/warband-1815-*.manifest.json

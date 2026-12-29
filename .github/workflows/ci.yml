@@ -15,12 +15,14 @@ jobs:
         uses: actions/checkout@v4
         with:
           # Cone mode (default) automatically includes all root-level files
-          # (module.ini, *.txt, .gitignore, build.sh) plus the directories listed below,
-          # skipping heavy binary folders (Textures/, Resource/, SceneObj/, Music/, Sounds/).
+          # (module.ini, *.txt, assets.lock.json, .gitignore, build.sh) plus the
+          # directories below, skipping heavy binary folders
+          # (Textures/, Resource/, SceneObj/, Music/, Sounds/).
           sparse-checkout: |
             .github
             Data
             Module_system
+            docs
             languages
             tests
             tools
@@ -41,14 +43,24 @@ jobs:
       - name: Unit, Regression & 4-Layer Hard Validation Tests
         run: pytest -v tests
 
+      - name: Verify Module_system/*.py and committed *.txt / ID_*.py are in sync
+        run: python3 tools/check_sync.py --report /tmp/sync-report.json
+
       - name: Build Module System (CWD-independent + ID drift guard)
         run: python3 tools/pipeline.py build --check-id-drift --report /tmp/build-report.json
 
-      - name: Verify Module_system/*.py and compiled *.txt are in sync
+      - name: Verify no unexpected drift after build
         run: git diff --exit-code -- '*.txt' 'Module_system/ID_*.py'
 
-      - name: Run deterministic quality gates (map, scenes, game data, CNS localization)
-        run: python3 tools/pipeline.py validate --report /tmp/validate-report.json
+      - name: Validate assets.lock.json manifest (no 576 MiB download in CI)
+        run: |
+          echo "INFO: Skipping 576 MiB large-asset download in CI; validating assets.lock.json schema & hashes only."
+          python3 tools/fetch_assets.py --lock-only
+
+      - name: Run deterministic quality gates (skipping large binary assets in CI)
+        run: |
+          echo "INFO: Running validate with --skip-large-assets (Textures/Resource/Music binaries omitted in sparse CI checkout)."
+          python3 tools/pipeline.py validate --skip-large-assets --report /tmp/validate-report.json
 
       - name: Upload CI reports
         if: always()
@@ -56,5 +68,6 @@ jobs:
         with:
           name: pipeline-reports
           path: |
+            /tmp/sync-report.json
             /tmp/build-report.json
             /tmp/validate-report.json

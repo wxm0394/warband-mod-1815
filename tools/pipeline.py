@@ -591,7 +591,8 @@ def cmd_audit(args: argparse.Namespace) -> int:
 
 
 def cmd_package(args: argparse.Namespace) -> int:
-    rc = cmd_validate(argparse.Namespace(report=None, skip_large_assets=False))
+    skip_large_assets = getattr(args, "skip_large_assets", False)
+    rc = cmd_validate(argparse.Namespace(report=None, skip_large_assets=skip_large_assets))
     if rc != 0:
         print("PACKAGE ABORTED: validation failed.", file=sys.stderr)
         return rc
@@ -601,7 +602,22 @@ def cmd_package(args: argparse.Namespace) -> int:
         out_path = REPO_ROOT / out_path
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
-    exclude_dirs = {".git", ".github", "Module_system", "tools", "backups", "dist", "artifacts", "__pycache__"}
+    exclude_dirs = {
+        ".git",
+        ".github",
+        ".assets-src",
+        ".cache",
+        ".mcp-trash",
+        ".pytest_cache",
+        "Module_system",
+        "tools",
+        "docs",
+        "tests",
+        "backups",
+        "dist",
+        "artifacts",
+        "__pycache__",
+    }
     manifest: dict[str, str] = {}
     with zipfile.ZipFile(out_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
         for root, dirs, files in os.walk(REPO_ROOT):
@@ -659,6 +675,7 @@ def main() -> int:
 
     p_pkg = sub.add_parser("package", help="Validate and package runtime mod archive + SHA256 manifest")
     p_pkg.add_argument("--output", default="dist/warband-1815-runtime.zip")
+    p_pkg.add_argument("--skip-large-assets", action="store_true", help="Skip existence checks for large/phase assets")
 
     args = parser.parse_args()
     handlers = {
