@@ -34,3 +34,6 @@ tools/cns_gap_report.json
 
 # Pytest cache
 .pytest_cache/
+
+# Ignore legacy local editor config
+config.ini
