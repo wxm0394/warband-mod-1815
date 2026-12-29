@@ -22,7 +22,6 @@ from module_mission_templates import *
 from module_game_menus import *
 from module_particle_systems import *
 from module_scene_props import *
-from module_scene_props import *
 from module_presentations import *
 from module_map_icons import *
 from module_tableau_materials import *

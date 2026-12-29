@@ -4,8 +4,8 @@ Warband Mod Engineering Pipeline (wxm0394/warband-mod-1815)
 
 Unified CLI entry point:
   python3 tools/pipeline.py build    [--check-id-drift] [--report PATH]
-  python3 tools/pipeline.py validate [--report PATH]
-  python3 tools/pipeline.py audit    [--strict] [--report PATH]
+  python3 tools/pipeline.py validate [--skip-large-assets] [--report PATH]
+  python3 tools/pipeline.py audit    [--strict] [--skip-large-assets] [--audit-out PATH] [--report PATH]
   python3 tools/pipeline.py package  [--output PATH] [--include-local-assets]
 """
 import argparse
@@ -362,23 +362,46 @@ def check_localization() -> dict:
 # ============================================================
 # Gate 5: module.ini resource declarations (repo-tracked vs local-only)
 # ============================================================
-def check_module_ini() -> dict:
+def check_module_ini(skip_large_assets: bool = False) -> dict:
     errors: list[str] = []
     ini_text = (REPO_ROOT / "module.ini").read_text(encoding="utf-8", errors="replace")
-    mod_res = re.findall(r"^\s*load_mod_resource\s*=\s*(\S+)", ini_text, re.M)
+    mod_res: list[str] = []
+    for raw_line in ini_text.splitlines():
+        line = raw_line.split("##", 1)[0].split("#", 1)[0].strip()
+        m = re.match(r"^load_mod_resource\s*=\s*(\S+)$", line)
+        if m:
+            mod_res.append(m.group(1))
+
     res_dir = REPO_ROOT / "Resource"
     local_only_declared = [r for r in mod_res if r.startswith(LOCAL_ONLY_PHASE_BRF_PREFIXES)]
     repo_expected = [r for r in mod_res if not r.startswith(LOCAL_ONLY_PHASE_BRF_PREFIXES)]
 
     missing_repo_brfs: list[str] = []
-    if res_dir.exists():
-        existing_lower = {p.stem.lower() for p in res_dir.glob("*.brf")}
+    missing_phase_brfs: list[str] = []
+
+    if skip_large_assets:
+        print("INFO: Skipping large/phase asset existence checks (--skip-large-assets)")
+        if res_dir.exists():
+            existing_lower = {p.stem.lower() for p in res_dir.glob("*.brf")}
+            for r in repo_expected:
+                if r.lower() not in existing_lower:
+                    missing_repo_brfs.append(r)
+        if missing_repo_brfs:
+            errors.append(f"Missing non-local BRFs in Resource/: {', '.join(missing_repo_brfs[:10])}")
+    else:
+        existing_lower = {p.stem.lower() for p in res_dir.glob("*.brf")} if res_dir.exists() else set()
         for r in repo_expected:
             if r.lower() not in existing_lower:
                 missing_repo_brfs.append(r)
-
-    if missing_repo_brfs:
-        errors.append(f"Missing non-local BRFs in Resource/: {', '.join(missing_repo_brfs[:10])}")
+        for r in local_only_declared:
+            if r.lower() not in existing_lower:
+                missing_phase_brfs.append(r)
+        missing_all = missing_repo_brfs + missing_phase_brfs
+        if missing_all:
+            errors.append(
+                f"Missing {len(missing_all)} BRFs in Resource/: {', '.join(missing_all[:10])}. "
+                "Run: python3 tools/fetch_assets.py"
+            )
 
     return {
         "name": "module_ini",
@@ -387,7 +410,101 @@ def check_module_ini() -> dict:
             "load_mod_resource_total": len(mod_res),
             "local_only_phase_brfs": len(local_only_declared),
             "resource_dir_present": res_dir.exists(),
+            "skip_large_assets": skip_large_assets,
             "missing_repo_brfs": len(missing_repo_brfs),
+            "missing_phase_brfs": len(missing_phase_brfs),
+        },
+        "errors": errors,
+    }
+
+
+# ============================================================
+# Gate 6: music.txt .ogg file existence
+# ============================================================
+def _load_lockfile_music_names() -> set[str]:
+    lock_path = REPO_ROOT / "assets.lock.json"
+    if not lock_path.exists():
+        return set()
+    try:
+        data = json.loads(lock_path.read_text(encoding="utf-8", errors="replace"))
+    except Exception:
+        return set()
+    names: set[str] = set()
+    for archive in data.get("archives", []):
+        for entry in archive.get("files", []):
+            rel = entry.get("path", "")
+            if rel.startswith("Music/"):
+                names.add(Path(rel).name.lower())
+    return names
+
+
+def check_music_ogg(skip_large_assets: bool = False) -> dict:
+    errors: list[str] = []
+    music_txt = REPO_ROOT / "music.txt"
+    if not music_txt.exists():
+        return {
+            "name": "music_ogg",
+            "passed": False,
+            "metrics": {"referenced_oggs": 0, "skip_large_assets": skip_large_assets},
+            "errors": ["music.txt missing"],
+        }
+
+    lines = music_txt.read_text(encoding="utf-8", errors="replace").splitlines()
+    referenced_oggs: list[str] = []
+    seen_lower: set[str] = set()
+    for raw_line in lines[1:]:
+        for tok in raw_line.split():
+            if tok.lower().endswith(".ogg"):
+                if tok.lower() != "cant_find_this.ogg" and tok.lower() not in seen_lower:
+                    seen_lower.add(tok.lower())
+                    referenced_oggs.append(tok)
+                break
+
+    music_dir = REPO_ROOT / "Music"
+    missing_oggs: list[str] = []
+    skipped_lock_oggs: list[str] = []
+
+    if not music_dir.exists():
+        if skip_large_assets:
+            print("INFO: Music/ directory not present; skipping music .ogg existence checks (--skip-large-assets)")
+        else:
+            errors.append(
+                f"Music/ directory missing ({len(referenced_oggs)} referenced .ogg files). "
+                "Run: python3 tools/fetch_assets.py"
+            )
+    else:
+        missing_all = [fn for fn in referenced_oggs if not (music_dir / fn).is_file()]
+        if skip_large_assets:
+            lock_music = _load_lockfile_music_names()
+            skipped_lock_oggs = [fn for fn in missing_all if fn.lower() in lock_music]
+            missing_oggs = [fn for fn in missing_all if fn.lower() not in lock_music]
+            if skipped_lock_oggs:
+                print(
+                    f"INFO: Skipping {len(skipped_lock_oggs)} lockfile-managed music .ogg checks "
+                    "(--skip-large-assets)"
+                )
+            if missing_oggs:
+                errors.append(
+                    f"Missing {len(missing_oggs)} non-lockfile music .ogg files in Music/: "
+                    f"{', '.join(missing_oggs[:10])}"
+                )
+        else:
+            missing_oggs = missing_all
+            if missing_oggs:
+                errors.append(
+                    f"Missing {len(missing_oggs)} music .ogg files in Music/: "
+                    f"{', '.join(missing_oggs[:10])}. Run: python3 tools/fetch_assets.py"
+                )
+
+    return {
+        "name": "music_ogg",
+        "passed": len(errors) == 0,
+        "metrics": {
+            "referenced_oggs": len(referenced_oggs),
+            "music_dir_present": music_dir.exists(),
+            "skip_large_assets": skip_large_assets,
+            "skipped_lockfile_oggs": len(skipped_lock_oggs),
+            "missing_oggs": len(missing_oggs),
         },
         "errors": errors,
     }
@@ -419,12 +536,14 @@ def cmd_build(args: argparse.Namespace) -> int:
 
 
 def cmd_validate(args: argparse.Namespace) -> int:
+    skip_large_assets = getattr(args, "skip_large_assets", False)
     gates = [
         check_map_and_parties(),
         check_scenes(),
         check_game_data(),
         check_localization(),
-        check_module_ini(),
+        check_module_ini(skip_large_assets=skip_large_assets),
+        check_music_ogg(skip_large_assets=skip_large_assets),
     ]
     all_passed = all(g["passed"] for g in gates)
     for g in gates:
@@ -454,15 +573,25 @@ def cmd_audit(args: argparse.Namespace) -> int:
     if not (REPO_ROOT / "Resource").exists():
         print("INFO: Resource/ directory not present in this checkout; skipping local BRF/DDS audit.")
         return rc
+    audit_out_arg = getattr(args, "audit_out", None)
+    audit_out = Path(audit_out_arg) if audit_out_arg else (REPO_ROOT / ".mcp-trash" / "audit_assets.json")
+    if not audit_out.is_absolute():
+        audit_out = REPO_ROOT / audit_out
+    audit_out.parent.mkdir(parents=True, exist_ok=True)
     print("\n--- Running tools/audit_assets.py ---")
-    res = subprocess.run([sys.executable, str(audit_script)], cwd=str(REPO_ROOT))
-    if args.strict and res.returncode != 0:
+    res = subprocess.run(
+        [sys.executable, str(audit_script), "--out", str(audit_out)],
+        cwd=str(REPO_ROOT),
+    )
+    if rc != 0:
+        return rc
+    if res.returncode != 0:
         return res.returncode
-    return rc
+    return 0
 
 
 def cmd_package(args: argparse.Namespace) -> int:
-    rc = cmd_validate(argparse.Namespace(report=None))
+    rc = cmd_validate(argparse.Namespace(report=None, skip_large_assets=False))
     if rc != 0:
         print("PACKAGE ABORTED: validation failed.", file=sys.stderr)
         return rc
@@ -519,10 +648,13 @@ def main() -> int:
     p_build.add_argument("--report", default=None)
 
     p_val = sub.add_parser("validate", help="Run cloud-safe deterministic quality gates")
+    p_val.add_argument("--skip-large-assets", action="store_true", help="Skip existence checks for large/phase assets")
     p_val.add_argument("--report", default=None)
 
     p_aud = sub.add_parser("audit", help="Run validate + full local asset audit (audit_assets.py)")
-    p_aud.add_argument("--strict", action="store_true")
+    p_aud.add_argument("--strict", action="store_true", help="Fail on any validation or audit error (default; kept for compatibility)")
+    p_aud.add_argument("--skip-large-assets", action="store_true", help="Skip existence checks for large/phase assets")
+    p_aud.add_argument("--audit-out", default=None, help="Output JSON path for audit_assets.py (default: .mcp-trash/audit_assets.json)")
     p_aud.add_argument("--report", default=None)
 
     p_pkg = sub.add_parser("package", help="Validate and package runtime mod archive + SHA256 manifest")
