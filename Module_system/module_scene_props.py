@@ -4264,4 +4264,23 @@ scene_props = [
   ("napo_medieval_pub4", 0, "p4c_napo_medieval_pub4", "p4c_bo_napo_medieval_pub", []),
   ("napo_modern_cityhouse4", 0, "p4c_napo_modern_cityhouse4", "p4c_bo_napo_modern_cityhouse2", []),
   ("napo_village_western_house2", 0, "p4c_napo_village_western_house2", "p4c_bo_napo_village_western_house2", []),
+
+  # Phase 5: Napoleonic Wars Tier-3 Battlefield Buildings, Fortifications & Ships
+  ("mm_16housebuild", 0, "16housebuild", "bo_16housebuild", []),
+  ("mm_5housebuild", 0, "5housebuild", "bo_5housebuild", []),
+  ("mm_barrier_no_col_16m", sokf_invisible|sokf_type_barrier, "barrier_16m", "0", []),
+  ("mm_gunnest", 0, "gunnest", "gunnest_collision", []),
+  ("mm_house_basic9", 0, "formen9", "bo_formen9", []),
+  ("mm_house_wall_1d", 0, "1dwall", "bo_1dwall", []),
+  ("mm_house_wall_21", 0, "21wall", "bo_21wall", []),
+  ("mm_new_wall_3_3", 0, "ne2wall3", "bo_newall1", []),
+  ("mm_ship_schooner", 0, "schooner", "bo_schooner", []),
+  ("mm_wall_wood_planks2", 0, "splinters2", "0", []),
+  ("mm_wall_wood_planks3", 0, "splinters3", "0", []),
+  ("mm_wallwood1d", 0, "woodWall1d", "bo_woodWall1d", []),
+  ("mm_wallwood2", 0, "woodWall1ddd", "bo_woodWall1ddd", []),
+  ("new_mm_11housebuild", 0, "new_11housebuild", "bo_11housebuild", []),
+  ("new_mm_1housebuild", 0, "new_1housebuild", "bo_1housebuild", []),
+  ("spanish5", 0, "spanish5", "bo_spanish5", []),
+  ("spanish6", 0, "spanish6", "bo_spanish6", []),
 ]

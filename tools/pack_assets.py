@@ -277,6 +277,14 @@ def parse_args(argv: Optional[Sequence[str]] = None) -> argparse.Namespace:
         default=300.0,
         help="Maximum uncompressed MiB per Textures volume (default: 300)",
     )
+    parser.add_argument(
+        "--append-volume",
+        default=None,
+        help=(
+            "Pack all files in --src into a single named volume (e.g. 'phase5-nw') "
+            "and idempotently upsert that archive entry into an existing --lock file."
+        ),
+    )
     return parser.parse_args(argv)
 
 
@@ -299,7 +307,13 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     if not entries:
         raise PackError(f"No files found under source directory: {src_dir}")
 
-    volumes = partition_volumes(entries, max_bytes=max_bytes)
+    if args.append_volume:
+        vol_name = args.append_volume.strip()
+        if not vol_name or "/" in vol_name or "\\" in vol_name:
+            raise PackError(f"Invalid --append-volume value: {args.append_volume!r}")
+        volumes = [VolumeSpec(name=vol_name, files=list(entries))]
+    else:
+        volumes = partition_volumes(entries, max_bytes=max_bytes)
     out_dir.mkdir(parents=True, exist_ok=True)
 
     zstd_bin = shutil.which("zstd")
@@ -339,12 +353,38 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         )
 
     release_tag = f"assets-v{args.version}"
-    lock_payload = {
-        "version": args.version,
-        "release_tag": release_tag,
-        "base_url": f"{DEFAULT_REPO_RELEASES_BASE}/{release_tag}/",
-        "archives": archives_meta,
-    }
+    if args.append_volume and lock_path.is_file():
+        existing = json.loads(lock_path.read_text(encoding="utf-8"))
+        new_names = {item["name"] for item in archives_meta}
+        new_paths = {
+            f["path"]
+            for item in archives_meta
+            for f in item["files"]  # type: ignore[index]
+        }
+        merged_archives: List[Dict[str, object]] = []
+        for old_arch in existing.get("archives", []):
+            if old_arch.get("name") in new_names:
+                continue
+            for old_f in old_arch.get("files", []):
+                if old_f.get("path") in new_paths:
+                    raise PackError(
+                        f"Duplicate file path '{old_f.get('path')}' already exists in archive '{old_arch.get('name')}'"
+                    )
+            merged_archives.append(old_arch)
+        merged_archives.extend(archives_meta)
+        lock_payload = {
+            "version": existing.get("version", args.version),
+            "release_tag": existing.get("release_tag", release_tag),
+            "base_url": existing.get("base_url", f"{DEFAULT_REPO_RELEASES_BASE}/{release_tag}/"),
+            "archives": merged_archives,
+        }
+    else:
+        lock_payload = {
+            "version": args.version,
+            "release_tag": release_tag,
+            "base_url": f"{DEFAULT_REPO_RELEASES_BASE}/{release_tag}/",
+            "archives": archives_meta,
+        }
 
     if lock_path.parent != Path("."):
         lock_path.parent.mkdir(parents=True, exist_ok=True)

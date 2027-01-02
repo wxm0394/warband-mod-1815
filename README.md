@@ -89,7 +89,7 @@ python3 tools/pipeline.py validate --report /tmp/validate-report.json
 
 ## 4. 大资源清单与分卷 (`assets.lock.json`)
 
-Release Tag `assets-v0.1.0` 共包含 **5 个确定性分卷**（1764 个文件）：
+Release Tag `assets-v0.1.0` 共包含 **6 个确定性分卷**（1775 个文件）：
 
 | 分卷名 | 包含内容 | 文件数 | 压缩后大小 |
 |---|---|---:|---:|
@@ -98,7 +98,9 @@ Release Tag `assets-v0.1.0` 共包含 **5 个确定性分卷**（1764 个文件�
 | `assets-textures-02-v0.1.0.tar.zst` | Phase 3/4 未入库贴图分卷 2 (`Textures/*.dds`) | 559 | 147.53 MiB |
 | `assets-textures-03-v0.1.0.tar.zst` | Phase 3/4 未入库贴图分卷 3 (`Textures/*.dds`) | 547 | 167.00 MiB |
 | `assets-textures-04-v0.1.0.tar.zst` | Phase 3/4 未入库贴图分卷 4 (`Textures/*.dds`) | 63 | 26.95 MiB |
+| `assets-phase5-nw-v0.1.0.tar.zst` | Phase 5 拿破仑战争战场全量迁移补充包（2 个 Linux GLSL 安全 `.brf` + 9 张缺失 `.dds`） | 11 | 12.67 MiB |
 
-- **12 个 Phase 1–4 BRF**：`phase1_taverns_1815.brf`、`phase1_map_icons_1815.brf`、`phase2a_weapons_1815.brf`、`phase2a_civilians_1815.brf`、`phase2b_uniforms_major_1815.brf`、`phase2b_uniforms_dutch_1815.brf`、`phase2b_uniforms_german_1815.brf`、`phase3_waterloo_props_1815.brf`、`phase3_laigle_cities_1815.brf`、`phase3_palaces_interiors_1815.brf`、`phase4_forts_1815.brf`、`phase4_cities16_1815.brf`。
+- **14 个 Phase 1–5 BRF**：`phase1_taverns_1815.brf`、`phase1_map_icons_1815.brf`、`phase2a_weapons_1815.brf`、`phase2a_civilians_1815.brf`、`phase2b_uniforms_major_1815.brf`、`phase2b_uniforms_dutch_1815.brf`、`phase2b_uniforms_german_1815.brf`、`phase3_waterloo_props_1815.brf`、`phase3_laigle_cities_1815.brf`、`phase3_palaces_interiors_1815.brf`、`phase4_forts_1815.brf`、`phase4_cities16_1815.brf`、`phase5_nw_tier3_mat.brf`、`phase5_nw_tier3_geo.brf`。
+- **31 张自定义战斗地图 + 16 张大地图野战随机池**：完整迁入《拿破仑战争》一、二、三梯队全部 28 张历史战场与星形要塞（含自动障碍雕刻烘焙 AI Mesh、跨 Mod `spr_*` / `flora_kinds.txt` 重映射与简繁英德法土六语地名），连同原有 3 张滑铁卢地图合计 16 张野战/登陆图 + 15 张要塞攻防图。
 - **9 个 `.ogg` 音乐**：`beethoven_symphony_5_1.ogg`、`chopin_polonaise_military.ogg`、`franz_schubert_marche_militaire.ogg`、`mozart_eine_kleine_nachtmusik_allegro.ogg`、`rossini_william_tell_overture.ogg`、`strauss_radetzky_march.ogg`、`tchaikovsky_overture_1812.ogg`、`vivaldi_winter_allegro.ogg`、`wagner_ride_of_the_valkyries.ogg`（`music.txt` 中的引擎占位符 `cant_find_this.ogg` 已显式豁免）。
 - 完整文件级 SHA-256 与分卷校验和见 `assets.lock.json`；发布流程见 [docs/RELEASING.md](docs/RELEASING.md)。

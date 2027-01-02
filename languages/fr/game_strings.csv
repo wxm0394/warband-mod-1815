@@ -2565,10 +2565,6 @@ str_quick_battle_scene_2|Hougoumont
 str_quick_battle_scene_3|La Haye Sainte
 str_quick_battle_scene_4|Schemmerbach
 str_quick_battle_scene_5|Port arabe
-str_quick_battle_scene_6|Fort Vincey
-str_quick_battle_scene_7|Fort Hohenfels
-str_quick_battle_scene_8|Fort Boyd
-str_quick_battle_scene_9|Fort Nylas
 str_quick_battle_troop_1|Si, à la nuit tombée, personne n'ose circuler dans les rues sans gardes armés, c'est à cause de Rodrigo de Braganca. Cet ancien marchand enthousiaste arrivé à Tihr avec une petite fortune en rubis et rêvant de prendre le contrôle du marché du velours sombre rapidement dans la pauvreté, ruiné par la concurrence acharnée que lui livrent les redoutables guildes de marchands rhodoks. Mais il ne tarde pas à troquer sa balance de marchand contre une épée et use de ses talents d'homme d'affaires pour bâtir l'entreprise criminelle la plus redoutable de Veluca, avec des cachettes et des activités dans tous les grands bourgs. Son rêve est aujourd'hui exaucé puisque sa tête vaut plus que toutes les richesses auxquelles il aspirait autrefois. Et c'est avec un plaisir non dissimulé qu'il soulage désormais ses anciens concurrents de leurs biens matériels... et de leurs soucis.
 str_quick_battle_troop_2|À l'âge de 16 ans, Usiatra s'empare dans le sang du commandement de la bande de bandits qui occupe Siri, village rural des déserts du sud, à l'extérieur du royaume de Calradia. Sous son autorité, la bande de bandits étend rapidement son emprise à tous les territoires du sud. Son habileté et sa détermination, associées à son implacable ambition dont elle use avec un sang-froid et une cruauté inhumains, lui valent l'admiration fanatique de ses compagnons. À leurs côtés, elle mène une vie décadente ponctuée de violents pillages. Grâce à sa puissance militaire et à son intelligence stratégique naturelle, elle et sa bande conservent la mainmise sur son pays natal, et elle envisage désormais de s'attaquer aux riches terres de Calradia pour sustenter sa bande de guerriers.
 str_quick_battle_troop_3|Fils cadet d'un membre de la petite noblesse de la région d'Uxkhal, Hegen est éduqué dans l'art de la guerre et du combat. Après avoir été fait chevalier, il sert dans l'armée du seigneur d'Uxkhal et combat les Vaegirs avant de prendre le commandement d'un groupe qui écrase une offensive khergit près d'Amere. Grâce à la contre-offensive qui s'ensuit et aux deux campagnes suivantes auxquelles il participe, ce valeureux guerrier acquiert gloire et renommée. Hélas, il perd toute chance de renforcer son prestige lorsque qu'il est démobilisé pour cause de paix. Sans espoir d'héritage et incapable d'exercer ses talents de guerrier en ces temps de paix, il rassemble de jeunes guerriers et prend la tête d'un groupe de mercenaires. Il espère désormais profiter du fait que Calradia ne manque jamais d'états en guerre recherchant des mercenaires.
@@ -2724,3 +2720,34 @@ str_journey_to_shariz|Votre caravane a traversé le grand désert de l'est de Ca
 str_lost_tavern_duel_ordinary|Le dernier coup porté par l'ivrogne vous assomme. La rage de votre assaillant semble immédiatement s'adoucir. Il se laisse tomber sur une chaise et reste assis là à vous regarder, marmonnant dans sa barbe, comme à regret. Quelques clients l'obligent à se lever et le mettent dehors. Un autre soigne vos blessures, et vous parvenez bientôt à vous lever à votre tour, faible, mais en vie.
 str_lost_tavern_duel_assassin|Le dernier coup porté par votre assaillant vous assomme. Il s'agenouille lentement près de vous et sort un long couteau. Mais alors qu'il s'apprête à vous poignarder, le tavernier, soudain ragaillardi, surgit et le frappe derrière la tête. Votre assaillant perd l'équilibre puis, voyant qu'il n'a plus aucune chance de vous tuer, se précipite vers la porte et s'enfuit. Pendant ce temps, les clients de la taverne pansent vos blessures et vous emmènent dans une arrière-salle où vous pourrez vous reposer et reprendre vos esprits.
 str_lost_startup_hideout_attack|Peu de temps après, vous reprenez connaissance et constatez que pour célébrer leur victoire, les ravisseurs ont ouvert un fût de vin en oubliant de prendre quelques précautions élémentaires : comme vous ligoter les mains et les pieds. Vous parvenez à vous enfuir. Compte tenu du vacarme qui vient de la cachette, vous pensez avoir le temps de réunir quelques compagnons pour lancer une autre attaque.
+str_nw_quick_battle_scene_1|Quatre-Bras
+str_nw_quick_battle_scene_2|Hougoumont
+str_nw_quick_battle_scene_3|La Haye Sainte
+str_nw_quick_battle_scene_4|Schemmerbach
+str_nw_quick_battle_scene_5|Port arabe
+str_nw_quick_battle_scene_6|Ferme française
+str_nw_quick_battle_scene_7|Roxburgh
+str_nw_quick_battle_scene_8|Traversée du fleuve
+str_nw_quick_battle_scene_9|Oaksfield
+str_nw_quick_battle_scene_10|Ferme espagnole
+str_nw_quick_battle_scene_11|Strangefields
+str_nw_quick_battle_scene_12|Palissade forestière
+str_nw_quick_battle_scene_13|Village arabe
+str_nw_quick_battle_scene_14|Débarquement insulaire
+str_nw_quick_battle_scene_15|Repaire de brigands
+str_nw_quick_battle_scene_16|Oasis du désert
+str_nw_quick_battle_scene_17|Fort Vincey
+str_nw_quick_battle_scene_18|Fort Hohenfels
+str_nw_quick_battle_scene_19|Fort Boyd
+str_nw_quick_battle_scene_20|Fort Nylas
+str_nw_quick_battle_scene_21|Siège de Toulon
+str_nw_quick_battle_scene_22|Citadelle Napoléon
+str_nw_quick_battle_scene_23|Fort George
+str_nw_quick_battle_scene_24|Fort Mackinaw
+str_nw_quick_battle_scene_25|Fort Fleetwood
+str_nw_quick_battle_scene_26|Fort Refleax
+str_nw_quick_battle_scene_27|Fort Brochet
+str_nw_quick_battle_scene_28|Fort Beaver
+str_nw_quick_battle_scene_29|Fort Lyon
+str_nw_quick_battle_scene_30|Île des Saints
+str_nw_quick_battle_scene_31|Fort de Chartres

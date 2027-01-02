@@ -26061,13 +26061,19 @@ scripts = [
       (try_begin),
         (eq, ":terrain_type", rt_steppe),
         (try_begin),
-          (lt, ":nw_roll", 50),
-          (store_random_in_range, ":pick", 0, 2),
+          (lt, ":nw_roll", 55),
+          (store_random_in_range, ":pick", 0, 4),
           (try_begin),
             (eq, ":pick", 0),
             (assign, ":scene_to_use", "scn_quick_battle_5"), # Fort Nylas trenches
           (else_try),
+            (eq, ":pick", 1),
             (assign, ":scene_to_use", "scn_quick_battle_3"), # Fort Hohenfels
+          (else_try),
+            (eq, ":pick", 2),
+            (assign, ":scene_to_use", "scn_nw_campaign_field_11"), # Spanish Farm
+          (else_try),
+            (assign, ":scene_to_use", "scn_nw_campaign_field_14"), # Arabian Village
           (try_end),
         (else_try),
           (assign, ":scene_to_use", "scn_random_scene_steppe"),
@@ -26075,8 +26081,35 @@ scripts = [
       (else_try),
         (eq, ":terrain_type", rt_plain),
         (try_begin),
-          (lt, ":nw_roll", 50),
-          (store_random_in_range, ":scene_to_use", "scn_quick_battle_1", "scn_quick_battle_6"), # Schemmerbach..Fort Nylas
+          (lt, ":nw_roll", 55),
+          (store_random_in_range, ":pick", 0, 9),
+          (try_begin),
+            (eq, ":pick", 0),
+            (assign, ":scene_to_use", "scn_quick_battle_1"), # Schemmerbach
+          (else_try),
+            (eq, ":pick", 1),
+            (assign, ":scene_to_use", "scn_quick_battle_2"), # Fort Vincey
+          (else_try),
+            (eq, ":pick", 2),
+            (assign, ":scene_to_use", "scn_quick_battle_4"), # Fort Boyd
+          (else_try),
+            (eq, ":pick", 3),
+            (assign, ":scene_to_use", "scn_quick_battle_7"), # French Farm
+          (else_try),
+            (eq, ":pick", 4),
+            (assign, ":scene_to_use", "scn_nw_campaign_field_8"), # Roxburgh
+          (else_try),
+            (eq, ":pick", 5),
+            (assign, ":scene_to_use", "scn_nw_campaign_field_10"), # Oaksfield
+          (else_try),
+            (eq, ":pick", 6),
+            (assign, ":scene_to_use", "scn_nw_campaign_field_11"), # Spanish Farm
+          (else_try),
+            (eq, ":pick", 7),
+            (assign, ":scene_to_use", "scn_nw_campaign_field_12"), # Strangefields
+          (else_try),
+            (assign, ":scene_to_use", "scn_nw_campaign_field_15"), # Outlaws Den
+          (try_end),
         (else_try),
           (assign, ":scene_to_use", "scn_random_scene_plain"),
         (try_end),
@@ -26086,24 +26119,66 @@ scripts = [
       (else_try),
         (eq, ":terrain_type", rt_desert),
         (try_begin),
-          (lt, ":nw_roll", 50),
-          (assign, ":scene_to_use", "scn_quick_battle_6"), # Arabian Harbour
+          (lt, ":nw_roll", 60),
+          (store_random_in_range, ":pick", 0, 3),
+          (try_begin),
+            (eq, ":pick", 0),
+            (assign, ":scene_to_use", "scn_quick_battle_6"), # Arabian Harbour
+          (else_try),
+            (eq, ":pick", 1),
+            (assign, ":scene_to_use", "scn_nw_campaign_field_14"), # Arabian Village
+          (else_try),
+            (assign, ":scene_to_use", "scn_nw_campaign_field_16"), # Desert Oasis
+          (try_end),
         (else_try),
           (assign, ":scene_to_use", "scn_random_scene_desert"),
         (try_end),
       (else_try),
         (eq, ":terrain_type", rt_steppe_forest),
         (try_begin),
-          (lt, ":nw_roll", 40),
-          (store_random_in_range, ":scene_to_use", "scn_quick_battle_1", "scn_quick_battle_4"), # Schemmerbach / Vincey / Hohenfels
+          (lt, ":nw_roll", 50),
+          (store_random_in_range, ":pick", 0, 5),
+          (try_begin),
+            (eq, ":pick", 0),
+            (assign, ":scene_to_use", "scn_quick_battle_1"), # Schemmerbach
+          (else_try),
+            (eq, ":pick", 1),
+            (assign, ":scene_to_use", "scn_quick_battle_3"), # Fort Hohenfels
+          (else_try),
+            (eq, ":pick", 2),
+            (assign, ":scene_to_use", "scn_nw_campaign_field_11"), # Spanish Farm
+          (else_try),
+            (eq, ":pick", 3),
+            (assign, ":scene_to_use", "scn_nw_campaign_field_13"), # Forest Palisade
+          (else_try),
+            (assign, ":scene_to_use", "scn_nw_campaign_field_15"), # Outlaws Den
+          (try_end),
         (else_try),
           (assign, ":scene_to_use", "scn_random_scene_steppe_forest"),
         (try_end),
       (else_try),
         (eq, ":terrain_type", rt_forest),
         (try_begin),
-          (lt, ":nw_roll", 40),
-          (store_random_in_range, ":scene_to_use", "scn_quick_battle_1", "scn_quick_battle_4"), # Schemmerbach / Vincey / Hohenfels
+          (lt, ":nw_roll", 50),
+          (store_random_in_range, ":pick", 0, 6),
+          (try_begin),
+            (eq, ":pick", 0),
+            (assign, ":scene_to_use", "scn_quick_battle_1"), # Schemmerbach
+          (else_try),
+            (eq, ":pick", 1),
+            (assign, ":scene_to_use", "scn_quick_battle_2"), # Fort Vincey
+          (else_try),
+            (eq, ":pick", 2),
+            (assign, ":scene_to_use", "scn_quick_battle_3"), # Fort Hohenfels
+          (else_try),
+            (eq, ":pick", 3),
+            (assign, ":scene_to_use", "scn_nw_campaign_field_10"), # Oaksfield
+          (else_try),
+            (eq, ":pick", 4),
+            (assign, ":scene_to_use", "scn_nw_campaign_field_13"), # Forest Palisade
+          (else_try),
+            (assign, ":scene_to_use", "scn_nw_campaign_field_15"), # Outlaws Den
+          (try_end),
         (else_try),
           (assign, ":scene_to_use", "scn_random_scene_plain_forest"),
         (try_end),
@@ -26113,8 +26188,17 @@ scripts = [
       (else_try),
         (eq, ":terrain_type", rt_desert_forest),
         (try_begin),
-          (lt, ":nw_roll", 50),
-          (assign, ":scene_to_use", "scn_quick_battle_6"), # Arabian Harbour
+          (lt, ":nw_roll", 60),
+          (store_random_in_range, ":pick", 0, 3),
+          (try_begin),
+            (eq, ":pick", 0),
+            (assign, ":scene_to_use", "scn_quick_battle_6"), # Arabian Harbour
+          (else_try),
+            (eq, ":pick", 1),
+            (assign, ":scene_to_use", "scn_nw_campaign_field_14"), # Arabian Village
+          (else_try),
+            (assign, ":scene_to_use", "scn_nw_campaign_field_16"), # Desert Oasis
+          (try_end),
         (else_try),
           (assign, ":scene_to_use", "scn_random_scene_desert_forest"),
         (try_end),
@@ -26124,10 +26208,13 @@ scripts = [
       (else_try),
         (eq, ":terrain_type", rt_bridge),
         (try_begin),
-          (lt, ":nw_roll", 66),
-          (store_random_in_range, ":pick", 0, 2),
+          (lt, ":nw_roll", 75),
+          (store_random_in_range, ":pick", 0, 3),
           (try_begin),
             (eq, ":pick", 0),
+            (assign, ":scene_to_use", "scn_nw_campaign_field_9"), # River Crossing
+          (else_try),
+            (eq, ":pick", 1),
             (assign, ":scene_to_use", "scn_quick_battle_4"), # Fort Boyd river bridge
           (else_try),
             (assign, ":scene_to_use", "scn_quick_battle_1"), # Schemmerbach stream crossing

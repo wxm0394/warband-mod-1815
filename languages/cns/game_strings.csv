@@ -2580,10 +2580,6 @@ str_quick_battle_scene_2|乌 古 蒙 农 庄
 str_quick_battle_scene_3|圣 艾 庄 园 
 str_quick_battle_scene_4|谢 默 巴 赫 村 
 str_quick_battle_scene_5|阿 拉 伯 海 港 
-str_quick_battle_scene_6|万 塞 要 塞 
-str_quick_battle_scene_7|霍 亨 费 尔 斯 要 塞 
-str_quick_battle_scene_8|博 伊 德 堡 
-str_quick_battle_scene_9|尼 拉 斯 堑 壕 要 塞 
 str_quick_battle_troop_1|由 于 罗 得 里 格 . 波 拉 冈 卡 的 存 在， 城 里 的 每 一 个 人 太 阳 下 山 以 后 出 门 都 得 带 上 武 装 警 卫。 曾 经 有 个 野 心 勃 勃 的 商 人 来 到 安 特 卫 普， 带 着 一 小 笔 珠 宝 财 富 梦 想 着 能 垄 断 天 鹅 绒 市 场， 他 很 快 就 成 了 叫 花 子， 在 和 串 通 一 气 的 德 意 志 商 会 之 间 的 残 酷 竞 争 中 失 去 了 一 切。 但 是 他 很 快 就 弃 商 从 武， 并 且 将 他 厉 害 的 生 意 技 能 投 入 到 了 打 造 科 布 伦 茨 最 亡 命 的 犯 罪 团 伙 之 中， 藏 匿 并 且 行 动 在 每 一 个 大 城 镇 里。 他 达 到 了 自 己 的 目 的， 因 为 他 脑 袋 的 价 格 远 远 超 过 了 他 曾 经 追 求 的 财 富。 现 在 他 很 乐 于 帮 他 以 前 竞 争 对 手 的 财 产 减 减 负-- 还 有 他 的 勇 士。 
 str_quick_battle_troop_2|当 她 十 七 岁 时， 乌 塞 塔 尔 以 一 种 简 单 而 又 血 腥 的 风 格， 夺 取 了 一 群 强 盗 的 领 导 权， 而 他 们 占 据 着 欧 洲 王 国 以 南 沙 漠 中 的 一 个 乡 下 村 庄 西 里。 在 她 的 指 挥 下， 这 群 恶 棍 很 快 在 整 个 南 方 扩 张 了 他 们 的 活 动 范 围。 她 精 明， 性 格 果 断， 再 加 上 她 毫 无 怜 悯 的 野 心， 依 照 她 非 人 般 的 冷 静 和 残 忍 行 事， 不 断 赢 得 她 追 随 者 们 狂 热 的 敬 佩。 同 样 地， 她 自 己 过 着 一 种 颓 废， 糟 糕 的 生 活 方 式-- 建 立 在 她 旅 途 中 进 行 的 凶 暴 劫 掠 之 上。 她 的 军 事 实 力 和 天 生 的 战 略 头 脑 让 她 在 她 的 家 乡 保 持 着 不 可 战 胜 的 地 位， 而 现 在 她 把 目 光 投 向 了 欧 洲 富 裕 的 领 土 上 来 维 持 她 的 战 团。 
 str_quick_battle_troop_3|作 为 一 个 生 活 在 卡 塞 尔 附 近 的 小 贵 族 的 次 子， 荷 根 学 习 过 战 争 的 艺 术 和 单 打 独 斗 的 技 巧。 受 封 为 骑 士 之 后 他 作 为 一 名 受 雇 用 的 骑 士 在 卡 塞 尔 的 领 主 军 队 里 面 服 役 同 普 鲁 士 作 战， 直 到 有 一 天 领 导 一 群 骑 马 侍 从 击 败 了 一 次 不 列 颠 在 阿 密 尔 附 近 的 袭 击。 继 而 进 行 的 反 击 以 及 随 后 的 两 次 战 役 带 给 了 他 勇 士 的 光 荣 和 名 声。 不 幸 的 是， 当 和 平 到 来 他 就 被 解 雇， 失 去 了 名 扬 四 方 的 机 会。 因 为 没 有 继 承 的 希 望 而 他 的 武 艺 又 在 和 平 时 期 日 渐 消 磨， 他 聚 集 其 他 年 轻 的 勇 士 组 成 了 一 支 佣 兵 团。 好 在 欧 洲 从 来 不 缺 需 要 雇 佣 军 的 交 战 国， 他 现 在 就 寄 希 望 于 此 了。 
@@ -3037,3 +3033,34 @@ str_npc13_1|-擅 长 单 手 武 器 与 弓 械^-不 擅 双 手 武 器
 str_npc14_1|-擅 长 单 手 武 器^-全 能 型 老 兵
 str_npc15_1|-擅 长 双 手 武 器 与 弓 械^-不 擅 枪 械 与 投 掷
 str_npc16_1|-擅 长 投 掷 与 单 手 武 器^-不 擅 双 手 武 器 与 枪 械
+str_nw_quick_battle_scene_1|四 臂 村 
+str_nw_quick_battle_scene_2|乌 古 蒙 农 庄 
+str_nw_quick_battle_scene_3|圣 艾 庄 园 
+str_nw_quick_battle_scene_4|谢 默 巴 赫 村 
+str_nw_quick_battle_scene_5|阿 拉 伯 海 港 
+str_nw_quick_battle_scene_6|法 兰 西 农 庄 
+str_nw_quick_battle_scene_7|罗 克 斯 堡 
+str_nw_quick_battle_scene_8|渡 河 之 战 
+str_nw_quick_battle_scene_9|橡 树 田 野 
+str_nw_quick_battle_scene_10|西 班 牙 农 庄 
+str_nw_quick_battle_scene_11|奇 异 原 野 
+str_nw_quick_battle_scene_12|林 地 木 寨 
+str_nw_quick_battle_scene_13|阿 拉 伯 村 落 
+str_nw_quick_battle_scene_14|孤 岛 抢 滩 
+str_nw_quick_battle_scene_15|法 外 之 徒 巢 穴 
+str_nw_quick_battle_scene_16|沙 漠 绿 洲 
+str_nw_quick_battle_scene_17|万 塞 要 塞 
+str_nw_quick_battle_scene_18|霍 亨 费 尔 斯 要 塞 
+str_nw_quick_battle_scene_19|博 伊 德 堡 
+str_nw_quick_battle_scene_20|尼 拉 斯 堑 壕 要 塞 
+str_nw_quick_battle_scene_21|土 伦 围 城 战 
+str_nw_quick_battle_scene_22|拿 破 仑 城 堡 
+str_nw_quick_battle_scene_23|乔 治 堡 
+str_nw_quick_battle_scene_24|麦 基 诺 堡 
+str_nw_quick_battle_scene_25|弗 利 特 伍 德 堡 
+str_nw_quick_battle_scene_26|雷 弗 莱 克 斯 堡 
+str_nw_quick_battle_scene_27|布 罗 谢 堡 
+str_nw_quick_battle_scene_28|海 狸 堡 
+str_nw_quick_battle_scene_29|里 昂 堡 
+str_nw_quick_battle_scene_30|圣 徒 岛 要 塞 
+str_nw_quick_battle_scene_31|沙 尔 特 尔 堡 

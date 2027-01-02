@@ -25,7 +25,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 MS_DIR = REPO_ROOT / "Module_system"
 
 KNOWN_CRASHING_TERRAIN_CODE = "0x0000000030044e900003dd02000077b20000400100005697"
-LOCAL_ONLY_PHASE_BRF_PREFIXES = ("phase1_", "phase2a_", "phase2b_", "phase3_", "phase4_")
+LOCAL_ONLY_PHASE_BRF_PREFIXES = ("phase1_", "phase2a_", "phase2b_", "phase3_", "phase4_", "phase5_")
 
 CORE_HASH_FILES = [
     "module.ini",

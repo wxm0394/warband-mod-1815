@@ -2608,10 +2608,6 @@ str_quick_battle_scene_2|Hougoumont
 str_quick_battle_scene_3|La Haye Sainte
 str_quick_battle_scene_4|Schemmerbach
 str_quick_battle_scene_5|Arap Limanı
-str_quick_battle_scene_6|Vincey Kalesi
-str_quick_battle_scene_7|Hohenfels Kalesi
-str_quick_battle_scene_8|Boyd Kalesi
-str_quick_battle_scene_9|Nylas Kalesi
 str_quick_battle_troop_1|Güneş battığında kimsenin şehirlere yanlarında silahlı adamlar olmadan gitmemelerinin bir sebebi var, ve bu sebep de Rodrigo de Braganca. Parlak zekalı bir tüccar Tihr'e ufak bir yakut servetiyle gidip tam köede bir kadife dükkanı açmayı hayal ederken, türlü dolaplar çeviren Rodok tüccarları loncasına karşı amansız mücadelelere girip fakirliğe boğuldu. Fakat daha sonra terazinin işlerini kılıca bıraktı ve hatırı sayılır ticari zekasını Veluca'daki en büyük suç 'şirketine' dönüştürdü. Hayal ettiği amacına ulaştı, bir zamanlar kafasına koyduğu zenginliğin de üstünde bir zenginliğe. Şimdiyse eski rakiplerinin dünyevi mallarını - ve tasalarını büyük bir memnuniyetle azaltıyor.
 str_quick_battle_troop_2|Usiatra, Kalradya dışındaki güney çöllerinde yer alan Siri adında kırsal bir köyü elinde tutan haydut grubunun liderliğini on yedi yaşındayken kanlı usüllerle ele geçirdi. Onun liderliğinde, haydutlar takımı eylemlerini güney topraklarına kadar hızlıca taşıdılar. Kurnazlığı, azimli tavırları, insan üstü bir huzur ve gaddarlıkla kullandığı merhametsiz hırsıyla birleşince onu takip eden büyük bir kitle oluşuyor. Tıpkı yaşadığı ahlaksız ve şımarık hayat gibi -- yolculukları boyunca yaptığı şiddetli yağmalar üzerine kurulu bir hayat sürdürüyor. Askeri gücü ve strateji aklı, onun varlığını kendi topraklarında baş edilemez kılıyor ve şimdi de gözlerini savaş ordusunu ayakta tutmak için Kalradya'nın zengin topraklarına dikmiş.
 str_quick_battle_troop_3|Uxkhal'da yakınlarında yaşayan ufak bir soylunun ikinci oğlu Hegen, tekli dövüş ve savaş sanatı üzerine eğitildi. Bir şovalye olduktan sonra, Uxkhal lordu'nun ordusunda paralı şovalye olarak çalıştı ve Amere yakınlarındaki bir Kergit ordusunu bozguna uğratan bir atlı takıma liderlik ettiği zamanlardan önce Veagirlilere karşı savaştı. Yaptığı karşı saldırıdan ve iki seferden sonra bir savaşçı olarak nam ve şöhret yaptı. Fakat ne yazık ki, barış ilan edildiğinde görevden alındı ve şanını ilerletme fırsatı bulamadı. Herhangi bir miras umudu olmadan ve savaştaki yetenekleri barış ile durgunlaştı. Diğer genç savaşçıları topladı ve bir kiralık asker lideri oldu. Şimdilerdeyse, Kalradya'nın asla eksikliğini çekmeyeceği savaşan ülkelerin kiralık asker ihtiyacı gerçeğini kendi lehine kullanmayı umuyor.
@@ -2843,3 +2839,34 @@ str_disallow_ranged_weapons|Uzak mesafe silahlarını engelle
 str_ranged_weapons_are_disallowed|Uzak mesafe silahları engellendi.
 str_ranged_weapons_are_allowed|Uzak mesafe silahlarına izin verildi.
 str_duel_starts_in_reg0_seconds|Düello {reg0} saniye sonra başlıyor...
+str_nw_quick_battle_scene_1|Quatre Bras
+str_nw_quick_battle_scene_2|Hougoumont
+str_nw_quick_battle_scene_3|La Haye Sainte
+str_nw_quick_battle_scene_4|Schemmerbach
+str_nw_quick_battle_scene_5|Arap Limanı
+str_nw_quick_battle_scene_6|Fransız Çiftliği
+str_nw_quick_battle_scene_7|Roxburgh
+str_nw_quick_battle_scene_8|Nehir Geçidi
+str_nw_quick_battle_scene_9|Oaksfield
+str_nw_quick_battle_scene_10|İspanyol Çiftliği
+str_nw_quick_battle_scene_11|Strangefields
+str_nw_quick_battle_scene_12|Orman Tahkimatı
+str_nw_quick_battle_scene_13|Arap Köyü
+str_nw_quick_battle_scene_14|Ada Çıkarması
+str_nw_quick_battle_scene_15|Haydut İni
+str_nw_quick_battle_scene_16|Çöl Vahası
+str_nw_quick_battle_scene_17|Vincey Kalesi
+str_nw_quick_battle_scene_18|Hohenfels Kalesi
+str_nw_quick_battle_scene_19|Boyd Kalesi
+str_nw_quick_battle_scene_20|Nylas Kalesi
+str_nw_quick_battle_scene_21|Toulon Kuşatması
+str_nw_quick_battle_scene_22|Napolyon Hisarı
+str_nw_quick_battle_scene_23|George Kalesi
+str_nw_quick_battle_scene_24|Mackinaw Kalesi
+str_nw_quick_battle_scene_25|Fleetwood Kalesi
+str_nw_quick_battle_scene_26|Refleax Kalesi
+str_nw_quick_battle_scene_27|Brochet Kalesi
+str_nw_quick_battle_scene_28|Beaver Kalesi
+str_nw_quick_battle_scene_29|Lyon Kalesi
+str_nw_quick_battle_scene_30|Azizler Adası
+str_nw_quick_battle_scene_31|Chartres Kalesi

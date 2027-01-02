@@ -87,8 +87,8 @@ scenes = [
     [],[], "outer_terrain_plain"), # NW Fort Nylas (campaign field pool)
   ("quick_battle_6",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000130010e0e0005fd84000011c60000285b00005cbe",
     [],[], "outer_terrain_beach"), # NW Arabian Harbour (campaign field pool)
-  ("quick_battle_7",sf_generate,"none", "none", (0,0),(100,100),-100,"0x314d060900036cd70000295300002ec9000025f3",
-    [],[],"outer_terrain_plain"),
+  ("quick_battle_7",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000130010e0e0005fd84000011c60000285b00005cbe",
+    [],[], "outer_terrain_plain"), # NW French Farm (campaign field pool)
   ("salt_mine",sf_generate,"none", "none", (-200,-200),(200,200),-100,"0x2a07b23200025896000023ee00007f9c000022a8",  
     [],[], "outer_terrain_steppe"),
   ("novice_ground",sf_indoors,"training_house_a", "bo_training_house_a", (-100,-100),(100,100),-100,"0",
@@ -1295,7 +1295,7 @@ scenes = [
   ("enterprise_oil_press",sf_indoors,"oil_press_interior", "bo_oil_press_interior", (-40,-40),(40,40),-100,"0",
     [],[]),
 
-  # Appended Napoleonic Wars Tier-1 Fort Siege scenes for Custom Battle (zero shift of existing IDs)
+  # Appended Napoleonic Wars Custom Battle & Campaign Field scenes (zero shift of existing IDs)
   ("quick_battle_fort_1",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000330004563000d23480000074800005c49000021c5",
     [],[], "outer_terrain_plain"), # NW Fort Vincey
   ("quick_battle_fort_2",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000023002a1ba0004210900003ca000006a8900007a7b",
@@ -1304,6 +1304,74 @@ scenes = [
     [],[], "outer_terrain_plain"), # NW Fort Boyd
   ("quick_battle_fort_4",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000023002a1ba0004210900003ca000006a8900007a7b",
     [],[], "outer_terrain_plain"), # NW Fort Nylas
+  ("quick_battle_fort_5",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000020004db18004611400005c918000397b00004c2e",
+    [],[], "outer_terrain_beach"), # NW Siege of Toulon
+  ("quick_battle_fort_6",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000330004563000d23480000074800005c49000021c5",
+    [],[], "outer_terrain_beach"), # NW Citadelle Napoleon
+  ("quick_battle_fort_7",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000330004563000d23480000074800005c49000021c5",
+    [],[], "outer_terrain_beach"), # NW Fort George
+  ("quick_battle_fort_8",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000013000000080064190000041ef00005ae800003c55",
+    [],[], "outer_terrain_beach"), # NW Fort Mackinaw
+  ("quick_battle_fort_9",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000330004563000d23480000074800005c49000021c5",
+    [],[], "outer_terrain_beach"), # NW Fort Fleetwood
+  ("quick_battle_fort_10",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000330004563000d23480000074800005c49000021c5",
+    [],[], "outer_terrain_plain"), # NW Fort Refleax
+  ("quick_battle_fort_11",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000003009cde1000599630000423b00005756000000af",
+    [],[], "outer_terrain_plain"), # NW Fort Brochet
+  ("quick_battle_fort_12",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000330004563000d23480000074800005c49000021c5",
+    [],[], "outer_terrain_plain"), # NW Fort Beaver
+  ("quick_battle_fort_13",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000023002a1ba0004210900003ca000006a8900007a7b",
+    [],[], "outer_terrain_plain"), # NW Fort Lyon
+  ("quick_battle_fort_14",sf_generate,"none", "none", (0,0),(100,100),-100,"0x00000001300389800003a4ea000058340000637a0000399b",
+    [],[], "outer_terrain_beach"), # NW Saints Isle
+  ("quick_battle_fort_15",sf_generate,"none", "none", (0,0),(100,100),-100,"0x00000001b0000000000709c2000041ef00005ae800003c55",
+    [],[], "outer_terrain_plain"), # NW Fort de Chartres
   ("quick_battle_forts_end",sf_generate,"none", "none", (0,0),(100,100),-100,"0x00000001300389800003a4ea000058340000637a0000399b",
     [],[], "outer_terrain_plain"),
+
+  # Appended Custom Battle Field block 2 (maps 6..16)
+  ("quick_battle_field_6",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000130010e0e0005fd84000011c60000285b00005cbe",
+    [],[], "outer_terrain_plain"), # NW French Farm
+  ("quick_battle_field_7",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000130010e0e0005fd84000011c60000285b00005cbe",
+    [],[], "outer_terrain_plain"), # NW Roxburgh
+  ("quick_battle_field_8",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000130010e0e0005fd84000011c60000285b00005cbe",
+    [],[], "outer_terrain_plain"), # NW River Crossing
+  ("quick_battle_field_9",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000130010e0e0005fd84000011c60000285b00005cbe",
+    [],[], "outer_terrain_plain"), # NW Oaksfield
+  ("quick_battle_field_10",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030000500000384e10000523400007cf5000028f8",
+    [],[], "outer_terrain_steppe"), # NW Spanish Farm
+  ("quick_battle_field_11",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000130010e0e0005fd84000011c60000285b00005cbe",
+    [],[], "outer_terrain_plain"), # NW Strangefields
+  ("quick_battle_field_12",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000003007b23280037cee0000364180004cdf00000895",
+    [],[], "outer_terrain_plain"), # NW Forest Palisade
+  ("quick_battle_field_13",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000012002a0b20004992700006e54000007fe00001fd2",
+    [],[], "outer_terrain_steppe"), # NW Arabian Village
+  ("quick_battle_field_14",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000330004563000d23480000074800005c49000021c5",
+    [],[], "outer_terrain_beach"), # NW Island Landing
+  ("quick_battle_field_15",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000023002a1ba0004210900003ca000006a8900007a7b",
+    [],[], "outer_terrain_beach"), # NW Outlaws Den
+  ("quick_battle_field_16",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000050000000000310c4000000000000000000000000",
+    [],[], "outer_terrain_desert"), # NW Desert Oasis
+  ("quick_battle_fields_end",sf_generate,"none", "none", (0,0),(100,100),-100,"0x00000001300389800003a4ea000058340000637a0000399b",
+    [],[], "outer_terrain_plain"),
+
+  # Appended Campaign Field Battle Pool slots 8..16 (mt_lead_charge)
+  ("nw_campaign_field_8",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000130010e0e0005fd84000011c60000285b00005cbe",
+    [],[], "outer_terrain_plain"), # NW Roxburgh
+  ("nw_campaign_field_9",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000130010e0e0005fd84000011c60000285b00005cbe",
+    [],[], "outer_terrain_plain"), # NW River Crossing
+  ("nw_campaign_field_10",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000130010e0e0005fd84000011c60000285b00005cbe",
+    [],[], "outer_terrain_plain"), # NW Oaksfield
+  ("nw_campaign_field_11",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000030000500000384e10000523400007cf5000028f8",
+    [],[], "outer_terrain_steppe"), # NW Spanish Farm
+  ("nw_campaign_field_12",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000130010e0e0005fd84000011c60000285b00005cbe",
+    [],[], "outer_terrain_plain"), # NW Strangefields
+  ("nw_campaign_field_13",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000003007b23280037cee0000364180004cdf00000895",
+    [],[], "outer_terrain_plain"), # NW Forest Palisade
+  ("nw_campaign_field_14",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000012002a0b20004992700006e54000007fe00001fd2",
+    [],[], "outer_terrain_steppe"), # NW Arabian Village
+  ("nw_campaign_field_15",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000023002a1ba0004210900003ca000006a8900007a7b",
+    [],[], "outer_terrain_beach"), # NW Outlaws Den
+  ("nw_campaign_field_16",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000050000000000310c4000000000000000000000000",
+    [],[], "outer_terrain_desert"), # NW Desert Oasis
 ]

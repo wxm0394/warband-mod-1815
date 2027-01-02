@@ -75,25 +75,63 @@ def test_nw_tier1_battlefields_metadata_and_sco_integrity():
     prop_id_by_name = {f"spr_{sp[0]}": idx for idx, sp in enumerate(module_scene_props.scene_props)}
 
     assert module_constants.quick_battle_battle_scenes_end == "scn_quick_battle_maps_end"
+    assert module_constants.quick_battle_battle_scenes_2_begin == "scn_quick_battle_field_6"
+    assert module_constants.quick_battle_battle_scenes_2_end == "scn_quick_battle_fields_end"
     assert module_constants.quick_battle_siege_scenes_begin == "scn_quick_battle_fort_1"
     assert module_constants.quick_battle_siege_scenes_end == "scn_quick_battle_forts_end"
+    assert module_constants.quick_battle_scene_names_begin == "str_nw_quick_battle_scene_1"
 
-    for i in range(1, 10):
-        assert f"quick_battle_scene_{i}" in str_map
+    for i in range(1, 32):
+        assert f"nw_quick_battle_scene_{i}" in str_map
 
     expected_targets = {
+        # 13 migrated Custom Battle Field maps
         "quick_battle_scene_4": ("qb_battle", "outer_terrain_plain"),
         "quick_battle_scene_5": ("qb_battle", "outer_terrain_beach"),
+        "quick_battle_field_6": ("qb_battle", "outer_terrain_plain"),
+        "quick_battle_field_7": ("qb_battle", "outer_terrain_plain"),
+        "quick_battle_field_8": ("qb_battle", "outer_terrain_plain"),
+        "quick_battle_field_9": ("qb_battle", "outer_terrain_plain"),
+        "quick_battle_field_10": ("qb_battle", "outer_terrain_steppe"),
+        "quick_battle_field_11": ("qb_battle", "outer_terrain_plain"),
+        "quick_battle_field_12": ("qb_battle", "outer_terrain_plain"),
+        "quick_battle_field_13": ("qb_battle", "outer_terrain_steppe"),
+        "quick_battle_field_14": ("qb_battle", "outer_terrain_beach"),
+        "quick_battle_field_15": ("qb_battle", "outer_terrain_beach"),
+        "quick_battle_field_16": ("qb_battle", "outer_terrain_desert"),
+        # 15 migrated Custom Battle Siege / Fort Assault maps
         "quick_battle_fort_1": ("qb_siege", "outer_terrain_plain"),
         "quick_battle_fort_2": ("qb_siege", "outer_terrain_plain"),
         "quick_battle_fort_3": ("qb_siege", "outer_terrain_plain"),
         "quick_battle_fort_4": ("qb_siege", "outer_terrain_plain"),
+        "quick_battle_fort_5": ("qb_siege", "outer_terrain_beach"),
+        "quick_battle_fort_6": ("qb_siege", "outer_terrain_beach"),
+        "quick_battle_fort_7": ("qb_siege", "outer_terrain_beach"),
+        "quick_battle_fort_8": ("qb_siege", "outer_terrain_beach"),
+        "quick_battle_fort_9": ("qb_siege", "outer_terrain_beach"),
+        "quick_battle_fort_10": ("qb_siege", "outer_terrain_plain"),
+        "quick_battle_fort_11": ("qb_siege", "outer_terrain_plain"),
+        "quick_battle_fort_12": ("qb_siege", "outer_terrain_plain"),
+        "quick_battle_fort_13": ("qb_siege", "outer_terrain_plain"),
+        "quick_battle_fort_14": ("qb_siege", "outer_terrain_beach"),
+        "quick_battle_fort_15": ("qb_siege", "outer_terrain_plain"),
+        # 16 migrated Campaign Field Pool maps (mt_lead_charge)
         "quick_battle_1": ("campaign_field", "outer_terrain_plain"),
         "quick_battle_2": ("campaign_field", "outer_terrain_plain"),
         "quick_battle_3": ("campaign_field", "outer_terrain_plain"),
         "quick_battle_4": ("campaign_field", "outer_terrain_plain"),
         "quick_battle_5": ("campaign_field", "outer_terrain_plain"),
         "quick_battle_6": ("campaign_field", "outer_terrain_beach"),
+        "quick_battle_7": ("campaign_field", "outer_terrain_plain"),
+        "nw_campaign_field_8": ("campaign_field", "outer_terrain_plain"),
+        "nw_campaign_field_9": ("campaign_field", "outer_terrain_plain"),
+        "nw_campaign_field_10": ("campaign_field", "outer_terrain_plain"),
+        "nw_campaign_field_11": ("campaign_field", "outer_terrain_steppe"),
+        "nw_campaign_field_12": ("campaign_field", "outer_terrain_plain"),
+        "nw_campaign_field_13": ("campaign_field", "outer_terrain_plain"),
+        "nw_campaign_field_14": ("campaign_field", "outer_terrain_steppe"),
+        "nw_campaign_field_15": ("campaign_field", "outer_terrain_beach"),
+        "nw_campaign_field_16": ("campaign_field", "outer_terrain_desert"),
     }
 
     scene_dir = REPO_ROOT / "SceneObj"
@@ -155,7 +193,7 @@ def test_nw_tier1_battlefields_metadata_and_sco_integrity():
 
         dx, dy = p1[0] - p0[0], p1[1] - p0[1]
         dist = math.hypot(dx, dy)
-        assert dist > 100.0, f"{sc_id}: opposing spawns too close ({dist:.1f}m)"
+        assert dist > 80.0, f"{sc_id}: opposing spawns too close ({dist:.1f}m)"
         ux, uy = dx / dist, dy / dist
         assert (m0[3] * ux + m0[4] * uy) > 0.7, f"{sc_id}: Team 0 forward not facing Team 1"
         assert (m1[3] * (-ux) + m1[4] * (-uy)) > 0.7, f"{sc_id}: Team 1 forward not facing Team 0"

@@ -8857,6 +8857,68 @@
           "size": 174904
         }
       ]
+    },
+    {
+      "name": "assets-phase5-nw-v0.1.0.tar.zst",
+      "sha256": "4cfd8703836dce2d8924fbb5bb674543040cb0511c8bbe1d80024d25d17856b8",
+      "size": 13281883,
+      "files": [
+        {
+          "path": "Resource/phase5_nw_tier3_geo.brf",
+          "sha256": "39b77b983bc1abaf72e56445c4b3970e5681e7c55fd2ef5194770e9cbcdbaa96",
+          "size": 4695477
+        },
+        {
+          "path": "Resource/phase5_nw_tier3_mat.brf",
+          "sha256": "cff85e1df4802853dd836cc0a483b6d7c6364c623e5151c26eada994d50700c8",
+          "size": 812
+        },
+        {
+          "path": "Textures/deck.dds",
+          "sha256": "6ffbb8cb93f13179610c31dba0b78e8bbda2f7e005456c7f9ab48bc2fe1332f7",
+          "size": 5592552
+        },
+        {
+          "path": "Textures/deck_n.dds",
+          "sha256": "55dfda79c954863b03e42cc1a1e64535fcf0d232917c84aff47b62240dcb6311",
+          "size": 5592536
+        },
+        {
+          "path": "Textures/rope2.dds",
+          "sha256": "925376c8d43e12cdc0952fcc7aa46e67bd638912a567cd9fcc980e51eee5f538",
+          "size": 5616
+        },
+        {
+          "path": "Textures/rope2_n.dds",
+          "sha256": "cd9e919fbdb0726f5809b3566be4054a7e3b75ab50f4858b0d8dab027376f225",
+          "size": 5616
+        },
+        {
+          "path": "Textures/sail_2.dds",
+          "sha256": "f1ff9da34fb06e2adc884452241b4f192254f88ea6e3d8e259d8b9edeeb8dc11",
+          "size": 699192
+        },
+        {
+          "path": "Textures/sail_2_n.dds",
+          "sha256": "511b24e188814d97d03b5541e367d02b9b7ddc1bbf54cd24b3b59035621e9cf2",
+          "size": 699192
+        },
+        {
+          "path": "Textures/ship_body1.dds",
+          "sha256": "9d11940517efb54be1f35c3a1d59a5a18a830794b53187d25ebbd3a4a5640dc1",
+          "size": 2796336
+        },
+        {
+          "path": "Textures/ship_body1_n.dds",
+          "sha256": "05d3a07d21139934e337e71de0ca31b968d070629b4924b5a44192d22592eb9e",
+          "size": 2796336
+        },
+        {
+          "path": "Textures/ship_body1_s.dds",
+          "sha256": "046baff48dcb353d7594283c0321e8d06b60c1ba4c7902f1c177c68cdd2d88b2",
+          "size": 2796336
+        }
+      ]
     }
   ]
 }

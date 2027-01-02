@@ -1,5 +1,5 @@
 scene_propsfile version 1
- 2117
+ 2134
 spr_invalid_object 0 0 question_mark 0 0
 
 
@@ -6449,5 +6449,56 @@ spr_napo_modern_cityhouse4 0 0 p4c_napo_modern_cityhouse4 p4c_bo_napo_modern_cit
 
 
 spr_napo_village_western_house2 0 0 p4c_napo_village_western_house2 p4c_bo_napo_village_western_house2 0
+
+
+spr_mm_16housebuild 0 0 16housebuild bo_16housebuild 0
+
+
+spr_mm_5housebuild 0 0 5housebuild bo_5housebuild 0
+
+
+spr_mm_barrier_no_col_16m 16393 0 barrier_16m 0 0
+
+
+spr_mm_gunnest 0 0 gunnest gunnest_collision 0
+
+
+spr_mm_house_basic9 0 0 formen9 bo_formen9 0
+
+
+spr_mm_house_wall_1d 0 0 1dwall bo_1dwall 0
+
+
+spr_mm_house_wall_21 0 0 21wall bo_21wall 0
+
+
+spr_mm_new_wall_3_3 0 0 ne2wall3 bo_newall1 0
+
+
+spr_mm_ship_schooner 0 0 schooner bo_schooner 0
+
+
+spr_mm_wall_wood_planks2 0 0 splinters2 0 0
+
+
+spr_mm_wall_wood_planks3 0 0 splinters3 0 0
+
+
+spr_mm_wallwood1d 0 0 woodWall1d bo_woodWall1d 0
+
+
+spr_mm_wallwood2 0 0 woodWall1ddd bo_woodWall1ddd 0
+
+
+spr_new_mm_11housebuild 0 0 new_11housebuild bo_11housebuild 0
+
+
+spr_new_mm_1housebuild 0 0 new_1housebuild bo_1housebuild 0
+
+
+spr_spanish5 0 0 spanish5 bo_spanish5 0
+
+
+spr_spanish6 0 0 spanish6 bo_spanish6 0
 
 

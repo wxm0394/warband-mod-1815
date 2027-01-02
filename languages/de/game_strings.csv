@@ -2606,10 +2606,6 @@ str_quick_battle_scene_2|Hougoumont
 str_quick_battle_scene_3|La Haye Sainte
 str_quick_battle_scene_4|Schemmerbach
 str_quick_battle_scene_5|Arabischer Hafen
-str_quick_battle_scene_6|Fort Vincey
-str_quick_battle_scene_7|Fort Hohenfels
-str_quick_battle_scene_8|Fort Boyd
-str_quick_battle_scene_9|Fort Nylas
 str_quick_battle_troop_1|Es gibt einen triftigen Grund, weshalb niemand nach Sonnenuntergang in den Städten unterwegs ist und dieser Grund heißt Rodrigo de Braganca. Einst war er ein ambitionierter Geschäftsmann, der in Tihr mit einem kleinen Vermögen in Rubinen ankam, von den verschwörerischen Handelsgilden der Rhodoks aber schon bald in bitterste Armut gestürzt wurde. Bald darauf tauschte er Waagen gegen Schwerter ein und setzte sein beträchtliches geschäftliches Wissen dazu ein, das tödlichste Verbrechersyndikat in Veluca aufzubauen, mit Verstecken und Unternehmungen in jeder großen Stadt. Er hat sein Ziel erreicht: Für seinen Kopf ist ein größerer Preis ausgesetzt als die Reichtümer wert waren, nach denen er einst strebte. Nun erfüllt es ihn mit großer Genugtuung, seine ehemaligen Konkurrenten ihrer weltlichen Güter – und Sorgen – zu entledigen.
 str_quick_battle_troop_2|Usiatra riss als Siebzehnjährige die Anführerschaft der Banditengruppe, die das Bauerndorf Siri in den südlichen Wüstem außerhalb Calradiens besetzt hielt, in barscher und blutiger Weise an sich. Unter ihrer Führung weitete die Banditen ihre Unternehmungen bald auf das gesamte Südland aus. Ihre gerissene, entschlossene Art kombiniert mit ihrer gnadenlosen Ambition, die sie mit unmenschlicher Gelassenheit und Grausamkeit in die Tat umsetzt, bringt ihr bei ihren Gefolgsleuten fanatische Bewunderung ein. Von daher pflegt sie unter Ihresgleichen einen dekadenten, verwöhnten Lebensstil, den sie mit ihren brutalen Plünderungen finanziert. Dank ihrer militärischen Stärke und ihres angeborenen strategischen Scharfsinns konnte sie in ihrem Heimatland bisher nicht gefasst werden, und nun hat sie zum Unterhalt ihrer Truppe ein Auge auf die reichen Ländereien Calradiens geworfen.
 str_quick_battle_troop_3|Hegen wuchs als zweiter Sohn eines unbedeutenden Adligen in der Nähe von Uxkhal auf und wurde in der Kriegskunst und im Zweikampf ausgebildet. Nachdem er in den Ritterstand erhoben wurde, diente er als Soldritter in der Armee des Fürsten von Uxkhal und kämpfte gegen die Vägiren, bevor er eine Vorhut anführte, die einen Khergit-Überfall nahe Amere vereitelte. Während des darauf folgenden Gegenangriffs und der beiden Feldzüge erwarb er sich Ruhm und Ehre als Krieger. Unglücklicherweise büßte er die Chance für weiteren Prestigegewinn ein, als Frieden geschlossen und er entlassen wurde. Ohne Hoffnung auf ein Erbe und angesichts seiner in Friedenszeiten schwindenden Fähigkeiten sammelte er andere junge Krieger um sich und ritt als Söldnerhauptmann in die Ferne. Nun hofft er die Tatsache nutzen zu können, dass es in Calradien nie an kriegführenden Staaten mangelt, die Söldner benötigen.
@@ -2841,3 +2837,34 @@ str_disallow_ranged_weapons|Fernwaffen verbieten
 str_ranged_weapons_are_disallowed|Fernwaffen sind nicht erlaubt
 str_ranged_weapons_are_allowed|ernwaffen sind erlaubt
 str_duel_starts_in_reg0_seconds|Duell startet in {reg0} Sekunden...
+str_nw_quick_battle_scene_1|Quatre-Bras
+str_nw_quick_battle_scene_2|Hougoumont
+str_nw_quick_battle_scene_3|La Haye Sainte
+str_nw_quick_battle_scene_4|Schemmerbach
+str_nw_quick_battle_scene_5|Arabischer Hafen
+str_nw_quick_battle_scene_6|Französischer Bauernhof
+str_nw_quick_battle_scene_7|Roxburgh
+str_nw_quick_battle_scene_8|Flussübergang
+str_nw_quick_battle_scene_9|Oaksfield
+str_nw_quick_battle_scene_10|Spanischer Bauernhof
+str_nw_quick_battle_scene_11|Strangefields
+str_nw_quick_battle_scene_12|Waldpalisade
+str_nw_quick_battle_scene_13|Arabisches Dorf
+str_nw_quick_battle_scene_14|Insellandung
+str_nw_quick_battle_scene_15|Räuberversteck
+str_nw_quick_battle_scene_16|Wüstenoase
+str_nw_quick_battle_scene_17|Fort Vincey
+str_nw_quick_battle_scene_18|Fort Hohenfels
+str_nw_quick_battle_scene_19|Fort Boyd
+str_nw_quick_battle_scene_20|Fort Nylas
+str_nw_quick_battle_scene_21|Belagerung von Toulon
+str_nw_quick_battle_scene_22|Citadelle Napoléon
+str_nw_quick_battle_scene_23|Fort George
+str_nw_quick_battle_scene_24|Fort Mackinaw
+str_nw_quick_battle_scene_25|Fort Fleetwood
+str_nw_quick_battle_scene_26|Fort Refleax
+str_nw_quick_battle_scene_27|Fort Brochet
+str_nw_quick_battle_scene_28|Fort Beaver
+str_nw_quick_battle_scene_29|Fort Lyon
+str_nw_quick_battle_scene_30|Saints Isle
+str_nw_quick_battle_scene_31|Fort de Chartres
