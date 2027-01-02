@@ -2560,11 +2560,15 @@ str_political_explanation_most_deserving_in_faction|Compte tenu de la situation,
 str_political_explanation_self|En l'absence d'autre candidat digne de ce nom, je me nomme moi-même.
 str_political_explanation_marshal|J'ai choisi le plus valeureux de nos nobles, une personne en qui j'ai confiance et dont le nom n'est pas sujet à controverse.
 str_prisoner_at_large|libre, après la défaite des ravisseurs. J'espère que votre {ami/amie} refera rapidement surface.
-str_quick_battle_scene_1|Ferme
-str_quick_battle_scene_2|Oasis
-str_quick_battle_scene_3|Col de Tulbuk
-str_quick_battle_scene_4|Château d'Haima
-str_quick_battle_scene_5|Château d'Ulbas
+str_quick_battle_scene_1|Quatre-Bras
+str_quick_battle_scene_2|Hougoumont
+str_quick_battle_scene_3|La Haye Sainte
+str_quick_battle_scene_4|Schemmerbach
+str_quick_battle_scene_5|Port arabe
+str_quick_battle_scene_6|Fort Vincey
+str_quick_battle_scene_7|Fort Hohenfels
+str_quick_battle_scene_8|Fort Boyd
+str_quick_battle_scene_9|Fort Nylas
 str_quick_battle_troop_1|Si, à la nuit tombée, personne n'ose circuler dans les rues sans gardes armés, c'est à cause de Rodrigo de Braganca. Cet ancien marchand enthousiaste arrivé à Tihr avec une petite fortune en rubis et rêvant de prendre le contrôle du marché du velours sombre rapidement dans la pauvreté, ruiné par la concurrence acharnée que lui livrent les redoutables guildes de marchands rhodoks. Mais il ne tarde pas à troquer sa balance de marchand contre une épée et use de ses talents d'homme d'affaires pour bâtir l'entreprise criminelle la plus redoutable de Veluca, avec des cachettes et des activités dans tous les grands bourgs. Son rêve est aujourd'hui exaucé puisque sa tête vaut plus que toutes les richesses auxquelles il aspirait autrefois. Et c'est avec un plaisir non dissimulé qu'il soulage désormais ses anciens concurrents de leurs biens matériels... et de leurs soucis.
 str_quick_battle_troop_2|À l'âge de 16 ans, Usiatra s'empare dans le sang du commandement de la bande de bandits qui occupe Siri, village rural des déserts du sud, à l'extérieur du royaume de Calradia. Sous son autorité, la bande de bandits étend rapidement son emprise à tous les territoires du sud. Son habileté et sa détermination, associées à son implacable ambition dont elle use avec un sang-froid et une cruauté inhumains, lui valent l'admiration fanatique de ses compagnons. À leurs côtés, elle mène une vie décadente ponctuée de violents pillages. Grâce à sa puissance militaire et à son intelligence stratégique naturelle, elle et sa bande conservent la mainmise sur son pays natal, et elle envisage désormais de s'attaquer aux riches terres de Calradia pour sustenter sa bande de guerriers.
 str_quick_battle_troop_3|Fils cadet d'un membre de la petite noblesse de la région d'Uxkhal, Hegen est éduqué dans l'art de la guerre et du combat. Après avoir été fait chevalier, il sert dans l'armée du seigneur d'Uxkhal et combat les Vaegirs avant de prendre le commandement d'un groupe qui écrase une offensive khergit près d'Amere. Grâce à la contre-offensive qui s'ensuit et aux deux campagnes suivantes auxquelles il participe, ce valeureux guerrier acquiert gloire et renommée. Hélas, il perd toute chance de renforcer son prestige lorsque qu'il est démobilisé pour cause de paix. Sans espoir d'héritage et incapable d'exercer ses talents de guerrier en ces temps de paix, il rassemble de jeunes guerriers et prend la tête d'un groupe de mercenaires. Il espère désormais profiter du fait que Calradia ne manque jamais d'états en guerre recherchant des mercenaires.

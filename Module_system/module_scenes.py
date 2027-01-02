@@ -75,18 +75,18 @@ scenes = [
     [],[], "outer_terrain_town_thir_1"),
   ("test_scene",sf_generate,"none", "none", (0,0),(120,120),-100,"0x0230817a00028ca300007f4a0000479400161992",
     [],[], "outer_terrain_plain"),
-  ("quick_battle_1",sf_generate,"none", "none", (0,0),(120,120),-100,"0x30401ee300059966000001bf0000299a0000638f", 
-    [],[], "outer_terrain_plain"),
-  ("quick_battle_2",sf_generate,"none", "none", (0,0),(120,120),-100,"0xa0425ccf0004a92a000063d600005a8a00003d9a", 
-    [],[], "outer_terrain_steppe"),
-  ("quick_battle_3",sf_generate,"none", "none", (0,0),(120,120),-100,"0x4c6024e3000691a400001b7c0000591500007b52", 
-    [],[], "outer_terrain_snow"),
-  ("quick_battle_4",sf_generate,"none", "none", (0,0),(120,120),-100,"0x00001d63c005114300006228000053bf00004eb9", 
-    [],[], "outer_terrain_plain"),
-  ("quick_battle_5",sf_generate,"none", "none", (0,0),(120,120),-100,"0x3a078bb2000589630000667200002fb90000179c", 
-    [],[], "outer_terrain_plain"),
-  ("quick_battle_6",sf_generate,"none", "none", (0,0),(120,120),-100,"0xa0425ccf0004a92a000063d600005a8a00003d9a", 
-    [],[], "outer_terrain_steppe"),
+  ("quick_battle_1",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000130010e0e0005fd84000011c60000285b00005cbe",
+    [],[], "outer_terrain_plain"), # NW Schemmerbach (campaign field pool)
+  ("quick_battle_2",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000330004563000d23480000074800005c49000021c5",
+    [],[], "outer_terrain_plain"), # NW Fort Vincey (campaign field pool)
+  ("quick_battle_3",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000023002a1ba0004210900003ca000006a8900007a7b",
+    [],[], "outer_terrain_plain"), # NW Fort Hohenfels (campaign field pool)
+  ("quick_battle_4",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000130010e0e0005fd84000011c60000285b00005cbe",
+    [],[], "outer_terrain_plain"), # NW Fort Boyd (campaign field pool)
+  ("quick_battle_5",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000023002a1ba0004210900003ca000006a8900007a7b",
+    [],[], "outer_terrain_plain"), # NW Fort Nylas (campaign field pool)
+  ("quick_battle_6",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000130010e0e0005fd84000011c60000285b00005cbe",
+    [],[], "outer_terrain_beach"), # NW Arabian Harbour (campaign field pool)
   ("quick_battle_7",sf_generate,"none", "none", (0,0),(100,100),-100,"0x314d060900036cd70000295300002ec9000025f3",
     [],[],"outer_terrain_plain"),
   ("salt_mine",sf_generate,"none", "none", (-200,-200),(200,200),-100,"0x2a07b23200025896000023ee00007f9c000022a8",  
@@ -1236,10 +1236,10 @@ scenes = [
     [],[], 'outer_terrain_plain'),
   ("quick_battle_scene_3",sf_generate,"none", "none", (0,0),(100, 100),-100,'0x000000023002a1ba0004210900003ca000006a8900007a7b', 
     [],[], "outer_terrain_plain"),
-  ("quick_battle_scene_4",sf_generate,"none", "none", (0,0),(120,120),-100,"0x000000025a00f23700057d5f00006d6a000050ba000036df", 
-    [],[], "outer_terrain_desert_b"),
-  ("quick_battle_scene_5",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000012007985300055550000064d500005c060000759e",
-    [],[],"outer_terrain_plain"),
+  ("quick_battle_scene_4",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000130010e0e0005fd84000011c60000285b00005cbe", 
+    [],[], "outer_terrain_plain"), # NW Schemmerbach
+  ("quick_battle_scene_5",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000130010e0e0005fd84000011c60000285b00005cbe",
+    [],[], "outer_terrain_beach"), # NW Arabian Harbour
   ("quick_battle_maps_end",sf_generate,"none", "none", (0,0),(100,100),-100,"0x00000001300389800003a4ea000058340000637a0000399b",
     [],[],"outer_terrain_plain"),
 
@@ -1294,4 +1294,16 @@ scenes = [
     [],[]),
   ("enterprise_oil_press",sf_indoors,"oil_press_interior", "bo_oil_press_interior", (-40,-40),(40,40),-100,"0",
     [],[]),
+
+  # Appended Napoleonic Wars Tier-1 Fort Siege scenes for Custom Battle (zero shift of existing IDs)
+  ("quick_battle_fort_1",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000330004563000d23480000074800005c49000021c5",
+    [],[], "outer_terrain_plain"), # NW Fort Vincey
+  ("quick_battle_fort_2",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000023002a1ba0004210900003ca000006a8900007a7b",
+    [],[], "outer_terrain_plain"), # NW Fort Hohenfels
+  ("quick_battle_fort_3",sf_generate,"none", "none", (0,0),(100,100),-100,"0x0000000130010e0e0005fd84000011c60000285b00005cbe",
+    [],[], "outer_terrain_plain"), # NW Fort Boyd
+  ("quick_battle_fort_4",sf_generate,"none", "none", (0,0),(100,100),-100,"0x000000023002a1ba0004210900003ca000006a8900007a7b",
+    [],[], "outer_terrain_plain"), # NW Fort Nylas
+  ("quick_battle_forts_end",sf_generate,"none", "none", (0,0),(100,100),-100,"0x00000001300389800003a4ea000058340000637a0000399b",
+    [],[], "outer_terrain_plain"),
 ]

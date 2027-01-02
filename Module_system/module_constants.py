@@ -1497,10 +1497,10 @@ quick_battle_scenes_end = "scn_quick_battle_maps_end"
 quick_battle_scene_images_begin = "mesh_cb_ui_maps_scene_01"
 
 quick_battle_battle_scenes_begin = quick_battle_scenes_begin
-quick_battle_battle_scenes_end = "scn_quick_battle_scene_4"
+quick_battle_battle_scenes_end = quick_battle_scenes_end
 
-quick_battle_siege_scenes_begin = quick_battle_battle_scenes_end
-quick_battle_siege_scenes_end = quick_battle_scenes_end
+quick_battle_siege_scenes_begin = "scn_quick_battle_fort_1"
+quick_battle_siege_scenes_end = "scn_quick_battle_forts_end"
 
 quick_battle_scene_names_begin = "str_quick_battle_scene_1"
 

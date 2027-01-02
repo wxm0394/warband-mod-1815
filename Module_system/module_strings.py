@@ -3797,11 +3797,15 @@ We apologize sincerely if you contributed your suggestions and feedback but were
   
   ("prisoner_at_large", "large, after the captors were defeated in battle. I expect your friend will resurface shortly."),
 
-  ("quick_battle_scene_1", "Farmhouse"),
-  ("quick_battle_scene_2", "Oasis"),
-  ("quick_battle_scene_3", "Tulbuk's Pass"),
-  ("quick_battle_scene_4", "Haima Castle"),
-  ("quick_battle_scene_5", "Ulbas Castle"),
+  ("quick_battle_scene_1", "Quatre Bras"),
+  ("quick_battle_scene_2", "Hougoumont"),
+  ("quick_battle_scene_3", "La Haye Sainte"),
+  ("quick_battle_scene_4", "Schemmerbach"),
+  ("quick_battle_scene_5", "Arabian Harbour"),
+  ("quick_battle_scene_6", "Fort Vincey"),
+  ("quick_battle_scene_7", "Fort Hohenfels"),
+  ("quick_battle_scene_8", "Fort Boyd"),
+  ("quick_battle_scene_9", "Fort Nylas"),
 
   ("quick_battle_troop_1", "There is a reason no one goes about the cities without armed guards once the sun sets, and that reason is Rodrigo de Braganca. Once a bright eyed merchant who arrived at Brussel with a small fortune in rubies and a dream to corner the velvet market, he was soon reduced to a pauper, having lost everything to cutthroat competition with the colluding German merchant guilds. But he soon turned measuring scales into swords, and applied his considerable business smarts into building up the deadliest criminal enterprise in Cassel, with hideouts and operations in every major town. He has attained his goal, for the price on his head is greater than the riches he once pursued. Now he takes great pleasure in relieving his former competitors of their worldly goods - and worries."),
   ("quick_battle_troop_2", "Usiatra usurped leadership of the group of bandits that occupied Siri, a rural village in the southern deserts outside the realm of Europe, in a curt and bloody fashion when she was seventeen years old. Under her direction, the band of ruffians quickly expanded their operations across the southlands. Her shrewd, decisive manner, combined with her merciless ambition which she acts upon with inhuman composure and cruelty, garners fanatic admiration from those that follow her. As such, amongst her own she lives a decadent, spoilt lifestyle -- built upon the violent plundering she exacts in her travels. Her military strength and natural strategic wit allowed her outfit to remain undealt with in her homeland, and now she turns her eye towards the rich lands of Europe to sustain her war band."),

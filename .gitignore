@@ -11,6 +11,7 @@
 *másolata*
 backups/
 _backup_phase*/
+SceneObj_Archive/
 
 # Ignore build / packaging artifacts
 dist/

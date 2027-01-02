@@ -2597,11 +2597,15 @@ str_political_explanation_most_deserving_in_faction|在 這 種 情 況 下， �
 str_political_explanation_self|因 為 缺 少 其 他 顯 見 的 候 選 人， 我 提 名 我 自 己。 
 str_political_explanation_marshal|我 選 擇 我 們 的 貴 族 當 中 最 勇 敢 的， 我 所 信 任 的， 並 且 和 大 家 都 相 處 的 很 融 洽 的 那 個 人。 
 str_prisoner_at_large|大 的， 那 個 追 捕 者 在 戰 斗 中 被 擊 敗 之 後。 我 希 望 你 的 朋 友 馬 上 重 新 露 面。 
-str_quick_battle_scene_1|農 捨 
-str_quick_battle_scene_2|綠 洲 
-str_quick_battle_scene_3|圖 爾 布 克 關 口 
-str_quick_battle_scene_4|海 馬 城 堡 
-str_quick_battle_scene_5|烏 巴 斯 城 堡 
+str_quick_battle_scene_1|四 臂 村 
+str_quick_battle_scene_2|烏 古 蒙 農 莊 
+str_quick_battle_scene_3|聖 艾 莊 園 
+str_quick_battle_scene_4|謝 默 巴 赫 村 
+str_quick_battle_scene_5|阿 拉 伯 海 港 
+str_quick_battle_scene_6|萬 塞 要 塞 
+str_quick_battle_scene_7|霍 亨 費 爾 斯 要 塞 
+str_quick_battle_scene_8|博 伊 德 堡 
+str_quick_battle_scene_9|尼 拉 斯 塹 壕 要 塞 
 str_quick_battle_troop_1|由 於 羅 得 裡 格 ． 波 拉 岡 卡 的 存 在， 城 裡 的 每 一 個 人 太 陽 下 山 以 後 出 門 都 得 帶 上 武 裝 警 衛。 曾 經 有 個 野 心 勃 勃 的 商 人 來 到 提 哈， 帶 著 一 小 筆 珠 寶 財 富 夢 想 著 能 壟 斷 天 鵝 絨 市 場， 他 很 快 就 成 了 叫 花 子， 在 和 串 通 一 氣 的 羅 多 克 商 會 之 間 的 殘 酷 競 爭 中 失 去 了 一 切。 但 是 他 很 快 就 棄 商 從 武， 並 且 將 他 厲 害 的 生 意 技 能 投 入 到 了 打 造 維 魯 加 最 亡 命 的 犯 罪 團 伙 之 中， 藏 匿 並 且 行 動 在 每 一 個 大 城 鎮 裡。 他 達 到 了 自 己 的 目 的， 因 為 他 腦 袋 的 價 格 遠 遠 超 過 了 他 曾 經 追 求 的 財 富。 現 在 他 很 樂 於 幫 他 以 前 競 爭 對 手 的 財 產 減 減 負—— 還 有 他 的 勇 士。 
 str_quick_battle_troop_2|當 她 十 七 歲 時， 烏 塞 塔 爾 以 一 種 簡 單 而 又 血 腥 的 風 格， 奪 取 了 一 群 強 盜 的 領 導 權， 而 他 們 占 據 著 卡 拉 迪 亞 王 國 以 南 沙 漠 中 的 一 個 鄉 下 村 莊 西 裡。 在 她 的 指 揮 下， 這 群 惡 棍 很 快 在 整 個 南 方 擴 張 了 他 們 的 活 動 范 圍。 她 精 明， 性 格 果 斷， 再 加 上 她 毫 無 憐 憫 的 野 心， 依 照 她 非 人 般 的 冷 靜 和 殘 忍 行 事， 不 斷 贏 得 她 追 隨 者 們 狂 熱 的 敬 佩。 同 樣 地， 她 自 己 過 著 一 種 頹 廢， 糟 糕 的 生 活 方 式—— 建 立 在 她 旅 途 中 進 行 的 凶 暴 劫 掠 之 上。 她 的 軍 事 實 力 和 天 生 的 戰 略 頭 腦 讓 她 在 她 的 家 鄉 保 持 著 不 可 戰 勝 的 地 位， 而 現 在 她 把 目 光 投 向 了 卡 拉 迪 亞 富 裕 的 領 土 上 來 維 持 她 的 戰 團。 
 str_quick_battle_troop_3|作 為 一 個 生 活 在 烏 克 斯 豪 爾 附 近 的 小 貴 族 的 次 子， 荷 根 學 習 過 戰 爭 的 藝 術 和 單 打 獨 斗 的 技 巧。 受 封 為 騎 士 之 後 他 作 為 一 名 受 雇 用 的 騎 士 在 烏 克 斯 豪 爾 的 領 主 軍 隊 裡 面 服 役 同 維 吉 亞 作 戰， 直 到 有 一 天 領 導 一 群 騎 馬 侍 從 擊 敗 了 一 次 庫 吉 特 在 阿 密 爾 附 近 的 襲 擊。 繼 而 進 行 的 反 擊 以 及 隨 後 的 兩 次 戰 役 帶 給 了 他 勇 士 的 光 榮 和 名 聲。 不 幸 的 是， 當 和 平 到 來 他 就 被 解 雇， 失 去 了 名 揚 四 方 的 機 會。 因 為 沒 有 繼 承 的 希 望 而 他 的 武 藝 又 在 和 平 時 期 日 漸 消 磨， 他 聚 集 其 他 年 輕 的 勇 士 組 成 了 一 支 傭 兵 團。 好 在 卡 拉 迪 亞 從 來 不 缺 需 要 雇 傭 軍 的 交 戰 國， 他 現 在 就 寄 希 望 於 此 了。 
