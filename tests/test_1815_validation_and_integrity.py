@@ -197,3 +197,101 @@ def test_nw_tier1_battlefields_metadata_and_sco_integrity():
         ux, uy = dx / dist, dy / dist
         assert (m0[3] * ux + m0[4] * uy) > 0.7, f"{sc_id}: Team 0 forward not facing Team 1"
         assert (m1[3] * (-ux) + m1[4] * (-uy)) > 0.7, f"{sc_id}: Team 1 forward not facing Team 0"
+
+
+def test_nw_campaign_castle_exteriors_siege_and_courtyard_integrity():
+    import math
+    import struct
+    import module_game_menus
+    import module_scene_props
+    import module_scenes
+
+    # 1. Verify mnu_town preserves Native 3D scene Passage v2 indices 2..8
+    town_menu = next(m for m in module_game_menus.game_menus if m[0] == "town")
+    item_ids = [item[0] for item in town_menu[5]]
+    assert item_ids[2] == "town_castle"
+    assert item_ids[3] == "town_center"
+    assert item_ids[4] == "town_tavern"
+    assert item_ids[5] == "town_merchant"
+    assert item_ids[6] == "town_arena"
+    assert item_ids[7] == "town_dungeon"
+    assert item_ids[8] == "castle_inspect"
+
+    # 2. Verify all 44 migrated campaign castle_*_exterior scenes (excluding customized 3, 5, 31, 39)
+    protected = {3, 5, 31, 39}
+    coastal_beach = {1, 10, 11, 15, 26, 44, 45}
+    scene_map = {sc[0]: sc for sc in module_scenes.scenes}
+    prop_id_by_name = {f"spr_{sp[0]}": idx for idx, sp in enumerate(module_scene_props.scene_props)}
+    scene_dir = REPO_ROOT / "SceneObj"
+    required_eps = {0, 1, 2, 3, 7, 10, 11, 15, 23, 24, 40, 41, 42, 43, 44, 45, 46, 47}
+
+    for cid in range(1, 49):
+        if cid in protected:
+            continue
+        sc_id = f"castle_{cid}_exterior"
+        expected_outer = "outer_terrain_beach" if cid in coastal_beach else "outer_terrain_plain"
+        assert scene_map[sc_id][10] == expected_outer, f"{sc_id}: expected {expected_outer}, got {scene_map[sc_id][10]}"
+
+        if not scene_dir.is_dir():
+            continue  # Sparse CI checkout omits binary SceneObj/
+
+        sco_path = scene_dir / f"scn_{sc_id}.sco"
+        assert sco_path.is_file(), f"Missing castle exterior .sco: {sco_path}"
+        data = sco_path.read_bytes()
+        _magic, ver, n_objs = struct.unpack_from("<III", data, 0)
+        off = 12
+        eps: dict[int, tuple[tuple[float, float, float], tuple[float, ...]]] = {}
+        passages: dict[tuple[int, int], tuple[float, float, float]] = {}
+        ot2_count = 0
+        for _ in range(n_objs):
+            ot, sid = struct.unpack_from("<II", data, off)
+            off += 8
+            em = data[off : off + 52]
+            off += 52
+            slen = struct.unpack_from("<I", data, off)[0]
+            off += 4
+            sname = data[off : off + slen].decode("latin1")
+            off += slen
+            v1, v2 = struct.unpack_from("<II", data, off)
+            off += 8 + (12 if ver >= 2 else 0)
+            if ot == 2:
+                ot2_count += 1
+            elif ot == 0:
+                assert sname in prop_id_by_name, f"{sc_id}: unknown prop {sname}"
+                assert sid == prop_id_by_name[sname], f"{sc_id}: unmapped sid {sid} for {sname}"
+            elif ot == 1:
+                eps[v1] = (struct.unpack_from("<3f", em, 40), struct.unpack_from("<9f", em, 4))
+            elif ot == 5:
+                passages[(v1, v2)] = struct.unpack_from("<3f", em, 40)
+
+        tail = data[off:]
+        ai_sz = struct.unpack_from("<I", tail, 0)[0]
+        assert ot2_count == 0, f"{sc_id}: ot==2 items must be 0"
+        assert ai_sz > 12, f"{sc_id}: missing AI mesh (ai_sz={ai_sz})"
+        missing_eps = required_eps - set(eps)
+        assert not missing_eps, f"{sc_id}: missing required EPs {sorted(missing_eps)}"
+        assert (0, 2) in passages and (0, 7) in passages, f"{sc_id}: missing Hall (0,2) or Prison (0,7) passage"
+
+        # Attacker EP 0 vs Defender Hold EP 10 separation & facing
+        p_atk, m_atk = eps[0]
+        p_def, m_def = eps[10]
+        dx, dy = p_def[0] - p_atk[0], p_def[1] - p_atk[1]
+        sep = math.hypot(dx, dy)
+        assert sep > 100.0, f"{sc_id}: siege attacker/defender too close ({sep:.1f}m)"
+        ux, uy = dx / sep, dy / sep
+        assert (m_atk[3] * ux + m_atk[4] * uy) > 0.7, f"{sc_id}: Attacker EP 0 not facing fort"
+        assert (m_def[3] * (-ux) + m_def[4] * (-uy)) > 0.7, f"{sc_id}: Defender EP 10 not facing attackers"
+
+        # Prison Guard EP 24 & landing EPs 2/7 must align horizontally AND vertically with Hall/Prison Passages
+        pg_pos = eps[24][0]
+        pris_pos = passages[(0, 7)]
+        hall_pos = passages[(0, 2)]
+        assert math.hypot(pg_pos[0] - pris_pos[0], pg_pos[1] - pris_pos[1]) <= 4.0, (
+            f"{sc_id}: Prison Guard EP 24 too far from Prison Passage (0,7)"
+        )
+        assert abs(pris_pos[2] - pg_pos[2]) <= 2.2, (
+            f"{sc_id}: vertical Z mismatch between Prison Passage ({pris_pos[2]:.2f}) and EP 24 ({pg_pos[2]:.2f})"
+        )
+        assert abs(hall_pos[2] - eps[2][0][2]) <= 2.2, (
+            f"{sc_id}: vertical Z mismatch between Hall Passage ({hall_pos[2]:.2f}) and EP 2 ({eps[2][0][2]:.2f})"
+        )

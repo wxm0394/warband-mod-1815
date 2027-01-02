@@ -340,27 +340,10 @@ scripts = [
         (party_set_slot,":castle_no", slot_center_is_besieged_by, -1),
       (try_end),
 
-# Set which castles need to be attacked with siege towers.
+# Set which centers need to be attacked with siege towers.
+# (All 48 campaign castles are now 19th-century Napoleonic star-forts/bastions assaulted directly without medieval belfries.)
       (party_set_slot,"p_town_13", slot_center_siege_with_belfry, 1),
       (party_set_slot,"p_town_16", slot_center_siege_with_belfry, 1),
-
-      (party_set_slot,"p_castle_1", slot_center_siege_with_belfry, 1),
-      (party_set_slot,"p_castle_2", slot_center_siege_with_belfry, 1),
-      (party_set_slot,"p_castle_4", slot_center_siege_with_belfry, 1),
-      (party_set_slot,"p_castle_7", slot_center_siege_with_belfry, 1),
-      (party_set_slot,"p_castle_8", slot_center_siege_with_belfry, 1),
-      (party_set_slot,"p_castle_9", slot_center_siege_with_belfry, 1),
-      (party_set_slot,"p_castle_11", slot_center_siege_with_belfry, 1),
-      (party_set_slot,"p_castle_13", slot_center_siege_with_belfry, 1),
-      (party_set_slot,"p_castle_21", slot_center_siege_with_belfry, 1),
-      (party_set_slot,"p_castle_25", slot_center_siege_with_belfry, 1),
-      (party_set_slot,"p_castle_34", slot_center_siege_with_belfry, 1),
-      (party_set_slot,"p_castle_35", slot_center_siege_with_belfry, 1),
-      (party_set_slot,"p_castle_38", slot_center_siege_with_belfry, 1),
-      (party_set_slot,"p_castle_40", slot_center_siege_with_belfry, 1),
-      (party_set_slot,"p_castle_41", slot_center_siege_with_belfry, 1),
-      (party_set_slot,"p_castle_42", slot_center_siege_with_belfry, 1),
-      (party_set_slot,"p_castle_43", slot_center_siege_with_belfry, 1),
 
 	  # Villages characters
       (try_for_range, ":village_no", villages_begin, villages_end),

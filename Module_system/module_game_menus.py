@@ -8798,28 +8798,6 @@ game_menus = [
            (assign, "$g_tournament_next_team_size", 0),
            (jump_to_menu, "mnu_town_tournament"),
         ]),
-      
-      ("town_nap_treasury_credit",[
-          (party_slot_eq, "$current_town", slot_party_type, spt_town),
-          (eq, "$entry_to_town_forbidden", 0),
-        ],"Consult the Treasury Ledger & Merchant Bankers.",
-       [
-          (jump_to_menu, "mnu_nap_treasury_credit"),
-       ]),
-
-      ("town_nap_military_depot",[
-          (party_slot_eq, "$current_town", slot_party_type, spt_town),
-          (eq, "$entry_to_town_forbidden", 0),
-          (this_or_next|eq, "$current_town", "p_town_1"),
-          (this_or_next|eq, "$current_town", "p_town_2"),
-          (this_or_next|eq, "$current_town", "p_town_11"),
-          (this_or_next|eq, "$current_town", "p_town_12"),
-          (this_or_next|eq, "$current_town", "p_town_19"),
-          (eq, "$current_town", "p_town_22"),
-        ],"Visit the Military Depot.",
-       [
-          (jump_to_menu, "mnu_nap_military_depot"),
-       ]),
 
       ("town_castle",[        
           (party_slot_eq,"$current_town",slot_party_type, spt_town),        
@@ -9487,6 +9465,29 @@ game_menus = [
            (change_screen_mission),
          (try_end),
         ], "To the castle courtyard."),
+
+      # Placed after castle_inspect (index 8) so Native 3D scene Passage v2 indices 2..8 remain intact!
+      ("town_nap_treasury_credit",[
+          (party_slot_eq, "$current_town", slot_party_type, spt_town),
+          (eq, "$entry_to_town_forbidden", 0),
+        ],"Consult the Treasury Ledger & Merchant Bankers.",
+       [
+          (jump_to_menu, "mnu_nap_treasury_credit"),
+       ]),
+
+      ("town_nap_military_depot",[
+          (party_slot_eq, "$current_town", slot_party_type, spt_town),
+          (eq, "$entry_to_town_forbidden", 0),
+          (this_or_next|eq, "$current_town", "p_town_1"),
+          (this_or_next|eq, "$current_town", "p_town_2"),
+          (this_or_next|eq, "$current_town", "p_town_11"),
+          (this_or_next|eq, "$current_town", "p_town_12"),
+          (this_or_next|eq, "$current_town", "p_town_19"),
+          (eq, "$current_town", "p_town_22"),
+        ],"Visit the Military Depot.",
+       [
+          (jump_to_menu, "mnu_nap_military_depot"),
+       ]),
         
      ("town_enterprise",
       [

@@ -920,10 +920,10 @@ scn_town_22_alley town_22_alley 256 none none 0.000000 0.000000 100.000000 100.0
   0 
   0 
  outer_terrain_plain 
-scn_castle_1_exterior castle_1_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_1_exterior castle_1_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000013000000080064190000041ef00005ae800003c55 
   0 
   0 
- outer_terrain_plain 
+ outer_terrain_beach 
 scn_castle_1_interior castle_1_interior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300007b200062d8400004e9800004c43000001a4 
   1  100000 
   1  645 
@@ -932,7 +932,7 @@ scn_castle_1_prison castle_1_prison 1 interior_barraca3 bo_interior_barraca3 -10
   0 
   0 
  0 
-scn_castle_2_exterior castle_2_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_2_exterior castle_2_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000023002a1ba0004210900003ca000006a8900007a7b 
   0 
   0 
  outer_terrain_plain 
@@ -956,7 +956,7 @@ scn_castle_3_prison castle_3_prison 1 interior_barraca3 bo_interior_barraca3 -10
   0 
   0 
  0 
-scn_castle_4_exterior castle_4_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_4_exterior castle_4_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000330004563000d23480000074800005c49000021c5 
   0 
   0 
  outer_terrain_plain 
@@ -980,7 +980,7 @@ scn_castle_5_prison castle_5_prison 1 interior_barraca3 bo_interior_barraca3 -10
   0 
   0 
  0 
-scn_castle_6_exterior castle_6_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_6_exterior castle_6_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001b0000000000709c2000041ef00005ae800003c55 
   0 
   0 
  outer_terrain_plain 
@@ -992,7 +992,7 @@ scn_castle_6_prison castle_6_prison 1 interior_barraca3 bo_interior_barraca3 -10
   0 
   0 
  0 
-scn_castle_7_exterior castle_7_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_7_exterior castle_7_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000130010e0e0005fd84000011c60000285b00005cbe 
   0 
   0 
  outer_terrain_plain 
@@ -1004,7 +1004,7 @@ scn_castle_7_prison castle_7_prison 1 interior_barraca3 bo_interior_barraca3 -10
   0 
   0 
  0 
-scn_castle_8_exterior castle_8_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_8_exterior castle_8_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000330004563000d23480000074800005c49000021c5 
   0 
   0 
  outer_terrain_plain 
@@ -1016,7 +1016,7 @@ scn_castle_8_prison castle_8_prison 1 interior_barraca3 bo_interior_barraca3 -10
   0 
   0 
  0 
-scn_castle_9_exterior castle_9_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_9_exterior castle_9_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000330004563000d23480000074800005c49000021c5 
   0 
   0 
  outer_terrain_plain 
@@ -1028,10 +1028,10 @@ scn_castle_9_prison castle_9_prison 1 interior_barraca3 bo_interior_barraca3 -10
   0 
   0 
  0 
-scn_castle_10_exterior castle_10_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_10_exterior castle_10_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000330004563000d23480000074800005c49000021c5 
   0 
   0 
- outer_terrain_plain 
+ outer_terrain_beach 
 scn_castle_10_interior castle_10_interior 0 p3i_acw_wedding_ballroom p3i_acw_bo_wedding_ballroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  654 
@@ -1040,10 +1040,10 @@ scn_castle_10_prison castle_10_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_11_exterior castle_11_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_11_exterior castle_11_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000330004563000d23480000074800005c49000021c5 
   0 
   0 
- outer_terrain_plain 
+ outer_terrain_beach 
 scn_castle_11_interior castle_11_interior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300007b200062d8400004e9800004c43000001a4 
   1  100000 
   1  655 
@@ -1052,7 +1052,7 @@ scn_castle_11_prison castle_11_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_12_exterior castle_12_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_12_exterior castle_12_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000023002a1ba0004210900003ca000006a8900007a7b 
   0 
   0 
  outer_terrain_plain 
@@ -1064,7 +1064,7 @@ scn_castle_12_prison castle_12_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_13_exterior castle_13_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_13_exterior castle_13_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001b0000000000709c2000041ef00005ae800003c55 
   0 
   0 
  outer_terrain_plain 
@@ -1076,7 +1076,7 @@ scn_castle_13_prison castle_13_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_14_exterior castle_14_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_14_exterior castle_14_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000023002a1ba0004210900003ca000006a8900007a7b 
   0 
   0 
  outer_terrain_plain 
@@ -1088,10 +1088,10 @@ scn_castle_14_prison castle_14_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_15_exterior castle_15_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_15_exterior castle_15_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000020004db18004611400005c918000397b00004c2e 
   0 
   0 
- outer_terrain_plain 
+ outer_terrain_beach 
 scn_castle_15_interior castle_15_interior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300007b200062d8400004e9800004c43000001a4 
   1  100000 
   1  659 
@@ -1100,7 +1100,7 @@ scn_castle_15_prison castle_15_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_16_exterior castle_16_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_16_exterior castle_16_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000003009cde1000599630000423b00005756000000af 
   0 
   0 
  outer_terrain_plain 
@@ -1112,7 +1112,7 @@ scn_castle_16_prison castle_16_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_17_exterior castle_17_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_17_exterior castle_17_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000130010e0e0005fd84000011c60000285b00005cbe 
   0 
   0 
  outer_terrain_plain 
@@ -1124,7 +1124,7 @@ scn_castle_17_prison castle_17_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_18_exterior castle_18_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_18_exterior castle_18_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000330004563000d23480000074800005c49000021c5 
   0 
   0 
  outer_terrain_plain 
@@ -1136,7 +1136,7 @@ scn_castle_18_prison castle_18_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_19_exterior castle_19_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_19_exterior castle_19_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000023002a1ba0004210900003ca000006a8900007a7b 
   0 
   0 
  outer_terrain_plain 
@@ -1148,7 +1148,7 @@ scn_castle_19_prison castle_19_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_20_exterior castle_20_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_20_exterior castle_20_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000023002a1ba0004210900003ca000006a8900007a7b 
   0 
   0 
  outer_terrain_plain 
@@ -1160,7 +1160,7 @@ scn_castle_20_prison castle_20_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_21_exterior castle_21_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_21_exterior castle_21_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000003009cde1000599630000423b00005756000000af 
   0 
   0 
  outer_terrain_plain 
@@ -1172,7 +1172,7 @@ scn_castle_21_prison castle_21_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_22_exterior castle_22_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_22_exterior castle_22_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000330004563000d23480000074800005c49000021c5 
   0 
   0 
  outer_terrain_plain 
@@ -1184,7 +1184,7 @@ scn_castle_22_prison castle_22_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_23_exterior castle_23_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_23_exterior castle_23_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000023002a1ba0004210900003ca000006a8900007a7b 
   0 
   0 
  outer_terrain_plain 
@@ -1196,7 +1196,7 @@ scn_castle_23_prison castle_23_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_24_exterior castle_24_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_24_exterior castle_24_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000023002a1ba0004210900003ca000006a8900007a7b 
   0 
   0 
  outer_terrain_plain 
@@ -1208,7 +1208,7 @@ scn_castle_24_prison castle_24_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_25_exterior castle_25_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_25_exterior castle_25_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000330004563000d23480000074800005c49000021c5 
   0 
   0 
  outer_terrain_plain 
@@ -1220,10 +1220,10 @@ scn_castle_25_prison castle_25_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_26_exterior castle_26_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_26_exterior castle_26_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000330004563000d23480000074800005c49000021c5 
   0 
   0 
- outer_terrain_plain 
+ outer_terrain_beach 
 scn_castle_26_interior castle_26_interior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300007b200062d8400004e9800004c43000001a4 
   1  100000 
   1  670 
@@ -1232,7 +1232,7 @@ scn_castle_26_prison castle_26_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_27_exterior castle_27_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_27_exterior castle_27_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000330004563000d23480000074800005c49000021c5 
   0 
   0 
  outer_terrain_plain 
@@ -1244,7 +1244,7 @@ scn_castle_27_prison castle_27_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_28_exterior castle_28_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_28_exterior castle_28_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000023002a1ba0004210900003ca000006a8900007a7b 
   0 
   0 
  outer_terrain_plain 
@@ -1256,7 +1256,7 @@ scn_castle_28_prison castle_28_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_29_exterior castle_29_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_29_exterior castle_29_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001b0000000000709c2000041ef00005ae800003c55 
   0 
   0 
  outer_terrain_plain 
@@ -1268,7 +1268,7 @@ scn_castle_29_prison castle_29_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_30_exterior castle_30_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_30_exterior castle_30_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000330004563000d23480000074800005c49000021c5 
   0 
   0 
  outer_terrain_plain 
@@ -1292,7 +1292,7 @@ scn_castle_31_prison castle_31_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_32_exterior castle_32_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_32_exterior castle_32_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000023002a1ba0004210900003ca000006a8900007a7b 
   0 
   0 
  outer_terrain_plain 
@@ -1304,7 +1304,7 @@ scn_castle_32_prison castle_32_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_33_exterior castle_33_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_33_exterior castle_33_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000003009cde1000599630000423b00005756000000af 
   0 
   0 
  outer_terrain_plain 
@@ -1316,7 +1316,7 @@ scn_castle_33_prison castle_33_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_34_exterior castle_34_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_34_exterior castle_34_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000130010e0e0005fd84000011c60000285b00005cbe 
   0 
   0 
  outer_terrain_plain 
@@ -1328,7 +1328,7 @@ scn_castle_34_prison castle_34_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_35_exterior castle_35_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_35_exterior castle_35_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001b0000000000709c2000041ef00005ae800003c55 
   0 
   0 
  outer_terrain_plain 
@@ -1340,7 +1340,7 @@ scn_castle_35_prison castle_35_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_36_exterior castle_36_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_36_exterior castle_36_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000330004563000d23480000074800005c49000021c5 
   0 
   0 
  outer_terrain_plain 
@@ -1352,7 +1352,7 @@ scn_castle_36_prison castle_36_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_37_exterior castle_37_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_37_exterior castle_37_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000023002a1ba0004210900003ca000006a8900007a7b 
   0 
   0 
  outer_terrain_plain 
@@ -1364,7 +1364,7 @@ scn_castle_37_prison castle_37_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_38_exterior castle_38_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_38_exterior castle_38_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000003009cde1000599630000423b00005756000000af 
   0 
   0 
  outer_terrain_plain 
@@ -1388,7 +1388,7 @@ scn_castle_39_prison castle_39_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_40_exterior castle_40_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_40_exterior castle_40_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000330004563000d23480000074800005c49000021c5 
   0 
   0 
  outer_terrain_plain 
@@ -1400,7 +1400,7 @@ scn_castle_40_prison castle_40_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_41_exterior castle_41_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_41_exterior castle_41_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000023002a1ba0004210900003ca000006a8900007a7b 
   0 
   0 
  outer_terrain_plain 
@@ -1412,7 +1412,7 @@ scn_castle_41_prison castle_41_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_42_exterior castle_42_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_42_exterior castle_42_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000023002a1ba0004210900003ca000006a8900007a7b 
   0 
   0 
  outer_terrain_plain 
@@ -1424,7 +1424,7 @@ scn_castle_42_prison castle_42_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_43_exterior castle_43_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_43_exterior castle_43_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000330004563000d23480000074800005c49000021c5 
   0 
   0 
  outer_terrain_plain 
@@ -1436,10 +1436,10 @@ scn_castle_43_prison castle_43_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_44_exterior castle_44_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_44_exterior castle_44_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300389800003a4ea000058340000637a0000399b 
   0 
   0 
- outer_terrain_plain 
+ outer_terrain_beach 
 scn_castle_44_interior castle_44_interior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000130030e630006f9bc00000aae00000fb80000243f 
   1  100000 
   1  688 
@@ -1448,10 +1448,10 @@ scn_castle_44_prison castle_44_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_45_exterior castle_45_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_45_exterior castle_45_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300389800003a4ea000058340000637a0000399b 
   0 
   0 
- outer_terrain_plain 
+ outer_terrain_beach 
 scn_castle_45_interior castle_45_interior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000130030e630006f9bc00005b4100000fb80000243f 
   1  100000 
   1  689 
@@ -1460,7 +1460,7 @@ scn_castle_45_prison castle_45_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_46_exterior castle_46_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_46_exterior castle_46_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000130010e0e0005fd84000011c60000285b00005cbe 
   0 
   0 
  outer_terrain_plain 
@@ -1472,7 +1472,7 @@ scn_castle_46_prison castle_46_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_47_exterior castle_47_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230044e9000037348000077b20000400100005697 
+scn_castle_47_exterior castle_47_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000330004563000d23480000074800005c49000021c5 
   0 
   0 
  outer_terrain_plain 
@@ -1484,7 +1484,7 @@ scn_castle_47_prison castle_47_prison 1 interior_barraca3 bo_interior_barraca3 -
   0 
   0 
  0 
-scn_castle_48_exterior castle_48_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x3189dc1a000429090000619700007cbd00005ab7 
+scn_castle_48_exterior castle_48_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000023002a1ba0004210900003ca000006a8900007a7b 
   0 
   0 
  outer_terrain_plain 
